@@ -8,6 +8,7 @@ on:
     branches: [main, feature/janus-durable-semantic-evolution-v2]
     paths:
       - 'tools/janus_autonomous_semantic_evolution.py'
+      - 'tools/agape_associative_empathy.py'
       - 'tests/test_janus_autonomous_semantic_evolution.py'
       - '.janus/JANUS_SEMANTIC_EVOLUTION_V2.json'
       - '.github/workflows/inaihr-autonomous-semantic-evolution.yml'
@@ -61,20 +62,31 @@ jobs:
               assert 1 <= c['depth'] <= 4
           print('JANUS_SEMANTIC_EVOLUTION_FIREWALL=PASS')
           PY
+      - name: Expand original SYNTH into AGAPE associative care lane
+        if: github.ref == 'refs/heads/main'
+        run: |
+          python -m py_compile tools/agape_associative_empathy.py
+          python tools/agape_associative_empathy.py --state janus-synth/state/AGAPE_SYNTH_LATEST.json --feed janus-synth/state/AGAPE_ASSOCIATIVE_EMPATHY.json
       - name: Persist candidate evolution state only when changed
         run: |
-          if [ -z "$(git status --porcelain -- janus-synth/state/JANUS_SYNTH_LATEST.json)" ]; then
+          if [ -z "$(git status --porcelain -- janus-synth/state/JANUS_SYNTH_LATEST.json janus-synth/state/AGAPE_SYNTH_LATEST.json janus-synth/state/AGAPE_ASSOCIATIVE_EMPATHY.json)" ]; then
             echo 'JANUS_SYNTH_STATE_UNCHANGED=PASS'
             exit 0
           fi
           git config user.name 'janus-semantic-evolution'
           git config user.email 'janus-semantic-evolution@users.noreply.github.com'
           git add janus-synth/state/JANUS_SYNTH_LATEST.json
+          if [ -f janus-synth/state/AGAPE_ASSOCIATIVE_EMPATHY.json ]; then
+            git add janus-synth/state/AGAPE_SYNTH_LATEST.json janus-synth/state/AGAPE_ASSOCIATIVE_EMPATHY.json
+          fi
           git commit -m 'JANUS SYNTH: preserve autonomous candidate meaning evolution [skip ci]'
           git push
       - name: Upload immutable run witness
         uses: actions/upload-artifact@v4
         with:
           name: janus-semantic-evolution-${{ github.run_id }}
-          path: janus-synth/state/JANUS_SYNTH_LATEST.json
+          path: |
+            janus-synth/state/JANUS_SYNTH_LATEST.json
+            janus-synth/state/AGAPE_SYNTH_LATEST.json
+            janus-synth/state/AGAPE_ASSOCIATIVE_EMPATHY.json
           retention-days: 90
