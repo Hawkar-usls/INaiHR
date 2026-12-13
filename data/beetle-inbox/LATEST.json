@@ -1,17 +1,17 @@
 {
-  "batch_id": "19a26999c99d0d4521b3",
+  "batch_id": "cab6c3e8894810e35545",
   "claim_ceiling": "DISCOVERY_MEMORY_ONLY__TARGET_REPO_MUST_VERIFY_INDEPENDENTLY",
   "fragment_count": 1,
   "fragment_index": 1,
   "items": [
     {
       "base_direction_id": "cognition_memory_reverse",
-      "candidate_id": "b803f3cdeee1517fecce6de9",
-      "context_id": "47a08d85782e402339012d37",
+      "candidate_id": "e4ae2987e233087de50cfbb9",
+      "context_id": "9dcf090a083bfd3067667eb7",
       "delivery_preview_only": true,
       "delivery_preview_truncated": false,
-      "direction_id": "cognition_memory_reverse::FORWARD",
-      "direction_title": "Cognition / memory / reverse models / representation [FORWARD]",
+      "direction_id": "cognition_memory_reverse::COUNTEREVIDENCE",
+      "direction_title": "Cognition / memory / reverse models / representation [COUNTEREVIDENCE]",
       "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
       "firewall": [
         "ROUTED_NE_VERIFIED",
@@ -22,32 +22,42 @@
       ],
       "keyword_hits": [
         "memory",
-        "representation",
-        "world model"
+        "memory consolidation",
+        "representation"
       ],
-      "mirror_lens": "FORWARD",
+      "mirror_lens": "COUNTEREVIDENCE",
       "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 7.2917,
-      "source": "arxiv",
-      "source_context_sha256": "fcde1ec361e975d26151ab41ea6b615d482a3e8b1f2edcef6418922bb4a169d8",
-      "source_published": "2026-12-09T17:04:13Z",
-      "source_updated": "2026-12-09T17:04:13Z",
-      "summary": "Turning a real-world observation or user instruction into a persistent interactive world requires unifying spatial structure, physical causality, continuous editing, and real-time photorealistic synthesis around one evolving state. We introduce WorldScape 3.0, a reality-grounded agentic world modeling framework built upon an executable, versioned, and extensible white-box scene representation, offering four core capabilities: (1) Open-ended agentic world construction: from a single photo, monocular video, natural language, or multimodal input, our Agentic World Model equips foundation multimodal language models with geometric perception and deterministic verification tools to construct, refine, and expand physically grounded 3D worlds as users explore. (2) Live in-process interactive editing: it supports live editing during real-time physics and causal neural streaming, unifying versioned state updates, guarded language control, on-the-fly articulation, embodied manipulation, and visual re-anchoring without interrupting simulation. (3) Data-aligned real-time neural rendering: backed by a multi-source data engine uniting 3D engine capture, video-to-3D white-box reconstruction, multimodal filtering, and evidence-grounded recaptioning, our geometry-conditioned Render World Model is distilled into a few-step causal streaming renderer with adaptive KV-cache management exceeding 30 FPS. (4) Scalable multi-agent interaction and memory: centralized authoritative simulation with parallel per-view rendering and hierarchical structured memory preserves cross-view coherence. Validated in an end-to-end streaming runtime across unbounded-horizon rollouts and single-photo reconstructions, WorldScape 3.0 lays a practical foundation for interactive entertainment, content creation, and embodied AI.",
+      "score": 7.6667,
+      "source": "zenodo",
+      "source_context_sha256": "1f12897933de3dced3d7d60736a164596d1fc706be013147ef18b4a67bf5ad17",
+      "source_published": "2026-10-21",
+      "source_updated": "",
+      "summary": "This review examines semantic coherence in persistent memory systems for large language model agents from a distributed-systems perspective. It considers memory consolidation, selective forgetting, tiered state, provenance, invalidation, and the consistency of derived memory representations. The paper proposes a lineage-aware coherence contract and identifies opportunities for evaluating memory correctness in long-running agent systems. Originally published in the International Journal of Distributed and Cloud Computing, Volume 14, Issue 1, 2026, by Publishing India Group. Original publication: https://doi.org/10.21863/ijdcc/2026.14.1.001",
       "tags": [
-        "cs.AI"
+        "Agent Memory",
+        "Distributed State",
+        "Forgetting",
+        "Large Language Model Agents",
+        "Long-Term Memory",
+        "Memory Consolidation",
+        "Memory Lifecycle",
+        "Semantic Coherence",
+        "Distributed Systems",
+        "Agentic AI",
+        "Memory Consistency"
       ],
       "target_repository": "Hawkar-usls/iNaiHR",
-      "title": "WorldScape 3.0: Reality-Grounded Agentic World Models for Open-Ended Interaction",
-      "url": "https://arxiv.org/abs/2612.15307v1"
+      "title": "Semantic Coherence in Agent Memory: A Distributed-Systems Perspective on Consolidation, Forgetting, and Tiered State",
+      "url": "https://zenodo.org/records/25140916"
     },
     {
-      "base_direction_id": "cognition_memory_reverse",
-      "candidate_id": "ca612e5d4970cdc4e231b62c",
-      "context_id": "deaf0d0ad085cfe82386bf77",
+      "base_direction_id": "mirror_bidirectional_provenance",
+      "candidate_id": "95ac4cddb1240a94df4d44a0",
+      "context_id": "8600799215a54a4aa26208c3",
       "delivery_preview_only": true,
       "delivery_preview_truncated": false,
-      "direction_id": "cognition_memory_reverse::FORWARD",
-      "direction_title": "Cognition / memory / reverse models / representation [FORWARD]",
+      "direction_id": "mirror_bidirectional_provenance::COUNTEREVIDENCE",
+      "direction_title": "Mirrors / bidirectionality / provenance / identifiability [COUNTEREVIDENCE]",
       "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
       "firewall": [
         "ROUTED_NE_VERIFIED",
@@ -57,69 +67,36 @@
         "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
       ],
       "keyword_hits": [
-        "representation",
-        "world model"
+        "bidirectional",
+        "reverse"
       ],
-      "mirror_lens": "FORWARD",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 6.0417,
-      "source": "arxiv",
-      "source_context_sha256": "d44a1d8f18090f1c337569cbc81679bc11b949e1beac42b553003f9077ef177b",
-      "source_published": "2026-12-10T17:42:03Z",
-      "source_updated": "2026-12-10T17:42:03Z",
-      "summary": "Modern 3D generative models produce realistic meshes, radiance fields, and Gaussian splats, but these outputs lack explicit structure for editing, simulation, and manufacturing. 3D coding instead represents spatial and dynamic content as executable programs that host software turns into geometry, appearance, and behavior. The field is growing quickly yet remains scattered across communities, with no shared formulation or evaluation standard. This paper places 3D coding under a unified formulation and taxonomy covering sketches, parametric CAD, procedural geometry, shaders, articulated physics, interactive scenes, animation scripts, and world-state transitions. For generation, reconstruction, editing, and library learning, we relate code pretraining, supervised fine-tuning, execution-guided reinforcement learning, and differentiable or symbolic search to multi-turn coding agents and Code World Models. We catalog 50 datasets and 71 benchmarks, identify four factors that make reported scores hard to compare (execution filtering, extra target cues, shared procedural templates, and geometric normalization), and propose a counterfactual protocol that tests whether generated programs keep their design intent after edits. Finally, we analyze applications in engineering, BIM, robotics and autonomous driving, Web 3D and games, and visual media, and discuss open problems in frontier models, fast and deliberative inference, data scaling, evaluation, and links to native 3D generation, video world models, and embodied AI.",
-      "tags": [
-        "cs.GR"
-      ],
-      "target_repository": "Hawkar-usls/iNaiHR",
-      "title": "3D Coding: Foundations, Representations, Methods, Benchmarks, and Applications",
-      "url": "https://arxiv.org/abs/2612.17181v1"
-    },
-    {
-      "base_direction_id": "cognition_memory_reverse",
-      "candidate_id": "4a0d3851c1bbd356bf2b7cff",
-      "context_id": "9e07fea2e4ca743a6f955aff",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "cognition_memory_reverse::FORWARD",
-      "direction_title": "Cognition / memory / reverse models / representation [FORWARD]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "memory",
-        "representation",
-        "representation learning"
-      ],
-      "mirror_lens": "FORWARD",
+      "mirror_lens": "COUNTEREVIDENCE",
       "schema": "janus.beetle.repo_memory_item.v2",
       "score": 5.8333,
-      "source": "arxiv",
-      "source_context_sha256": "e73978aac512cc009941485f4053898b0e15e62b354f3571f826fd1dd4d6b3f3",
-      "source_published": "2026-12-09T15:45:46Z",
-      "source_updated": "2026-12-09T15:45:46Z",
-      "summary": "Higher-order graph neural networks based on 2-dimensional Folklore Weisfeiler--Leman refinement (2-FWL) match 3-WL in graph-distinguishing power and exceed standard message-passing networks, but evaluate $Θ(n^3)$ pair--pivot interactions per round. Prior block--cut sparsification (Co-Sparsify) exploits one-vertex cut vertices yet leaves every biconnected block dense. We introduce \\textbf{Decomposition-Adaptive 2-FWL} (\\textbf{DA-2-FWL}), a canonical sparsification that extends structural boundaries to two-vertex separation pairs via the SPQR decomposition. It retains complete pair--pivot domains inside each cycle-like or triconnected piece, communicates across pieces through ordinary pair states indexed by shared separator vertices, and uses original edges for global connectivity. With $n$ vertices, $m$ edges, and largest piece $s_{\\max}$, one round uses $O(\\min\\{n^2,s_{\\max}(n+m)+m+n\\})$ pairs and $O(\\min\\{n^3,s_{\\max}^{2}(n+m)+m+n\\})$ triples (cubic on long cycles or large triconnected pieces). We prove isomorphism invariance, within-piece completeness, global reachability, expressivity strictly beyond 1-WL, and Dense-2-FWL equivalence on $R$-free (including treewidth-$\\leq 2$) graphs. Across evaluated benchmarks, stable DA-2-FWL matches Dense-2-FWL's binary decisions on smaller domains, and DA-PPGN cuts interactions, peak GPU memory, and dataset-dependent epoch time over CoSp-PPGN with comparable fidelity.",
+      "source": "zenodo",
+      "source_context_sha256": "fd6e33e1e03ada577aafb8ae0f318a00cfb9fb3d8e3d304a2e98633ec58aa4b9",
+      "source_published": "2026-12-13",
+      "source_updated": "",
+      "summary": "Cyclic base–exponent chains can be tested for closure at any prescribed first power and length by a complete finite search. The conditions are \\[ x_i^{y_i}=y_{i+1}^{x_{i+1}}\\quad(i\\bmod k), \\] with integers \\(x_i,y_i&gt;1\\), \\(x_i^{y_i}\\ne y_i^{x_i}\\) at every position, and pairwise distinct unordered labels \\(\\{x_i,y_i\\}\\). The method fixes an initial power \\(W&gt;1\\) and an integer \\(k&gt;1\\); it imposes no guessed bound on the intermediate integers. Write \\(W=B^E\\) uniquely, with \\(B&gt;1\\) not a proper perfect power. The integer \\(E\\ge1\\) is the gcd of the positive exponents in the prime factorization of \\(W\\). Every representation \\(W=y^x\\), with \\(x,y&gt;1\\), is given by \\[ h\\mid E,\\quad 1\\le h&lt;E,\\qquad x=E/h,\\qquad y=B^h. \\] If \\(E/h=C^t\\) is itself in maximal-power form, swapping base and exponent gives the exact state transition \\[ (B,E)\\longmapsto(C,tB^h), \\qquad\\hbox{edge label }\\{E/h,B^h\\}. \\] Equal source and destination states are discarded. Reversing an edge has the same unordered label. A state with \\(E=1\\) has no candidates; in general there are at most \\(\\tau(E)-1\\), where \\(\\tau(E)\\) is the number of positive divisors of \\(E\\). Each expansion requires divisor enumeration, maximal-power factorization of \\(E/h\\), and computation of \\(B^h\\), but not the much larger literal value \\((E/h)^{B^h}\\). Enumerate all walks from the prescribed state of lengths \\(\\lfloor k/2\\rfloor\\) and \\(\\lceil k/2\\rceil\\), with no repeated label within either walk. A legal closed chain exists exactly when two such walks have the same endpoint and disjoint label sets. Reverse the second walk and concatenate. Finite branching and fixed depth prove termination. To complete a legal prescribed prefix, expand from its endpoint for the remaining length, exclude its used labels, and test the prescribed return. Repeated power states are permitted by the original question; requiring distinct states adds a separate simple-cycle condition. No polynomial bit-cost or uniform numerical-height bound is asserted. The arithmetic filters are also explicit. Write \\(x_i=A_i^{r_i}\\) with primitive \\(A_i&gt;1\\). Chaining forces \\(y_i=A_{i-1}^{s_i}\\) for positive integers \\(s_i\\), and the exact closure equations become \\[ r_i A_{i-1}^{s_i}=s_{i+1}A_{i+1}^{r_{i+1}}. \\] For every prime \\(p\\), where \\(\\nu_p\\) denotes prime valuation, this is equivalent to \\[ \\nu_p(r_i)-\\nu_p(s_{i+1}) =r_{i+1}\\nu_p(A_{i+1})-s_i\\nu_p(A_{i-1}). \\] In particular, \\[ \\sum_i(r_i-s_{i+1})\\nu_p(A_i) =\\sum_i\\nu_p(r_i)-\\sum_i\\nu_p(s_i). \\] The individual equations, together with the loop and label restrictions, suffice for closure; the last aggregate is only a necessary preliminary filter. No legal two-step chain exists at any root. Writing its two ordered labels as \\((A^u,B^v)\\) and \\((B^w,A^z)\\) gives \\[ uB^v=zB^w,\\qquad wA^z=vA^u. \\] If \\(u=z\\), the labels repeat. Otherwise reverse the choice of representations so that \\(d=u-z&gt;0\\) and \\(e=w-v&gt;0\\). Then \\[ d=z(B^e-1)\\ge B^e-1\\ge e,\\qquad e=v(A^d-1)\\ge A^d-1\\ge d. \\] Equality throughout forces \\(A=B=2\\) and \\(d=e=z=v=1\\), producing the repeated invariant label \\(\\{2,4\\}\\), which is forbidden. The method recovers the posted five-edge example through the states \\[ (2,18),\\ (2,512),\\ (2,1536),\\ (2,72),\\ (6,8),\\ (2,18), \\] with distinct labels \\[ \\{2,512\\},\\{64,256\\},\\{8,512\\},\\{4,36\\},\\{6,8\\}. \\] This example, the five- and twelve-term families, and Vepir and Piezas's factorization-based constructive search are antecedents. MengMath's length-three analysis also supplies an exact closure equation in restricted parameters. Maximal-power uniqueness and bidirectional search are standard ingredients; the guarantee here is the complete rooted criterion at arbitrary specified length, its all-prime constraints and the all-root two-step exclusion. The separate global infinitude claim at every \\(k&gt;5\\), and equal-sum identities without termwise chaining, remain outside this result. The original questions and the precise answers are as fol",
       "tags": [
-        "cs.LG",
-        "cs.DS"
+        "perfect powers",
+        "Diophantine chains",
+        "exact closure",
+        "divisor graphs",
+        "valuation constraints"
       ],
       "target_repository": "Hawkar-usls/iNaiHR",
-      "title": "Decomposition-Adaptive 2-FWL: Efficient Graph Representation Learning via Cut Vertices and Separation Pairs",
-      "url": "https://arxiv.org/abs/2612.15180v1"
+      "title": "Exact rooted closure of cyclic base-exponent chains",
+      "url": "https://zenodo.org/records/25141328"
     },
     {
-      "base_direction_id": "cognition_memory_reverse",
-      "candidate_id": "5b5c124be3cef90d72335d10",
-      "context_id": "254c082add3ffc3776009940",
+      "base_direction_id": "mirror_bidirectional_provenance",
+      "candidate_id": "b8707252fa1d224b3077987b",
+      "context_id": "4b5fe55a37a2f9a1cc27328b",
       "delivery_preview_only": true,
       "delivery_preview_truncated": false,
-      "direction_id": "cognition_memory_reverse::FORWARD",
-      "direction_title": "Cognition / memory / reverse models / representation [FORWARD]",
+      "direction_id": "mirror_bidirectional_provenance::COUNTEREVIDENCE",
+      "direction_title": "Mirrors / bidirectionality / provenance / identifiability [COUNTEREVIDENCE]",
       "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
       "firewall": [
         "ROUTED_NE_VERIFIED",
@@ -129,394 +106,38 @@
         "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
       ],
       "keyword_hits": [
-        "memory",
-        "world model"
+        "bias",
+        "bidirectional"
       ],
-      "mirror_lens": "FORWARD",
+      "mirror_lens": "COUNTEREVIDENCE",
       "schema": "janus.beetle.repo_memory_item.v2",
       "score": 5.7083,
-      "source": "arxiv",
-      "source_context_sha256": "9e28dc2604f04ffe2dec3e75a0a145aad3a1cf4d5a7767a5e729522c8bbf7727",
-      "source_published": "2026-12-10T16:48:38Z",
-      "source_updated": "2026-12-10T16:48:38Z",
-      "summary": "Controllable video generation synthesizes high-fidelity driving views, offering a promising foundation for interactive driving simulation. However, traffic events and participant behavior remain encoded in externally supplied layouts and trajectories rather than generated autonomously as the world evolves. We introduce DriveVerse, an agentic driving world model that autonomously constructs safety-critical scenarios and supports closed-loop interaction with driving policies. Built around a shared harness, DriveVerse integrates VLM-based subagents, a traffic execution layer, and a controllable multi-view video generator. Its inner interaction loop couples event composition, online actor control, state updates, and multi-view synthesis, while its outer refinement loop uses reference-grounded solvability assessment and experience memory to guide scenario construction. Using this framework, we construct the DriveVerse Benchmark of 90 Waymo-grounded scenarios featuring compound traffic conflicts, each supported by a successful reference rollout. Across 720 closed-loop rollouts, eight driving-policy configurations achieve success rates of only 20--50%, exposing substantial capability gaps. Further experiments validate targeted online actor control, reference-policy competence, and experience-guided scenario refinement. Our pipeline and benchmark will be publicly released.",
-      "tags": [
-        "cs.RO",
-        "cs.AI"
-      ],
-      "target_repository": "Hawkar-usls/iNaiHR",
-      "title": "DriveVerse: Agentic Driving World Modeling for Generation, Simulation and Evaluation",
-      "url": "https://arxiv.org/abs/2612.17071v1"
-    },
-    {
-      "base_direction_id": "cognition_memory_reverse",
-      "candidate_id": "fad0513a8363225fdeb2433f",
-      "context_id": "d26230bd45c1a67fe0dee876",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "cognition_memory_reverse::FORWARD",
-      "direction_title": "Cognition / memory / reverse models / representation [FORWARD]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "world model"
-      ],
-      "mirror_lens": "FORWARD",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 4.4583,
-      "source": "arxiv",
-      "source_context_sha256": "78a661bafef3c0dc4952588d6b5be4931acc38b6e27ac24e848079a513636fac",
-      "source_published": "2026-12-10T18:46:25Z",
-      "source_updated": "2026-12-10T18:46:25Z",
-      "summary": "Telling whether a video plays forward or backward, the Arrow of Time (AoT), is a natural test of temporal understanding in video and world models. We revisit evaluations of AoT and reveal that asymmetric video codec artifacts persist in videos and their embeddings, providing shortcuts to solving the AoT. To investigate reliance on these cues, we introduce two complementary approaches: COCOCHAOS measures sensitivity to video codec information, and AoT Codec-Free evaluates performance when video codec cues are unavailable. Using two common evaluation paradigms, probing and violation of expectation, we find that AoT assessment is sensitive to video codec artifacts, suggesting that some performance previously attributed to semantic AoT understanding may instead arise from video codec shortcuts. Code is available at https://github.com/gmum/aot-cheat.",
-      "tags": [
-        "cs.CV",
-        "cs.AI",
-        "cs.LG"
-      ],
-      "target_repository": "Hawkar-usls/iNaiHR",
-      "title": "Video and World Models Should Understand the Arrow of Time, but Can Secretly Cheat with Compression Artifacts Instead",
-      "url": "https://arxiv.org/abs/2612.17284v1"
-    },
-    {
-      "base_direction_id": "cognition_memory_reverse",
-      "candidate_id": "a5bb889ee9a3c54b0ecdf30e",
-      "context_id": "c940bf48918aa43321ecc855",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "cognition_memory_reverse::FORWARD",
-      "direction_title": "Cognition / memory / reverse models / representation [FORWARD]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "world model"
-      ],
-      "mirror_lens": "FORWARD",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 4.4583,
-      "source": "arxiv",
-      "source_context_sha256": "f3f3037404abb5ea9a0644e97490e0f09d00d38054fc5a0d6cf506ee064876cf",
-      "source_published": "2026-12-09T23:42:51Z",
-      "source_updated": "2026-12-09T23:42:51Z",
-      "summary": "Latent actions learned from unlabeled video are a promising alternative to action labels for training controllable video world models. However, a latent action only relates a pair of views, so a set of latent actions can be locally sound yet globally unsound: each is valid for its own pair of views, but together they may not correspond to any globally consistent whole. Recent methods address this by regularizing latent actions to be compositional, but such regularization is often too strict and does not necessarily make the model exploit this structure. We instead let compositionality emerge from the way the model uses latent actions. To this end, we introduce Latent Transform Attention (LTA), which represents latent actions as orthogonal matrices and uses them inside attention as relative transformations between views. In this way, reconstruction itself depends on compositions of latent actions, which encourages compositionality without explicit regularization. We learn compositional, order-dependent actions through novel view synthesis with only a reconstruction loss and transfer them to a pretrained video diffusion model to train the camera-controllable video world model. Across novel view synthesis and video world models, LTA controls camera motion more accurately than prior latent action models, with larger gains for more views and longer videos than seen in training. It is also competitive with conditioning on estimated SE(3) camera poses, suggesting that an explicit SE(3) parameterization may not be required.",
-      "tags": [
-        "cs.CV",
-        "cs.AI"
-      ],
-      "target_repository": "Hawkar-usls/iNaiHR",
-      "title": "Self-Supervised Camera-Controllable World Models with Latent Transform Attention",
-      "url": "https://arxiv.org/abs/2612.15909v1"
-    },
-    {
-      "base_direction_id": "cognition_memory_reverse",
-      "candidate_id": "fd3a35b963fc27e026f6559e",
-      "context_id": "9f3fdc3a0ce0e0e63caa7347",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "cognition_memory_reverse::FORWARD",
-      "direction_title": "Cognition / memory / reverse models / representation [FORWARD]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "world model"
-      ],
-      "mirror_lens": "FORWARD",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 4.4583,
-      "source": "arxiv",
-      "source_context_sha256": "0043e28ba61631bdaa1322a528eda7c09ff0b9ef598adb3b0733f90e8e26159d",
-      "source_published": "2026-12-10T17:10:44Z",
-      "source_updated": "2026-12-10T17:10:44Z",
-      "summary": "Driving world models have made significant progress in generating realistic future frames conditioned on ego vehicle actions. Effective approaches rely on image-derived geometric supervision, however, overlook accurate $360^\\circ$ LiDAR measurements available in many autonomous driving settings. We introduce JoLI, to the best of our knowledge, the first open driving world model that jointly generates RGB videos and LiDAR range images. Our dual-stream architecture uses ray-based cross-modal attention to leverage LiDAR measurements for improved video generation, without requiring LiDAR observations at inference. We further propose trajectory-aligned AdaLN with raxel-based conditioning for spatially explicit motion guidance and a ray-local coordinate system for cross-modal geometric alignment. Extensive experiments show state-of-the-art video quality and trajectory adherence on nuScenes, achieving an FVD of 59 and reducing mean ADE by 43% compared with the strongest competing baseline. Our method also demonstrates strong zero-shot generalization across driving datasets, and competitive LiDAR generation. Code is available at https://github.com/stephecw/JoLI.",
-      "tags": [
-        "cs.CV",
-        "cs.AI"
-      ],
-      "target_repository": "Hawkar-usls/iNaiHR",
-      "title": "Boosting Driving World Models with LiDAR Supervision",
-      "url": "https://arxiv.org/abs/2612.17126v1"
-    },
-    {
-      "base_direction_id": "cognition_memory_reverse",
-      "candidate_id": "33fbe0e942ede6bd3f2cee45",
-      "context_id": "88d80acd7e71cf206dda74c3",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "cognition_memory_reverse::FORWARD",
-      "direction_title": "Cognition / memory / reverse models / representation [FORWARD]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "world model"
-      ],
-      "mirror_lens": "FORWARD",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 4.4583,
-      "source": "arxiv",
-      "source_context_sha256": "5440517909d7487cc947627748de514490e01a400ef2bc7355d603de81c3bd30",
-      "source_published": "2026-12-09T16:27:07Z",
-      "source_updated": "2026-12-09T16:27:07Z",
-      "summary": "Recursive self-improvement allows agents to automate part of harness design by revising the software that governs how they act. Testing candidate edits across tasks requires repeated model calls and environment interactions. A world model could reduce this cost by predicting edit effects before execution. Yet one-step scores can undervalue edits that enable later gains, and a fixed model may lose accuracy as state and edit distributions shift. We introduce HarnessWorld, which models harness edits as state transitions and jointly predicts agent behavior and task performance. During multi-step lookahead, HarnessWorld proposes follow-up edits from predicted successor states and ranks paths by a weighted average of predicted task scores. It evaluates only the first edit of the highest-scoring path on real tasks and updates its World Model online using observed transitions from accepted and rejected edits. Compared with exhaustive evaluation, HarnessWorld achieves higher overall Task Goal Completion on AppWorld and a higher overall Mean Final Score on ScienceWorld. It reduces scored task executions by over 60% on each benchmark and end-to-end GPU hours by 44.2% on AppWorld and 42.9% on ScienceWorld.",
-      "tags": [
-        "cs.AI",
-        "cs.CL",
-        "cs.LG"
-      ],
-      "target_repository": "Hawkar-usls/iNaiHR",
-      "title": "HarnessWorld: Learning to Look Ahead for Efficient Recursive Self-Improvement of Agent Harnesses",
-      "url": "https://arxiv.org/abs/2612.15249v1"
-    },
-    {
-      "base_direction_id": "cognition_memory_reverse",
-      "candidate_id": "a1361caf4b33fbeb0d8598a4",
-      "context_id": "87584a906bde2b9522aee410",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "cognition_memory_reverse::FORWARD",
-      "direction_title": "Cognition / memory / reverse models / representation [FORWARD]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "world model"
-      ],
-      "mirror_lens": "FORWARD",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 4.4583,
-      "source": "arxiv",
-      "source_context_sha256": "ddbfbeb33b50edb1caa58438dfc86a5a332a2ccfb386c900af8bb616ead59564",
-      "source_published": "2026-12-10T04:09:08Z",
-      "source_updated": "2026-12-10T04:09:08Z",
-      "summary": "Effective visual planning with limited candidate budgets requires both executable control plans and goal-conditioned proposals that lead to favorable outcomes. We present ExFlow, a two-stage rollout-grounded framework for frozen action-conditioned world models. Stage 1 learns compact executable plans through a trajectory recognizer and history-aware decoder, supervised by action reconstruction and recursive multi-step rollouts. With this interface fixed, Stage 2 trains a goal-conditioned Flow through complete candidate rollouts, combining soft best-of-$N$ optimization with Flow Matching and paired-teacher regularization. At inference, ExFlow generates candidates in parallel, evaluates their predicted consequences, and executes the lowest-cost plan with observation feedback. On PushT, interface grounding reduces held-out recursive trajectory and endpoint errors by 59.8% and 74.7%, respectively. With the grounded interface fixed, proposal grounding raises Reacher success from 90.0% to 98.8%, averaged equally over candidate budgets $N \\in \\{2, 4, 8, 16, 32\\}$. Across five LeWM tasks, ExFlow achieves 98.37% macro-average success, outperforming all compared methods on every task. On four tasks, it delivers $61.8\\times$ to $84.0\\times$ speedups over LeWM+CEM in batch-amortized cumulative online inference time. Adaptations to DINO-WM and JEPA-WM further demonstrate strong control performance and substantially reduced inference costs across diverse world-model architectures.",
-      "tags": [
-        "cs.RO",
-        "cs.AI"
-      ],
-      "target_repository": "Hawkar-usls/iNaiHR",
-      "title": "ExFlow: Learning Executable Control Plans through Rollout-Grounded Training across Diverse World Models",
-      "url": "https://arxiv.org/abs/2612.16079v1"
-    },
-    {
-      "base_direction_id": "cognition_memory_reverse",
-      "candidate_id": "dbd8555423cdfe45b2aea033",
-      "context_id": "86a5d1bd2edc689c162705c2",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "cognition_memory_reverse::FORWARD",
-      "direction_title": "Cognition / memory / reverse models / representation [FORWARD]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "world model"
-      ],
-      "mirror_lens": "FORWARD",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 4.4583,
-      "source": "arxiv",
-      "source_context_sha256": "ed8f5d74e2a27fefbc83b49c7d19425ad384b97261810d8df6674f699a7fd773",
-      "source_published": "2026-12-10T17:13:33Z",
-      "source_updated": "2026-12-10T17:13:33Z",
-      "summary": "The high inference latency of vision-language-action (VLA) policies remains a major obstacle to real-time robot control. Asynchronous action chunking overlaps VLA inference with robot execution, but each new chunk is still planned from a stale visual observation, causing observation-execution misalignment. We propose WM4VLA, a real-time VLA inference framework that mitigates this misalignment by forecasting the execution-time observation. WM4VLA follows an execution-aligned schedule that coordinates ongoing robot execution with sequential world-model forecasting and VLA inference. As the robot executes committed actions, the world model first forecasts the execution-time observation, and the VLA then plans the next chunk from that forecast. Because forecasting precedes VLA inference, every millisecond of world-model latency extends the required forecast horizon, tightly coupling forecasting accuracy and speed. WM4VLA addresses this coupling through two key designs, namely a horizon-conditioned world model that learns action-conditioned dynamics and directly forecasts the observation at the scheduled horizon without generating intermediate frames, and an end-to-end acceleration scheme that reduces latency from 4.18 s to 31.3 ms on a single consumer-grade NVIDIA RTX 4090 GPU. To evaluate WM4VLA, we conduct challenging experiments in simulation on Kinetix and Meta-World, and on a real-world dynamic conveyor-picking task. Our method outperforms real-time asynchronous VLA baselines both without and with policy retraining, demonstrating the feasibility of world-model foresight for high-fidelity real-time control.",
-      "tags": [
-        "cs.RO",
-        "cs.AI",
-        "cs.CV"
-      ],
-      "target_repository": "Hawkar-usls/iNaiHR",
-      "title": "Real-Time VLAs with World Model Foresight",
-      "url": "https://arxiv.org/abs/2612.17132v1"
-    },
-    {
-      "base_direction_id": "cognition_memory_reverse",
-      "candidate_id": "b5e1d4566973346a3feb479b",
-      "context_id": "83c9f0e6b619a3fbf03c99f9",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "cognition_memory_reverse::FORWARD",
-      "direction_title": "Cognition / memory / reverse models / representation [FORWARD]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "world model"
-      ],
-      "mirror_lens": "FORWARD",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 4.4583,
-      "source": "arxiv",
-      "source_context_sha256": "8a1ea077018f2e33e129240e6f53c10c2b5c9bf64c203491339ad94cf541da3e",
-      "source_published": "2026-12-10T05:21:30Z",
-      "source_updated": "2026-12-10T05:21:30Z",
-      "summary": "Film editing breaks continuous camera motion, visual overlap, and complete scene coverage, making conventional 3D reconstruction difficult. However, films do not skip information at random. Through shot selection, editing, and narrative, they deliberately organize limited observations, allowing viewers to understand space and events even without the full image. Reconstructing this space requires semantic interpretation alongside geometric inference. We present Film2World, a framework in which semantic world modeling and geometric reconstruction guide each other to build a shared world of scene geometry, human motion, and cameras from films. A vision-language model (VLM) builds an initial programmable world through rendering and comparison, using per-shot camera trajectories and intrinsics from geometric reconstruction. Two complementary paths connect this world with image evidence. The object-based path uses shared object identities to select shots for incremental joint reconstruction and verify their alignment. The setting-based path binds structural directions in the images to the shared world, providing constraints on camera orientation. These geometric measurements restrict subsequent VLM refinement to unconstrained camera degrees of freedom, preserving measured intra-group camera relationships by construction. Aligned point clouds provide observed detail, while incremental video inpainting fills gaps and integrates the 3D points into the shared world. Evaluation against film observations and real filming locations demonstrates coherent recovery of geometry and spatial relationships.",
-      "tags": [
-        "cs.CV",
-        "cs.AI"
-      ],
-      "target_repository": "Hawkar-usls/iNaiHR",
-      "title": "Film2World: Reconstructing Worlds from Edited Films through Semantic and Geometric Reasoning",
-      "url": "https://arxiv.org/abs/2612.16144v1"
-    },
-    {
-      "base_direction_id": "cognition_memory_reverse",
-      "candidate_id": "42c616c65c7334ee1b96395d",
-      "context_id": "d35038857bfa2301b972bbd2",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "cognition_memory_reverse::FORWARD",
-      "direction_title": "Cognition / memory / reverse models / representation [FORWARD]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "memory",
-        "representation",
-        "retrieval"
-      ],
-      "mirror_lens": "FORWARD",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 4.2083,
-      "source": "arxiv",
-      "source_context_sha256": "48a9f020840be2882759f4d6072b26218aa225fbfdb1affd0164bee4ed94800c",
-      "source_published": "2026-12-10T08:36:47Z",
-      "source_updated": "2026-12-10T08:36:47Z",
-      "summary": "Biological analogies can guide neural architecture design. Evaluating claims of biological plausibility requires distinguishing hypotheses about fixed wiring, stimulus-conditioned activity, and the link between structure and dynamics. We propose a claim-specific audit that pairs each hypothesis with a measured object, metric, control, and failure mode. The assays measure exact-zero structural sparsity, degree heterogeneity, weighted reciprocity, spectral scale, intrinsic timescales, same-input visual alignment, and correlations between in-degree and timescale. We audit dense language models, visual Transformers, Transformer-equivalent Hopfield retrieval, independently trained static-memory Hopfield models, Brain Dragon Hatchling (BDH), and FORCE and topology-constrained recurrent networks, using biological references from C. elegans, mouse V1, MICrONS, and Allen Mouse resources. Dense weights fail basic anatomical tests. On shared visual stimuli, models show above-random representational alignment with mouse V1 and weak linear prediction of neural responses. Sparse recurrent baselines have sparser wiring, while their in-degree-timescale correlations remain weak or negative. BDH shows a learned positive correlation between effective in-degree and timescale across seeds and on held-out text, supported by permutation and random-initialization controls. Across language and vision, we analyze the retrieval matrix and retrieved content separately. HopfieldLM correlations vary across seeds, whereas ViTH consistently shows positive routing correlations and negative retrieved-content correlations. The audit makes biological plausibility claims testable at the level of individual measurements.",
-      "tags": [
-        "q-bio.NC",
-        "cs.AI"
-      ],
-      "target_repository": "Hawkar-usls/iNaiHR",
-      "title": "Auditing Biological Plausibility Claims in Neural Architectures with Structural--Functional Connectomic Assays",
-      "url": "https://arxiv.org/abs/2612.16348v1"
-    },
-    {
-      "base_direction_id": "cognition_memory_reverse",
-      "candidate_id": "46c08d962b7e0c6d7e26f9b7",
-      "context_id": "646b096883cfa1fa4ec7df9f",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "cognition_memory_reverse::REVERSE",
-      "direction_title": "Cognition / memory / reverse models / representation [REVERSE]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "inverse",
-        "reconstruction",
-        "reverse"
-      ],
-      "mirror_lens": "REVERSE",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 13.1667,
-      "source": "arxiv",
-      "source_context_sha256": "9fa63b86a13b367825fe50db40462227e9495dc851bce1e4a46dd35fadee636b",
-      "source_published": "2026-12-10T14:48:13Z",
-      "source_updated": "2026-12-10T14:48:13Z",
-      "summary": "While diffusion priors have achieved strong performance in imaging inverse problems, timestep scheduling becomes increasingly consequential under a limited reverse step budget. Existing diffusion inverse solvers generally use a schedule shared across images, either predefined or optimized for a specific setting. To assess whether such a shared schedule is sufficient, we optimize the schedule separately for each instance using ground truth reconstruction quality and find that suitable schedules differ across images and initial noise realizations. However, we find that direct regression from reconstruction features produces nearly identical schedules across images, suggesting that the available features and reconstruction objective provide insufficient pressure for instance-dependent scheduling. Motivated by these findings, we introduce LIST, an instance-specific timestep scheduler for existing diffusion inverse solvers. At the first reverse step, LIST employs the initial reconstruction estimate and its measurement-corrected counterpart to predict the complete schedule. Rather than predicting raw timestep values directly, LIST represents the schedule as a mixture of fixed valid templates. This structured parameterization allows the predictor to model how the limited sampling budget is allocated over the entire trajectory. A diversity regularizer on the mixture weights further discourages collapse to a shared schedule. Without modifying the underlying solver or adding diffusion NFEs, LIST can be shared across multiple degradation operators. Experimental results suggest that instance-specific timestep allocation improves reconstruction quality over shared schedules in few-step diffusion inverse problems.",
-      "tags": [
-        "cs.LG"
-      ],
-      "target_repository": "Hawkar-usls/iNaiHR",
-      "title": "Learning Instance-Specific Timestep Schedules for Few-Step Diffusion Inverse Problems",
-      "url": "https://arxiv.org/abs/2612.16859v1"
-    },
-    {
-      "base_direction_id": "cognition_memory_reverse",
-      "candidate_id": "4e6392a710daf03abd7a7344",
-      "context_id": "4722f4d1a509401591bf16d4",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "cognition_memory_reverse::REVERSE",
-      "direction_title": "Cognition / memory / reverse models / representation [REVERSE]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "inverse",
-        "inversion",
-        "reverse"
-      ],
-      "mirror_lens": "REVERSE",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 12.9583,
       "source": "zenodo",
-      "source_context_sha256": "75966a033029ab10dfc3eccd9306caa76782a91b3e349e4dc97137da3c6f664e",
-      "source_published": "2026-12-12",
+      "source_context_sha256": "b89e60408971b3efb2dcde3126d6cc87ab42d5036a5c489f5e5f22004a06bba9",
+      "source_published": "2026-12-13",
       "source_updated": "",
-      "summary": "Kang–Kim–Kim–Seo, Remark 4.4, pp. 11–12 asks for bijective proofs of its length-refined Theorem 4.1 and Corollary 4.3. Both formulas are recovered by a reversible path-to-tree encoding followed by a signed cycle-lemma count. The published formulas themselves retain their attribution; the contribution is a construction preserving all requested gradings. Let \\(e\\) be an ordinary inversion sequence, \\(0\\le e_i&lt;i\\), avoiding the classical patterns \\(102\\) and \\(000\\). Write \\(n\\) for length, \\(m\\) for its number of distinct values, and \\(t=\\operatorname{fdes}(e)-\\max(e)-1\\), where \\(\\operatorname{fdes}(e)\\) is the position of the first descent after appending a sentinel \\(-1\\). The domain is \\(m\\le n\\le2m\\), \\(0\\le t\\le n-m\\); the empty sequence has all three statistics zero. The established H-path bijection gives a path of \\(n\\) steps, \\(m\\) nonvertical steps and final height \\(t\\), staying at nonnegative height \\(y-x\\). Its initial step is \\((1,1)\\), subsequent nonvertical steps have horizontal displacement at least one and vertical displacement at most one, and each vertical step is north \\((0,1)\\) or a step \\((0,v)\\) with \\(v&lt;0\\). Consecutive vertical steps are forbidden. If \\(D_t\\) denotes the resulting class, \\(B\\) consists of the empty path and paths ending with a north step, and \\(P\\subset B\\) has height one, cuts at the last north crossing of each level give \\[ D_t\\simeq P^tD_0,\\qquad \\bigsqcup_{t\\ge0}D_t\\simeq BD_0 . \\] These are bijections preserving both path length and nonvertical-step count. The existing four-part decomposition of \\(B\\) and map \\(f:D_0\\to B\\) become a two-cost ordered-tree code. Each node represents one nonvertical step. When the individual third component \\(Q_3=f(D)\\), \\(D\\in D_0\\), has exactly one \\(P\\)-factor, the node costs one unit of length. Otherwise it costs two. Two optional child slots encode the first two old components, and zero, one or two additional nonempty slots encode the remaining \\(P\\)-factors and last component. Cutting at the first \\(P\\)-factor reverses the construction. This distinction is essential: forgetting the two costs would reproduce only the previously known unrefined cycle-lemma argument. Here is a common finite formula for the two requested counts. Put \\[ L=m+1,\\qquad s=2m-n,\\qquad q=n-m+1, \\] and define \\[ \\begin{aligned} \\mathcal F(a,b)=\\frac1L\\binom Ls \\sum_{j=0}^{q}\\binom qj\\bigg[ &amp;a\\binom{2L-b-1+q-j}{q-a-2j}\\\\ &amp;+(a-b)\\binom{2L-b-1+q-j}{q-a-2j-1} \\bigg]. \\end{aligned} \\] Binomial coefficients with an invalid lower index are zero. For \\(m\\ge2\\), the number with rank \\(t\\) is \\(\\mathcal F(t+1,t+3)\\), and the number summed over ranks is \\(\\mathcal F(1,2)\\). The small cases are explicit: \\(m=0\\) gives only the empty sequence, while \\(m=1\\) gives \\(0\\) and \\(00\\), at \\((n,t)=(1,0)\\) and \\((2,1)\\). To count the code, interpret inverse powers of \\(B=1+C\\) as alternating signed lists of nonempty components. Moving the first list component to an optional child slot gives a sign-reversing cancellation. The auxiliary marker \\(R\\) contributes \\((2,1)\\) to the path grade, so the full signed forest has length \\(n+2\\) and \\(L=m+1\\) nodes. These nodes are already the \\(s\\) cost-one nodes and the \\(q\\) cost-two nodes. Mark a cyclic position in the reversed preorder code and record the returning positive cut as a distinguished root role. This preserves the factor \\(1/L\\) for periodic words. The two possible distinguished-root locations supply the coefficients \\(a\\) and \\(a-b\\). The source H-path correspondence and decomposition, and the classical marked cycle lemma, are inputs. The graded recoding and explicit cancellation connect them to the exact length-and-distinct-value formulas. A simpler formula after summing away the distinct-value statistic answers a different sentence of the same remark and does not replace this grading obligation.",
+      "summary": "Individuals evaluating their own work outputs, consumption choices, or aesthetic objects frequently suffer from self-endowment bias, halo effects, and sensory immersion, rendering critical flaw detection difficult without external feedback. Meanwhile, formal preference-elicitation methods (e.g., incentivized Becker&ndash;DeGroot&ndash;Marschak auctions or Best&ndash;Worst Scaling) impose excessive procedural friction for rapid everyday self-correction. Extending Mental Pricing Metacognition (MPM) and its bidirectional cost-constraint framework (MPM 2.0), this methodological note systematically proposes and contrasts two price-stress heuristics designed to rupture subjective illusions and induce analytical scrutiny within seconds: (1) The Benchmark-Doubling Method , tailored for evaluators capable of baseline MPM valuation or requiring precision refinement of critical deliverables, which pairs an honest baseline valuation with a doubled counterfactual target to activate prefactual thinking and marginal deficit attribution; and (2) The Tenfold Bargaining Critique Method , a zero-training heuristic for general users that bypasses baseline estimation entirely, captures an existing sticker price or default market reference price, and simulates a seller raising it tenfold&mdash;leveraging everyday bargaining instincts to trigger reason-based rejection and price&ndash;quality expectancy violation. This paper explicitly distinguishes the proposed buyer-side defect-finding and de-enchantment mechanism from supply-side \"10x offer expansion\" exercises in business literature. For high-arousal or highly immersive targets, we further introduce domain-rationalized carrier translations and a personally painful yet gender-neutral everyday financial/commitment escalation protocol to force a state shift from passive sensory absorption to active multidimensional evaluation. A practical workplace micro-case, ethical boundaries, scale-mismatch constraints, and a falsifiable experimental comparison design are presented.",
       "tags": [
-        "inversion sequences",
-        "pattern avoidance",
-        "graded lattice paths",
-        "plane trees",
-        "cycle lemma"
+        "Mental Pricing Metacognition",
+        "Pain of Paying",
+        "Benchmark Doubling",
+        "Tenfold Critique",
+        "Prefactual Thinking",
+        "Reason-Based Rejection",
+        "Expectancy Violation"
       ],
       "target_repository": "Hawkar-usls/iNaiHR",
-      "title": "Length-preserving path and cycle-lemma proofs for restricted inversion sequences",
-      "url": "https://zenodo.org/records/25122476"
+      "title": "Dual-Path Price Stress Testing for Debiasing Self-Evaluation Filters: Benchmark Doubling and Tenfold Bargaining Critique in Mental Pricing Metacognition",
+      "url": "https://zenodo.org/records/25140575"
     },
     {
-      "base_direction_id": "cognition_memory_reverse",
-      "candidate_id": "b803f3cdeee1517fecce6de9",
-      "context_id": "8cb324ea7a66330746e1e08c",
+      "base_direction_id": "mirror_bidirectional_provenance",
+      "candidate_id": "9a2c1e53e4da719c67ee0224",
+      "context_id": "dd438cb335ddd0eb67b1fcce",
       "delivery_preview_only": true,
       "delivery_preview_truncated": false,
-      "direction_id": "cognition_memory_reverse::REVERSE",
-      "direction_title": "Cognition / memory / reverse models / representation [REVERSE]",
+      "direction_id": "mirror_bidirectional_provenance::COUNTEREVIDENCE",
+      "direction_title": "Mirrors / bidirectionality / provenance / identifiability [COUNTEREVIDENCE]",
       "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
       "firewall": [
         "ROUTED_NE_VERIFIED",
@@ -526,352 +147,64 @@
         "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
       ],
       "keyword_hits": [
-        "memory",
-        "reconstruction",
-        "representation",
-        "world model"
+        "counterexample"
       ],
-      "mirror_lens": "REVERSE",
+      "mirror_lens": "COUNTEREVIDENCE",
       "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 11.875,
-      "source": "arxiv",
-      "source_context_sha256": "2a02834c22f847ec97a2e206c9cc08476df073fcfb2f89fc368c46def458daa5",
-      "source_published": "2026-12-09T17:04:13Z",
-      "source_updated": "2026-12-09T17:04:13Z",
-      "summary": "Turning a real-world observation or user instruction into a persistent interactive world requires unifying spatial structure, physical causality, continuous editing, and real-time photorealistic synthesis around one evolving state. We introduce WorldScape 3.0, a reality-grounded agentic world modeling framework built upon an executable, versioned, and extensible white-box scene representation, offering four core capabilities: (1) Open-ended agentic world construction: from a single photo, monocular video, natural language, or multimodal input, our Agentic World Model equips foundation multimodal language models with geometric perception and deterministic verification tools to construct, refine, and expand physically grounded 3D worlds as users explore. (2) Live in-process interactive editing: it supports live editing during real-time physics and causal neural streaming, unifying versioned state updates, guarded language control, on-the-fly articulation, embodied manipulation, and visual re-anchoring without interrupting simulation. (3) Data-aligned real-time neural rendering: backed by a multi-source data engine uniting 3D engine capture, video-to-3D white-box reconstruction, multimodal filtering, and evidence-grounded recaptioning, our geometry-conditioned Render World Model is distilled into a few-step causal streaming renderer with adaptive KV-cache management exceeding 30 FPS. (4) Scalable multi-agent interaction and memory: centralized authoritative simulation with parallel per-view rendering and hierarchical structured memory preserves cross-view coherence. Validated in an end-to-end streaming runtime across unbounded-horizon rollouts and single-photo reconstructions, WorldScape 3.0 lays a practical foundation for interactive entertainment, content creation, and embodied AI.",
-      "tags": [
-        "cs.AI"
-      ],
-      "target_repository": "Hawkar-usls/iNaiHR",
-      "title": "WorldScape 3.0: Reality-Grounded Agentic World Models for Open-Ended Interaction",
-      "url": "https://arxiv.org/abs/2612.15307v1"
-    },
-    {
-      "base_direction_id": "cognition_memory_reverse",
-      "candidate_id": "ca612e5d4970cdc4e231b62c",
-      "context_id": "1dbca3206acbc1efeebd92c1",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "cognition_memory_reverse::REVERSE",
-      "direction_title": "Cognition / memory / reverse models / representation [REVERSE]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "reconstruction",
-        "representation",
-        "world model"
-      ],
-      "mirror_lens": "REVERSE",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 10.625,
-      "source": "arxiv",
-      "source_context_sha256": "6f32d6eb0b9f3cc7e3e55956d3987c597c0156f63a911d685666c00af759f971",
-      "source_published": "2026-12-10T17:42:03Z",
-      "source_updated": "2026-12-10T17:42:03Z",
-      "summary": "Modern 3D generative models produce realistic meshes, radiance fields, and Gaussian splats, but these outputs lack explicit structure for editing, simulation, and manufacturing. 3D coding instead represents spatial and dynamic content as executable programs that host software turns into geometry, appearance, and behavior. The field is growing quickly yet remains scattered across communities, with no shared formulation or evaluation standard. This paper places 3D coding under a unified formulation and taxonomy covering sketches, parametric CAD, procedural geometry, shaders, articulated physics, interactive scenes, animation scripts, and world-state transitions. For generation, reconstruction, editing, and library learning, we relate code pretraining, supervised fine-tuning, execution-guided reinforcement learning, and differentiable or symbolic search to multi-turn coding agents and Code World Models. We catalog 50 datasets and 71 benchmarks, identify four factors that make reported scores hard to compare (execution filtering, extra target cues, shared procedural templates, and geometric normalization), and propose a counterfactual protocol that tests whether generated programs keep their design intent after edits. Finally, we analyze applications in engineering, BIM, robotics and autonomous driving, Web 3D and games, and visual media, and discuss open problems in frontier models, fast and deliberative inference, data scaling, evaluation, and links to native 3D generation, video world models, and embodied AI.",
-      "tags": [
-        "cs.GR"
-      ],
-      "target_repository": "Hawkar-usls/iNaiHR",
-      "title": "3D Coding: Foundations, Representations, Methods, Benchmarks, and Applications",
-      "url": "https://arxiv.org/abs/2612.17181v1"
-    },
-    {
-      "base_direction_id": "cognition_memory_reverse",
-      "candidate_id": "b5e1d4566973346a3feb479b",
-      "context_id": "2a00434559321fd7c5e59796",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "cognition_memory_reverse::REVERSE",
-      "direction_title": "Cognition / memory / reverse models / representation [REVERSE]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "reconstruction",
-        "recovery",
-        "world model"
-      ],
-      "mirror_lens": "REVERSE",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 10.375,
-      "source": "arxiv",
-      "source_context_sha256": "badaa7ae478aadb65f2dadf95e95df0b1d08f6409e3117e40504def82a4e008c",
-      "source_published": "2026-12-10T05:21:30Z",
-      "source_updated": "2026-12-10T05:21:30Z",
-      "summary": "Film editing breaks continuous camera motion, visual overlap, and complete scene coverage, making conventional 3D reconstruction difficult. However, films do not skip information at random. Through shot selection, editing, and narrative, they deliberately organize limited observations, allowing viewers to understand space and events even without the full image. Reconstructing this space requires semantic interpretation alongside geometric inference. We present Film2World, a framework in which semantic world modeling and geometric reconstruction guide each other to build a shared world of scene geometry, human motion, and cameras from films. A vision-language model (VLM) builds an initial programmable world through rendering and comparison, using per-shot camera trajectories and intrinsics from geometric reconstruction. Two complementary paths connect this world with image evidence. The object-based path uses shared object identities to select shots for incremental joint reconstruction and verify their alignment. The setting-based path binds structural directions in the images to the shared world, providing constraints on camera orientation. These geometric measurements restrict subsequent VLM refinement to unconstrained camera degrees of freedom, preserving measured intra-group camera relationships by construction. Aligned point clouds provide observed detail, while incremental video inpainting fills gaps and integrates the 3D points into the shared world. Evaluation against film observations and real filming locations demonstrates coherent recovery of geometry and spatial relationships.",
-      "tags": [
-        "cs.CV",
-        "cs.AI"
-      ],
-      "target_repository": "Hawkar-usls/iNaiHR",
-      "title": "Film2World: Reconstructing Worlds from Edited Films through Semantic and Geometric Reasoning",
-      "url": "https://arxiv.org/abs/2612.16144v1"
-    },
-    {
-      "base_direction_id": "cognition_memory_reverse",
-      "candidate_id": "ac9b4e3580ef3a3bfcff84c4",
-      "context_id": "8f887d910d3ff5d9091d7f2c",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "cognition_memory_reverse::REVERSE",
-      "direction_title": "Cognition / memory / reverse models / representation [REVERSE]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "identifiability",
-        "inverse",
-        "reverse"
-      ],
-      "mirror_lens": "REVERSE",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 10.2083,
-      "source": "arxiv",
-      "source_context_sha256": "63236295bb850b5bb4427b1f8dbaaea445a64fb22b9939fff5649e38d952388f",
-      "source_published": "2026-12-10T17:57:42Z",
-      "source_updated": "2026-12-10T17:57:42Z",
-      "summary": "Kinetic models are central to understanding mechanisms in heterogeneous catalysis, but a model that fits measured data well can still return the wrong barriers. With a real catalyst this cannot be checked, because the true values are unknown. Here, we generate noisy synthetic data typical of kinetic experiments (outlet gas composition, infrared bands and isotope-switch transients) from two mechanisms with known kinetics and DFT-derived energetics: three-step CO oxidation on Pt and seven-step reverse water-gas shift (RWGS) on Rh(211). A traceable pipeline regenerates every result from public notebooks and can create new synthetic experiments. Comparing fits with the truth shows which barriers each setup recovers. Steady-state gas composition determines only the barrier of the rate-controlling step: the RWGS CO$_2^*$ dissociation barrier is recovered to within 0.003 eV, while the water and hydroxyl dissociation barriers end up to 0.6 eV below their true values at an equally good fit. Where the data are collected matters: catalyst loadings concentrated near the CO depletion front carry 3.48-6.77 times more information about the O$_2$ dissociation barrier than the same number spread over the bed. Infrared bands help only where coverage is not saturated. An isotope switch reports surface kinetics only if the labeled surface pool is large and exchanges slowly relative to gas washout; otherwise it measures the residence time of the cell. When the switch does report the kinetics, moving four spectra from the plateau to the rise of the label reduces the error in the desorption rate constant by 43-53%. From these results we derive a checklist for choosing conditions and sampling times and a simple test of whether a reported barrier is determined by the data. The results illustrate that synthetic experiments and identifiability analysis can show what a measurement will reveal before it is made.",
-      "tags": [
-        "physics.chem-ph",
-        "physics.data-an"
-      ],
-      "target_repository": "Hawkar-usls/iNaiHR",
-      "title": "Parameter identifiability in inverse microkinetic modeling: a synthetic multimodal benchmark",
-      "url": "https://arxiv.org/abs/2612.17205v1"
-    },
-    {
-      "base_direction_id": "cognition_memory_reverse",
-      "candidate_id": "13e66f16534a403346a0de27",
-      "context_id": "c4e140db3dbb8248321aad17",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "cognition_memory_reverse::REVERSE",
-      "direction_title": "Cognition / memory / reverse models / representation [REVERSE]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "memory",
-        "reconstruction",
-        "reverse"
-      ],
-      "mirror_lens": "REVERSE",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 10.125,
-      "source": "arxiv",
-      "source_context_sha256": "51e5157386a422daed31e0882ce6a19724365d57b355b4aaa124b418a2bdfefe",
-      "source_published": "2026-12-09T17:04:53Z",
-      "source_updated": "2026-12-09T17:04:53Z",
-      "summary": "Many model-analysis workloads require evaluating thousands of vector-Jacobian products (VJPs) on a single forward execution. Standard reverse-mode automatic differentiation scales poorly in this regime; for instance, fitting the Jacobian lens on a 27B recurrent language model takes 336 seconds per prompt due to the redundant reconstruction of recurrent backward states. To resolve this bottleneck, we propose CotCache, an execution engine that explicitly materializes and reuses the fixed-primal pullbacks of low-rank-update recurrent layers. By compiling each recurrent core into a structured operator applied via batched GEMMs, CotCache employs a graph-free, layer-major sweep to propagate 512 cotangents simultaneously, keeping only one block boundary live. Empirically, CotCache completes a 5,120-cotangent extraction in 83.6 seconds per prompt on an H200 GPU, achieving a 4.0x speedup over the reference implementation and outperforming the strongest estimator-preserving replay by 1.25x. Our cost model confirms that these gains scale favorably with recurrent state size and memory pressure, and identifies the regime where caching does not pay. Finally, through a multi-tiered validation protocol - spanning bitwise equality to downstream readout integrity - we demonstrate that CotCache preserves the published estimator, in stark contrast to heavily fused training kernels that inadvertently distort layer-wise rankings.",
-      "tags": [
-        "cs.LG"
-      ],
-      "target_repository": "Hawkar-usls/iNaiHR",
-      "title": "Cotangent Caching: Fast and Certified Many-Cotangent Differentiation for Recurrent Language Models",
-      "url": "https://arxiv.org/abs/2612.15311v1"
-    },
-    {
-      "base_direction_id": "cognition_memory_reverse",
-      "candidate_id": "d4733637786a111fc5aa5315",
-      "context_id": "ed9ced256c1b6318d7834967",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "cognition_memory_reverse::REVERSE",
-      "direction_title": "Cognition / memory / reverse models / representation [REVERSE]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "inverse",
-        "memory",
-        "reverse"
-      ],
-      "mirror_lens": "REVERSE",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 9.8333,
-      "source": "arxiv",
-      "source_context_sha256": "5ba75c9dc6b86c45beb9fdacce1ba326915bd4b06df1a03f53b85cd9dd200bf5",
-      "source_published": "2026-12-10T18:56:30Z",
-      "source_updated": "2026-12-10T18:56:30Z",
-      "summary": "Backward-differentiable beam dynamics simulations compute gradients with respect to many beam and lattice parameters at a computational cost that does not grow with the number of parameters, which makes them attractive for inverse problems and digital twins of particle accelerators. Today's implementations store all intermediate simulation states on a so-called tape, whose memory grows linearly with the number of tracking steps and limits the length and fidelity of simulated beamlines. This work introduces a tape-free adjoint method for particle tracking. With reversible maps, the backward pass recovers each simulation state from the next one by tracking each element in reverse, and the required memory stays constant in the number of tracking steps. Maps that are also symplectic bound the round-off error that each backward step adds. The method extends the beam dynamics code ImpactX, with element-wise vector-Jacobian products derived symbolically from its existing high-performance implementation, which supports distributed-memory parallelism on many CPUs and GPUs. The additional memory does not depend on the lattice length and amounts to six adjoint values per particle, plus temporary values for the parameters of the current element. In a test on a FODO lattice, the memory stays constant beyond the lattice length at which a tape-based code runs out of memory, and with 200 parameters, the forward and backward pass together take only 3.6 times as long as a gradient-free simulation. Benchmarked on the Integrable Optics Test Accelerator ring, the implementation tunes 39 quadrupoles for the conservation of both invariants of the nonlinear insert over 1,000 turns with 1M particles in 6.7s per gradient evaluation on four GPUs, where a tape would need about 37TiB of memory. This work also describes how to extend the method to collective effects with well-known particle-in-cell primitives.",
-      "tags": [
-        "physics.acc-ph",
-        "cs.LG",
-        "physics.comp-ph"
-      ],
-      "target_repository": "Hawkar-usls/iNaiHR",
-      "title": "Scaling Backward-Differentiable Beam Dynamics Simulations with the Adjoint Method: Reversibility Is All You Need",
-      "url": "https://arxiv.org/abs/2612.17314v1"
-    },
-    {
-      "base_direction_id": "cognition_memory_reverse",
-      "candidate_id": "a5bb889ee9a3c54b0ecdf30e",
-      "context_id": "b83c553396adc23530e6b550",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "cognition_memory_reverse::REVERSE",
-      "direction_title": "Cognition / memory / reverse models / representation [REVERSE]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "reconstruction",
-        "world model"
-      ],
-      "mirror_lens": "REVERSE",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 9.0417,
-      "source": "arxiv",
-      "source_context_sha256": "f19ed7ac45511a319d15643f96733cca10e27cdec56a10dd0d1ae678b82c9245",
-      "source_published": "2026-12-09T23:42:51Z",
-      "source_updated": "2026-12-09T23:42:51Z",
-      "summary": "Latent actions learned from unlabeled video are a promising alternative to action labels for training controllable video world models. However, a latent action only relates a pair of views, so a set of latent actions can be locally sound yet globally unsound: each is valid for its own pair of views, but together they may not correspond to any globally consistent whole. Recent methods address this by regularizing latent actions to be compositional, but such regularization is often too strict and does not necessarily make the model exploit this structure. We instead let compositionality emerge from the way the model uses latent actions. To this end, we introduce Latent Transform Attention (LTA), which represents latent actions as orthogonal matrices and uses them inside attention as relative transformations between views. In this way, reconstruction itself depends on compositions of latent actions, which encourages compositionality without explicit regularization. We learn compositional, order-dependent actions through novel view synthesis with only a reconstruction loss and transfer them to a pretrained video diffusion model to train the camera-controllable video world model. Across novel view synthesis and video world models, LTA controls camera motion more accurately than prior latent action models, with larger gains for more views and longer videos than seen in training. It is also competitive with conditioning on estimated SE(3) camera poses, suggesting that an explicit SE(3) parameterization may not be required.",
-      "tags": [
-        "cs.CV",
-        "cs.AI"
-      ],
-      "target_repository": "Hawkar-usls/iNaiHR",
-      "title": "Self-Supervised Camera-Controllable World Models with Latent Transform Attention",
-      "url": "https://arxiv.org/abs/2612.15909v1"
-    },
-    {
-      "base_direction_id": "cognition_memory_reverse",
-      "candidate_id": "a1361caf4b33fbeb0d8598a4",
-      "context_id": "10beb18f2377bb098cb45547",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "cognition_memory_reverse::REVERSE",
-      "direction_title": "Cognition / memory / reverse models / representation [REVERSE]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "reconstruction",
-        "world model"
-      ],
-      "mirror_lens": "REVERSE",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 9.0417,
-      "source": "arxiv",
-      "source_context_sha256": "068c1cef46e903f3fbbbe2047fd5a88ffd3db17825b16ca31abcd20ba0b8876f",
-      "source_published": "2026-12-10T04:09:08Z",
-      "source_updated": "2026-12-10T04:09:08Z",
-      "summary": "Effective visual planning with limited candidate budgets requires both executable control plans and goal-conditioned proposals that lead to favorable outcomes. We present ExFlow, a two-stage rollout-grounded framework for frozen action-conditioned world models. Stage 1 learns compact executable plans through a trajectory recognizer and history-aware decoder, supervised by action reconstruction and recursive multi-step rollouts. With this interface fixed, Stage 2 trains a goal-conditioned Flow through complete candidate rollouts, combining soft best-of-$N$ optimization with Flow Matching and paired-teacher regularization. At inference, ExFlow generates candidates in parallel, evaluates their predicted consequences, and executes the lowest-cost plan with observation feedback. On PushT, interface grounding reduces held-out recursive trajectory and endpoint errors by 59.8% and 74.7%, respectively. With the grounded interface fixed, proposal grounding raises Reacher success from 90.0% to 98.8%, averaged equally over candidate budgets $N \\in \\{2, 4, 8, 16, 32\\}$. Across five LeWM tasks, ExFlow achieves 98.37% macro-average success, outperforming all compared methods on every task. On four tasks, it delivers $61.8\\times$ to $84.0\\times$ speedups over LeWM+CEM in batch-amortized cumulative online inference time. Adaptations to DINO-WM and JEPA-WM further demonstrate strong control performance and substantially reduced inference costs across diverse world-model architectures.",
-      "tags": [
-        "cs.RO",
-        "cs.AI"
-      ],
-      "target_repository": "Hawkar-usls/iNaiHR",
-      "title": "ExFlow: Learning Executable Control Plans through Rollout-Grounded Training across Diverse World Models",
-      "url": "https://arxiv.org/abs/2612.16079v1"
-    },
-    {
-      "base_direction_id": "cognition_memory_reverse",
-      "candidate_id": "dd0a3edce79dabba02a1a61c",
-      "context_id": "f72b3e5d9eaf73e12e44331a",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "cognition_memory_reverse::REVERSE",
-      "direction_title": "Cognition / memory / reverse models / representation [REVERSE]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "inverse",
-        "reconstruction"
-      ],
-      "mirror_lens": "REVERSE",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 8.875,
-      "source": "arxiv",
-      "source_context_sha256": "c8abedeafdd93820691d134c3182a9179a120ca48e21873c25fc1c265bef41bf",
-      "source_published": "2026-12-10T17:00:18Z",
-      "source_updated": "2026-12-10T17:00:18Z",
-      "summary": "Data assimilation (DA) seeks to interpret sparse observations of a turbulent flow to estimate all the spatio-temporal scales of motion. However, not all flow structures are observable from limited measurements, so this inverse problem can be ill-posed and may admit non-unique solutions. To identify these unobservable flow structures, we formulate a novel Navier-Stokes-guided generative diffusion model. The diffusion model samples flow states from a learned prior of the turbulent attractor, conditioned on the available spatio-temporal observations. The conditioning strongly enforces the Navier-Stokes equations to guide the sampling process towards flow states consistent with the observations and the dynamics. We analyse an ensemble of these sampled flow states to identify the unobservable flow structures from coarse-grained measurements of two-dimensional Kolmogorov flow at a moderately high Reynolds number of $Re = 400$. The unobservability of these flow structures is explained by their correlation with regions of strong vorticity-gradient production or slow strain-dominated flow, their lack of influence on the sensors, and their orthogonality to the leading observability and the linear instability modes of the system. We also present the first set of non-unique solutions on the turbulent attractor that are consistent with a single set of available observations. The results demonstrate the potential of learned turbulent priors to design novel measurement strategies informed by flow structure observability, improve reconstruction accuracy and enable uncertainty quantification in high-consequence data assimilation problems.",
-      "tags": [
-        "physics.flu-dyn",
-        "cs.LG"
-      ],
-      "target_repository": "Hawkar-usls/iNaiHR",
-      "title": "Non-unique interpretations of turbulence measurements using dynamics-guided diffusion",
-      "url": "https://arxiv.org/abs/2612.17101v1"
-    },
-    {
-      "base_direction_id": "cognition_memory_reverse",
-      "candidate_id": "cb374b9a197d320e6298c209",
-      "context_id": "dbb30680f29c05885692cf81",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "cognition_memory_reverse::REVERSE",
-      "direction_title": "Cognition / memory / reverse models / representation [REVERSE]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "reconstruction",
-        "reverse"
-      ],
-      "mirror_lens": "REVERSE",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 8.875,
+      "score": 4.5833,
       "source": "zenodo",
-      "source_context_sha256": "82962103cf0a11751dfcda7062c4b71210c07b9e064fc55f8bb530ff6edba67c",
-      "source_published": "2026-12-15",
+      "source_context_sha256": "99edd50cda6349edca7902205a37df2291ee1ad698c0bd9d7cecca53ee5cde16",
+      "source_published": "2026-12-13",
       "source_updated": "",
-      "summary": "ABSTRACT : The integration of artificial intelligence (AI) into Computer-Aided Design (CAD) workflows presents opportunities for automating complex geometric reconstructions, particularly in the realm of reverse engineering. This paper introduces an AI-driven methodology for the parametric reconstruction of arbitrary geometries by transforming visual and dimensional data into precise mathematical formulations. In this study, the AI model was supplied with specific boundary dimensions and reference images of a randomized test profile, with the objective of synthesizing the analytical equations necessary to recreate the shape. These AI-generated formulas were subsequently executed using the Curve from Equation command within the Generative Shape Design module of CATIA V5-6R2020, successfully translating the algorithmic output into high-fidelity digital geometry. The proposed method demonstrates significant practical utility in reverse engineering applications by addressing the inherent limitations of traditional sketch reconstruction. By replacing a fragmented profile, traditionally constructed from distinct, segmented lines and curves, with a unified mathematical function, this AI-assisted workflow guarantees superior geometric continuity. The results indicate that this approach not only accelerates the digital reconstruction of physical parts but also yields inherently smoother, mathematically robust CAD models optimized for advanced downstream manufacturing and analysis.",
+      "summary": "The published power-graph reconstruction routine has mixed behaviour on inputs outside its promise: some non-power graphs are reconstructed, while others are not. This answers Cameron's March 2026 question under \"Reconstructing directions\" . Reconstruction means that the returned digraph has the supplied undirected graph as its shadow; it does not require a group realising that digraph. For every \\(n\\ge3\\), the routine of Bubboloni–Pinzauti, Algorithms 1, 3 and 4 succeeds on the star \\(K_{1,n-1}\\). Each leaf is a singleton closed-neighbourhood class, and the algorithm outputs exactly the arcs from leaves to the universal centre. A star is a finite-group power graph precisely when its order is a power of two: every nonidentity group element must be an involution, so the group is elementary Abelian. Thus every other star order supplies a successful non-power input, beginning with \\(P_3\\). In contrast, for \\[ \\Gamma_n=K_2\\vee\\overline{K_{n-2}},\\qquad n\\ge5, \\] there are exactly two universal vertices. The routine selects its generalised-quaternion branch. If \\(n\\) is not a power of two, that group does not exist. If \\(n=2^k\\ge8\\), the quaternion power graph contains adjacent non-universal inverse elements, whereas the non-universal part of \\(\\Gamma_n\\) is independent. Hence the returned shadow is wrong in every remaining case. These inputs are themselves non-power graphs. The behaviour can also depend on traversal order. For the cone \\(K_1\\vee P_4\\), label the path vertices \\(a,b,d,e\\) in path order. Traversals \\((a,b,d,e)\\) and \\((a,d,b,e)\\) yield respectively a nontransitive and a transitive orientation, both with the correct shadow. Each path edge points from its earlier to its later vertex, and every path vertex points to the cone vertex. The two outputs cannot be isomorphic. The statements use the intended, type-correct partition update in Algorithm 4: adjoining a block \\(C\\) means taking the union with \\(\\{C\\}\\), not with the elements of \\(C\\). The separate within-block accumulator issue is immaterial to the singleton-block witnesses. The pseudocode is in the arXiv supplement, not a journal appendix. No new recognition test is inserted into the algorithm, and its correctness on genuine power graphs is unaffected.",
       "tags": [
-        ": AI-driven modeling, CAD, Curve from Equation, Advanced Parametric Design, Generative Shape Design,"
+        "power graph",
+        "graph reconstruction",
+        "promise problem",
+        "directed graph",
+        "counterexample"
       ],
       "target_repository": "Hawkar-usls/iNaiHR",
-      "title": "STUDY ON THE INTEGRATED USE OF ARTIFICIAL INTELLIGENCE IN COMPUTER-AIDED DESIGN: THE DESIGN OF PLANE CURVES.",
-      "url": "https://zenodo.org/records/25045057"
+      "title": "Power-graph reconstruction outside its input promise",
+      "url": "https://zenodo.org/records/25141341"
+    },
+    {
+      "base_direction_id": "mirror_bidirectional_provenance",
+      "candidate_id": "5e845ca4018dec8634e47487",
+      "context_id": "a434d33936c66c2766b0f5f5",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "mirror_bidirectional_provenance::COUNTEREVIDENCE",
+      "direction_title": "Mirrors / bidirectionality / provenance / identifiability [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "counterexample"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 4.5833,
+      "source": "zenodo",
+      "source_context_sha256": "6ccdc9784be9e6dc422675aede7c162ce2d8d0c71833f2a3b31b31857329cdf5",
+      "source_published": "2026-12-13",
+      "source_updated": "",
+      "summary": "An irreducible simultaneous Parikh transformation need not separate ordinary ME classes. A ten-letter counterexample gives both a short explicit path and exact minimality, resolving the conjecture at its smallest possible scale. On the ordered alphabet a&lt;b&lt;c, ordinary ME equivalence is generated in any context by E1: ac↔ca, and E2: \\(\\alpha b x b\\alpha\\leftrightarrow b\\alpha x\\alpha b\\), where α∈{a,c} and x uses only α,b. In the simultaneous convention, reducibility of a (2·2) step means a decomposition into two (2·1) steps; it is distinct from irreducibility defined through shortest paths in Salomaa's larger rewrite graph. The length-10 words \\(w=\\mathtt{cbbaacbcab}\\) and \\(v=\\mathtt{bcabaccbba}\\) are related by an irreducible simultaneous \\((2\\cdot2)\\) transformation, but they are ME-equivalent. This disproves the proposed separation between irreducible simultaneous transformations and ordinary ME equivalence. Length 10 is the smallest possible counterexample, and the shortest ME path between this pair has ten steps. The simultaneous transformation exchanges the four disjoint adjacent pairs beginning at positions \\(1,3,7,9\\). The two paired operations change the \\(abc\\) count by \\(-2,+2\\), so their combined action preserves the matrix. A reduction to two separate matrix-preserving paired steps is impossible: eight changed positions force precisely these supports, and each relevant interior contains the third letter. Nevertheless the following legal ME path exists: \\[\\begin{aligned} \\mathtt{cbbaacbcab}&amp;\\to\\mathtt{cbbacabcab}\\to\\mathtt{cbbcaabcab}\\to\\mathtt{bccbaabcab}\\\\ &amp;\\to\\mathtt{bccabbacab}\\to\\mathtt{bcacbbacab}\\to\\mathtt{bcacbbcaab}\\\\ &amp;\\to\\mathtt{bcabccbaab}\\to\\mathtt{bcabccabba}\\to\\mathtt{bcabcacbba}\\to\\mathtt{bcabaccbba}. \\end{aligned}\\] It contains six adjacent \\(ac\\) swaps and four ordinary paired swaps with empty interiors. Four disjoint adjacent pairs require at least eight positions. The exact finite enumeration leaves 4 ordered candidates at length 8 and 44 at length 9 after necessary matrix and two-step-reducibility filters; exact ME reachability excludes all of them. Breadth-first distance is 10 for the displayed pair. These two minimality assertions use the exhaustive finite certificate, while the negative answer and arbitrary-context extension already follow from the explicit proof and path. Arbitrary identical left and right contexts preserve this counterexample and its legal path; shortestness is asserted only for the displayed pair and the global minimum counterexample length. Ordinary ME equivalence allows a single adjacent \\(ac\\) swap. It is therefore distinct from strong elementary equivalence, where every step is a paired swap. Teh–Atanasiu Theorem 5.6 already excludes replacement using only paired E2 transformations. The counterexample exploits the additional E1 moves admitted by ordinary ME equivalence and therefore does not contradict that theorem. This addresses Teh–Atanasiu Conjecture 6.1: are irreducible simultaneous (2·2) transformations never ME-equivalent? .",
+      "tags": [
+        "Parikh matrices",
+        "ME equivalence",
+        "counterexample",
+        "simultaneous transformations",
+        "minimality"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "A shortest irreducible double transformation within an ME class",
+      "url": "https://zenodo.org/records/25141337"
     },
     {
       "base_direction_id": "mirror_bidirectional_provenance",
@@ -910,6 +243,44 @@
       "target_repository": "Hawkar-usls/iNaiHR",
       "title": "Sharp Randić spectral defects at fixed graph radius",
       "url": "https://zenodo.org/records/25122428"
+    },
+    {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "5e845ca4018dec8634e47487",
+      "context_id": "93f09771895cb793b508e931",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::COUNTEREVIDENCE",
+      "direction_title": "Cognition / memory / reverse models / representation [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "counterexample"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 4.5833,
+      "source": "zenodo",
+      "source_context_sha256": "1d2e160c95e227e9797a6185b15cb7c287ad51082b583634dca17882b497c180",
+      "source_published": "2026-12-13",
+      "source_updated": "",
+      "summary": "An irreducible simultaneous Parikh transformation need not separate ordinary ME classes. A ten-letter counterexample gives both a short explicit path and exact minimality, resolving the conjecture at its smallest possible scale. On the ordered alphabet a&lt;b&lt;c, ordinary ME equivalence is generated in any context by E1: ac↔ca, and E2: \\(\\alpha b x b\\alpha\\leftrightarrow b\\alpha x\\alpha b\\), where α∈{a,c} and x uses only α,b. In the simultaneous convention, reducibility of a (2·2) step means a decomposition into two (2·1) steps; it is distinct from irreducibility defined through shortest paths in Salomaa's larger rewrite graph. The length-10 words \\(w=\\mathtt{cbbaacbcab}\\) and \\(v=\\mathtt{bcabaccbba}\\) are related by an irreducible simultaneous \\((2\\cdot2)\\) transformation, but they are ME-equivalent. This disproves the proposed separation between irreducible simultaneous transformations and ordinary ME equivalence. Length 10 is the smallest possible counterexample, and the shortest ME path between this pair has ten steps. The simultaneous transformation exchanges the four disjoint adjacent pairs beginning at positions \\(1,3,7,9\\). The two paired operations change the \\(abc\\) count by \\(-2,+2\\), so their combined action preserves the matrix. A reduction to two separate matrix-preserving paired steps is impossible: eight changed positions force precisely these supports, and each relevant interior contains the third letter. Nevertheless the following legal ME path exists: \\[\\begin{aligned} \\mathtt{cbbaacbcab}&amp;\\to\\mathtt{cbbacabcab}\\to\\mathtt{cbbcaabcab}\\to\\mathtt{bccbaabcab}\\\\ &amp;\\to\\mathtt{bccabbacab}\\to\\mathtt{bcacbbacab}\\to\\mathtt{bcacbbcaab}\\\\ &amp;\\to\\mathtt{bcabccbaab}\\to\\mathtt{bcabccabba}\\to\\mathtt{bcabcacbba}\\to\\mathtt{bcabaccbba}. \\end{aligned}\\] It contains six adjacent \\(ac\\) swaps and four ordinary paired swaps with empty interiors. Four disjoint adjacent pairs require at least eight positions. The exact finite enumeration leaves 4 ordered candidates at length 8 and 44 at length 9 after necessary matrix and two-step-reducibility filters; exact ME reachability excludes all of them. Breadth-first distance is 10 for the displayed pair. These two minimality assertions use the exhaustive finite certificate, while the negative answer and arbitrary-context extension already follow from the explicit proof and path. Arbitrary identical left and right contexts preserve this counterexample and its legal path; shortestness is asserted only for the displayed pair and the global minimum counterexample length. Ordinary ME equivalence allows a single adjacent \\(ac\\) swap. It is therefore distinct from strong elementary equivalence, where every step is a paired swap. Teh–Atanasiu Theorem 5.6 already excludes replacement using only paired E2 transformations. The counterexample exploits the additional E1 moves admitted by ordinary ME equivalence and therefore does not contradict that theorem. This addresses Teh–Atanasiu Conjecture 6.1: are irreducible simultaneous (2·2) transformations never ME-equivalent? .",
+      "tags": [
+        "Parikh matrices",
+        "ME equivalence",
+        "counterexample",
+        "simultaneous transformations",
+        "minimality"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "A shortest irreducible double transformation within an ME class",
+      "url": "https://zenodo.org/records/25141337"
     },
     {
       "base_direction_id": "mirror_bidirectional_provenance",
@@ -1025,6 +396,44 @@
     },
     {
       "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "9a2c1e53e4da719c67ee0224",
+      "context_id": "0b507789e28d310f0635c3bc",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::COUNTEREVIDENCE",
+      "direction_title": "Cognition / memory / reverse models / representation [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "counterexample"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 4.5833,
+      "source": "zenodo",
+      "source_context_sha256": "ffbcceefa9c8efe12fb2d766916b82f3f926b582d9fc99f64050ce15df3d6062",
+      "source_published": "2026-12-13",
+      "source_updated": "",
+      "summary": "The published power-graph reconstruction routine has mixed behaviour on inputs outside its promise: some non-power graphs are reconstructed, while others are not. This answers Cameron's March 2026 question under \"Reconstructing directions\" . Reconstruction means that the returned digraph has the supplied undirected graph as its shadow; it does not require a group realising that digraph. For every \\(n\\ge3\\), the routine of Bubboloni–Pinzauti, Algorithms 1, 3 and 4 succeeds on the star \\(K_{1,n-1}\\). Each leaf is a singleton closed-neighbourhood class, and the algorithm outputs exactly the arcs from leaves to the universal centre. A star is a finite-group power graph precisely when its order is a power of two: every nonidentity group element must be an involution, so the group is elementary Abelian. Thus every other star order supplies a successful non-power input, beginning with \\(P_3\\). In contrast, for \\[ \\Gamma_n=K_2\\vee\\overline{K_{n-2}},\\qquad n\\ge5, \\] there are exactly two universal vertices. The routine selects its generalised-quaternion branch. If \\(n\\) is not a power of two, that group does not exist. If \\(n=2^k\\ge8\\), the quaternion power graph contains adjacent non-universal inverse elements, whereas the non-universal part of \\(\\Gamma_n\\) is independent. Hence the returned shadow is wrong in every remaining case. These inputs are themselves non-power graphs. The behaviour can also depend on traversal order. For the cone \\(K_1\\vee P_4\\), label the path vertices \\(a,b,d,e\\) in path order. Traversals \\((a,b,d,e)\\) and \\((a,d,b,e)\\) yield respectively a nontransitive and a transitive orientation, both with the correct shadow. Each path edge points from its earlier to its later vertex, and every path vertex points to the cone vertex. The two outputs cannot be isomorphic. The statements use the intended, type-correct partition update in Algorithm 4: adjoining a block \\(C\\) means taking the union with \\(\\{C\\}\\), not with the elements of \\(C\\). The separate within-block accumulator issue is immaterial to the singleton-block witnesses. The pseudocode is in the arXiv supplement, not a journal appendix. No new recognition test is inserted into the algorithm, and its correctness on genuine power graphs is unaffected.",
+      "tags": [
+        "power graph",
+        "graph reconstruction",
+        "promise problem",
+        "directed graph",
+        "counterexample"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "Power-graph reconstruction outside its input promise",
+      "url": "https://zenodo.org/records/25141341"
+    },
+    {
+      "base_direction_id": "cognition_memory_reverse",
       "candidate_id": "a1361caf4b33fbeb0d8598a4",
       "context_id": "a62d751508a9854a45de93bb",
       "delivery_preview_only": true,
@@ -1059,157 +468,13 @@
       "url": "https://arxiv.org/abs/2612.16079v1"
     },
     {
-      "base_direction_id": "cognition_memory_reverse",
-      "candidate_id": "fad0513a8363225fdeb2433f",
-      "context_id": "4000981d734c224ae47e5d5a",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "cognition_memory_reverse::COUNTEREVIDENCE",
-      "direction_title": "Cognition / memory / reverse models / representation [COUNTEREVIDENCE]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "world model"
-      ],
-      "mirror_lens": "COUNTEREVIDENCE",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 4.4583,
-      "source": "arxiv",
-      "source_context_sha256": "ee7cb928b293185a2cf51766e8523a50dd703d199cdea8b155715b4d800bfae9",
-      "source_published": "2026-12-10T18:46:25Z",
-      "source_updated": "2026-12-10T18:46:25Z",
-      "summary": "Telling whether a video plays forward or backward, the Arrow of Time (AoT), is a natural test of temporal understanding in video and world models. We revisit evaluations of AoT and reveal that asymmetric video codec artifacts persist in videos and their embeddings, providing shortcuts to solving the AoT. To investigate reliance on these cues, we introduce two complementary approaches: COCOCHAOS measures sensitivity to video codec information, and AoT Codec-Free evaluates performance when video codec cues are unavailable. Using two common evaluation paradigms, probing and violation of expectation, we find that AoT assessment is sensitive to video codec artifacts, suggesting that some performance previously attributed to semantic AoT understanding may instead arise from video codec shortcuts. Code is available at https://github.com/gmum/aot-cheat.",
-      "tags": [
-        "cs.CV",
-        "cs.AI",
-        "cs.LG"
-      ],
-      "target_repository": "Hawkar-usls/iNaiHR",
-      "title": "Video and World Models Should Understand the Arrow of Time, but Can Secretly Cheat with Compression Artifacts Instead",
-      "url": "https://arxiv.org/abs/2612.17284v1"
-    },
-    {
-      "base_direction_id": "cognition_memory_reverse",
-      "candidate_id": "b5e1d4566973346a3feb479b",
-      "context_id": "3012076ead25b419a2df2290",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "cognition_memory_reverse::COUNTEREVIDENCE",
-      "direction_title": "Cognition / memory / reverse models / representation [COUNTEREVIDENCE]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "world model"
-      ],
-      "mirror_lens": "COUNTEREVIDENCE",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 4.4583,
-      "source": "arxiv",
-      "source_context_sha256": "e7e056e703bde4c66795f251cb81102321dc11b73aa34c68f871effc0c0486b5",
-      "source_published": "2026-12-10T05:21:30Z",
-      "source_updated": "2026-12-10T05:21:30Z",
-      "summary": "Film editing breaks continuous camera motion, visual overlap, and complete scene coverage, making conventional 3D reconstruction difficult. However, films do not skip information at random. Through shot selection, editing, and narrative, they deliberately organize limited observations, allowing viewers to understand space and events even without the full image. Reconstructing this space requires semantic interpretation alongside geometric inference. We present Film2World, a framework in which semantic world modeling and geometric reconstruction guide each other to build a shared world of scene geometry, human motion, and cameras from films. A vision-language model (VLM) builds an initial programmable world through rendering and comparison, using per-shot camera trajectories and intrinsics from geometric reconstruction. Two complementary paths connect this world with image evidence. The object-based path uses shared object identities to select shots for incremental joint reconstruction and verify their alignment. The setting-based path binds structural directions in the images to the shared world, providing constraints on camera orientation. These geometric measurements restrict subsequent VLM refinement to unconstrained camera degrees of freedom, preserving measured intra-group camera relationships by construction. Aligned point clouds provide observed detail, while incremental video inpainting fills gaps and integrates the 3D points into the shared world. Evaluation against film observations and real filming locations demonstrates coherent recovery of geometry and spatial relationships.",
-      "tags": [
-        "cs.CV",
-        "cs.AI"
-      ],
-      "target_repository": "Hawkar-usls/iNaiHR",
-      "title": "Film2World: Reconstructing Worlds from Edited Films through Semantic and Geometric Reasoning",
-      "url": "https://arxiv.org/abs/2612.16144v1"
-    },
-    {
-      "base_direction_id": "cognition_memory_reverse",
-      "candidate_id": "a5bb889ee9a3c54b0ecdf30e",
-      "context_id": "06f855c10db20e15ec6059e0",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "cognition_memory_reverse::COUNTEREVIDENCE",
-      "direction_title": "Cognition / memory / reverse models / representation [COUNTEREVIDENCE]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "world model"
-      ],
-      "mirror_lens": "COUNTEREVIDENCE",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 4.4583,
-      "source": "arxiv",
-      "source_context_sha256": "a4a7932dd596b7ded10d3fa812f0893a315e1b8c17e674bc99d79b138827704f",
-      "source_published": "2026-12-09T23:42:51Z",
-      "source_updated": "2026-12-09T23:42:51Z",
-      "summary": "Latent actions learned from unlabeled video are a promising alternative to action labels for training controllable video world models. However, a latent action only relates a pair of views, so a set of latent actions can be locally sound yet globally unsound: each is valid for its own pair of views, but together they may not correspond to any globally consistent whole. Recent methods address this by regularizing latent actions to be compositional, but such regularization is often too strict and does not necessarily make the model exploit this structure. We instead let compositionality emerge from the way the model uses latent actions. To this end, we introduce Latent Transform Attention (LTA), which represents latent actions as orthogonal matrices and uses them inside attention as relative transformations between views. In this way, reconstruction itself depends on compositions of latent actions, which encourages compositionality without explicit regularization. We learn compositional, order-dependent actions through novel view synthesis with only a reconstruction loss and transfer them to a pretrained video diffusion model to train the camera-controllable video world model. Across novel view synthesis and video world models, LTA controls camera motion more accurately than prior latent action models, with larger gains for more views and longer videos than seen in training. It is also competitive with conditioning on estimated SE(3) camera poses, suggesting that an explicit SE(3) parameterization may not be required.",
-      "tags": [
-        "cs.CV",
-        "cs.AI"
-      ],
-      "target_repository": "Hawkar-usls/iNaiHR",
-      "title": "Self-Supervised Camera-Controllable World Models with Latent Transform Attention",
-      "url": "https://arxiv.org/abs/2612.15909v1"
-    },
-    {
-      "base_direction_id": "cognition_memory_reverse",
-      "candidate_id": "b8101b762cc1e8caee97afb3",
-      "context_id": "d04c2db79b1177d6b5edcf59",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "cognition_memory_reverse::COUNTEREVIDENCE",
-      "direction_title": "Cognition / memory / reverse models / representation [COUNTEREVIDENCE]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "failure"
-      ],
-      "mirror_lens": "COUNTEREVIDENCE",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 4.2917,
-      "source": "zenodo",
-      "source_context_sha256": "735b1987ac7db9bd278839b4966997df5dc7cf8a25907534f33e7bc599710480",
-      "source_published": "2026-12-12",
-      "source_updated": "",
-      "summary": "For finite simple \\(n\\)-vertex graphs with \\(n\\ge4\\), allowing isolated vertices, define \\(R_\\alpha(G)=\\sum_{uv\\in E}(d_ud_v)^\\alpha\\) and let \\(\\nu(G)\\) be the matching number. Liu–Nan–O–Zheng, §4, item 6 asks how their matching-gap extremum changes with real \\(\\alpha\\). Put \\[ F_\\alpha(n)=\\max_G(R_\\alpha-\\nu),\\qquad B_\\alpha(n)=\\max_{0\\le s\\le\\lfloor n/2\\rfloor}\\big([s(n-s)]^{1+\\alpha}-s\\big), \\] where \\(s=0\\) is the empty graph's value zero by definition. Equality \\(F_\\alpha(n)=B_\\alpha(n)\\) at every order \\(n\\ge4\\) holds exactly for \\(\\alpha\\le-1\\) or \\(\\alpha=-1/2\\). The original classification of all extremizers as the source's proportional bipartite family survives only at \\(\\alpha=-1/2\\). Every order admits at least one proportional extremizer exactly at \\(\\alpha=-1,-1/2\\). Proportionality here uses no isolated vertices and the same part-degree ratio in all components. If the benchmark excludes \\(s=0\\), the numerical equality set is \\(\\{-1,-1/2\\}\\). At \\(\\alpha=-1\\), each nonisolated vertex independently choosing a uniform neighbor produces a matching of mutual choices whose expected size is \\(R_{-1}\\). Equality means star forests plus isolated vertices. Below \\(-1\\), it means disjoint edges plus isolated vertices. In either case the maximum is zero. For \\(-1&lt;\\alpha&lt;-1/2\\), let \\(p=1+\\alpha\\in(0,1/2)\\). The complete bipartite benchmark is \\(O(n^{p/(1-p)})=o(n)\\), while \\(\\lfloor n/3\\rfloor\\) copies of \\(K_{1,2}\\) give gap \\(\\lfloor n/3\\rfloor(2^p-1)\\). For every sufficiently large prime order, the proportional family forces a complete bipartite graph, so the repeated-star witness rules out a proportional maximizer at those orders. For each fixed \\(\\alpha&gt;-1/2\\) the clique \\(K_n\\) is the unique maximizer for sufficiently large \\(n\\). Its value is \\(n(n-1)^{1+2\\alpha}/2-\\lfloor n/2\\rfloor\\), exceeding the leading bipartite bound \\(4^{-(1+\\alpha)}n^{2+2\\alpha}\\). For \\(-1/2&lt;\\alpha&lt;0\\), with \\(\\beta=1+2\\alpha\\), concavity yields \\(R_\\alpha\\le m^\\beta(n/2)^{1-\\beta}\\), where \\(m\\) is the edge count. The edge deficit forced by losing matching edges makes the clique favorable once \\(n\\) is large. For \\(\\alpha\\ge0\\), the argument uses edge monotonicity and the fact that the last edge added to a near-clique leaves its matching number unchanged. The result specifies the exponents where the original structure survives and gives the two mechanisms of failure. It does not resolve every finite-order optimum in the failure intervals.",
-      "tags": [
-        "generalized Randić index",
-        "matching number",
-        "extremal graph",
-        "degree exponent",
-        "proportional bipartite graph"
-      ],
-      "target_repository": "Hawkar-usls/iNaiHR",
-      "title": "Changing the Randić exponent in the matching gap: When the complete bipartite extremum survives",
-      "url": "https://zenodo.org/records/25122420"
-    },
-    {
       "base_direction_id": "mirror_bidirectional_provenance",
-      "candidate_id": "b8101b762cc1e8caee97afb3",
-      "context_id": "95ca1ea75386eb372a7ec1f6",
+      "candidate_id": "b8707252fa1d224b3077987b",
+      "context_id": "5b9d2cb74c002d73f75a74d4",
       "delivery_preview_only": true,
       "delivery_preview_truncated": false,
-      "direction_id": "mirror_bidirectional_provenance::COUNTEREVIDENCE",
-      "direction_title": "Mirrors / bidirectionality / provenance / identifiability [COUNTEREVIDENCE]",
+      "direction_id": "mirror_bidirectional_provenance::CONTROL",
+      "direction_title": "Mirrors / bidirectionality / provenance / identifiability [CONTROL]",
       "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
       "firewall": [
         "ROUTED_NE_VERIFIED",
@@ -1219,98 +484,30 @@
         "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
       ],
       "keyword_hits": [
-        "failure"
+        "baseline",
+        "benchmark",
+        "bidirectional"
       ],
-      "mirror_lens": "COUNTEREVIDENCE",
+      "mirror_lens": "CONTROL",
       "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 4.2917,
+      "score": 13.25,
       "source": "zenodo",
-      "source_context_sha256": "110358d4184705d04dbab2a58c71b394d4819fb87bb9202813ee92184a8c8999",
-      "source_published": "2026-12-12",
+      "source_context_sha256": "734cf2a67d790416e4067b41a705acd205a899f5a52df4683de3ba9d55a9c439",
+      "source_published": "2026-12-13",
       "source_updated": "",
-      "summary": "For finite simple \\(n\\)-vertex graphs with \\(n\\ge4\\), allowing isolated vertices, define \\(R_\\alpha(G)=\\sum_{uv\\in E}(d_ud_v)^\\alpha\\) and let \\(\\nu(G)\\) be the matching number. Liu–Nan–O–Zheng, §4, item 6 asks how their matching-gap extremum changes with real \\(\\alpha\\). Put \\[ F_\\alpha(n)=\\max_G(R_\\alpha-\\nu),\\qquad B_\\alpha(n)=\\max_{0\\le s\\le\\lfloor n/2\\rfloor}\\big([s(n-s)]^{1+\\alpha}-s\\big), \\] where \\(s=0\\) is the empty graph's value zero by definition. Equality \\(F_\\alpha(n)=B_\\alpha(n)\\) at every order \\(n\\ge4\\) holds exactly for \\(\\alpha\\le-1\\) or \\(\\alpha=-1/2\\). The original classification of all extremizers as the source's proportional bipartite family survives only at \\(\\alpha=-1/2\\). Every order admits at least one proportional extremizer exactly at \\(\\alpha=-1,-1/2\\). Proportionality here uses no isolated vertices and the same part-degree ratio in all components. If the benchmark excludes \\(s=0\\), the numerical equality set is \\(\\{-1,-1/2\\}\\). At \\(\\alpha=-1\\), each nonisolated vertex independently choosing a uniform neighbor produces a matching of mutual choices whose expected size is \\(R_{-1}\\). Equality means star forests plus isolated vertices. Below \\(-1\\), it means disjoint edges plus isolated vertices. In either case the maximum is zero. For \\(-1&lt;\\alpha&lt;-1/2\\), let \\(p=1+\\alpha\\in(0,1/2)\\). The complete bipartite benchmark is \\(O(n^{p/(1-p)})=o(n)\\), while \\(\\lfloor n/3\\rfloor\\) copies of \\(K_{1,2}\\) give gap \\(\\lfloor n/3\\rfloor(2^p-1)\\). For every sufficiently large prime order, the proportional family forces a complete bipartite graph, so the repeated-star witness rules out a proportional maximizer at those orders. For each fixed \\(\\alpha&gt;-1/2\\) the clique \\(K_n\\) is the unique maximizer for sufficiently large \\(n\\). Its value is \\(n(n-1)^{1+2\\alpha}/2-\\lfloor n/2\\rfloor\\), exceeding the leading bipartite bound \\(4^{-(1+\\alpha)}n^{2+2\\alpha}\\). For \\(-1/2&lt;\\alpha&lt;0\\), with \\(\\beta=1+2\\alpha\\), concavity yields \\(R_\\alpha\\le m^\\beta(n/2)^{1-\\beta}\\), where \\(m\\) is the edge count. The edge deficit forced by losing matching edges makes the clique favorable once \\(n\\) is large. For \\(\\alpha\\ge0\\), the argument uses edge monotonicity and the fact that the last edge added to a near-clique leaves its matching number unchanged. The result specifies the exponents where the original structure survives and gives the two mechanisms of failure. It does not resolve every finite-order optimum in the failure intervals.",
+      "summary": "Individuals evaluating their own work outputs, consumption choices, or aesthetic objects frequently suffer from self-endowment bias, halo effects, and sensory immersion, rendering critical flaw detection difficult without external feedback. Meanwhile, formal preference-elicitation methods (e.g., incentivized Becker&ndash;DeGroot&ndash;Marschak auctions or Best&ndash;Worst Scaling) impose excessive procedural friction for rapid everyday self-correction. Extending Mental Pricing Metacognition (MPM) and its bidirectional cost-constraint framework (MPM 2.0), this methodological note systematically proposes and contrasts two price-stress heuristics designed to rupture subjective illusions and induce analytical scrutiny within seconds: (1) The Benchmark-Doubling Method , tailored for evaluators capable of baseline MPM valuation or requiring precision refinement of critical deliverables, which pairs an honest baseline valuation with a doubled counterfactual target to activate prefactual thinking and marginal deficit attribution; and (2) The Tenfold Bargaining Critique Method , a zero-training heuristic for general users that bypasses baseline estimation entirely, captures an existing sticker price or default market reference price, and simulates a seller raising it tenfold&mdash;leveraging everyday bargaining instincts to trigger reason-based rejection and price&ndash;quality expectancy violation. This paper explicitly distinguishes the proposed buyer-side defect-finding and de-enchantment mechanism from supply-side \"10x offer expansion\" exercises in business literature. For high-arousal or highly immersive targets, we further introduce domain-rationalized carrier translations and a personally painful yet gender-neutral everyday financial/commitment escalation protocol to force a state shift from passive sensory absorption to active multidimensional evaluation. A practical workplace micro-case, ethical boundaries, scale-mismatch constraints, and a falsifiable experimental comparison design are presented.",
       "tags": [
-        "generalized Randić index",
-        "matching number",
-        "extremal graph",
-        "degree exponent",
-        "proportional bipartite graph"
+        "Mental Pricing Metacognition",
+        "Pain of Paying",
+        "Benchmark Doubling",
+        "Tenfold Critique",
+        "Prefactual Thinking",
+        "Reason-Based Rejection",
+        "Expectancy Violation"
       ],
       "target_repository": "Hawkar-usls/iNaiHR",
-      "title": "Changing the Randić exponent in the matching gap: When the complete bipartite extremum survives",
-      "url": "https://zenodo.org/records/25122420"
-    },
-    {
-      "base_direction_id": "cognition_memory_reverse",
-      "candidate_id": "fce0332d03dffb7eb2b6d8ac",
-      "context_id": "a25ae085f130bc61953736c1",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "cognition_memory_reverse::COUNTEREVIDENCE",
-      "direction_title": "Cognition / memory / reverse models / representation [COUNTEREVIDENCE]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "memory",
-        "representation",
-        "retrieval"
-      ],
-      "mirror_lens": "COUNTEREVIDENCE",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 4.2083,
-      "source": "arxiv",
-      "source_context_sha256": "1791bd84768cf3f4a5372e9f2272b446742f61a1a0e2e1aef213e45fb9fa7484",
-      "source_published": "2026-12-09T21:39:46Z",
-      "source_updated": "2026-12-09T21:39:46Z",
-      "summary": "Key-value (KV) caching allows an autoregressive language model to generate tokens without recomputing its context, but the cache grows linearly with sequence length, so that GPU memory becomes the bottleneck. Existing compression methods rely on token eviction, quantization, system-level paging, or low-rank and cross-layer sharing, but those that share a compact representation across layers have so far been reported only up to 20x compression (without token eviction). Here we overcome this limit by storing a single compact latent vector per token for each block of 16 consecutive layers. Lightweight linear encoders and decoders map each block's keys and values into this shared latent space and reconstruct individual layers on the fly, so that the full cache is never materialized during inference. These maps are trained offline, once per model, by healing, that is, by distilling the output logits and hidden states obtained with the exact cache while the model weights are kept frozen. On LongBench, three models retain 97.7% of their average score at 27x compression and 96.9% at 47x. Llama-3.1-8B and Mistral-7B keep at least as much of their score at 47x as the strongest prior method reports at 20x, and Qwen2.5-7B does so at 27x with a longer healing recipe. With a cheap per-context correction, a long-context model answers retrieval queries over one and two million tokens with no measurable loss. However, generation is 1.6 to 2.3 times slower, and multi-document search loses 3 to 14 points of accuracy at 30x compression and above.",
-      "tags": [
-        "cs.LG",
-        "cs.CL"
-      ],
-      "target_repository": "Hawkar-usls/iNaiHR",
-      "title": "Healing Unlocks Deep Cross-Layer KV Cache Compression",
-      "url": "https://arxiv.org/abs/2612.15818v1"
-    },
-    {
-      "base_direction_id": "cognition_memory_reverse",
-      "candidate_id": "8337b4952f009373fb1d1ebc",
-      "context_id": "8701ae8345d028e4acb86195",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "cognition_memory_reverse::COUNTEREVIDENCE",
-      "direction_title": "Cognition / memory / reverse models / representation [COUNTEREVIDENCE]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "limitation",
-        "representation"
-      ],
-      "mirror_lens": "COUNTEREVIDENCE",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 3.0,
-      "source": "arxiv",
-      "source_context_sha256": "7898a3cdd820ef829305241e5dc2fa1a9979aa281f58305ed8a8912f5ed95e16",
-      "source_published": "2026-12-01T14:28:23Z",
-      "source_updated": "2026-12-01T14:28:23Z",
-      "summary": "Traditional noise-robust speaker verification methods uniformly denoise noisy speech with a front-end speech enhancement module, either pretrained or trained from scratch, before extracting speaker embeddings. Recent studies have shown promising results using dual-branch architectures to disentangle speaker information from noise through an auxiliary selfreconstruction task. However, self-reconstruction alone does not explicitly prevent the noise branch from retaining speaker information, potentially providing a shortcut that undermines the disentanglement. To address this limitation, we propose a Cross-Reconstruction framework based on independently augmented views of the same speech segment for Noise Disentanglement (CRND). Two lightweight encoders separately encode noisy speech and the corresponding injected noise. The speech representation extracted from one noisy view is combined with the noise representation associated with another view to reconstruct the latter's input features, encouraging the speech encoder to preserve speaker information shared across views while reducing noise dependence. The resulting speech representation is subsequently fed into a speaker encoder for supervised speaker classification. Meanwhile, a multi-view contrastive objective further promotes embedding consistency across noisy views while enhancing interspeaker separation. Experimental results on multiple noisecontaminated datasets demonstrate the effectiveness of the proposed framework across diverse noise conditions.",
-      "tags": [
-        "eess.AS"
-      ],
-      "target_repository": "Hawkar-usls/iNaiHR",
-      "title": "Noise Disentanglement via Cross-Reconstruction for Noise-Robust Speaker Verification",
-      "url": "https://arxiv.org/abs/2612.01910v1"
+      "title": "Dual-Path Price Stress Testing for Debiasing Self-Evaluation Filters: Benchmark Doubling and Tenfold Bargaining Critique in Mental Pricing Metacognition",
+      "url": "https://zenodo.org/records/25140575"
     },
     {
       "base_direction_id": "cognition_memory_reverse",
@@ -1349,6 +546,112 @@
       "target_repository": "Hawkar-usls/iNaiHR",
       "title": "Semantic Sound Separation with Latent Mixture Invariant Training",
       "url": "https://arxiv.org/abs/2611.37874v1"
+    },
+    {
+      "base_direction_id": "mirror_bidirectional_provenance",
+      "candidate_id": "cc8d685464714e54800f06c9",
+      "context_id": "317a4d967aed802212ab2910",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "mirror_bidirectional_provenance::CONTROL",
+      "direction_title": "Mirrors / bidirectionality / provenance / identifiability [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "baseline",
+        "calibration",
+        "provenance"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 10.2083,
+      "source": "zenodo",
+      "source_context_sha256": "94f06e7cce8f39467c196910eb5e46178c48d224570d6c18e7076c3f29e1aba7",
+      "source_published": "2026-12-13",
+      "source_updated": "",
+      "summary": "This deposit accompanies the manuscript \"A provenance-first architecture for clinical acoustic voice analysis\" (PhonaLab platform). It contains the provenance and adjudication evidence behind the reference-value audit reported in the paper, and nothing else &mdash; no source code, implementation details, patient data, or audio. Contents: &nbsp;citation-register-public.yaml &mdash; the citation register: one entry per user-facing reference value (measure &times; threshold role &times; language) with its source, source pipeline (software, version, settings, speech task, language), measure kind, compatibility class, baseline citation status, disposition, and a short adjudication note. The header defines the fields, the compatibility rule, and the classes. audit-public.csv &mdash; the same register as a table (71 rows; the 23 rows with in_baseline and rendered both true are the audited baseline population). audit-summary.txt &mdash; counts derived from the register (baseline population by class, disposition, source status, and citation status; currently displayed values by class and measure kind). README.md &mdash; manifest mapping each file to its place in the manuscript, plus notes and license. Baseline release audited: 2026-07-17. The PVQD recordings referenced by the internal calibrations are not redistributed here; they are identified by their public file identifiers.",
+      "tags": [
+        "acoustic voice analysis",
+        "voice quality",
+        "clinical software",
+        "provenance",
+        "reference values"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "Reference-value provenance audit and citation register for PhonaLab, a clinical acoustic voice analysis platform",
+      "url": "https://zenodo.org/records/25140448"
+    },
+    {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "f01efc764150a027e22be752",
+      "context_id": "fc97f889fea895bc93216bb7",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::CONTROL",
+      "direction_title": "Cognition / memory / reverse models / representation [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "benchmark",
+        "replication"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 8.8333,
+      "source": "zenodo",
+      "source_context_sha256": "f3c1b734c018a57f228562d46640f34f58cdcc7fe7f668513d1b110f03db26a6",
+      "source_published": "2026-12-13",
+      "source_updated": "",
+      "summary": "This research replication package accompanies the manuscript entitled &ldquo;Digital Access, Labour Productivity Catch-up and Structural Transformation: Policy Evidence from Japan and Thailand&rdquo; , prepared for submission to Japan and the World Economy (Elsevier). The study investigates the relationship between digital access, labour productivity catch-up and structural transformation in Japan and Thailand using secondary data from the World Bank&rsquo;s World Development Indicators (WDI) and the Economic Transformation Database (ETD). The analytical framework integrates comparative growth accounting, sectoral shift&ndash;share decomposition, exploratory econometric modelling, rolling-origin forecasting, bootstrap simulations and conditional economic policy scenarios. The empirical findings indicate that Thailand&rsquo;s labour productivity relative to Japan increased from 27.47% in 2000 to 45.08% in 2025. Cross-source sectoral decomposition for 2000&ndash;2018 reveals substantially larger within-sector productivity contributions in Thailand, whereas Japan&rsquo;s midpoint labour reallocation contribution remains sensitive to sectoral aggregation. Changes in internet use are not statistically significant at the 5% level across the reported main regression specifications. Historical-growth forecasts reduce mean absolute error by 13.72% relative to a constant-ratio benchmark. Conditional policy scenarios suggest that Thailand&rsquo;s labour productivity could reach between 42.89% and 53.66% of Japan&rsquo;s productivity level by 2030 under alternative growth assumptions. The study also reports 1,200,000 bootstrap simulation paths to examine forecasting uncertainty and sensitivity. Contents of the replication package: Original and processed secondary research data Sectoral productivity and shift&ndash;share decomposition results Econometric estimates and robustness diagnostics ARIMA, exponential smoothing and benchmark forecasting results Bootstrap simulation results and conditional policy scenarios Python computational code Publication-quality figures in PNG format Supplementary research materials README documentation, file mapping and SHA-256 checksums The package is designed to promote research transparency, computational reproducibility, open science and evidence-informed economic policymaking. It provides supporting materials for researchers, policymakers and academic institutions interested in digital transformation, human capital development, labour productivity and structural economic change in Asia. The reported accounting contributions, exploratory statistical associations and conditional forecasts should not be interpreted as identified causal policy effects. The redistribution and reuse of third-party source data remain subject to the original data providers&rsquo; applicable terms and conditions. Authors: Kwanruetai Boonyasana Faculty of Business Administration, Rajamangala University of Technology Phra Nakhon, Thailand. Suppanunta Romprasert (Corresponding Author) Faculty of Economics, Srinakharinwirot University, Thailand. Keywords: Digital access; Labour productivity; Productivity catch-up; Structural transformation; Digital economy; Economic policy; Shift&ndash;share decomposition; Econometric modelling; Forecasting; Japan; Thailand; Open science; Reproducibility. JEL Classification: O33, O47, J24, O53, C53.",
+      "tags": [],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "Digital Access, Labour Productivity Catch-up and Structural Transformation: Policy Evidence from Japan and Thailand — Research Data, Computational Code and Replication Package",
+      "url": "https://zenodo.org/records/25140813"
+    },
+    {
+      "base_direction_id": "mirror_bidirectional_provenance",
+      "candidate_id": "f01efc764150a027e22be752",
+      "context_id": "31ad75a284cbe540bd962eeb",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "mirror_bidirectional_provenance::CONTROL",
+      "direction_title": "Mirrors / bidirectionality / provenance / identifiability [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "benchmark",
+        "replication"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 8.8333,
+      "source": "zenodo",
+      "source_context_sha256": "e5b31532cb668c0fd4ed65ed0cb74531d815aea7a320594c39c3edebb711afb7",
+      "source_published": "2026-12-13",
+      "source_updated": "",
+      "summary": "This research replication package accompanies the manuscript entitled &ldquo;Digital Access, Labour Productivity Catch-up and Structural Transformation: Policy Evidence from Japan and Thailand&rdquo; , prepared for submission to Japan and the World Economy (Elsevier). The study investigates the relationship between digital access, labour productivity catch-up and structural transformation in Japan and Thailand using secondary data from the World Bank&rsquo;s World Development Indicators (WDI) and the Economic Transformation Database (ETD). The analytical framework integrates comparative growth accounting, sectoral shift&ndash;share decomposition, exploratory econometric modelling, rolling-origin forecasting, bootstrap simulations and conditional economic policy scenarios. The empirical findings indicate that Thailand&rsquo;s labour productivity relative to Japan increased from 27.47% in 2000 to 45.08% in 2025. Cross-source sectoral decomposition for 2000&ndash;2018 reveals substantially larger within-sector productivity contributions in Thailand, whereas Japan&rsquo;s midpoint labour reallocation contribution remains sensitive to sectoral aggregation. Changes in internet use are not statistically significant at the 5% level across the reported main regression specifications. Historical-growth forecasts reduce mean absolute error by 13.72% relative to a constant-ratio benchmark. Conditional policy scenarios suggest that Thailand&rsquo;s labour productivity could reach between 42.89% and 53.66% of Japan&rsquo;s productivity level by 2030 under alternative growth assumptions. The study also reports 1,200,000 bootstrap simulation paths to examine forecasting uncertainty and sensitivity. Contents of the replication package: Original and processed secondary research data Sectoral productivity and shift&ndash;share decomposition results Econometric estimates and robustness diagnostics ARIMA, exponential smoothing and benchmark forecasting results Bootstrap simulation results and conditional policy scenarios Python computational code Publication-quality figures in PNG format Supplementary research materials README documentation, file mapping and SHA-256 checksums The package is designed to promote research transparency, computational reproducibility, open science and evidence-informed economic policymaking. It provides supporting materials for researchers, policymakers and academic institutions interested in digital transformation, human capital development, labour productivity and structural economic change in Asia. The reported accounting contributions, exploratory statistical associations and conditional forecasts should not be interpreted as identified causal policy effects. The redistribution and reuse of third-party source data remain subject to the original data providers&rsquo; applicable terms and conditions. Authors: Kwanruetai Boonyasana Faculty of Business Administration, Rajamangala University of Technology Phra Nakhon, Thailand. Suppanunta Romprasert (Corresponding Author) Faculty of Economics, Srinakharinwirot University, Thailand. Keywords: Digital access; Labour productivity; Productivity catch-up; Structural transformation; Digital economy; Economic policy; Shift&ndash;share decomposition; Econometric modelling; Forecasting; Japan; Thailand; Open science; Reproducibility. JEL Classification: O33, O47, J24, O53, C53.",
+      "tags": [],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "Digital Access, Labour Productivity Catch-up and Structural Transformation: Policy Evidence from Japan and Thailand — Research Data, Computational Code and Replication Package",
+      "url": "https://zenodo.org/records/25140813"
     },
     {
       "base_direction_id": "cognition_memory_reverse",
@@ -1505,6 +808,47 @@
       "target_repository": "Hawkar-usls/iNaiHR",
       "title": "Replication package for \"MSME Credit and Branch Networks under Aceh's Sharia-Only Banking Mandate: Synthetic Control Evidence from Indonesian Provinces\"",
       "url": "https://zenodo.org/records/25127933"
+    },
+    {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "b8707252fa1d224b3077987b",
+      "context_id": "49d2ed4d11b4c7abab040197",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::CONTROL",
+      "direction_title": "Cognition / memory / reverse models / representation [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "baseline",
+        "benchmark"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 8.7083,
+      "source": "zenodo",
+      "source_context_sha256": "d885e28d1e37b3ed46ff197a5d7fcdc1bea3c381a457ac704d254e0e3bced763",
+      "source_published": "2026-12-13",
+      "source_updated": "",
+      "summary": "Individuals evaluating their own work outputs, consumption choices, or aesthetic objects frequently suffer from self-endowment bias, halo effects, and sensory immersion, rendering critical flaw detection difficult without external feedback. Meanwhile, formal preference-elicitation methods (e.g., incentivized Becker&ndash;DeGroot&ndash;Marschak auctions or Best&ndash;Worst Scaling) impose excessive procedural friction for rapid everyday self-correction. Extending Mental Pricing Metacognition (MPM) and its bidirectional cost-constraint framework (MPM 2.0), this methodological note systematically proposes and contrasts two price-stress heuristics designed to rupture subjective illusions and induce analytical scrutiny within seconds: (1) The Benchmark-Doubling Method , tailored for evaluators capable of baseline MPM valuation or requiring precision refinement of critical deliverables, which pairs an honest baseline valuation with a doubled counterfactual target to activate prefactual thinking and marginal deficit attribution; and (2) The Tenfold Bargaining Critique Method , a zero-training heuristic for general users that bypasses baseline estimation entirely, captures an existing sticker price or default market reference price, and simulates a seller raising it tenfold&mdash;leveraging everyday bargaining instincts to trigger reason-based rejection and price&ndash;quality expectancy violation. This paper explicitly distinguishes the proposed buyer-side defect-finding and de-enchantment mechanism from supply-side \"10x offer expansion\" exercises in business literature. For high-arousal or highly immersive targets, we further introduce domain-rationalized carrier translations and a personally painful yet gender-neutral everyday financial/commitment escalation protocol to force a state shift from passive sensory absorption to active multidimensional evaluation. A practical workplace micro-case, ethical boundaries, scale-mismatch constraints, and a falsifiable experimental comparison design are presented.",
+      "tags": [
+        "Mental Pricing Metacognition",
+        "Pain of Paying",
+        "Benchmark Doubling",
+        "Tenfold Critique",
+        "Prefactual Thinking",
+        "Reason-Based Rejection",
+        "Expectancy Violation"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "Dual-Path Price Stress Testing for Debiasing Self-Evaluation Filters: Benchmark Doubling and Tenfold Bargaining Critique in Mental Pricing Metacognition",
+      "url": "https://zenodo.org/records/25140575"
     },
     {
       "base_direction_id": "mirror_bidirectional_provenance",
@@ -1769,6 +1113,735 @@
       "target_repository": "Hawkar-usls/iNaiHR",
       "title": "Semantic Sound Separation with Latent Mixture Invariant Training",
       "url": "https://arxiv.org/abs/2611.37874v1"
+    },
+    {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "e4ae2987e233087de50cfbb9",
+      "context_id": "370801d78fb482dc619905e4",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::CONTROL",
+      "direction_title": "Cognition / memory / reverse models / representation [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "memory",
+        "memory consolidation",
+        "representation"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 7.6667,
+      "source": "zenodo",
+      "source_context_sha256": "bce50acebbda3ff54ab3488c3b80b7c1b43c49ba82faaaf9f55bcb1992e5cdf4",
+      "source_published": "2026-10-21",
+      "source_updated": "",
+      "summary": "This review examines semantic coherence in persistent memory systems for large language model agents from a distributed-systems perspective. It considers memory consolidation, selective forgetting, tiered state, provenance, invalidation, and the consistency of derived memory representations. The paper proposes a lineage-aware coherence contract and identifies opportunities for evaluating memory correctness in long-running agent systems. Originally published in the International Journal of Distributed and Cloud Computing, Volume 14, Issue 1, 2026, by Publishing India Group. Original publication: https://doi.org/10.21863/ijdcc/2026.14.1.001",
+      "tags": [
+        "Agent Memory",
+        "Distributed State",
+        "Forgetting",
+        "Large Language Model Agents",
+        "Long-Term Memory",
+        "Memory Consolidation",
+        "Memory Lifecycle",
+        "Semantic Coherence",
+        "Distributed Systems",
+        "Agentic AI",
+        "Memory Consistency"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "Semantic Coherence in Agent Memory: A Distributed-Systems Perspective on Consolidation, Forgetting, and Tiered State",
+      "url": "https://zenodo.org/records/25140916"
+    },
+    {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "b8f9dc4c74de08ba59393245",
+      "context_id": "53ec9f19f8c9397af71dbe66",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::CONTROL",
+      "direction_title": "Cognition / memory / reverse models / representation [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "baseline",
+        "memory",
+        "representation"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 7.1667,
+      "source": "arxiv",
+      "source_context_sha256": "0c1e5ee4c9ee0aac4143bb77890da60887ece6fad1ba10993b5db8c0c2a2b393",
+      "source_published": "2026-12-10T04:13:41Z",
+      "source_updated": "2026-12-10T04:13:41Z",
+      "summary": "When the expert weights of a mixture-of-experts (MoE) model exceed the combined capacity of CPU and GPU memory, uniformly lowering their precision can degrade model quality, while loading whole experts from SSD on demand can stall inference. The latter problem is particularly pronounced during prefill and concurrent decoding, when a single forward pass may activate more experts than memory can hold. We present APRO-MoE, an adaptive precision offloading system for local MoE inference. Its nested weight representation keeps an executable low-precision base for every expert in memory, so only precision upgrades require SSD reads, and only the missing refinement data are fetched. We design a policy that uses recent routing history to select experts for higher precision by accumulated gating weight and gives frequently invoked experts within that set priority on the GPU. Our CPU and GPU kernels operate on the nested representation, increasing parallelism for small batches and reusing reconstructed weights across tokens in larger batches. On Qwen3.5-122B-A10B and Qwen3.5-397B-A17B, APRO-MoE delivers $10.0$--$20.9\\times$ the request-level prefill throughput and $2.1$--$2.6\\times$ the single-request decode rate of the fastest evaluated SSD offloading baseline for each metric and setting. At 16 concurrent requests, its aggregate output throughput reaches $19.75\\times$ and $9.86\\times$ that of the fastest evaluated baseline on the two models, respectively. On MMLU and HellaSwag, APRO-MoE's scores are within 0.3 percentage points of the uniform high-precision baseline in our quality evaluation setting.",
+      "tags": [
+        "cs.LG",
+        "cs.AR"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "APRO-MoE: Adaptive Precision Offloading for Efficient SSD-backed MoE Serving",
+      "url": "https://arxiv.org/abs/2612.16084v1"
+    },
+    {
+      "base_direction_id": "mirror_bidirectional_provenance",
+      "candidate_id": "362c41437c330a86f1966f30",
+      "context_id": "c68fd27fb3277501d1fc65f8",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "mirror_bidirectional_provenance::CONTROL",
+      "direction_title": "Mirrors / bidirectionality / provenance / identifiability [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "calibration",
+        "replication"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 5.9167,
+      "source": "zenodo",
+      "source_context_sha256": "e16f90c9999d364680a49407a53dafdf774dca4adfd01d3a3a114486de40f77c",
+      "source_published": "2026-12-13",
+      "source_updated": "",
+      "summary": "Replication code, data and result files for the article 'GLS Point-Optimal Unit Root Tests in Finite Samples: Why Level Shifts Matter' (submitted for publication) and its Supplementary Material. The package reproduces the paper one section at a time, with eight section scripts: replicate_sec_2_3.py, replicate_sec_4.py, replicate_sec_5.py and replicate_sec_6.py for Sections 2-6 of the article, replicate_sup_S1.py, replicate_sup_S2.py, replicate_sup_S3.py and replicate_sup_S4.py for Sections S1-S4 of the supplement, and replicate_all.py, which runs every step of the eight once. By default (the quick mode, about 25 minutes for every section) a script recomputes the exact results and the small simulations, compares them with the result files in reference/ (byte for byte, or within the tolerance each step states, 1e-9 relative for most files), runs the first replications of most long simulations with their seeds and compares them with small reference files, draws from what it recomputes the figures among its steps (the article prints two; replicate_all.py draws both) and compares their data with reference/; the scripts of Section 6 and Section S4 of the supplement, and replicate_all.py, render Table 4 and the other tables of the application from reference/. With --full --yes it regenerates every simulation of the section from the recorded seeds and compares it with reference/; without --yes it prints the plan and the estimated time (about 18.3 hours for every section at 8 worker processes) and runs nothing. The code is in mlb/: the Numba-compiled kernel (GLS detrending with level shifts, the M statistics P_T, MZ_t, MZ_alpha, MSB and MPT, the MAIC lag), the exact power envelope in finite samples and its limit, one module per computation, and a Python port of the robust level-shift tests of Harvey, Leybourne and Taylor (2010) and Carrion-i-Silvestre and Gadea (2023). mlb/lb_tests.py computes P_T and the other M statistics on any series with known break dates, and python -m model_lb applies MZ_t and P_T under Model LB to a user's own series and prints one row of Table 4. requirements.txt lists the exact library versions that computed the results (Python 3.12). The data are derived from public sources (BIS exchange rates, World Bank consumer prices, crisis years from the Jordà-Schularick-Taylor Macrohistory Database, which is not redistributed); inputs/DATA_TERMS.md gives their sources and terms. Version 4.0.0 reproduces this paper; the earlier versions in the archive, 1.0.1 to 2.0.1, do not. The concept DOI 10.5281/zenodo.21229773 resolves to the latest version.",
+      "tags": [
+        "unit root tests",
+        "level shifts",
+        "point-optimal tests",
+        "GLS detrending",
+        "finite-sample calibration",
+        "power envelope",
+        "real exchange rates",
+        "purchasing power parity",
+        "half-life",
+        "Monte Carlo"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "Replication package: GLS Point-Optimal Unit Root Tests in Finite Samples: Why Level Shifts Matter",
+      "url": "https://zenodo.org/records/25140952"
+    },
+    {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "362c41437c330a86f1966f30",
+      "context_id": "ac9bfa044f1b535caaa3db86",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::CONTROL",
+      "direction_title": "Cognition / memory / reverse models / representation [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "calibration",
+        "replication"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 5.9167,
+      "source": "zenodo",
+      "source_context_sha256": "3b7c1b1d2d04432a619f3787022ff7cb4f3e234baf9436b62db68f40b968eb5d",
+      "source_published": "2026-12-13",
+      "source_updated": "",
+      "summary": "Replication code, data and result files for the article 'GLS Point-Optimal Unit Root Tests in Finite Samples: Why Level Shifts Matter' (submitted for publication) and its Supplementary Material. The package reproduces the paper one section at a time, with eight section scripts: replicate_sec_2_3.py, replicate_sec_4.py, replicate_sec_5.py and replicate_sec_6.py for Sections 2-6 of the article, replicate_sup_S1.py, replicate_sup_S2.py, replicate_sup_S3.py and replicate_sup_S4.py for Sections S1-S4 of the supplement, and replicate_all.py, which runs every step of the eight once. By default (the quick mode, about 25 minutes for every section) a script recomputes the exact results and the small simulations, compares them with the result files in reference/ (byte for byte, or within the tolerance each step states, 1e-9 relative for most files), runs the first replications of most long simulations with their seeds and compares them with small reference files, draws from what it recomputes the figures among its steps (the article prints two; replicate_all.py draws both) and compares their data with reference/; the scripts of Section 6 and Section S4 of the supplement, and replicate_all.py, render Table 4 and the other tables of the application from reference/. With --full --yes it regenerates every simulation of the section from the recorded seeds and compares it with reference/; without --yes it prints the plan and the estimated time (about 18.3 hours for every section at 8 worker processes) and runs nothing. The code is in mlb/: the Numba-compiled kernel (GLS detrending with level shifts, the M statistics P_T, MZ_t, MZ_alpha, MSB and MPT, the MAIC lag), the exact power envelope in finite samples and its limit, one module per computation, and a Python port of the robust level-shift tests of Harvey, Leybourne and Taylor (2010) and Carrion-i-Silvestre and Gadea (2023). mlb/lb_tests.py computes P_T and the other M statistics on any series with known break dates, and python -m model_lb applies MZ_t and P_T under Model LB to a user's own series and prints one row of Table 4. requirements.txt lists the exact library versions that computed the results (Python 3.12). The data are derived from public sources (BIS exchange rates, World Bank consumer prices, crisis years from the Jordà-Schularick-Taylor Macrohistory Database, which is not redistributed); inputs/DATA_TERMS.md gives their sources and terms. Version 4.0.0 reproduces this paper; the earlier versions in the archive, 1.0.1 to 2.0.1, do not. The concept DOI 10.5281/zenodo.21229773 resolves to the latest version.",
+      "tags": [
+        "unit root tests",
+        "level shifts",
+        "point-optimal tests",
+        "GLS detrending",
+        "finite-sample calibration",
+        "power envelope",
+        "real exchange rates",
+        "purchasing power parity",
+        "half-life",
+        "Monte Carlo"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "Replication package: GLS Point-Optimal Unit Root Tests in Finite Samples: Why Level Shifts Matter",
+      "url": "https://zenodo.org/records/25140952"
+    },
+    {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "4fbaa134f2529b2ebcd1b5ea",
+      "context_id": "ff429ed9869a8bd3d8e45fbb",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::CONTROL",
+      "direction_title": "Cognition / memory / reverse models / representation [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "benchmark",
+        "calibration"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 5.8333,
+      "source": "zenodo",
+      "source_context_sha256": "27b11f1103e13ce85955c6a08826e26bcbc6bc03a755d40c1fe51cd233b3291f",
+      "source_published": "2026-12-11",
+      "source_updated": "",
+      "summary": "This record accompanies the Water Resources Research manuscript &ldquo;National-Scale Daily Hydrological Modeling Under Active Water Management Across China: Sequential Calibration and Flow-Regime Alterations.&rdquo; It includes daily discharge simulated by CWatM_CN at 412 gauges for 2006&ndash;2019, discharge series extracted from benchmark products at matched gauges, and spatial layers for calibration units, river basins, and routing connections. The workflow archive contains the core code for automated upstream-to-downstream sequential calibration, with the Huai River basin as a worked example. It also includes code for delineating calibration units and screening parameters by sensitivity. The README and archive documentation describe the inputs, how to run the workflows, and the applicable terms of use.",
+      "tags": [],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "CWatM_CN: Simulated Daily River Discharge at Gauges, Calibration Workflows, and Spatial Data for Mainland China",
+      "url": "https://zenodo.org/records/25092350"
+    },
+    {
+      "base_direction_id": "mirror_bidirectional_provenance",
+      "candidate_id": "95ac4cddb1240a94df4d44a0",
+      "context_id": "a4d9007a200213673b7d9478",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "mirror_bidirectional_provenance::CONTROL",
+      "direction_title": "Mirrors / bidirectionality / provenance / identifiability [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "bidirectional",
+        "reverse"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 5.8333,
+      "source": "zenodo",
+      "source_context_sha256": "dfcf642b89f8ada01018bdc6005835a73da1ba3852576e290b9b7f63e59f734b",
+      "source_published": "2026-12-13",
+      "source_updated": "",
+      "summary": "Cyclic base–exponent chains can be tested for closure at any prescribed first power and length by a complete finite search. The conditions are \\[ x_i^{y_i}=y_{i+1}^{x_{i+1}}\\quad(i\\bmod k), \\] with integers \\(x_i,y_i&gt;1\\), \\(x_i^{y_i}\\ne y_i^{x_i}\\) at every position, and pairwise distinct unordered labels \\(\\{x_i,y_i\\}\\). The method fixes an initial power \\(W&gt;1\\) and an integer \\(k&gt;1\\); it imposes no guessed bound on the intermediate integers. Write \\(W=B^E\\) uniquely, with \\(B&gt;1\\) not a proper perfect power. The integer \\(E\\ge1\\) is the gcd of the positive exponents in the prime factorization of \\(W\\). Every representation \\(W=y^x\\), with \\(x,y&gt;1\\), is given by \\[ h\\mid E,\\quad 1\\le h&lt;E,\\qquad x=E/h,\\qquad y=B^h. \\] If \\(E/h=C^t\\) is itself in maximal-power form, swapping base and exponent gives the exact state transition \\[ (B,E)\\longmapsto(C,tB^h), \\qquad\\hbox{edge label }\\{E/h,B^h\\}. \\] Equal source and destination states are discarded. Reversing an edge has the same unordered label. A state with \\(E=1\\) has no candidates; in general there are at most \\(\\tau(E)-1\\), where \\(\\tau(E)\\) is the number of positive divisors of \\(E\\). Each expansion requires divisor enumeration, maximal-power factorization of \\(E/h\\), and computation of \\(B^h\\), but not the much larger literal value \\((E/h)^{B^h}\\). Enumerate all walks from the prescribed state of lengths \\(\\lfloor k/2\\rfloor\\) and \\(\\lceil k/2\\rceil\\), with no repeated label within either walk. A legal closed chain exists exactly when two such walks have the same endpoint and disjoint label sets. Reverse the second walk and concatenate. Finite branching and fixed depth prove termination. To complete a legal prescribed prefix, expand from its endpoint for the remaining length, exclude its used labels, and test the prescribed return. Repeated power states are permitted by the original question; requiring distinct states adds a separate simple-cycle condition. No polynomial bit-cost or uniform numerical-height bound is asserted. The arithmetic filters are also explicit. Write \\(x_i=A_i^{r_i}\\) with primitive \\(A_i&gt;1\\). Chaining forces \\(y_i=A_{i-1}^{s_i}\\) for positive integers \\(s_i\\), and the exact closure equations become \\[ r_i A_{i-1}^{s_i}=s_{i+1}A_{i+1}^{r_{i+1}}. \\] For every prime \\(p\\), where \\(\\nu_p\\) denotes prime valuation, this is equivalent to \\[ \\nu_p(r_i)-\\nu_p(s_{i+1}) =r_{i+1}\\nu_p(A_{i+1})-s_i\\nu_p(A_{i-1}). \\] In particular, \\[ \\sum_i(r_i-s_{i+1})\\nu_p(A_i) =\\sum_i\\nu_p(r_i)-\\sum_i\\nu_p(s_i). \\] The individual equations, together with the loop and label restrictions, suffice for closure; the last aggregate is only a necessary preliminary filter. No legal two-step chain exists at any root. Writing its two ordered labels as \\((A^u,B^v)\\) and \\((B^w,A^z)\\) gives \\[ uB^v=zB^w,\\qquad wA^z=vA^u. \\] If \\(u=z\\), the labels repeat. Otherwise reverse the choice of representations so that \\(d=u-z&gt;0\\) and \\(e=w-v&gt;0\\). Then \\[ d=z(B^e-1)\\ge B^e-1\\ge e,\\qquad e=v(A^d-1)\\ge A^d-1\\ge d. \\] Equality throughout forces \\(A=B=2\\) and \\(d=e=z=v=1\\), producing the repeated invariant label \\(\\{2,4\\}\\), which is forbidden. The method recovers the posted five-edge example through the states \\[ (2,18),\\ (2,512),\\ (2,1536),\\ (2,72),\\ (6,8),\\ (2,18), \\] with distinct labels \\[ \\{2,512\\},\\{64,256\\},\\{8,512\\},\\{4,36\\},\\{6,8\\}. \\] This example, the five- and twelve-term families, and Vepir and Piezas's factorization-based constructive search are antecedents. MengMath's length-three analysis also supplies an exact closure equation in restricted parameters. Maximal-power uniqueness and bidirectional search are standard ingredients; the guarantee here is the complete rooted criterion at arbitrary specified length, its all-prime constraints and the all-root two-step exclusion. The separate global infinitude claim at every \\(k&gt;5\\), and equal-sum identities without termwise chaining, remain outside this result. The original questions and the precise answers are as fol",
+      "tags": [
+        "perfect powers",
+        "Diophantine chains",
+        "exact closure",
+        "divisor graphs",
+        "valuation constraints"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "Exact rooted closure of cyclic base-exponent chains",
+      "url": "https://zenodo.org/records/25141328"
+    },
+    {
+      "base_direction_id": "mirror_bidirectional_provenance",
+      "candidate_id": "4fbaa134f2529b2ebcd1b5ea",
+      "context_id": "5598a1d26150c732ef1f55ea",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "mirror_bidirectional_provenance::CONTROL",
+      "direction_title": "Mirrors / bidirectionality / provenance / identifiability [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "benchmark",
+        "calibration"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 5.8333,
+      "source": "zenodo",
+      "source_context_sha256": "0bca939ec8de4867fb811f806b5283b34b6dd8d7eeb3ad31c8ab92cf9cc431cf",
+      "source_published": "2026-12-11",
+      "source_updated": "",
+      "summary": "This record accompanies the Water Resources Research manuscript &ldquo;National-Scale Daily Hydrological Modeling Under Active Water Management Across China: Sequential Calibration and Flow-Regime Alterations.&rdquo; It includes daily discharge simulated by CWatM_CN at 412 gauges for 2006&ndash;2019, discharge series extracted from benchmark products at matched gauges, and spatial layers for calibration units, river basins, and routing connections. The workflow archive contains the core code for automated upstream-to-downstream sequential calibration, with the Huai River basin as a worked example. It also includes code for delineating calibration units and screening parameters by sensitivity. The README and archive documentation describe the inputs, how to run the workflows, and the applicable terms of use.",
+      "tags": [],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "CWatM_CN: Simulated Daily River Discharge at Gauges, Calibration Workflows, and Spatial Data for Mainland China",
+      "url": "https://zenodo.org/records/25092350"
+    },
+    {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "cc8d685464714e54800f06c9",
+      "context_id": "559fad4f68ee6ce6fc47ce6b",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::CONTROL",
+      "direction_title": "Cognition / memory / reverse models / representation [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "baseline",
+        "calibration"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 5.7917,
+      "source": "zenodo",
+      "source_context_sha256": "ade657c1afbb111ba5396011b78991d22f77054c1510bc1a38543b06acc7cb96",
+      "source_published": "2026-12-13",
+      "source_updated": "",
+      "summary": "This deposit accompanies the manuscript \"A provenance-first architecture for clinical acoustic voice analysis\" (PhonaLab platform). It contains the provenance and adjudication evidence behind the reference-value audit reported in the paper, and nothing else &mdash; no source code, implementation details, patient data, or audio. Contents: &nbsp;citation-register-public.yaml &mdash; the citation register: one entry per user-facing reference value (measure &times; threshold role &times; language) with its source, source pipeline (software, version, settings, speech task, language), measure kind, compatibility class, baseline citation status, disposition, and a short adjudication note. The header defines the fields, the compatibility rule, and the classes. audit-public.csv &mdash; the same register as a table (71 rows; the 23 rows with in_baseline and rendered both true are the audited baseline population). audit-summary.txt &mdash; counts derived from the register (baseline population by class, disposition, source status, and citation status; currently displayed values by class and measure kind). README.md &mdash; manifest mapping each file to its place in the manuscript, plus notes and license. Baseline release audited: 2026-07-17. The PVQD recordings referenced by the internal calibrations are not redistributed here; they are identified by their public file identifiers.",
+      "tags": [
+        "acoustic voice analysis",
+        "voice quality",
+        "clinical software",
+        "provenance",
+        "reference values"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "Reference-value provenance audit and citation register for PhonaLab, a clinical acoustic voice analysis platform",
+      "url": "https://zenodo.org/records/25140448"
+    },
+    {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "55335b241d1389574bd28e12",
+      "context_id": "da9fd48cc9eb6a0abf60b14d",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::CONTROL",
+      "direction_title": "Cognition / memory / reverse models / representation [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "calibration",
+        "control"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 5.75,
+      "source": "arxiv",
+      "source_context_sha256": "530ad9daf8d19555273127b4668782bbfad63b62e865109eef0149b8354ac759",
+      "source_published": "2026-12-09T12:02:25Z",
+      "source_updated": "2026-12-09T12:02:25Z",
+      "summary": "A fixed-window detector can apply the same padding rule to genuine and cloned speech yet receive padded inputs from only one class. We examined this effect on an English-language corpus with 20 target speakers and three cloning systems. On the original recordings, the non-speech share of the input window, used alone as a detection score, yielded an equal error rate (EER) of 3.6%, compared with 4.7% for the best of 14 spoofing countermeasures. After we matched the duration of leading and trailing non-speech, 906 of 1,000 genuine recordings but none of 1,500 clones required padding. On these same files, mean EER across four ASVspoof 2019 LA models fell from 51.7% with repeat padding to 27.8% with zero padding. In a separate control that also matched file duration, pooled EERs ranged from 40.7% to 48.5% for the eight single-corpus detectors and from 15.9% to 21.2% for the two multi-corpus detectors tested. Pooled performance did not predict acceptance for individual generators: on silence-matched files, the six multi-corpus detectors accepted 67.4-99.4% of clones from one unseen generator at their default threshold. Six speaker verification configurations also accepted most clones at thresholds selected on a separate calibration pool. We recommend reporting padding exposure by class, the EER of the non-speech score under each padding rule, performance after silence and duration matching, and acceptance by generator at the operating threshold.",
+      "tags": [
+        "eess.AS",
+        "cs.CR",
+        "cs.SD"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "Beyond Silence: How Duration and Input Padding Affect the Evaluation of Spoofing Countermeasures Against Voice Clones",
+      "url": "https://arxiv.org/abs/2612.14852v1"
+    },
+    {
+      "base_direction_id": "mirror_bidirectional_provenance",
+      "candidate_id": "55335b241d1389574bd28e12",
+      "context_id": "bfe9ea8e0514dad1a176e80b",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "mirror_bidirectional_provenance::CONTROL",
+      "direction_title": "Mirrors / bidirectionality / provenance / identifiability [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "calibration",
+        "control"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 5.75,
+      "source": "arxiv",
+      "source_context_sha256": "67c7438336b18a651fc1e0bb2df9af96f7f63957e4051336952816d7553d347e",
+      "source_published": "2026-12-09T12:02:25Z",
+      "source_updated": "2026-12-09T12:02:25Z",
+      "summary": "A fixed-window detector can apply the same padding rule to genuine and cloned speech yet receive padded inputs from only one class. We examined this effect on an English-language corpus with 20 target speakers and three cloning systems. On the original recordings, the non-speech share of the input window, used alone as a detection score, yielded an equal error rate (EER) of 3.6%, compared with 4.7% for the best of 14 spoofing countermeasures. After we matched the duration of leading and trailing non-speech, 906 of 1,000 genuine recordings but none of 1,500 clones required padding. On these same files, mean EER across four ASVspoof 2019 LA models fell from 51.7% with repeat padding to 27.8% with zero padding. In a separate control that also matched file duration, pooled EERs ranged from 40.7% to 48.5% for the eight single-corpus detectors and from 15.9% to 21.2% for the two multi-corpus detectors tested. Pooled performance did not predict acceptance for individual generators: on silence-matched files, the six multi-corpus detectors accepted 67.4-99.4% of clones from one unseen generator at their default threshold. Six speaker verification configurations also accepted most clones at thresholds selected on a separate calibration pool. We recommend reporting padding exposure by class, the EER of the non-speech score under each padding rule, performance after silence and duration matching, and acceptance by generator at the operating threshold.",
+      "tags": [
+        "eess.AS",
+        "cs.CR",
+        "cs.SD"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "Beyond Silence: How Duration and Input Padding Affect the Evaluation of Spoofing Countermeasures Against Voice Clones",
+      "url": "https://arxiv.org/abs/2612.14852v1"
+    },
+    {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "6763181750926de2a7d663df",
+      "context_id": "1ab95a25862cce2bc75b85a4",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::CONTROL",
+      "direction_title": "Cognition / memory / reverse models / representation [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "benchmark",
+        "retrieval"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 5.75,
+      "source": "zenodo",
+      "source_context_sha256": "a84b9287823fea4009025f71283bfc83dffd4047ede7d1392e173a8d77c0407f",
+      "source_published": "2026-12-12",
+      "source_updated": "",
+      "summary": "دەتوانیت لە ناو&nbsp; ن This archive provides the reproducible code, input tables, and benchmark outputs accompanying the manuscript \"Cross-city transfer does not improve covariate-only prediction of withheld Sentinel-5P tropospheric NO₂ retrievals in three Iraqi city windows.\" Contents: Google Earth Engine (GEE) export script for daily TROPOMI Level-3 NO₂ columns and 27 meteorological, land-surface, and retrieval-context covariates (2019&ndash;2025) Python analysis, modeling, and figure-generation scripts (LightGBM, random forest, ridge regression, grouped cross-validation, support flag, and split-conformal intervals) Run manifest recording package versions and random seed (20261203) 5 &times; 5 km cell grids and TROPOMI granule/processor-version manifests for the Basra, Erbil, and Baghdad 60 &times; 60 km windows Daily cell tables and complete benchmark result tables (including Supplementary Tables S1&ndash;S3) What's new in v2.0.0: Updated title and framing to reflect withheld-retrieval prediction across three Iraqi city windows Added TROPOMI processor-version manifests, cell grids, daily cell tables, and updated supplementary result tables",
+      "tags": [
+        "TROPOMI, Sentinel-5P, Nitrogen dioxide, Gap filling, Transfer learning, Spatial cross-validation, Co"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "Code, data, and benchmark outputs for: Cross-city transfer does not improve covariate-only prediction of withheld Sentinel-5P tropospheric NO₂ retrievals in three Iraqi city windows",
+      "url": "https://zenodo.org/records/25128429"
+    },
+    {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "e971ab74656d810388b00948",
+      "context_id": "ea5745198e841db6a48fc995",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::CONTROL",
+      "direction_title": "Cognition / memory / reverse models / representation [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "memory",
+        "replication"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 5.7083,
+      "source": "zenodo",
+      "source_context_sha256": "a79f41a69d90b5bc682de4c43fdec11dc62f6fd95a07d71004a6f1ffde74cd52",
+      "source_published": "2026-12-12",
+      "source_updated": "",
+      "summary": "Replication package for the article \"Aging Shock Legacies in Heavy-Tailed Memory Systems: A L&eacute;vy&ndash;Volterra Model with an Application to Fossil Lock-in\" (Chaos, Solitons &amp; Fractals, manuscript CHAOS-D-26-10042). Contains the processed discovery workbook, Python scripts and numerical outputs. Source data: Cust, Mihalyi and Rivera-Ballesteros (2021), Giant oil and gas field discoveries 2018, Harvard Dataverse, https://doi.org/10.7910/DVN/MEH5CS (CC BY).",
+      "tags": [],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "Replication package for: Aging Shock Legacies in Heavy-Tailed Memory Systems",
+      "url": "https://zenodo.org/records/25127880"
+    },
+    {
+      "base_direction_id": "mirror_bidirectional_provenance",
+      "candidate_id": "64b56c27462bb6aeeaa93587",
+      "context_id": "246260572530cd88acbc6814",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "mirror_bidirectional_provenance::CONTROL",
+      "direction_title": "Mirrors / bidirectionality / provenance / identifiability [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "benchmark",
+        "reverse"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 5.6667,
+      "source": "zenodo",
+      "source_context_sha256": "10b0237e1d3a478776ec67e7c9cc232c08c26a3a1be5686c8dab90401bf520de",
+      "source_published": "2026-12-12",
+      "source_updated": "",
+      "summary": "This repository contains the source code and input data supporting the article &ldquo;Reactor modularity, operating reserve and nuclear desalination in island grids: The case of Gran Canaria&rdquo; by Jos&eacute; Rub&eacute;n P&eacute;rez-Dom&iacute;nguez, Eduardo Calzada, Eva Arenas and Jos&eacute; Ignacio Linares (Comillas Pontifical University, Spain). The Python model evaluates the interaction between small modular reactor (SMR) configurations, operating reserve requirements and reverse osmosis desalination in the isolated power system of Gran Canaria. It includes hourly energy balances, techno-economic assessments, comparison with the IAEA DEEP 5.1 benchmark, Monte Carlo uncertainty analysis, and sensitivity analyses of the cost of capital and real price escalation. The repository provides the scripts, input datasets, configuration files and documentation required to reproduce the tables and figures of the manuscript. Installation and execution instructions are provided in README.md. All results can be regenerated by running python run_all.py . The source code is released under the MIT license. Third-party input datasets retain the terms of use of their original providers, as documented in README.md. This work was carried out within the Rafael Mari&ntilde;o Chair in New Energy Technologies and the Repsol Foundation Chair in Energy Transition at Comillas Pontifical University.",
+      "tags": [
+        "Nuclear desalination",
+        "Reverse osmosis",
+        "Small modular reactor",
+        "Island grid",
+        "Operating reserve",
+        "Gran Canaria"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "Reactor modularity, operating reserve and nuclear desalination in island grids: The case of Gran Canaria",
+      "url": "https://zenodo.org/records/21508184"
+    },
+    {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "07589343c3046291e527ce19",
+      "context_id": "c1d30cdc9d1f597e1ef597ef",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::CONTROL",
+      "direction_title": "Cognition / memory / reverse models / representation [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "benchmark",
+        "memory"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 5.625,
+      "source": "arxiv",
+      "source_context_sha256": "bad3328233c57534ed69c0f7ba81c527fe27d14dda195d803945c45b1f6d4a61",
+      "source_published": "2026-12-10T13:10:00Z",
+      "source_updated": "2026-12-10T13:10:00Z",
+      "summary": "Reconstructing accurate, watertight 3D geometry from sparse multi-view observations is essential across robotics, autonomous systems, and mixed reality. Conventional pipelines face persistent trade-offs: discrete volumetric grids and extracted meshes introduce spatial aliasing, high memory overhead, and discretization artifacts that perforate thin structures or seal fine openings; neural implicit and learned depth-fusion methods require per-scene optimization or opaque network weights with limited analytical guarantees; and classical rational splines or uniform basis functions can oscillate across sharp depth discontinuities. We present NeuSOGA2.5D, a training-free, zero-ground-truth neuro-symbolic framework that reconstructs a closed-form, C2-continuous, pure piecewise-polynomial 3D implicit solid from calibrated 2.5D views. Supporting direct 2.5D inputs and multi-view RGB captures lifted into tight canonical Euclidean orthographic frames. Without GT masks, the front-end extracts depth-domain outer contours and nested holes via non-shrinking Taubin fairing, while the symbolic core builds 2D area implicit polygon splines paired with overshoot-free C1 tensor-product Partial Shape-Preserving Spline (PSPS) depth surfaces (harmonic slopes, compatible twist) and depth halfspaces. NeuSOGA2.5D builds the solid in 0.22s and ray-marches unseen views in 0.31s/view. On all eight NeRF-Synthetic scenes (3 views,zero-GT), it achieves 86.6% Novel Silhouette IoU (+7.4% over TSDF) and 0.0605 Z-MAE; on real-world fox and 3D GT benchmarks, canonical orthographic encoding reaches 93.04% IoU, cutting 3D Chamfer Distance by 26.3% and normal roughness by 14.5% over perspective encoding.",
+      "tags": [
+        "cs.CV",
+        "cs.AI"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "NeuSOGA2.5D: Multi-View Neuro-Symbolic Implicit Geometric Abstraction",
+      "url": "https://arxiv.org/abs/2612.16721v1"
+    },
+    {
+      "base_direction_id": "mirror_bidirectional_provenance",
+      "candidate_id": "188666607cfaa21d807427a6",
+      "context_id": "d58477c834a8439729eacc1a",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "mirror_bidirectional_provenance::CONTROL",
+      "direction_title": "Mirrors / bidirectionality / provenance / identifiability [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "control",
+        "reverse"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 5.5833,
+      "source": "zenodo",
+      "source_context_sha256": "3b2866aeb51d713d6859004acf8a09851bf68814847c89a1d97934dc4e7d1813",
+      "source_published": "2026-12-13",
+      "source_updated": "",
+      "summary": "How much energy can the vacuum recover when a fixed set of magnetic plaquettes is removed and all electric terms are retained? For the three-dimensional open SU(3) Wilson Hamiltonian at unit weights with kinetic term &minus;&delta;&sup2;&Delta;, we prove a volume-uniform bound on the decrease in ground energy. For N &ge; 771 and 0 &lt; &delta; &le; 2⁻&sup2;⁵⁶, the decrease is strictly less than 1.72 &times; 10⁻⁹ (&delta; / 2⁻&sup2;⁵⁶)^(1/4). The removed plaquettes may be any subset whose vertices fit in a cube of 49 sites per side, including placements at an open wall. A noncommutative filling preserves the prescribed boundary links. A variational comparison in the defective ground state preserves the full exterior marginal. Nesting the comparison regions gives a finite contradiction if the energy decrease reaches the proposed bound. In a fixed pinned two-plaquette problem B&prime;, a signed two-path estimate excludes a positive reverse response with a strict margin greater than 3 &times; 10⁻⁴. The general mixed-chord problem and a uniform spectral gap remain open. The paper specifies the boundary transports, weak gluing across seams, and orientations in the two-face test. It includes a second large-box proof by finite differences. The accompanying archive contains finite data, code and 32 real-algebra checks with one negative control. These checks cover selected implications of the analysis. They do not constitute a full formal verification or external peer review.",
+      "tags": [
+        "SU(3) Wilson Hamiltonian",
+        "lattice gauge theory",
+        "local defect",
+        "boundary extension",
+        "ground-state energy",
+        "variational comparison",
+        "Spectral Chaos"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "The energy cost of a local defect in open SU(3) Wilson lattices - A volume-uniform bound and a two-plaquette application",
+      "url": "https://zenodo.org/records/25140853"
+    },
+    {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "4617c8a2c7fad2c2ead9fdfa",
+      "context_id": "12e26d983bd2acc3098a9444",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::CONTROL",
+      "direction_title": "Cognition / memory / reverse models / representation [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "baseline",
+        "memory"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 5.5833,
+      "source": "zenodo",
+      "source_context_sha256": "b6b87d87704b12553a96c5250d633b945e839c7616f2e9b4588a677ec049be0c",
+      "source_published": "2026-12-13",
+      "source_updated": "",
+      "summary": "Pure-Rust (#![forbid(unsafe_code)], zero-FFI) sequentially doubly robust (SDR) estimation engine for discrete, deterministic continuous-exposure, and discrete-time survival / competing-risks longitudinal modified treatment policies (LMTPs) across 1 to 64 occasions/intervals in paired and single-arm modes (including stacked/nested target-trial clustered SDR, one-occasion censoring-only AIPW, cause-specific cumulative incidence, right-endpoint RMTL/RMST, bounded monotone PAVA projection, and retained held-out stage predictions), with outcome-free positivity auditing (including terminal final_mask warming and paired contrast-weight leverage diagnostics), positive-weight and per-occasion trim_scope options, structured degraded-law diagnostics, pure-Rust weighted GLM, forest, hist-GBM, XBART, and screened zero-order HAL learners, framed binary shared nuisance-law storage, constant-memory streaming reports, compact participant-level score retention for baseline policy heterogeneity (prespecified subgroups and spline/hinge/linear CATE curves with simultaneous Gaussian sup-t bands, cluster-disjoint held-out Qini/TOC/BLP/MSPE targeting, policy-value gain decomposition, and base-R diagnostic plots), and an installable zero-FFI R client (margotrs) with streaming JSON transport and lazy atomic EIF extraction.",
+      "tags": [
+        "causal inference",
+        "lmtp",
+        "longitudinal modified treatment policy",
+        "sequentially doubly robust",
+        "aipw",
+        "survival analysis",
+        "competing risks",
+        "heterogeneous treatment effects",
+        "rust",
+        "r package"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "margot-rs: Pure-Rust Longitudinal Modified Treatment Policy (LMTP) Estimation Engine",
+      "url": "https://zenodo.org/records/25141181"
+    },
+    {
+      "base_direction_id": "mirror_bidirectional_provenance",
+      "candidate_id": "d112530925e74312bef27317",
+      "context_id": "f9128f42c427a26b044ab920",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "mirror_bidirectional_provenance::CONTROL",
+      "direction_title": "Mirrors / bidirectionality / provenance / identifiability [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "replication"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 4.4583,
+      "source": "zenodo",
+      "source_context_sha256": "b7496081e7a09ac74c0b76ef295f8b7ebf130450bb7ce6e094d38ac751c3d5b6",
+      "source_published": "2026-12-12",
+      "source_updated": "",
+      "summary": "Code, data and figures for Pelz et al. (2025), Proceedings of the National Academy of Sciences , doi:10.1073/pnas.2409316122 . The interactive explorer built from this archive is at https://setupelz.com/carbondebt/ . Summary and materials: https://setupelz.com/work/carbon-debt.html .",
+      "tags": [
+        "carbon debt",
+        "net zero",
+        "overshoot",
+        "climate equity",
+        "remaining carbon budget",
+        "replication archive"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "Replication archive: Using net-zero carbon debt to track climate overshoot responsibility",
+      "url": "https://zenodo.org/records/25122652"
+    },
+    {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "25d9cfac420d188490d8386b",
+      "context_id": "ce6cee3c90562113da02c5ff",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::CONTROL",
+      "direction_title": "Cognition / memory / reverse models / representation [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "replication"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 4.4583,
+      "source": "zenodo",
+      "source_context_sha256": "05143db4d5885eb232aea276543483faedf86a04b103f504d5014a57e2b97901",
+      "source_published": "2026-12-12",
+      "source_updated": "",
+      "summary": "Replication materials for the article &ldquo;Decomposing Crypto-Asset Market Concentration: Why Group Boundaries Matter&rdquo;. The package contains the classification of the 246 crypto-assets in the annual CoinMarketCap Top-50 snapshots from 2014 to 2026 by intended economic function and issuance mechanism, the extension of Cong et al.&rsquo;s (2026) categories, the Stata code and the results. CoinMarketCap market data are not redistributed; the README explains how to enter them and reproduce the results. Third-party material remains subject to its respective terms (see README).",
+      "tags": [
+        "crypto-assets",
+        "market concentration",
+        "Herfindahl–Hirschman index",
+        "stablecoins",
+        "Bitcoin",
+        "classification",
+        "HHI decomposition"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "Replication materials for \"Decomposing Crypto-Asset Market Concentration: Why Group Boundaries Matter\"",
+      "url": "https://zenodo.org/records/24479932"
+    },
+    {
+      "base_direction_id": "mirror_bidirectional_provenance",
+      "candidate_id": "c10c5a867ac3a07159badd53",
+      "context_id": "c9372259801f4b1319e251b4",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "mirror_bidirectional_provenance::CONTROL",
+      "direction_title": "Mirrors / bidirectionality / provenance / identifiability [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "replication"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 4.4583,
+      "source": "zenodo",
+      "source_context_sha256": "8b4aacce5933b3a4286c167e2b849c9d56e636fdef3aa266a5480f89721df28a",
+      "source_published": "2026-12-12",
+      "source_updated": "",
+      "summary": "Replication archive for Pelz et al. (2021), Environmental Research Letters , doi:10.1088/1748-9326/ac16a1 . It holds the code, data and outputs, audited and updated since publication. REPLICATION.md lists the changes identified, and README.md gives the run steps and the script-to-output map. Data deposit: Harvard Dataverse, doi:10.7910/DVN/DP2V5I . Source repository: https://github.com/setupelz/repl_2021_globalaf . Summary: https://setupelz.com/work/energy-access.html .",
+      "tags": [],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "Replication archive: Application of an alternative framework for measuring progress towards SDG 7.1",
+      "url": "https://zenodo.org/records/25122618"
     }
   ],
   "schema": "janus.beetle.repo_memory_batch.v1",
