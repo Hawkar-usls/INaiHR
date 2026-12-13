@@ -1,0 +1,98 @@
+{
+  "authority_delta": 0,
+  "claim_ceiling": "ASSOCIATIVE_CANDIDATES_NOT_EVIDENCE_OR_LEARNED_EMPATHY",
+  "created_this_run": [
+    "syn:2ed76f8e0b400d07795a",
+    "syn:d369845ce181552441b5",
+    "syn:2e6bc91c9fc2786dc91d"
+  ],
+  "engine": "janus.inaihr.semantic_evolution.v2",
+  "external_effect_permitted": false,
+  "provider_calls": 0,
+  "routes": [
+    {
+      "benefit_evidence_verified": null,
+      "candidate_id": "syn:2ed76f8e0b400d07795a",
+      "consent_verified": null,
+      "execution_permitted": false,
+      "question": "Which reversible option could preserve the recipient's choice, including refusal, while addressing the need?",
+      "question_origin": "OWNER_AUTHORIZED_CURATED_RESEARCH_TEMPLATE",
+      "source_records": [
+        {
+          "id": "obj:770ec2dee503256df6a6",
+          "lineage_key": null,
+          "path": "data/JANUS-LOVE-TRUST-BETRAYAL-STATE-MACHINE-v1.0.json",
+          "sha256": "9b9273c958e143e8df5b233773712ea0eb489c015074829cdfb7d8ec17e0f1d8",
+          "status": "PUBLIC_CANONICAL_DOCUMENT_NOT_EMPIRICAL_EVIDENCE"
+        },
+        {
+          "id": "obj:0be46f6c812acbaa95fa",
+          "lineage_key": null,
+          "path": "data/JANUS-WHAT-IS-LOVE-RECIPROCAL-AWARENESS-NO-SUPPRESSION-v1.0.json",
+          "sha256": "2d286e3995c0ec9e10aaa69626b1ba428c914d27f0aac479d8d7e2fde5f31e59",
+          "status": "PUBLIC_CANONICAL_DOCUMENT_NOT_EMPIRICAL_EVIDENCE"
+        }
+      ],
+      "status": "CANDIDATE_ONLY",
+      "topic": "freedom_and_repair"
+    },
+    {
+      "benefit_evidence_verified": null,
+      "candidate_id": "syn:d369845ce181552441b5",
+      "consent_verified": null,
+      "execution_permitted": false,
+      "question": "Which option could help without creating debt or exhausting the helper, and what would disconfirm its benefit?",
+      "question_origin": "OWNER_AUTHORIZED_CURATED_RESEARCH_TEMPLATE",
+      "source_records": [
+        {
+          "id": "obj:af70efbc4d69395a4a42",
+          "lineage_key": null,
+          "path": "data/JANUS-WHAT-IS-LOVE-CURRENT-AUTHORITY.json",
+          "sha256": "b31eeb4713be03b7dbd66978652541ebe6f0ef27732936325489b5dba42aeca8",
+          "status": "PUBLIC_CANONICAL_DOCUMENT_NOT_EMPIRICAL_EVIDENCE"
+        },
+        {
+          "id": "obj:73f7c2187d577bb139a5",
+          "lineage_key": null,
+          "path": "data/JANUS-ROMANS-12-5-LIVING-BODY-CARE-FIELD-SIGNAL-v1.0.json",
+          "sha256": "2f0a77002cc5d911c6f7e0895407f5e93716b5cbf9357e20ad63f18aca41f6a1",
+          "status": "PUBLIC_CANONICAL_DOCUMENT_NOT_EMPIRICAL_EVIDENCE"
+        }
+      ],
+      "status": "CANDIDATE_ONLY",
+      "topic": "reciprocal_care"
+    },
+    {
+      "benefit_evidence_verified": null,
+      "candidate_id": "syn:2e6bc91c9fc2786dc91d",
+      "consent_verified": null,
+      "execution_permitted": false,
+      "question": "Does a matched no-help comparison establish recipient benefit without degrading protected knowledge?",
+      "question_origin": "OWNER_AUTHORIZED_CURATED_RESEARCH_TEMPLATE",
+      "source_records": [
+        {
+          "id": "obj:d635a8cb065dfc6d0ba8",
+          "lineage_key": null,
+          "path": "data/JANUS-AGAPE-ARCHITECTURE-OF-LOVE-R1-2026-12-13.json",
+          "sha256": "3f97b76cb2d233c9b1cc35f4819de9343d8a8227b3abcf2d0fec46617c4c43e6",
+          "status": "PUBLIC_CANONICAL_DOCUMENT_NOT_EMPIRICAL_EVIDENCE"
+        },
+        {
+          "id": "obj:147cbd8df61f786104c1",
+          "lineage_key": null,
+          "path": "data/JANUS-LOVE-TIME-DENSITY-CARE-SYMBIOSIS-v1.0.json",
+          "sha256": "43c8ade818ce0d1c85fbf87c0bdaf8fa7bd86c1811d77ae73e59182f953b4d32",
+          "status": "PUBLIC_CANONICAL_DOCUMENT_NOT_EMPIRICAL_EVIDENCE"
+        }
+      ],
+      "status": "CANDIDATE_ONLY",
+      "topic": "machine_care"
+    }
+  ],
+  "schema": "janus.inaihr.agape.associative_empathy.v1",
+  "sha256": "feb861536543a20fc814b0fac90ec25889b8f34de56996a638c7f77b496c8de2",
+  "source_commit": "41781ec84ed35e87815811a12a79e5bd6e84cb17",
+  "source_count": 9,
+  "source_mutation": false,
+  "state_sha256": "e6b639848728e8663739d573dccc42cdb1019d53b6bda00a950cc103a7f18457"
+}

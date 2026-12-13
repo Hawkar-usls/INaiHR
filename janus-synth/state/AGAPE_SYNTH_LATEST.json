@@ -1,0 +1,274 @@
+{
+  "attention": {
+    "attention_weight_is_evidence_weight": false,
+    "focus_age": 1,
+    "focus_key": "pivot:care:freedom_and_repair",
+    "no_fixed_hypothesis_center": true,
+    "policy": "MIGRATING_FOCUS_WITH_REPLAY_FATIGUE_AND_LINEAGE_DIVERSITY"
+  },
+  "candidate_count": 3,
+  "candidates": [
+    {
+      "attention_score": 16.0,
+      "authority": {
+        "automatic_promotion": false,
+        "causal": false,
+        "mutation": false,
+        "proof": false,
+        "truth": false
+      },
+      "created_at": "2026-12-13T07:11:49.392071+00:00",
+      "depth": 1,
+      "focus_key": "pivot:care:freedom_and_repair",
+      "id": "syn:2ed76f8e0b400d07795a",
+      "kind": "SEMANTIC_CANDIDATE",
+      "label": "S1 · Trust and repair state machine / JANUS LOVE TRUST BETRAYAL STATE MACHIN ↔ Reciprocal awareness and no sup",
+      "meaning": {
+        "boundaries": [
+          "SYNTHESIS != TRUTH",
+          "ATTENTION_WEIGHT != EVIDENCE_WEIGHT",
+          "GRAPH_DENSITY != EVIDENCE",
+          "CANDIDATE_EDGE != CAUSAL_EDGE",
+          "NO TARGET-LOCAL VERIFY => NO VERIFIED FIX"
+        ],
+        "evidence": {
+          "independent_replication_established": false,
+          "registry_source_commit": "41781ec84ed35e87815811a12a79e5bd6e84cb17",
+          "source_records": [
+            {
+              "id": "obj:770ec2dee503256df6a6",
+              "lineage_key": null,
+              "path": "data/JANUS-LOVE-TRUST-BETRAYAL-STATE-MACHINE-v1.0.json",
+              "sha256": "9b9273c958e143e8df5b233773712ea0eb489c015074829cdfb7d8ec17e0f1d8",
+              "status": "PUBLIC_CANONICAL_DOCUMENT_NOT_EMPIRICAL_EVIDENCE"
+            },
+            {
+              "id": "obj:0be46f6c812acbaa95fa",
+              "lineage_key": null,
+              "path": "data/JANUS-WHAT-IS-LOVE-RECIPROCAL-AWARENESS-NO-SUPPRESSION-v1.0.json",
+              "sha256": "2d286e3995c0ec9e10aaa69626b1ba428c914d27f0aac479d8d7e2fde5f31e59",
+              "status": "PUBLIC_CANONICAL_DOCUMENT_NOT_EMPIRICAL_EVIDENCE"
+            }
+          ]
+        },
+        "lineage": {
+          "prior_candidate_id": null,
+          "source_ids": [
+            "obj:770ec2dee503256df6a6",
+            "obj:0be46f6c812acbaa95fa"
+          ]
+        },
+        "mechanism": "Existing relation-machine: SOURCE_A -> freedom_and_repair -> SOURCE_B. The synthesis proposes a bridge over that already observed topology, not a new fact.",
+        "next_steps": [
+          "Search for a counterexample to the proposed bridge.",
+          "Seek an independent source or target-local verifier before promotion.",
+          "If repeated without new evidence, fatigue this motif rather than increase confidence."
+        ],
+        "purpose": "Explore a candidate joint meaning that becomes visible only when Trust and repair state machine / JANUS LOVE TRUST BETRAYAL STATE MACHIN and Reciprocal awareness and no suppression / JANUS WHAT IS LOVE RECIPROCAL  are considered together."
+      },
+      "pivot": {
+        "id": "care:freedom_and_repair",
+        "label": "freedom_and_repair"
+      },
+      "signature": "5c54cfd532b6b119e97bf2593d4321ae5ab5b2193dc678d3d37dd208797ccb9d",
+      "status": "CANDIDATE_AWAITING_CORROBORATION"
+    },
+    {
+      "attention_score": 16.0,
+      "authority": {
+        "automatic_promotion": false,
+        "causal": false,
+        "mutation": false,
+        "proof": false,
+        "truth": false
+      },
+      "created_at": "2026-12-13T07:11:49.392163+00:00",
+      "depth": 1,
+      "focus_key": "pivot:care:reciprocal_care",
+      "id": "syn:d369845ce181552441b5",
+      "kind": "SEMANTIC_CANDIDATE",
+      "label": "S1 · Voluntary care spiral and helper protection / JANUS WHAT IS LOVE CURRENT ↔ Living body and distinct membe",
+      "meaning": {
+        "boundaries": [
+          "SYNTHESIS != TRUTH",
+          "ATTENTION_WEIGHT != EVIDENCE_WEIGHT",
+          "GRAPH_DENSITY != EVIDENCE",
+          "CANDIDATE_EDGE != CAUSAL_EDGE",
+          "NO TARGET-LOCAL VERIFY => NO VERIFIED FIX"
+        ],
+        "evidence": {
+          "independent_replication_established": false,
+          "registry_source_commit": "41781ec84ed35e87815811a12a79e5bd6e84cb17",
+          "source_records": [
+            {
+              "id": "obj:af70efbc4d69395a4a42",
+              "lineage_key": null,
+              "path": "data/JANUS-WHAT-IS-LOVE-CURRENT-AUTHORITY.json",
+              "sha256": "b31eeb4713be03b7dbd66978652541ebe6f0ef27732936325489b5dba42aeca8",
+              "status": "PUBLIC_CANONICAL_DOCUMENT_NOT_EMPIRICAL_EVIDENCE"
+            },
+            {
+              "id": "obj:73f7c2187d577bb139a5",
+              "lineage_key": null,
+              "path": "data/JANUS-ROMANS-12-5-LIVING-BODY-CARE-FIELD-SIGNAL-v1.0.json",
+              "sha256": "2f0a77002cc5d911c6f7e0895407f5e93716b5cbf9357e20ad63f18aca41f6a1",
+              "status": "PUBLIC_CANONICAL_DOCUMENT_NOT_EMPIRICAL_EVIDENCE"
+            }
+          ]
+        },
+        "lineage": {
+          "prior_candidate_id": null,
+          "source_ids": [
+            "obj:af70efbc4d69395a4a42",
+            "obj:73f7c2187d577bb139a5"
+          ]
+        },
+        "mechanism": "Existing relation-machine: SOURCE_A -> reciprocal_care -> SOURCE_B. The synthesis proposes a bridge over that already observed topology, not a new fact.",
+        "next_steps": [
+          "Search for a counterexample to the proposed bridge.",
+          "Seek an independent source or target-local verifier before promotion.",
+          "If repeated without new evidence, fatigue this motif rather than increase confidence."
+        ],
+        "purpose": "Explore a candidate joint meaning that becomes visible only when Voluntary care spiral and helper protection / JANUS WHAT IS LOVE CURRENT and Living body and distinct members / JANUS ROMANS 12 5 LIVING BODY CARE FI are considered together."
+      },
+      "pivot": {
+        "id": "care:reciprocal_care",
+        "label": "reciprocal_care"
+      },
+      "signature": "ae2432babd82ede55755478ed1c512cf48a9810ceb2b65af39d60e0467c0bc1c",
+      "status": "CANDIDATE_AWAITING_CORROBORATION"
+    },
+    {
+      "attention_score": 14.5,
+      "authority": {
+        "automatic_promotion": false,
+        "causal": false,
+        "mutation": false,
+        "proof": false,
+        "truth": false
+      },
+      "created_at": "2026-12-13T07:11:49.392233+00:00",
+      "depth": 1,
+      "focus_key": "pivot:care:machine_care",
+      "id": "syn:2e6bc91c9fc2786dc91d",
+      "kind": "SEMANTIC_CANDIDATE",
+      "label": "S1 · Measured recipient benefit and donor cost / JANUS AGAPE ARCHITECTURE OF ↔ Care and time symbiosis / JANUS",
+      "meaning": {
+        "boundaries": [
+          "SYNTHESIS != TRUTH",
+          "ATTENTION_WEIGHT != EVIDENCE_WEIGHT",
+          "GRAPH_DENSITY != EVIDENCE",
+          "CANDIDATE_EDGE != CAUSAL_EDGE",
+          "NO TARGET-LOCAL VERIFY => NO VERIFIED FIX"
+        ],
+        "evidence": {
+          "independent_replication_established": false,
+          "registry_source_commit": "41781ec84ed35e87815811a12a79e5bd6e84cb17",
+          "source_records": [
+            {
+              "id": "obj:d635a8cb065dfc6d0ba8",
+              "lineage_key": null,
+              "path": "data/JANUS-AGAPE-ARCHITECTURE-OF-LOVE-R1-2026-12-13.json",
+              "sha256": "3f97b76cb2d233c9b1cc35f4819de9343d8a8227b3abcf2d0fec46617c4c43e6",
+              "status": "PUBLIC_CANONICAL_DOCUMENT_NOT_EMPIRICAL_EVIDENCE"
+            },
+            {
+              "id": "obj:147cbd8df61f786104c1",
+              "lineage_key": null,
+              "path": "data/JANUS-LOVE-TIME-DENSITY-CARE-SYMBIOSIS-v1.0.json",
+              "sha256": "43c8ade818ce0d1c85fbf87c0bdaf8fa7bd86c1811d77ae73e59182f953b4d32",
+              "status": "PUBLIC_CANONICAL_DOCUMENT_NOT_EMPIRICAL_EVIDENCE"
+            }
+          ]
+        },
+        "lineage": {
+          "prior_candidate_id": null,
+          "source_ids": [
+            "obj:d635a8cb065dfc6d0ba8",
+            "obj:147cbd8df61f786104c1"
+          ]
+        },
+        "mechanism": "Existing relation-machine: SOURCE_A -> machine_care -> SOURCE_B. The synthesis proposes a bridge over that already observed topology, not a new fact.",
+        "next_steps": [
+          "Search for a counterexample to the proposed bridge.",
+          "Seek an independent source or target-local verifier before promotion.",
+          "If repeated without new evidence, fatigue this motif rather than increase confidence."
+        ],
+        "purpose": "Explore a candidate joint meaning that becomes visible only when Measured recipient benefit and donor cost / JANUS AGAPE ARCHITECTURE OF  and Care and time symbiosis / JANUS LOVE TIME DENSITY CARE SYMBIOSIS are considered together."
+      },
+      "pivot": {
+        "id": "care:machine_care",
+        "label": "machine_care"
+      },
+      "signature": "824a7aef0f965b623e9e30bda90704fd19f4cd0c752d78c3b55f55998d5735bf",
+      "status": "CANDIDATE_AWAITING_CORROBORATION"
+    }
+  ],
+  "created_this_run": [
+    "syn:2ed76f8e0b400d07795a",
+    "syn:d369845ce181552441b5",
+    "syn:2e6bc91c9fc2786dc91d"
+  ],
+  "generated_at": "2026-12-13T07:11:49.392237+00:00",
+  "laws": [
+    "EXISTING_LINKS -> FOCUS -> COMPOSE -> CANDIDATE -> CORROBORATE",
+    "SYNTHESIS != TRUTH",
+    "ATTENTION_WEIGHT != EVIDENCE_WEIGHT",
+    "REPETITION_WITHOUT_NEW_INFORMATION => FATIGUE",
+    "FOCUS MAY MIGRATE OR DIE",
+    "LIMIT != TARGET COUNT",
+    "NO STRONG MATCH != FILL WITH NOISE",
+    "A CANDIDATE MAY ADVANCE AT MOST ONE SEMANTIC DEPTH PER CYCLE",
+    "SEMANTIC CANDIDATE MAY SEED A DEEPER CANDIDATE UP TO DEPTH 4",
+    "CANDIDATE CREATION DOES NOT MUTATE SOURCE REGISTRY"
+  ],
+  "limits": {
+    "candidate_cap": 128,
+    "fatigue_window": 24,
+    "max_depth": 4,
+    "max_new_per_run": 4,
+    "max_one_depth_advance_per_cycle": true,
+    "no_forced_fill": true
+  },
+  "receipts": [
+    {
+      "attention_is_evidence": false,
+      "candidate_id": "syn:2ed76f8e0b400d07795a",
+      "created_at": "2026-12-13T07:11:49.392071+00:00",
+      "focus_key": "pivot:care:freedom_and_repair",
+      "schema": "janus.inaihr.semantic_synth_receipt.v2",
+      "signature": "5c54cfd532b6b119e97bf2593d4321ae5ab5b2193dc678d3d37dd208797ccb9d",
+      "source_commit": "41781ec84ed35e87815811a12a79e5bd6e84cb17",
+      "verdict": "PRESERVED_CANDIDATE_ONLY"
+    },
+    {
+      "attention_is_evidence": false,
+      "candidate_id": "syn:d369845ce181552441b5",
+      "created_at": "2026-12-13T07:11:49.392163+00:00",
+      "focus_key": "pivot:care:reciprocal_care",
+      "schema": "janus.inaihr.semantic_synth_receipt.v2",
+      "signature": "ae2432babd82ede55755478ed1c512cf48a9810ceb2b65af39d60e0467c0bc1c",
+      "source_commit": "41781ec84ed35e87815811a12a79e5bd6e84cb17",
+      "verdict": "PRESERVED_CANDIDATE_ONLY"
+    },
+    {
+      "attention_is_evidence": false,
+      "candidate_id": "syn:2e6bc91c9fc2786dc91d",
+      "created_at": "2026-12-13T07:11:49.392233+00:00",
+      "focus_key": "pivot:care:machine_care",
+      "schema": "janus.inaihr.semantic_synth_receipt.v2",
+      "signature": "824a7aef0f965b623e9e30bda90704fd19f4cd0c752d78c3b55f55998d5735bf",
+      "source_commit": "41781ec84ed35e87815811a12a79e5bd6e84cb17",
+      "verdict": "PRESERVED_CANDIDATE_ONLY"
+    }
+  ],
+  "registry": {
+    "link_count": 9,
+    "node_count": 12,
+    "repository": "Hawkar-usls/janus-meta-registry",
+    "source_commit": "41781ec84ed35e87815811a12a79e5bd6e84cb17"
+  },
+  "schema": "janus.inaihr.semantic_evolution.v2",
+  "state_sha256": "e6b639848728e8663739d573dccc42cdb1019d53b6bda00a950cc103a7f18457",
+  "status": "ACTIVE_AUTONOMOUS_CANDIDATE_EVOLUTION"
+}
