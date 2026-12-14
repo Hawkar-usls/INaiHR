@@ -1,0 +1,1890 @@
+{
+  "batch_id": "f8407d46b12b772dd06b",
+  "claim_ceiling": "DISCOVERY_MEMORY_ONLY__TARGET_REPO_MUST_VERIFY_INDEPENDENTLY",
+  "fragment_count": 1,
+  "fragment_index": 1,
+  "items": [
+    {
+      "base_direction_id": "mirror_bidirectional_provenance",
+      "candidate_id": "4279baab47448dd3a8330f4d",
+      "context_id": "30e705e65615dc14fdcd96f1",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "mirror_bidirectional_provenance::FORWARD",
+      "direction_title": "Mirrors / bidirectionality / provenance / identifiability [FORWARD]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "bidirectional",
+        "reciprocal"
+      ],
+      "mirror_lens": "FORWARD",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 5.9583,
+      "source": "zenodo",
+      "source_context_sha256": "d6cf6c87872c4caafdfcb4f9c5d4ddec2c54db0ed9195ab1ebea7d8936ea59d9",
+      "source_published": "2026-12-12",
+      "source_updated": "",
+      "summary": "Abstract: I propose a Theory of Electromagnetic Gravitational Angular Current as the Governing Field Theory of 4-Dimensional Spacetime. I model gravity in four-dimensional spacetime as a bidirectional current carrying axial angular momentum. This current alone carries the angular momentum of the light-free body interior. At the shell, a resolved optical mode can receive the energy and axial angular momentum paired along each gravitational Quartic-N worldline. One material clock dates both transfers by the phase &Delta;&phi; = &Delta;E &tau;/ℏ at fixed energy spacing. For an optical quantum E = h&nu; = ℏ&omega;, with &omega; = 2&pi;&nu;. Additionally, the Quantum Dynamics of the system Universal, are&nbsp;governed by these same laws, and their realization is experienced as Evolution along a physical Worldline. I derive the internal closing torsional winding from the external Relative unwinding. Internal closure is instantaneous at every observation time T₀. For Z_ext = g_w exp(i&Theta;), g_w &gt; 0, the GLUE relation Z_int(T₀) Z_ext(T₀) = &minus;1 fixes both readings at the same event, including between clicks. Every shell joining event e has local time zero. T_e(x) = &tau;_B(x) &minus; &tau;_B(e) gives T_e(e) = 0 for one or infinitely many admissible histories and all perturbations that preserve a joining event. At the same event u = U_Relative = mc&sup2;/E &gt; 0 and U_Null = &minus;1/u. At E = mc&sup2; the readings are (+1, &minus;1). Across the shell the body word (&minus;, &minus;, &minus;, +) has net sign &minus;1 and the vacuum word (&minus;, +, +, +) has net sign +1. Their winding coefficients have the same normalized signs, c&sup2; C_in = &minus;1 for Null/body and C_out/c&sup2; = +1 for Relative/vacuum. Thus C_out = c&sup2; and C_in = &minus;1/c&sup2; = &minus;(1/89,875,517,873,681,764) s&sup2;/m&sup2; &asymp; &minus;1.11265005605 &times; 10⁻&sup1;⁷ s&sup2;/m&sup2;. The ordinary reciprocal gives u(1/u) = +1. The signed pair gives C_out C_in = u U_Null = &minus;1. Each exterior increment &pi;/8 gives an interior increment &minus;&pi;/8. After 16n clicks the individual phases recur with unwrapped counts (&minus;n, +n) for every integer n. The exterior can continue unwinding indefinitely. In one transported frame two marked sections obey &Psi;_int(T₀) + &Psi;_ext(T₀) = 0. Common rotation gives zero change of twist. The clock law is q = U/U_ref = d&tau;/dT with U = mc&sup2;/E. Held observers measure g = &minus;c&sup2; D ln q = +c&sup2; D ln|q^&or;|, q^&or; = &minus;1/q. In static spherical geometry the circular emitter&rsquo;s limiting line gains give A(r) = &radic;(g₊g₋). A fixed receiver&rsquo;s radial echo gives B(r) = &minus;(c/2) &part;ᵣ&Delta;&tau; for reflector areal radius r. Together they determine g_rr = (AB)&sup2; and G_N M(r) = (rc&sup2;/2)[1 &minus; (AB)⁻&sup2;]. In the matched cylinder the interior stress integral and exterior surface charge give one axial angular momentum per unit length ℒ_z, with G_N ℒ_z = c&sup3;R_s/&radic;17. The segment charge J_z^(L) = Lℒ_z, shell delay D_s = s₋ &minus; s₊ and Yang&ndash;Mills exit energy &delta;_s obey D_s = 16&pi;&radic;17 G_N J_z^(L)/(c⁴L) = h/(2&delta;_s). The complete pair is (J_z^(L), G_N) = (s_L h/2, c⁴L/(16&pi;&radic;17 &delta;_s s_L)), s_L &gt; 0. Equal shaft inertias cancel the rotor contributions, so J_other = J_z^(L) for every allowed total and s_L = 2J_other/h. Its absolute inventory remains free. At fixed R_s, G_N J_z^(L) = c&sup3;R_sL/&radic;17 diverges as a uniform cylinder extends to infinite length. The product per unit length stays finite there and diverges if the matched family extends to R_s &rarr; &infin;. At fixed radius and length, winding adds turns while the charge is conserved. On the optical channel f(&tau;) = sin&sup2;(|g_c|&tau;/ℏ) gives J_z,opt = (j_*/E₀)E_opt and dJ_z,opt/d&tau; = (j_*/E₀)dE_opt/d&tau;. For j_* &ne; 0, f &gt; 0, the signed readings are (E_opt/E₀, &minus;j_*/J_z,opt) = (f, &minus;1/f). At every occupation E₀J_z,a &minus; ",
+      "tags": [],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "The Infinite Angular Electromagnetic Gravitational Current as the Governing Field Theory of 4-Dimensional Spacetime: Time as the Universal Quantum Evolution of the Infinite Galaxy along Its Worldline",
+      "url": "https://zenodo.org/records/25109581"
+    },
+    {
+      "base_direction_id": "mirror_bidirectional_provenance",
+      "candidate_id": "46c08d962b7e0c6d7e26f9b7",
+      "context_id": "b2f571c2e3a523a2c3012abb",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "mirror_bidirectional_provenance::FORWARD",
+      "direction_title": "Mirrors / bidirectionality / provenance / identifiability [FORWARD]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "inverse problem",
+        "reverse"
+      ],
+      "mirror_lens": "FORWARD",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 5.9167,
+      "source": "arxiv",
+      "source_context_sha256": "7c08c0adc6c057f9723cd26896811b8b361a71b23d478d2425800136d9d22752",
+      "source_published": "2026-12-10T14:48:13Z",
+      "source_updated": "2026-12-10T14:48:13Z",
+      "summary": "While diffusion priors have achieved strong performance in imaging inverse problems, timestep scheduling becomes increasingly consequential under a limited reverse step budget. Existing diffusion inverse solvers generally use a schedule shared across images, either predefined or optimized for a specific setting. To assess whether such a shared schedule is sufficient, we optimize the schedule separately for each instance using ground truth reconstruction quality and find that suitable schedules differ across images and initial noise realizations. However, we find that direct regression from reconstruction features produces nearly identical schedules across images, suggesting that the available features and reconstruction objective provide insufficient pressure for instance-dependent scheduling. Motivated by these findings, we introduce LIST, an instance-specific timestep scheduler for existing diffusion inverse solvers. At the first reverse step, LIST employs the initial reconstruction estimate and its measurement-corrected counterpart to predict the complete schedule. Rather than predicting raw timestep values directly, LIST represents the schedule as a mixture of fixed valid templates. This structured parameterization allows the predictor to model how the limited sampling budget is allocated over the entire trajectory. A diversity regularizer on the mixture weights further discourages collapse to a shared schedule. Without modifying the underlying solver or adding diffusion NFEs, LIST can be shared across multiple degradation operators. Experimental results suggest that instance-specific timestep allocation improves reconstruction quality over shared schedules in few-step diffusion inverse problems.",
+      "tags": [
+        "cs.LG"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "Learning Instance-Specific Timestep Schedules for Few-Step Diffusion Inverse Problems",
+      "url": "https://arxiv.org/abs/2612.16859v1"
+    },
+    {
+      "base_direction_id": "mirror_bidirectional_provenance",
+      "candidate_id": "95ac4cddb1240a94df4d44a0",
+      "context_id": "4875d25b2d836fb2e39f6fb6",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "mirror_bidirectional_provenance::FORWARD",
+      "direction_title": "Mirrors / bidirectionality / provenance / identifiability [FORWARD]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "bidirectional",
+        "reverse"
+      ],
+      "mirror_lens": "FORWARD",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 5.8333,
+      "source": "zenodo",
+      "source_context_sha256": "b0e39517f089a72f8412eda4ea146230f19a30351aaa6f0a399ab47ec4dc8a9e",
+      "source_published": "2026-12-13",
+      "source_updated": "",
+      "summary": "Cyclic base–exponent chains can be tested for closure at any prescribed first power and length by a complete finite search. The conditions are \\[ x_i^{y_i}=y_{i+1}^{x_{i+1}}\\quad(i\\bmod k), \\] with integers \\(x_i,y_i&gt;1\\), \\(x_i^{y_i}\\ne y_i^{x_i}\\) at every position, and pairwise distinct unordered labels \\(\\{x_i,y_i\\}\\). The method fixes an initial power \\(W&gt;1\\) and an integer \\(k&gt;1\\); it imposes no guessed bound on the intermediate integers. Write \\(W=B^E\\) uniquely, with \\(B&gt;1\\) not a proper perfect power. The integer \\(E\\ge1\\) is the gcd of the positive exponents in the prime factorization of \\(W\\). Every representation \\(W=y^x\\), with \\(x,y&gt;1\\), is given by \\[ h\\mid E,\\quad 1\\le h&lt;E,\\qquad x=E/h,\\qquad y=B^h. \\] If \\(E/h=C^t\\) is itself in maximal-power form, swapping base and exponent gives the exact state transition \\[ (B,E)\\longmapsto(C,tB^h), \\qquad\\hbox{edge label }\\{E/h,B^h\\}. \\] Equal source and destination states are discarded. Reversing an edge has the same unordered label. A state with \\(E=1\\) has no candidates; in general there are at most \\(\\tau(E)-1\\), where \\(\\tau(E)\\) is the number of positive divisors of \\(E\\). Each expansion requires divisor enumeration, maximal-power factorization of \\(E/h\\), and computation of \\(B^h\\), but not the much larger literal value \\((E/h)^{B^h}\\). Enumerate all walks from the prescribed state of lengths \\(\\lfloor k/2\\rfloor\\) and \\(\\lceil k/2\\rceil\\), with no repeated label within either walk. A legal closed chain exists exactly when two such walks have the same endpoint and disjoint label sets. Reverse the second walk and concatenate. Finite branching and fixed depth prove termination. To complete a legal prescribed prefix, expand from its endpoint for the remaining length, exclude its used labels, and test the prescribed return. Repeated power states are permitted by the original question; requiring distinct states adds a separate simple-cycle condition. No polynomial bit-cost or uniform numerical-height bound is asserted. The arithmetic filters are also explicit. Write \\(x_i=A_i^{r_i}\\) with primitive \\(A_i&gt;1\\). Chaining forces \\(y_i=A_{i-1}^{s_i}\\) for positive integers \\(s_i\\), and the exact closure equations become \\[ r_i A_{i-1}^{s_i}=s_{i+1}A_{i+1}^{r_{i+1}}. \\] For every prime \\(p\\), where \\(\\nu_p\\) denotes prime valuation, this is equivalent to \\[ \\nu_p(r_i)-\\nu_p(s_{i+1}) =r_{i+1}\\nu_p(A_{i+1})-s_i\\nu_p(A_{i-1}). \\] In particular, \\[ \\sum_i(r_i-s_{i+1})\\nu_p(A_i) =\\sum_i\\nu_p(r_i)-\\sum_i\\nu_p(s_i). \\] The individual equations, together with the loop and label restrictions, suffice for closure; the last aggregate is only a necessary preliminary filter. No legal two-step chain exists at any root. Writing its two ordered labels as \\((A^u,B^v)\\) and \\((B^w,A^z)\\) gives \\[ uB^v=zB^w,\\qquad wA^z=vA^u. \\] If \\(u=z\\), the labels repeat. Otherwise reverse the choice of representations so that \\(d=u-z&gt;0\\) and \\(e=w-v&gt;0\\). Then \\[ d=z(B^e-1)\\ge B^e-1\\ge e,\\qquad e=v(A^d-1)\\ge A^d-1\\ge d. \\] Equality throughout forces \\(A=B=2\\) and \\(d=e=z=v=1\\), producing the repeated invariant label \\(\\{2,4\\}\\), which is forbidden. The method recovers the posted five-edge example through the states \\[ (2,18),\\ (2,512),\\ (2,1536),\\ (2,72),\\ (6,8),\\ (2,18), \\] with distinct labels \\[ \\{2,512\\},\\{64,256\\},\\{8,512\\},\\{4,36\\},\\{6,8\\}. \\] This example, the five- and twelve-term families, and Vepir and Piezas's factorization-based constructive search are antecedents. MengMath's length-three analysis also supplies an exact closure equation in restricted parameters. Maximal-power uniqueness and bidirectional search are standard ingredients; the guarantee here is the complete rooted criterion at arbitrary specified length, its all-prime constraints and the all-root two-step exclusion. The separate global infinitude claim at every \\(k&gt;5\\), and equal-sum identities without termwise chaining, remain outside this result. The original questions and the precise answers are as fol",
+      "tags": [
+        "perfect powers",
+        "Diophantine chains",
+        "exact closure",
+        "divisor graphs",
+        "valuation constraints"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "Exact rooted closure of cyclic base-exponent chains",
+      "url": "https://zenodo.org/records/25141328"
+    },
+    {
+      "base_direction_id": "mirror_bidirectional_provenance",
+      "candidate_id": "801fb67d050e0eb414221349",
+      "context_id": "714389f8690e9c63a81f6589",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "mirror_bidirectional_provenance::FORWARD",
+      "direction_title": "Mirrors / bidirectionality / provenance / identifiability [FORWARD]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "mirror",
+        "provenance"
+      ],
+      "mirror_lens": "FORWARD",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 5.6667,
+      "source": "zenodo",
+      "source_context_sha256": "509e5597dde16f13aebc4066445c90044d44a9bfaf63e9d00d546f42fe66652f",
+      "source_published": "2026-12-11",
+      "source_updated": "",
+      "summary": "PC 2026.71 · Chancay · Wooden handle: about 1100–1400 CE (1993 catalogue attribution) · Carved wood and anthracite A dog stands above a dark circular mirror, with its ears pointed, its legs bent and its tail curled into a loop. Incised chevrons run along its body and turn down the legs. A narrow ring of carved wood holds the disk, and a cylindrical shaft extends below it. The dark mirror surface is interrupted by a loss along the left edge. In the color photograph, a thin pale line follows much of the inside of the reddish wooden rim. Short grooves follow the lower curve of the frame. The dog&#x27;s larger ear rises steeply behind the raised, round eye. Sotheby's described the disk as an anthracite Chavín mirror mounted in a Chancay handle. The catalogue dates the handle to about 1100–1400 CE. The 1993 photograph shows the disk already seated in this frame and the dog immediately above it, with the same bent legs and chevrons visible in the color photograph. Explore This Work at The Precolumbian Museum Museum Object Page: Chancay mirror with a carved canine (PC 2026.71) at The Precolumbian Museum — high-resolution gallery, scholarly study, comparanda, and bibliography. Virtual Exhibition: Standing Figures and Portraits Across the Ancient Americas Illustrated Study Guides: Chancay Pottery: Cuchimilcos, Dolls and Textiles · Map of pre-Columbian civilizations: where the cultures lived · Provenance meaning: definition and examples in art · Pre-Columbian history timeline: art, cultures and dates Open Access &amp; IIIF: IIIF 3.0 Manifest · Open Access Archive (CC0 1.0) · Complete 142-Work Collection Dataset CC0 1.0 Public-Domain Release (Version 2): This Zenodo package includes 3 newly captured full-resolution CC0 1.0 museum studio photographs ( photo-02.jpg , photo-03.jpg , photo-04.jpg ) alongside the structured catalogue record ( record.json ).",
+      "tags": [
+        "PC 2026.71",
+        "Chancay",
+        "Mirror",
+        "Pre-Columbian art",
+        "The Precolumbian Museum",
+        "Open Access",
+        "CC0",
+        "IIIF"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "Chancay mirror with a carved canine",
+      "url": "https://zenodo.org/records/25082349"
+    },
+    {
+      "base_direction_id": "mirror_bidirectional_provenance",
+      "candidate_id": "1087a2967815fca836afb46b",
+      "context_id": "bef535db8d5ca14cdafd9161",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "mirror_bidirectional_provenance::FORWARD",
+      "direction_title": "Mirrors / bidirectionality / provenance / identifiability [FORWARD]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "inverse problem"
+      ],
+      "mirror_lens": "FORWARD",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 4.625,
+      "source": "zenodo",
+      "source_context_sha256": "c54a9b640d5c00bb7a857cf304d7c7d63b64f95043c7c30ccfc378b682df423c",
+      "source_published": "2026-12-11",
+      "source_updated": "",
+      "summary": "We study an inverse problem for a graph model of information memory. With a common generator and source and a prescribed initial preparation, the measured profile retains its shape up to a common factor. We give protocols for recovering the parameter q, labeled integer weights, and local activities. When the profile is known to belong to the model and the labeled states are accessible, 24 values suffice for a seven-vertex graph with a common activity and a root slice, and 30 suffice with vertex-specific activities. We give sufficient conditions for exact recovery of the weights by rounding and a sharp bound on the oscillation of the residual. For a tilted graph measure, the canonical invariant of a binary observation recovers the law of a selected quantity.",
+      "tags": [
+        "Graph q-series",
+        "Information memory",
+        "Markov semigroups",
+        "Inverse recovery",
+        "Mixed differences",
+        "Stability",
+        "Binary observation"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "A Graph Model of Information Memory: Structural Invariants and Inverse Recovery",
+      "url": "https://zenodo.org/records/25107594"
+    },
+    {
+      "base_direction_id": "mirror_bidirectional_provenance",
+      "candidate_id": "dd0a3edce79dabba02a1a61c",
+      "context_id": "9aa0cbf0ca162e37b52c1759",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "mirror_bidirectional_provenance::FORWARD",
+      "direction_title": "Mirrors / bidirectionality / provenance / identifiability [FORWARD]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "inverse problem"
+      ],
+      "mirror_lens": "FORWARD",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 4.625,
+      "source": "arxiv",
+      "source_context_sha256": "7d7ef8d36fb1f0c35a5b9eef036bb37f555112a4abe6741fa78f838ad6f44415",
+      "source_published": "2026-12-10T17:00:18Z",
+      "source_updated": "2026-12-10T17:00:18Z",
+      "summary": "Data assimilation (DA) seeks to interpret sparse observations of a turbulent flow to estimate all the spatio-temporal scales of motion. However, not all flow structures are observable from limited measurements, so this inverse problem can be ill-posed and may admit non-unique solutions. To identify these unobservable flow structures, we formulate a novel Navier-Stokes-guided generative diffusion model. The diffusion model samples flow states from a learned prior of the turbulent attractor, conditioned on the available spatio-temporal observations. The conditioning strongly enforces the Navier-Stokes equations to guide the sampling process towards flow states consistent with the observations and the dynamics. We analyse an ensemble of these sampled flow states to identify the unobservable flow structures from coarse-grained measurements of two-dimensional Kolmogorov flow at a moderately high Reynolds number of $Re = 400$. The unobservability of these flow structures is explained by their correlation with regions of strong vorticity-gradient production or slow strain-dominated flow, their lack of influence on the sensors, and their orthogonality to the leading observability and the linear instability modes of the system. We also present the first set of non-unique solutions on the turbulent attractor that are consistent with a single set of available observations. The results demonstrate the potential of learned turbulent priors to design novel measurement strategies informed by flow structure observability, improve reconstruction accuracy and enable uncertainty quantification in high-consequence data assimilation problems.",
+      "tags": [
+        "physics.flu-dyn",
+        "cs.LG"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "Non-unique interpretations of turbulence measurements using dynamics-guided diffusion",
+      "url": "https://arxiv.org/abs/2612.17101v1"
+    },
+    {
+      "base_direction_id": "mirror_bidirectional_provenance",
+      "candidate_id": "d756e3c5c8c9a0210fdc135c",
+      "context_id": "65291af9148bca618ab2c6b2",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "mirror_bidirectional_provenance::FORWARD",
+      "direction_title": "Mirrors / bidirectionality / provenance / identifiability [FORWARD]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "identifiability"
+      ],
+      "mirror_lens": "FORWARD",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 4.625,
+      "source": "zenodo",
+      "source_context_sha256": "e71ebbd1b1d643690a82051d928ef05884ab076def297ce2d300b829860ab42e",
+      "source_published": "2026-12-12",
+      "source_updated": "",
+      "summary": "&nbsp;In Companion Paper I, we proved that all-finite-domain partial-scope causal identifiability ($\\mathrm{PGIdentifiable}$) on arbitrary semi-Markovian ADMGs reduces unconditionally to hypergraph tensor-network entailment ($\\mathrm{HyperTNEntailsK}$): whether two finite-dimensional tensor families agreeing on partial contractions must share the same full contraction across all finite leg dimensions. Here we develop the proof-theoretic, quantitative, field-theoretic, and computability theory of this problem via machine-checked Lean 4 proofs (155 modules, 44,435 theorems, zero sorrys), dimension-free operator proofs, and exact-arithmetic certificates. In Part I, we analyze the subtraction-free fixed-leg $\\{1\\}$-inverse calculus $\\mathrm{GenInvTNEq}$ atop a 12-level hierarchy and an infinite bounded-arity hierarchy; compile complete families including all $512{,}530$ $\\Theta(2,2,2)$, all $2^{32}$ 4-arm $\\Theta$, all $24{,}770$ crossing $C_3\\vee C_4$, 15-wire $K_6$ $\\mathbb{R}P^2$ (340 steps from 5 faces), Fano $F_7$, and Non-Fano $F_7^-$; and prove a Finite Regular Semigroup No-Go Theorem plus all-depth incompleteness of the square-zero trace rule via an infinite regular Boolean semigroup $\\mathcal{S}\\subseteq\\mathcal{B}(\\mathbb{N})$. In Part II, we chart sharp cutoffs and jumps ($2\\to 3\\to 4\\to 8$, No-Width-3 Spectral Gap, Borromean $Q_8$ and $2^{m-1}$, Baer Collapse), exhibit $\\mathbb{R}/\\mathbb{C}/\\mathbb{Q}(i)$ gaps and the first connected characteristic-$2$ separator via the Frobenius Trace Bridge, prove universal one-sided 3-arm decidability, and build a 3-Cycle Boolean-Cube Slofstra LCS Compiler proving that $\\mathrm{HyperTNEntailsK}$ ($\\mathbb{Q},\\mathbb{R},\\mathbb{C}$) and $\\mathrm{PGIdentifiable}$ are $\\Pi_1^0$-complete (undecidable) already at planar treewidth 2, ruling out any computable cutoff and any complete sound r.e. proof system.",
+      "tags": [
+        "causal identifiability",
+        "tensor networks",
+        "undecidability",
+        "Godel incompleteness",
+        "Slofstra linear constraint systems",
+        "von Neumann regular",
+        "formal verification"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "Partial-Scope Causal Identifiability II: Fixed-Leg Generalized-Inverse Calculi, Dimension Cutoffs, Field Separations, and Treewidth-2 $\\Pi_1^0$-Completeness",
+      "url": "https://zenodo.org/records/25108249"
+    },
+    {
+      "base_direction_id": "mirror_bidirectional_provenance",
+      "candidate_id": "cd9957848f02132ca517dbb4",
+      "context_id": "43381ae926d5c0744efe8094",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "mirror_bidirectional_provenance::FORWARD",
+      "direction_title": "Mirrors / bidirectionality / provenance / identifiability [FORWARD]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "identifiability"
+      ],
+      "mirror_lens": "FORWARD",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 4.625,
+      "source": "arxiv",
+      "source_context_sha256": "862aa7d4ba030456043d7d7f43fc404f2879e355de3345df1e26cb8883e39501",
+      "source_published": "2026-12-10T17:34:06Z",
+      "source_updated": "2026-12-10T17:34:06Z",
+      "summary": "We study the statistical limits of cold-start intervention prediction: after observing noisy outcomes on a reference population of subjects and interventions, one must predict the outcome of a new intervention whose parameter has no reference-system history and only partial calibration coverage, on held-out subjects with no target-arm outcomes. The data is low-rank, D=Z Theta^T, and the central question is how this prediction objective differs from full latent-state reconstruction. Prediction is sensitive only to the task-relevant direction of the state. Its minimax normalized risk is governed by two irreducible bottlenecks in the model class studied here: Psi=p lambda_K^2/[sigma^2(N+A)], state identifiability, and Gamma=C_star^eff ||theta_star||^2/(K sigma^2), response estimation. We prove matching expected-minimax upper and lower bounds, yielding E_star asymptotically proportional to min{1, 1/Psi+1/Gamma} above a vanishing technical floor delta_N=O(N^-3). The constructive upper bound is high-probability in the state channel and in expectation in the response channel, and the lower bound matches it. For fixed K, the response-noise contribution has order-one fluctuations and is not claimed to concentrate to an o(1) high-probability error. Prediction depends on the operator norm of subspace perturbation in the task-relevant direction rather than the Frobenius norm of full reconstruction. Under fixed K=O(1), this is a geometric distinction, not an asymptotic factor-K sample-complexity gap. Simulations are consistent with the additive two-bottleneck structure and the necessity argument.",
+      "tags": [
+        "math.ST",
+        "stat.ML"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "End-to-End Minimax Limits for Calibrated Cold-Start Prediction from Sparse Low-Rank Histories",
+      "url": "https://arxiv.org/abs/2612.17167v1"
+    },
+    {
+      "base_direction_id": "mirror_bidirectional_provenance",
+      "candidate_id": "9c73e15e0d17454ddc281815",
+      "context_id": "190db1a1ec8c9197e0a6e1fd",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "mirror_bidirectional_provenance::FORWARD",
+      "direction_title": "Mirrors / bidirectionality / provenance / identifiability [FORWARD]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "inverse problem"
+      ],
+      "mirror_lens": "FORWARD",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 4.625,
+      "source": "zenodo",
+      "source_context_sha256": "a46c8d5c732580686272f63d30aba7c4705c35ca4f97a90bddccbde2109f7aee",
+      "source_published": "2026-12-13",
+      "source_updated": "",
+      "summary": "We study how accurately the hydraulic conductivity and specific storage of an aquitard can be estimated from a pumping test in the middle aquifer of a three-aquifer system. Drawdown was computed from the exact Laplace-domain solution; accuracy was assessed with the Fisher information matrix and checked by Monte Carlo fitting. The aquitard time constant ranged from 4 to 400 days. At early time, drawdown depends only on the product of the two parameters, which is estimated from a short test (relative standard deviation below 2% after one day with two observation wells in the pumped aquifer), whereas the parameters themselves are not separable. With a measurement error of 5 mm, separate estimation with a relative standard deviation of both parameters below 20% requires a test of at least 0.33–0.43 of the time constant with one observation well in the pumped aquifer, and 0.08–0.11 with an additional well in the adjacent aquifer. For a time constant of 40 days, Monte Carlo fitting confirmed the linear estimate; a very small finite-difference step for the Jacobian gave 3–4 times larger relative standard deviations. As a practical rule, the test should last at least 0.15 of the time constant with an adjacent-aquifer observation well and 0.8 without one, for which the relative standard deviation of both parameters is about 10% (linear estimate, measurement error 5 mm); this is a statistical measure of the scatter of the estimates, not a guaranteed error bound.",
+      "tags": [
+        "pumping test",
+        "aquitard",
+        "specific storage",
+        "parameter estimation",
+        "inverse problem",
+        "multilayer aquifer system",
+        "observation well",
+        "hydraulic conductivity",
+        "test duration",
+        "Monte Carlo method"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "ESTIMATING THE HYDRAULIC CONDUCTIVITY AND SPECIFIC STORAGE OF AN AQUITARD FROM PUMPING TEST DATA",
+      "url": "https://zenodo.org/records/25144794"
+    },
+    {
+      "base_direction_id": "mirror_bidirectional_provenance",
+      "candidate_id": "b8707252fa1d224b3077987b",
+      "context_id": "9df55098c44a5af90eecb2b3",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "mirror_bidirectional_provenance::FORWARD",
+      "direction_title": "Mirrors / bidirectionality / provenance / identifiability [FORWARD]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "bidirectional"
+      ],
+      "mirror_lens": "FORWARD",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 4.5417,
+      "source": "zenodo",
+      "source_context_sha256": "f9a5028b69680ff2d3a1226222cdecf3eaa71e4e9e545aa9a78347026543112d",
+      "source_published": "2026-12-13",
+      "source_updated": "",
+      "summary": "Individuals evaluating their own work outputs, consumption choices, or aesthetic objects frequently suffer from self-endowment bias, halo effects, and sensory immersion, rendering critical flaw detection difficult without external feedback. Meanwhile, formal preference-elicitation methods (e.g., incentivized Becker&ndash;DeGroot&ndash;Marschak auctions or Best&ndash;Worst Scaling) impose excessive procedural friction for rapid everyday self-correction. Extending Mental Pricing Metacognition (MPM) and its bidirectional cost-constraint framework (MPM 2.0), this methodological note systematically proposes and contrasts two price-stress heuristics designed to rupture subjective illusions and induce analytical scrutiny within seconds: (1) The Benchmark-Doubling Method , tailored for evaluators capable of baseline MPM valuation or requiring precision refinement of critical deliverables, which pairs an honest baseline valuation with a doubled counterfactual target to activate prefactual thinking and marginal deficit attribution; and (2) The Tenfold Bargaining Critique Method , a zero-training heuristic for general users that bypasses baseline estimation entirely, captures an existing sticker price or default market reference price, and simulates a seller raising it tenfold&mdash;leveraging everyday bargaining instincts to trigger reason-based rejection and price&ndash;quality expectancy violation. This paper explicitly distinguishes the proposed buyer-side defect-finding and de-enchantment mechanism from supply-side \"10x offer expansion\" exercises in business literature. For high-arousal or highly immersive targets, we further introduce domain-rationalized carrier translations and a personally painful yet gender-neutral everyday financial/commitment escalation protocol to force a state shift from passive sensory absorption to active multidimensional evaluation. A practical workplace micro-case, ethical boundaries, scale-mismatch constraints, and a falsifiable experimental comparison design are presented.",
+      "tags": [
+        "Mental Pricing Metacognition",
+        "Pain of Paying",
+        "Benchmark Doubling",
+        "Tenfold Critique",
+        "Prefactual Thinking",
+        "Reason-Based Rejection",
+        "Expectancy Violation"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "Dual-Path Price Stress Testing for Debiasing Self-Evaluation Filters: Benchmark Doubling and Tenfold Bargaining Critique in Mental Pricing Metacognition",
+      "url": "https://zenodo.org/records/25140575"
+    },
+    {
+      "base_direction_id": "mirror_bidirectional_provenance",
+      "candidate_id": "cab45e84eded807bb272f81f",
+      "context_id": "ffb0a080541fdd0747ba48da",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "mirror_bidirectional_provenance::FORWARD",
+      "direction_title": "Mirrors / bidirectionality / provenance / identifiability [FORWARD]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "provenance"
+      ],
+      "mirror_lens": "FORWARD",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 4.4167,
+      "source": "github_repository_search",
+      "source_context_sha256": "f10f709aa5f4808b3b508a1abef8b43c52f89da89b981a532a2ccdc8ac23a7b1",
+      "source_published": "",
+      "source_updated": "2026-12-11T15:20:17Z",
+      "summary": "Human-in-the-loop PFC2D/PFC3D research workflow for AI agent hosts — five skills, one controlled MCP gateway, signed decisions, and explicit evidence status.",
+      "tags": [
+        "agent-plugin",
+        "calibration",
+        "itasca",
+        "mcp",
+        "numerical-simulation",
+        "particle-flow-code",
+        "pfc",
+        "pfc2d",
+        "pfc3d",
+        "provenance",
+        "reproducibility",
+        "scientific-research",
+        "scientific-visualization"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "ywk20030521/pfc-scientific-research-agent",
+      "url": "https://github.com/ywk20030521/pfc-scientific-research-agent"
+    },
+    {
+      "base_direction_id": "mirror_bidirectional_provenance",
+      "candidate_id": "3d05ac2255c9c01bc1025bf0",
+      "context_id": "f2c54237d0f49779206a6c7c",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "mirror_bidirectional_provenance::FORWARD",
+      "direction_title": "Mirrors / bidirectionality / provenance / identifiability [FORWARD]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "provenance"
+      ],
+      "mirror_lens": "FORWARD",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 4.4167,
+      "source": "arxiv",
+      "source_context_sha256": "557963853d5e3218216e23e07b366a01f259fa6d64af78faa8c3832e932869b1",
+      "source_published": "2026-12-10T16:12:44Z",
+      "source_updated": "2026-12-10T16:12:44Z",
+      "summary": "Mono-to-stereo (M2S) systems can reconstruct spatial audio from genuine mono speech, creating a forensic threat in which speech content remains authentic while its spatial provenance is generatively altered. Existing audio deepfake benchmarks largely focus on monaural synthesis and overlook the authenticity of inter-channel spatial relationships. To address this gap, we introduce SRDF, a paired benchmark for Stereo Reconstruction Deepfake Detection, containing 88,993 physically captured stereo segments and 622,951 reconstructions from seven heterogeneous M2S systems, with source-disjoint and unseen-generator evaluation protocols. Experiments expose a pronounced generalization challenge: AASIST increases from 0.026% EER on seen generators to 9.689% on unseen ones, while direct Stereo-Mel modeling further degrades unseen EER to 15.361%. To explicitly expose inter-channel forensic evidence, we introduce TCSE, which combines inter-channel level differences with a unit-circle representation of phase differences that preserves phase periodicity. With an AASIST backend, TCSE achieves 3.323% unseen-generator EER, demonstrating substantially stronger unseen-generator robustness than direct Stereo-Mel modeling on SRDF.",
+      "tags": [
+        "cs.SD"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "SRDF: A Benchmark for Stereo Reconstruction Deepfake Detection",
+      "url": "https://arxiv.org/abs/2612.17016v1"
+    },
+    {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "b5e1d4566973346a3feb479b",
+      "context_id": "2a00434559321fd7c5e59796",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::REVERSE",
+      "direction_title": "Cognition / memory / reverse models / representation [REVERSE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "reconstruction",
+        "recovery",
+        "world model"
+      ],
+      "mirror_lens": "REVERSE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 10.375,
+      "source": "arxiv",
+      "source_context_sha256": "badaa7ae478aadb65f2dadf95e95df0b1d08f6409e3117e40504def82a4e008c",
+      "source_published": "2026-12-10T05:21:30Z",
+      "source_updated": "2026-12-10T05:21:30Z",
+      "summary": "Film editing breaks continuous camera motion, visual overlap, and complete scene coverage, making conventional 3D reconstruction difficult. However, films do not skip information at random. Through shot selection, editing, and narrative, they deliberately organize limited observations, allowing viewers to understand space and events even without the full image. Reconstructing this space requires semantic interpretation alongside geometric inference. We present Film2World, a framework in which semantic world modeling and geometric reconstruction guide each other to build a shared world of scene geometry, human motion, and cameras from films. A vision-language model (VLM) builds an initial programmable world through rendering and comparison, using per-shot camera trajectories and intrinsics from geometric reconstruction. Two complementary paths connect this world with image evidence. The object-based path uses shared object identities to select shots for incremental joint reconstruction and verify their alignment. The setting-based path binds structural directions in the images to the shared world, providing constraints on camera orientation. These geometric measurements restrict subsequent VLM refinement to unconstrained camera degrees of freedom, preserving measured intra-group camera relationships by construction. Aligned point clouds provide observed detail, while incremental video inpainting fills gaps and integrates the 3D points into the shared world. Evaluation against film observations and real filming locations demonstrates coherent recovery of geometry and spatial relationships.",
+      "tags": [
+        "cs.CV",
+        "cs.AI"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "Film2World: Reconstructing Worlds from Edited Films through Semantic and Geometric Reasoning",
+      "url": "https://arxiv.org/abs/2612.16144v1"
+    },
+    {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "a5bb889ee9a3c54b0ecdf30e",
+      "context_id": "b83c553396adc23530e6b550",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::REVERSE",
+      "direction_title": "Cognition / memory / reverse models / representation [REVERSE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "reconstruction",
+        "world model"
+      ],
+      "mirror_lens": "REVERSE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 9.0417,
+      "source": "arxiv",
+      "source_context_sha256": "f19ed7ac45511a319d15643f96733cca10e27cdec56a10dd0d1ae678b82c9245",
+      "source_published": "2026-12-09T23:42:51Z",
+      "source_updated": "2026-12-09T23:42:51Z",
+      "summary": "Latent actions learned from unlabeled video are a promising alternative to action labels for training controllable video world models. However, a latent action only relates a pair of views, so a set of latent actions can be locally sound yet globally unsound: each is valid for its own pair of views, but together they may not correspond to any globally consistent whole. Recent methods address this by regularizing latent actions to be compositional, but such regularization is often too strict and does not necessarily make the model exploit this structure. We instead let compositionality emerge from the way the model uses latent actions. To this end, we introduce Latent Transform Attention (LTA), which represents latent actions as orthogonal matrices and uses them inside attention as relative transformations between views. In this way, reconstruction itself depends on compositions of latent actions, which encourages compositionality without explicit regularization. We learn compositional, order-dependent actions through novel view synthesis with only a reconstruction loss and transfer them to a pretrained video diffusion model to train the camera-controllable video world model. Across novel view synthesis and video world models, LTA controls camera motion more accurately than prior latent action models, with larger gains for more views and longer videos than seen in training. It is also competitive with conditioning on estimated SE(3) camera poses, suggesting that an explicit SE(3) parameterization may not be required.",
+      "tags": [
+        "cs.CV",
+        "cs.AI"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "Self-Supervised Camera-Controllable World Models with Latent Transform Attention",
+      "url": "https://arxiv.org/abs/2612.15909v1"
+    },
+    {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "a1361caf4b33fbeb0d8598a4",
+      "context_id": "10beb18f2377bb098cb45547",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::REVERSE",
+      "direction_title": "Cognition / memory / reverse models / representation [REVERSE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "reconstruction",
+        "world model"
+      ],
+      "mirror_lens": "REVERSE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 9.0417,
+      "source": "arxiv",
+      "source_context_sha256": "068c1cef46e903f3fbbbe2047fd5a88ffd3db17825b16ca31abcd20ba0b8876f",
+      "source_published": "2026-12-10T04:09:08Z",
+      "source_updated": "2026-12-10T04:09:08Z",
+      "summary": "Effective visual planning with limited candidate budgets requires both executable control plans and goal-conditioned proposals that lead to favorable outcomes. We present ExFlow, a two-stage rollout-grounded framework for frozen action-conditioned world models. Stage 1 learns compact executable plans through a trajectory recognizer and history-aware decoder, supervised by action reconstruction and recursive multi-step rollouts. With this interface fixed, Stage 2 trains a goal-conditioned Flow through complete candidate rollouts, combining soft best-of-$N$ optimization with Flow Matching and paired-teacher regularization. At inference, ExFlow generates candidates in parallel, evaluates their predicted consequences, and executes the lowest-cost plan with observation feedback. On PushT, interface grounding reduces held-out recursive trajectory and endpoint errors by 59.8% and 74.7%, respectively. With the grounded interface fixed, proposal grounding raises Reacher success from 90.0% to 98.8%, averaged equally over candidate budgets $N \\in \\{2, 4, 8, 16, 32\\}$. Across five LeWM tasks, ExFlow achieves 98.37% macro-average success, outperforming all compared methods on every task. On four tasks, it delivers $61.8\\times$ to $84.0\\times$ speedups over LeWM+CEM in batch-amortized cumulative online inference time. Adaptations to DINO-WM and JEPA-WM further demonstrate strong control performance and substantially reduced inference costs across diverse world-model architectures.",
+      "tags": [
+        "cs.RO",
+        "cs.AI"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "ExFlow: Learning Executable Control Plans through Rollout-Grounded Training across Diverse World Models",
+      "url": "https://arxiv.org/abs/2612.16079v1"
+    },
+    {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "9a2c1e53e4da719c67ee0224",
+      "context_id": "dec405f8bb3369a4db924b8a",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::REVERSE",
+      "direction_title": "Cognition / memory / reverse models / representation [REVERSE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "inverse",
+        "reconstruction"
+      ],
+      "mirror_lens": "REVERSE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 8.875,
+      "source": "zenodo",
+      "source_context_sha256": "dd76b3b921a1a0f379685bd297c3c173467d469e866d14e33e1846d884f86be0",
+      "source_published": "2026-12-13",
+      "source_updated": "",
+      "summary": "The published power-graph reconstruction routine has mixed behaviour on inputs outside its promise: some non-power graphs are reconstructed, while others are not. This answers Cameron's March 2026 question under \"Reconstructing directions\" . Reconstruction means that the returned digraph has the supplied undirected graph as its shadow; it does not require a group realising that digraph. For every \\(n\\ge3\\), the routine of Bubboloni–Pinzauti, Algorithms 1, 3 and 4 succeeds on the star \\(K_{1,n-1}\\). Each leaf is a singleton closed-neighbourhood class, and the algorithm outputs exactly the arcs from leaves to the universal centre. A star is a finite-group power graph precisely when its order is a power of two: every nonidentity group element must be an involution, so the group is elementary Abelian. Thus every other star order supplies a successful non-power input, beginning with \\(P_3\\). In contrast, for \\[ \\Gamma_n=K_2\\vee\\overline{K_{n-2}},\\qquad n\\ge5, \\] there are exactly two universal vertices. The routine selects its generalised-quaternion branch. If \\(n\\) is not a power of two, that group does not exist. If \\(n=2^k\\ge8\\), the quaternion power graph contains adjacent non-universal inverse elements, whereas the non-universal part of \\(\\Gamma_n\\) is independent. Hence the returned shadow is wrong in every remaining case. These inputs are themselves non-power graphs. The behaviour can also depend on traversal order. For the cone \\(K_1\\vee P_4\\), label the path vertices \\(a,b,d,e\\) in path order. Traversals \\((a,b,d,e)\\) and \\((a,d,b,e)\\) yield respectively a nontransitive and a transitive orientation, both with the correct shadow. Each path edge points from its earlier to its later vertex, and every path vertex points to the cone vertex. The two outputs cannot be isomorphic. The statements use the intended, type-correct partition update in Algorithm 4: adjoining a block \\(C\\) means taking the union with \\(\\{C\\}\\), not with the elements of \\(C\\). The separate within-block accumulator issue is immaterial to the singleton-block witnesses. The pseudocode is in the arXiv supplement, not a journal appendix. No new recognition test is inserted into the algorithm, and its correctness on genuine power graphs is unaffected.",
+      "tags": [
+        "power graph",
+        "graph reconstruction",
+        "promise problem",
+        "directed graph",
+        "counterexample"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "Power-graph reconstruction outside its input promise",
+      "url": "https://zenodo.org/records/25141341"
+    },
+    {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "e4ae2987e233087de50cfbb9",
+      "context_id": "beaa635d2de825b04d8dfa47",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::REVERSE",
+      "direction_title": "Cognition / memory / reverse models / representation [REVERSE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "memory",
+        "memory consolidation",
+        "representation"
+      ],
+      "mirror_lens": "REVERSE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 7.6667,
+      "source": "zenodo",
+      "source_context_sha256": "b88716534310ef0d038bc0d406df291f0594d2158241ee190f4af45f166ca011",
+      "source_published": "2026-10-21",
+      "source_updated": "",
+      "summary": "This review examines semantic coherence in persistent memory systems for large language model agents from a distributed-systems perspective. It considers memory consolidation, selective forgetting, tiered state, provenance, invalidation, and the consistency of derived memory representations. The paper proposes a lineage-aware coherence contract and identifies opportunities for evaluating memory correctness in long-running agent systems. Originally published in the International Journal of Distributed and Cloud Computing, Volume 14, Issue 1, 2026, by Publishing India Group. Original publication: https://doi.org/10.21863/ijdcc/2026.14.1.001",
+      "tags": [
+        "Agent Memory",
+        "Distributed State",
+        "Forgetting",
+        "Large Language Model Agents",
+        "Long-Term Memory",
+        "Memory Consolidation",
+        "Memory Lifecycle",
+        "Semantic Coherence",
+        "Distributed Systems",
+        "Agentic AI",
+        "Memory Consistency"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "Semantic Coherence in Agent Memory: A Distributed-Systems Perspective on Consolidation, Forgetting, and Tiered State",
+      "url": "https://zenodo.org/records/25140916"
+    },
+    {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "95ac4cddb1240a94df4d44a0",
+      "context_id": "493ea7c18aeb36acf27ed97d",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::REVERSE",
+      "direction_title": "Cognition / memory / reverse models / representation [REVERSE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "bidirectional",
+        "representation",
+        "reverse"
+      ],
+      "mirror_lens": "REVERSE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 7.4167,
+      "source": "zenodo",
+      "source_context_sha256": "8e0da8e269c45a0048dd2a036ce9cd156048a9b423ba3a13cef62e465f06e0f7",
+      "source_published": "2026-12-13",
+      "source_updated": "",
+      "summary": "Cyclic base–exponent chains can be tested for closure at any prescribed first power and length by a complete finite search. The conditions are \\[ x_i^{y_i}=y_{i+1}^{x_{i+1}}\\quad(i\\bmod k), \\] with integers \\(x_i,y_i&gt;1\\), \\(x_i^{y_i}\\ne y_i^{x_i}\\) at every position, and pairwise distinct unordered labels \\(\\{x_i,y_i\\}\\). The method fixes an initial power \\(W&gt;1\\) and an integer \\(k&gt;1\\); it imposes no guessed bound on the intermediate integers. Write \\(W=B^E\\) uniquely, with \\(B&gt;1\\) not a proper perfect power. The integer \\(E\\ge1\\) is the gcd of the positive exponents in the prime factorization of \\(W\\). Every representation \\(W=y^x\\), with \\(x,y&gt;1\\), is given by \\[ h\\mid E,\\quad 1\\le h&lt;E,\\qquad x=E/h,\\qquad y=B^h. \\] If \\(E/h=C^t\\) is itself in maximal-power form, swapping base and exponent gives the exact state transition \\[ (B,E)\\longmapsto(C,tB^h), \\qquad\\hbox{edge label }\\{E/h,B^h\\}. \\] Equal source and destination states are discarded. Reversing an edge has the same unordered label. A state with \\(E=1\\) has no candidates; in general there are at most \\(\\tau(E)-1\\), where \\(\\tau(E)\\) is the number of positive divisors of \\(E\\). Each expansion requires divisor enumeration, maximal-power factorization of \\(E/h\\), and computation of \\(B^h\\), but not the much larger literal value \\((E/h)^{B^h}\\). Enumerate all walks from the prescribed state of lengths \\(\\lfloor k/2\\rfloor\\) and \\(\\lceil k/2\\rceil\\), with no repeated label within either walk. A legal closed chain exists exactly when two such walks have the same endpoint and disjoint label sets. Reverse the second walk and concatenate. Finite branching and fixed depth prove termination. To complete a legal prescribed prefix, expand from its endpoint for the remaining length, exclude its used labels, and test the prescribed return. Repeated power states are permitted by the original question; requiring distinct states adds a separate simple-cycle condition. No polynomial bit-cost or uniform numerical-height bound is asserted. The arithmetic filters are also explicit. Write \\(x_i=A_i^{r_i}\\) with primitive \\(A_i&gt;1\\). Chaining forces \\(y_i=A_{i-1}^{s_i}\\) for positive integers \\(s_i\\), and the exact closure equations become \\[ r_i A_{i-1}^{s_i}=s_{i+1}A_{i+1}^{r_{i+1}}. \\] For every prime \\(p\\), where \\(\\nu_p\\) denotes prime valuation, this is equivalent to \\[ \\nu_p(r_i)-\\nu_p(s_{i+1}) =r_{i+1}\\nu_p(A_{i+1})-s_i\\nu_p(A_{i-1}). \\] In particular, \\[ \\sum_i(r_i-s_{i+1})\\nu_p(A_i) =\\sum_i\\nu_p(r_i)-\\sum_i\\nu_p(s_i). \\] The individual equations, together with the loop and label restrictions, suffice for closure; the last aggregate is only a necessary preliminary filter. No legal two-step chain exists at any root. Writing its two ordered labels as \\((A^u,B^v)\\) and \\((B^w,A^z)\\) gives \\[ uB^v=zB^w,\\qquad wA^z=vA^u. \\] If \\(u=z\\), the labels repeat. Otherwise reverse the choice of representations so that \\(d=u-z&gt;0\\) and \\(e=w-v&gt;0\\). Then \\[ d=z(B^e-1)\\ge B^e-1\\ge e,\\qquad e=v(A^d-1)\\ge A^d-1\\ge d. \\] Equality throughout forces \\(A=B=2\\) and \\(d=e=z=v=1\\), producing the repeated invariant label \\(\\{2,4\\}\\), which is forbidden. The method recovers the posted five-edge example through the states \\[ (2,18),\\ (2,512),\\ (2,1536),\\ (2,72),\\ (6,8),\\ (2,18), \\] with distinct labels \\[ \\{2,512\\},\\{64,256\\},\\{8,512\\},\\{4,36\\},\\{6,8\\}. \\] This example, the five- and twelve-term families, and Vepir and Piezas's factorization-based constructive search are antecedents. MengMath's length-three analysis also supplies an exact closure equation in restricted parameters. Maximal-power uniqueness and bidirectional search are standard ingredients; the guarantee here is the complete rooted criterion at arbitrary specified length, its all-prime constraints and the all-root two-step exclusion. The separate global infinitude claim at every \\(k&gt;5\\), and equal-sum identities without termwise chaining, remain outside this result. The original questions and the precise answers are as fol",
+      "tags": [
+        "perfect powers",
+        "Diophantine chains",
+        "exact closure",
+        "divisor graphs",
+        "valuation constraints"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "Exact rooted closure of cyclic base-exponent chains",
+      "url": "https://zenodo.org/records/25141328"
+    },
+    {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "73a58f774dac5cdd105cb6b8",
+      "context_id": "721d2e11f344ce873d795468",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::REVERSE",
+      "direction_title": "Cognition / memory / reverse models / representation [REVERSE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "inverse",
+        "representation"
+      ],
+      "mirror_lens": "REVERSE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 5.875,
+      "source": "zenodo",
+      "source_context_sha256": "7e91d69db5d7656a093857864ac5ed48b0e7b238fa4e8247dc1dbad0ece47e83",
+      "source_published": "2026-12-13",
+      "source_updated": "",
+      "summary": "A weak symplectic form on a real separable Hilbert space is represented by a bounded injective skew-adjoint operator \\(J\\), which need not have a bounded inverse. For a bounded selfadjoint Hamiltonian \\(A\\), we characterize the correct bounded-coordinate oscillator form while retaining that weak weight. Define \\(K=-J^{-1}A\\) on its maximal natural domain \\(\\mathcal D(K)=\\{x:Ax\\in\\operatorname{ran}J\\}\\). Three statements are equivalent. First, there is a bounded Hilbert-space isomorphism \\(S:F\\oplus F\\to X\\) and commuting bounded selfadjoint operators \\(P,D\\) on \\(F\\), with \\(P\\ge0\\) injective, such that \\[ S^*JS=\\begin{pmatrix}0&amp;P\\\\-P&amp;0\\end{pmatrix},\\qquad S^*AS=D\\oplus D. \\] Second, \\(K\\) generates a strongly continuous group uniformly bounded for all real times. Third, \\(K\\) is densely defined and admits a bounded positive invertible metric \\(G\\) satisfying \\(GK=-K^*G\\) as an operator equality with the appropriate identical domains. The resulting frequency \\(P^{-1}D\\) is selfadjoint on its maximal domain \\(\\{f:Df\\in\\operatorname{ran}P\\}\\) and may be unbounded even though \\(A\\) is bounded. In a joint multiplication representation, \\(P=M_p\\), \\(D=M_d\\), with \\(p&gt;0\\) almost everywhere, it is multiplication by \\(d/p\\) on \\(\\{f:(d/p)f\\in L^2\\}\\). The criterion therefore tests the two-sided boundedness of the Hamiltonian evolution, rather than boundedness of the frequency. The proof transports the maximal domain through bounded coordinate changes. An invariant metric is obtained from two-sided time averages of the bounded group. Polar decomposition of the transformed \\(J\\) supplies both a complex structure and the positive weak weight; joint spectral representation then gives the real doubled form. In the strong symplectic case, the weight is boundedly invertible and the usual standard-form criterion is recovered. A stronger requirement fails: one cannot generally prescribe the original weak weight \\(P_0\\), restrict to transformations preserving it, and still demand a commuting doubled energy block. A concrete obstruction begins on \\(F=L^2(0,1;\\mathbb R)\\) with \\(P=M_x\\), \\(D=M_{x^2}\\), so the frequency is multiplication by \\(x\\) and has no eigenvectors. Split \\(F\\) at \\(x=1/2\\), and replace the weight on the upper half by \\(I+\\Pi\\), where \\(\\Pi\\) is a rank-one orthogonal projection. The new weight \\(P_0=P|_{(0,1/2)}\\oplus(I+\\Pi)\\) has a simple eigenvalue \\(2\\). With \\[ R_1=I\\oplus(I+\\Pi)^{-1/2}(P|_{(1/2,1)})^{1/2},\\quad S_1=R_1\\oplus R_1,\\quad A_0=(S_1^{-1})^*(D\\oplus D)S_1^{-1}, \\] the pair \\((J_{P_0},A_0)\\) has bounded evolution similar to the original one. A doubled energy block commuting with this prescribed \\(P_0\\) would act by a scalar \\(\\widetilde d\\) on the one-dimensional \\(2\\)-eigenspace in each copy, producing an invariant plane. The complexified generator on that plane has eigenvalues \\(\\pm i\\widetilde d/2\\), including zero when \\(\\widetilde d=0\\). This contradicts the empty point spectrum of the original complexified generator, preserved by bounded similarity. This answers the bounded-Hamiltonian interpretation of Tonny–Kumar–John, §7 item 2 . The strong-form invariant-metric method is inherited; the contribution is the domain-correct weak formulation and the necessity of retaining a movable weak symplectic weight. Unbounded Hamiltonians and quantum-channel extensions are separate questions.",
+      "tags": [
+        "Williamson normal form",
+        "weak symplectic spaces",
+        "Hamiltonian groups",
+        "operator domains",
+        "Hilbert spaces"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "Williamson forms with a weak symplectic weight",
+      "url": "https://zenodo.org/records/25144617"
+    },
+    {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "d6ac2e3c61a06a6aa95c94a5",
+      "context_id": "08cdea9d8089beb4c2652e44",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::REVERSE",
+      "direction_title": "Cognition / memory / reverse models / representation [REVERSE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "inverse",
+        "representation"
+      ],
+      "mirror_lens": "REVERSE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 5.875,
+      "source": "zenodo",
+      "source_context_sha256": "efbabf3b4e332388141adb1b49591fa848b1b1e6beccf4ffa2846fc5a6a5922d",
+      "source_published": "2026-12-13",
+      "source_updated": "",
+      "summary": "The MSRI branch of Kurz's preprint, Research question 11 and Conjecture 12, pp. 5–6 (Conjecture 5 in the 2015 revision) asks for an Alon–Edelman type reduction for the minimum-sum representation index, which averages normalized weights over all integer representations of minimum total weight. We prove a discrete gap. Retain k voters and put C_k=1+3kk!. Either all other voters are null, in which case restriction preserves the index exactly, or their total MSRI mass is at least 1/C_k. Consequently outside mass at most ε admits a k-voter weighted approximation with L1 error at most 2C_kε; below the gap the approximation is exact. To apply the result, compute or bound the omitted MSRI mass and compare it with \\(1/(1+3k\\,k!)\\). Below that threshold, use the restricted game, padded by zeros: the power vector is exact. Above it, the error bound follows from the universal \\(L^1\\) distance bound two, so it does not promise an especially accurate approximation when the omitted mass is large. The proof works for every minimum-total integer representation before averaging. Fix its omitted weights \\(y\\), of total \\(s\\), and replace the retained weights by integer \\(z\\ge0\\) subject to \\[ (\\mathbf1_{W\\cap R}-\\mathbf1_{L\\cap R})\\cdot z \\ge1+y(L\\setminus R)-y(W\\setminus R) \\] for every winning \\(W\\) and losing \\(L\\). The quota is one above the largest losing sum. Extreme-ray determinant bounds give \\(z_i\\le k!(s+2)\\) in a minimum representation. If any omitted voter is nonnull, then \\(s\\ge1\\) in every representation, so total weight is at most \\((1+3k\\,k!)s\\). Averaging these ratios preserves the gap. If all omitted voters are null, every optimum assigns them zero weight, and restriction and zero padding biject the optimal representations. The proof compresses the retained integer threshold system while keeping the outside weight sums fixed. Integer extreme-ray bounds give a total-representation estimate before any averaging, so the index definition introduces no hidden choice of a preferred optimal representation. The conclusion is a mathematical stability theorem with an explicit constant. It neither asserts that the constant is best nor supplies an efficient enumeration algorithm for all minimum-sum representations. The forcing threshold cannot in general be replaced by an inverse polynomial in \\(k\\). Starting from a single voter \\(u\\), repeatedly form \\(a\\lor(b\\land v)\\) with two new voters. After \\(r\\) steps, retaining the \\(k=2r\\) added voters leaves the still nonnull voter \\(u\\) with minimum-sum share below \\(2^{-r}\\). This tests the scale of a threshold that forces nullity; it does not determine the optimal linear approximation constant.",
+      "tags": [
+        "minimum-sum representation index",
+        "integer weights",
+        "power gap",
+        "voter reduction"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "A positive power gap for minimum-sum integer representations",
+      "url": "https://zenodo.org/records/25144597"
+    },
+    {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "5b855bb78d1477740c3ef81f",
+      "context_id": "ae093008c5426e73c3bb102a",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::REVERSE",
+      "direction_title": "Cognition / memory / reverse models / representation [REVERSE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "inverse",
+        "memory"
+      ],
+      "mirror_lens": "REVERSE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 5.5417,
+      "source": "zenodo",
+      "source_context_sha256": "5afc241c720f8c57a5d1bcb65d5a06530dd2b2752cb5f6e45bb267aeddd18022",
+      "source_published": "2026-12-13",
+      "source_updated": "",
+      "summary": "A convergent spacetime expansion needs a factorisation identity for its actual histories, not only stability of the ground state. This work gives local sufficient conditions for the exact \\(f\\)-factorisation of Yin, Li, Khemani and Rakovszky, Definition 4.2 . Let \\(P_z\\) be the joint spectral projector of local commuting refinements, labelled by a product of finite abelian charge groups. A unitary has definite increment \\(\\delta\\) when \\(WP_zW^\\dagger=P_{z+\\delta}\\) for every \\(z\\), including zero sectors; neutral means increment zero. A neutral operator preserves each sector. Write \\(\\ell\\) for the adjacency range and \\(B_r(X)\\) for the radius-\\(r\\) neighbourhood of \\(X\\) in the check graph. Use the source's check graph and support convention. Set \\(Q_u=I-P_{u,0}\\) for each core check, where \\(P_{u,0}\\) is its zero-charge projector, and require \\(P_0\\ne0\\). Use one-site auxiliary checks \\(I-|0_i\\rangle\\langle0_i|\\) incident to the core checks on their site. Let \\(H_0\\) be a sum of local functions of these binary checks with vacuum energy zero and each term supported on checks of diameter at most \\(\\ell\\). The three sufficient conditions are as follows. 1. Every allowed perturbation \\(V_F\\) is a linear combination of terms \\(W\\otimes E\\) supported in \\(F\\). Here \\(W\\) is a product of on-site core unitaries with a definite increment vanishing outside \\(F\\), and \\(E\\) acts on the auxiliary sites. 2. For every admissible \\(z\\) and each spatial \\(\\ell\\)-component \\(D\\) of its nonzero checks with \\(|D|&lt;D_s\\), a product of on-site unitaries supported in \\(B_{a_s|D|}(D)\\) has increment \\(z|_D\\) extended by zero. Its inverse erases that component. 3. Every neutral core operator \\(A\\) supported in a connected check region \\(X\\) with \\(|X|&lt;D_c\\) acts on each admissible sector as \\(A P_z=a_A(z|_{B_{a_c|X|}(X)})P_z\\). The scalar depends only on the fine charges in this buffer. Choose \\(B\\) with \\(|B_\\ell(Y)|\\le B|Y|\\) for every check set \\(Y\\). The identity holds at \\[ \\mathcal D\\le\\min(D_s,D_c/B),\\qquad f&gt;a_s+Ba_c+6+4\\ell. \\] For each original binary spacetime history with red set \\(R\\) and blue set \\(S\\), and its prescribed polymer partition \\((R_\\eta,S_\\eta)\\), the conclusion is the normalized trace-weight identity \\[ \\Xi_{R,S}=\\prod_\\eta\\Xi_{R_\\eta,S_\\eta}. \\] The equality holds for each history, including impossible charge sectors where the relevant weight vanishes. The proof resolves fine charge labels while keeping the original binary histories and periodic time structure. Local charge transport removes each separated component, and scalar compression then separates its weight. Auxiliary degrees of freedom may have degenerate excited sectors and may couple to the core through arbitrary allowed local perturbations; their local vacuum is required to have rank one. An interacting unequal-rank example shows that the criterion extends beyond a Pauli-stabilizer presentation. Conversely, local topological order alone is insufficient: a pair of separated toric defects can have a nonzero joint history even though the individual charge sectors vanish. The result answers the local-conditions question in §12 . The source's convergence theorem can then be used in its own parameter range. Neither convergence nor memory and connectivity consequences are asserted without their additional hypotheses.",
+      "tags": [
+        "commuting Hamiltonians",
+        "spacetime factorisation",
+        "charge transport",
+        "cluster expansions",
+        "local scalar compression",
+        "non-stabilizer models"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "Local charge erasure criteria for exact spacetime factorisation",
+      "url": "https://zenodo.org/records/25144554"
+    },
+    {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "62db6046665278573338a8b5",
+      "context_id": "f36b0edb2208705bc0768686",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::REVERSE",
+      "direction_title": "Cognition / memory / reverse models / representation [REVERSE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "reconstruction"
+      ],
+      "mirror_lens": "REVERSE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 4.5833,
+      "source": "zenodo",
+      "source_context_sha256": "b75c7f08cd3c485f09994a664733cb9caa69655794cad4723ba1dd863d601331",
+      "source_published": "2026-12-13",
+      "source_updated": "",
+      "summary": "&nbsp; Action-Research Lessons Learned from a Dis|mis Administrative Incident This book is an action-research study of lessons learned from a dis|mis administrative incident . It uses the incident as a situated case through which to examine how administrative uncertainty, informational asymmetry, technological mediation, institutional inertia, and contested interpretation can affect cognition, expression, dignity, and public trust. The project is guided by the attached work&rsquo;s progression from &ldquo;Fundamental Rights At Risk&rdquo; and &ldquo;On Partiality&rdquo; to &ldquo;On Liberty of Thinking,&rdquo; &ldquo;On Inner Peace &amp; Recensions,&rdquo; &ldquo;Introducing CogOps,&rdquo; &ldquo;On Cognitive Health,&rdquo; and the case studies on judicial impartiality, private affiliations, oath conflict, and SIS&ndash;Schengen transparency. The table of contents therefore provides the project&rsquo;s conceptual route: from rights and institutional balance, through cognition and inner life, towards administrative, technological, and governance risks. The research does not present the personal account as conclusive proof of intentional wrongdoing. Rather, it treats the incident as a source of lessons learned, research questions, provisional concepts, and methodological warnings . The purpose is to distinguish observed events from interpretation, allegation, metaphor, and hypothesis while asking how comparable vulnerabilities might arise in other administrative environments. From rights to cognition The first part of the research begins with fundamental rights and institutional impartiality. In the chapter &ldquo;On Partiality,&rdquo; the attached work states: &ldquo;It is also relational: whenever you are judged, a relationship is involved.&rdquo; This proposition provides an important starting point for action research. An administrative decision is not only a technical act; it occurs within a relationship involving a citizen, a public agent, an institution, a body of law, and a surrounding informational environment. A failure of communication, an absence of reasons, a delay, or an inability to challenge a decision can therefore produce effects extending beyond the immediate administrative matter. The same chapter gives a second guiding image: &ldquo;We are all equal under gravity.&rdquo; Here, the balance functions as a non-technical symbol of equality, impartiality, and the need to prevent power from becoming detached from rights. Within the proposed research, this image is translated into questions about procedural fairness, equal access to information, the visibility of relevant affiliations, and the ability of affected persons to participate meaningfully in decisions concerning them. Liberty of thinking The chapter &ldquo;On Liberty of Thinking&rdquo; provides the closest conceptual foundation for the study of inner ecology. It describes writing and symbolic expression as a means of creating distance from an overwhelming or difficult experience: &ldquo;Being able to formulate, express, and work on things symbolically helps us create emotional distance.&rdquo; This observation is central to the action-research design. Recension, writing, drawing, multilingual expression, and documentary reconstruction are not treated merely as literary devices. They are used as practical research instruments through which an individual experience can be reviewed, organised, questioned, and made accessible to others. The chapter also describes expression as a form of shelter: &ldquo;It was therefore a genuine shelter to be able to express ourselves through this &lsquo;way of the pencil.&rsquo;&rdquo; Adapted to a CERREV-oriented research programme, this becomes a question about the conditions under which citizens and public agents can formulate disagreement without escalation. The research therefore examines whether accessible forms of expression can reduce informational dissonance, support self-correction, and create a more reliable basis",
+      "tags": [],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "Ths Asylum : From Soft Corruption to Disruptive Cognitive Operations: Reaching Inner Peace",
+      "url": "https://zenodo.org/records/25166703"
+    },
+    {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "3c004a1d0b7f7b846a2af2e4",
+      "context_id": "f2243d36d6b528e871ef8226",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::REVERSE",
+      "direction_title": "Cognition / memory / reverse models / representation [REVERSE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "reconstruction"
+      ],
+      "mirror_lens": "REVERSE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 4.5833,
+      "source": "zenodo",
+      "source_context_sha256": "51be6c3ad6295500753683b626e69981a54f907e1cb3f1d4b9233f2730b2799b",
+      "source_published": "2026-12-13",
+      "source_updated": "",
+      "summary": "&nbsp; La Matematica Ramificata introduce un livello strutturale accanto alla matematica ordinaria. La V0.4 consolida i fondamenti della V0.3, incorpora il ciclo dimostrativo R01&ndash;R24 e registra le acquisizioni successive fino a P30 e S16. L&rsquo;incontro matematico avvia una dinamica autonoma e perpetua di rami reali e immaginari. Il futuro &egrave; concepito come matematicamente determinato, ma distinto dalla generazione effettiva: infinite possibilit&agrave; sono presenti fin dall&rsquo;origine, mentre in ciascun intervallo finito si realizza un numero finito di nuovi rami. Le identit&agrave; genealogiche sono immutabili; le nuove interazioni richiedono operatori e richiamo di rami specifici, conservando i riferimenti ancestrali anche in presenza di pi&ugrave; genitori. La P30 descrive l&rsquo;amplificazione della capacit&agrave; generativa. L&rsquo;Ancora rimane una determinazione relazionale condizionata, distinta da Alfa e Omega; il Cataclisma dello Zero &egrave; irreversibile e locale. Le dimostrazioni del primo ciclo identificano condizioni di ricostruzione, ambiguit&agrave; della scala e criteri probabilistici, senza derivare una legge generativa universale. Il manoscritto distingue postulati, proposte formali, risultati condizionali e dodici problemi ancora aperti. Il Teorema Fondamentale rimane un obiettivo di ricerca. Ramified Mathematics introduces a structural level alongside ordinary mathematics. Version 0.4 consolidates the foundations of V0.3, incorporates the first series of proofs R01&ndash;R24, and documents subsequent developments through P30 and S16. A mathematical encounter initiates the autonomous, perpetual evolution of real and imaginary branches. The theory distinguishes a mathematically determined future from actual generation. Infinitely many possibilities exist from the outset, yet only finitely many new branches arise in any finite interval. Genealogical identities are immutable. New interactions require operators and the recall of specific branches. Ancestral references persist even when a branch has several parents. P30 describes how generative capacity increases. The Anchor remains conditionally determined by relations and distinct from Alpha and Omega. The Cataclysm of Zero is irreversible and local. The first series of proofs establishes conditions for reconstruction, identifies scale ambiguities, and develops probabilistic criteria. A universal generative law remains to be derived. The manuscript distinguishes postulates, proposed formalizations, conditional results, and twelve open problems. Establishing the Fundamental Theorem remains a research goal. &nbsp;",
+      "tags": [
+        "Branched Geometry",
+        "Pure Data Flow",
+        "Non-Punctual Numbers",
+        "$\\alpha-\\Omega$ Spiral",
+        "Irreversible Systems",
+        "Mathematical Singularity",
+        "Information Entropy",
+        "Riemann Surfaces",
+        "newera",
+        "fisica",
+        "ramificazione",
+        "Ancora",
+        "tempo",
+        "genealogia",
+        "Alfa–Omega",
+        "velocità generativa",
+        "Cataclisma dello Zero",
+        "problema inverso",
+        "Ramification, causality",
+        "duality of existence",
+        "genealogy",
+        "Anchor",
+        "dynamic",
+        "coefficient",
+        "Ramified Imaginary",
+        "Cataclysm of Zero"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "Ramified Mathematics Foundations, Causality, Structural Space, and Generative Dynamics V 0.4",
+      "url": "https://zenodo.org/records/25139572"
+    },
+    {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "9535c5bf0d5efec38e96c3be",
+      "context_id": "9ff15cdb7f623c027c76d714",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::REVERSE",
+      "direction_title": "Cognition / memory / reverse models / representation [REVERSE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "reconstruction"
+      ],
+      "mirror_lens": "REVERSE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 4.5833,
+      "source": "zenodo",
+      "source_context_sha256": "be029dbc927bc88a5a2fda81c27ca762d5123b4d7a9e1a4504dde46520c88a3d",
+      "source_published": "2026-12-13",
+      "source_updated": "",
+      "summary": "The foundations of the formal and empirical sciences are conventionally treated as independent: mathematics rests on its axioms, physics on a system of units and calibration, chemistry on the classification of elements, and the life sciences on taxonomic and molecular nomenclature. Each discipline regards its own foundation as primitive, and whether these foundations share a common origin has remained outside the remit of any single field.&nbsp;Here we show that they do. Starting from the principle of identity alone, we construct a single dependency chain that extends from formal reasoning to empirical inference. Within mathematics, the chain unifies the competing foundational frameworks, set theory, type theory, homotopy type theory and category theory, together with classical, intuitionistic and quantum logic, as readings of one structure, and it recovers the incompleteness phenomena as a consequence rather than a premise. The entire formal development, from logic through the foundational systems to arithmetic, is machine-checked in Lean 4, Cubical Agda and Rocq without invoking any axiom. Building on this development, heavy work is in progress in the Lean kernel on the Millennium Prize Problems, including P versus NP, Navier&ndash;Stokes existence and smoothness, Yang&ndash;Mills existence and mass gap, the Hodge conjecture and the Birch and Swinnerton-Dyer conjecture, and on the complete Langlands program as a unifying framework for mathematics. We expect to complete these proofs soon. As the proofs are long, each verified part is made publicly available with its source code as the work proceeds, so that every step can be checked independently by the Lean kernel. We then test the chain against primary data rather than published results, reprocessing records from gravitational-wave interferometry, collider calorimetry, cosmic microwave background radiometry, spectroscopy, nucleic-acid sequencing, optical microscopy and clinical imaging, among others. Across these datasets, the reported entity, whether a particle, an element, a gene, a cell type or a diagnosis, is determined by the measurement and classification procedure and is not invariant under its admissible alternatives. In chemistry, this leads to a fundamental reconstruction of the periodic classification of the elements, rebuilt directly from raw spectra.&nbsp;These findings indicate that the foundational commitments of distinct disciplines are instances of one underlying form, and they open the prospect of a unified account of knowledge across the sciences. Notice: This paper is currently undergoing extensive revisions. Due to its considerable length and the large volume of material, revising takes a significant amount of time. The paper is therefore still being continuously revised and updated. Thank you for your understanding. Because of its length and file size, this PDF may show incorrect page numbers, jump while scrolling, or load slowly in browser-based viewers such as Chrome, even at reduced zoom. For the best experience, open it in Adobe Acrobat Reader. An HTML version is available at the link below. It scrolls and navigates more smoothly than browser PDF viewers and reads comfortably at standard zoom. HTML Version: https://yoonsulee.org Living document. This is not a finished paper but an ongoing process, updated continually. The web edition is served at https://yoonsulee.org and is the most current version; each Zenodo release is a dated snapshot. Open collaboration. This work is a single dependency chain built from the bottom, and it is too large for me to complete alone. The open Millennium Prize problems and general Langlands reciprocity in the chain are published as Lean statements at https://github.com/Edward388/totality-open . Anyone may submit a Lean proof; proofs that compile with zero axioms are merged into the work, with full credit to the contributor. Only Lean files are accepted &mdash; the automated check verifies compilation, a zero-axiom #p",
+      "tags": [
+        "quantum gravity",
+        "observer problem",
+        "measurement problem"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "The Totality Theorem: Resolution of the Closed Universe Paradox through Observer-Universe Equivalence",
+      "url": "https://zenodo.org/records/25139938"
+    },
+    {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "e4ae2987e233087de50cfbb9",
+      "context_id": "9dcf090a083bfd3067667eb7",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::COUNTEREVIDENCE",
+      "direction_title": "Cognition / memory / reverse models / representation [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "memory",
+        "memory consolidation",
+        "representation"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 7.6667,
+      "source": "zenodo",
+      "source_context_sha256": "1f12897933de3dced3d7d60736a164596d1fc706be013147ef18b4a67bf5ad17",
+      "source_published": "2026-10-21",
+      "source_updated": "",
+      "summary": "This review examines semantic coherence in persistent memory systems for large language model agents from a distributed-systems perspective. It considers memory consolidation, selective forgetting, tiered state, provenance, invalidation, and the consistency of derived memory representations. The paper proposes a lineage-aware coherence contract and identifies opportunities for evaluating memory correctness in long-running agent systems. Originally published in the International Journal of Distributed and Cloud Computing, Volume 14, Issue 1, 2026, by Publishing India Group. Original publication: https://doi.org/10.21863/ijdcc/2026.14.1.001",
+      "tags": [
+        "Agent Memory",
+        "Distributed State",
+        "Forgetting",
+        "Large Language Model Agents",
+        "Long-Term Memory",
+        "Memory Consolidation",
+        "Memory Lifecycle",
+        "Semantic Coherence",
+        "Distributed Systems",
+        "Agentic AI",
+        "Memory Consistency"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "Semantic Coherence in Agent Memory: A Distributed-Systems Perspective on Consolidation, Forgetting, and Tiered State",
+      "url": "https://zenodo.org/records/25140916"
+    },
+    {
+      "base_direction_id": "mirror_bidirectional_provenance",
+      "candidate_id": "600c80c97d79d3a7822acd59",
+      "context_id": "91751865aa80d9bff27bf4e5",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "mirror_bidirectional_provenance::COUNTEREVIDENCE",
+      "direction_title": "Mirrors / bidirectionality / provenance / identifiability [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "confound",
+        "limitation",
+        "provenance"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 7.1667,
+      "source": "zenodo",
+      "source_context_sha256": "bfb44ad11a08983cf33bc9353f1928ecd488fb15f0dd4d08b0e6938ac61021e3",
+      "source_published": "2026-12-13",
+      "source_updated": "",
+      "summary": "Version 5.0.0 extends the Stress-PASC reproducibility materials with historical data provenance verification, popularity-confounding diagnostics, feature ablation, alternative probability calibration, source-specific error analysis, matched-distortion experiments, and feature-overlap sensitivity analyses. The provenance audit establishes agreement between 19,669 historical Cresci records and their corresponding repository snapshots across all 14 subsets, including the five model features. Supplementary cohort labels and historical cohort hashes are also verified. The extended experiments evaluate logistic regression, random forest, and extremely randomized trees across six source-held-out configurations. Additional materials document calibration transfer, feature-dependent generalization, popularity-stratified discrimination, and sensitivity to reduced-feature collisions. The repository provides experimental scripts, aggregate results, supplementary figures, integrity manifests, and reproducibility documentation. The analyses remain retrospective and do not establish prospective risk guarantees or independent same-target validation. Independent authentication of supplementary historical profile measurements and complete end-to-end reproduction remain limitations. Full reproduction requires authorized historical inputs and reconstruction or restoration of the original frozen artifacts. Licenses apply only to materials for which the authors hold the necessary rights.",
+      "tags": [
+        "Social Bot Detection",
+        "Selective Classification",
+        "Machine Learning",
+        "Uncertainty Quantification",
+        "Conformal Prediction",
+        "Distribution Shift",
+        "Probability Calibration"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "Stress-PASC v5.0: Reproducibility Materials for Social Account Screening Reliability",
+      "url": "https://zenodo.org/records/25166231"
+    },
+    {
+      "base_direction_id": "mirror_bidirectional_provenance",
+      "candidate_id": "95ac4cddb1240a94df4d44a0",
+      "context_id": "8600799215a54a4aa26208c3",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "mirror_bidirectional_provenance::COUNTEREVIDENCE",
+      "direction_title": "Mirrors / bidirectionality / provenance / identifiability [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "bidirectional",
+        "reverse"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 5.8333,
+      "source": "zenodo",
+      "source_context_sha256": "fd6e33e1e03ada577aafb8ae0f318a00cfb9fb3d8e3d304a2e98633ec58aa4b9",
+      "source_published": "2026-12-13",
+      "source_updated": "",
+      "summary": "Cyclic base–exponent chains can be tested for closure at any prescribed first power and length by a complete finite search. The conditions are \\[ x_i^{y_i}=y_{i+1}^{x_{i+1}}\\quad(i\\bmod k), \\] with integers \\(x_i,y_i&gt;1\\), \\(x_i^{y_i}\\ne y_i^{x_i}\\) at every position, and pairwise distinct unordered labels \\(\\{x_i,y_i\\}\\). The method fixes an initial power \\(W&gt;1\\) and an integer \\(k&gt;1\\); it imposes no guessed bound on the intermediate integers. Write \\(W=B^E\\) uniquely, with \\(B&gt;1\\) not a proper perfect power. The integer \\(E\\ge1\\) is the gcd of the positive exponents in the prime factorization of \\(W\\). Every representation \\(W=y^x\\), with \\(x,y&gt;1\\), is given by \\[ h\\mid E,\\quad 1\\le h&lt;E,\\qquad x=E/h,\\qquad y=B^h. \\] If \\(E/h=C^t\\) is itself in maximal-power form, swapping base and exponent gives the exact state transition \\[ (B,E)\\longmapsto(C,tB^h), \\qquad\\hbox{edge label }\\{E/h,B^h\\}. \\] Equal source and destination states are discarded. Reversing an edge has the same unordered label. A state with \\(E=1\\) has no candidates; in general there are at most \\(\\tau(E)-1\\), where \\(\\tau(E)\\) is the number of positive divisors of \\(E\\). Each expansion requires divisor enumeration, maximal-power factorization of \\(E/h\\), and computation of \\(B^h\\), but not the much larger literal value \\((E/h)^{B^h}\\). Enumerate all walks from the prescribed state of lengths \\(\\lfloor k/2\\rfloor\\) and \\(\\lceil k/2\\rceil\\), with no repeated label within either walk. A legal closed chain exists exactly when two such walks have the same endpoint and disjoint label sets. Reverse the second walk and concatenate. Finite branching and fixed depth prove termination. To complete a legal prescribed prefix, expand from its endpoint for the remaining length, exclude its used labels, and test the prescribed return. Repeated power states are permitted by the original question; requiring distinct states adds a separate simple-cycle condition. No polynomial bit-cost or uniform numerical-height bound is asserted. The arithmetic filters are also explicit. Write \\(x_i=A_i^{r_i}\\) with primitive \\(A_i&gt;1\\). Chaining forces \\(y_i=A_{i-1}^{s_i}\\) for positive integers \\(s_i\\), and the exact closure equations become \\[ r_i A_{i-1}^{s_i}=s_{i+1}A_{i+1}^{r_{i+1}}. \\] For every prime \\(p\\), where \\(\\nu_p\\) denotes prime valuation, this is equivalent to \\[ \\nu_p(r_i)-\\nu_p(s_{i+1}) =r_{i+1}\\nu_p(A_{i+1})-s_i\\nu_p(A_{i-1}). \\] In particular, \\[ \\sum_i(r_i-s_{i+1})\\nu_p(A_i) =\\sum_i\\nu_p(r_i)-\\sum_i\\nu_p(s_i). \\] The individual equations, together with the loop and label restrictions, suffice for closure; the last aggregate is only a necessary preliminary filter. No legal two-step chain exists at any root. Writing its two ordered labels as \\((A^u,B^v)\\) and \\((B^w,A^z)\\) gives \\[ uB^v=zB^w,\\qquad wA^z=vA^u. \\] If \\(u=z\\), the labels repeat. Otherwise reverse the choice of representations so that \\(d=u-z&gt;0\\) and \\(e=w-v&gt;0\\). Then \\[ d=z(B^e-1)\\ge B^e-1\\ge e,\\qquad e=v(A^d-1)\\ge A^d-1\\ge d. \\] Equality throughout forces \\(A=B=2\\) and \\(d=e=z=v=1\\), producing the repeated invariant label \\(\\{2,4\\}\\), which is forbidden. The method recovers the posted five-edge example through the states \\[ (2,18),\\ (2,512),\\ (2,1536),\\ (2,72),\\ (6,8),\\ (2,18), \\] with distinct labels \\[ \\{2,512\\},\\{64,256\\},\\{8,512\\},\\{4,36\\},\\{6,8\\}. \\] This example, the five- and twelve-term families, and Vepir and Piezas's factorization-based constructive search are antecedents. MengMath's length-three analysis also supplies an exact closure equation in restricted parameters. Maximal-power uniqueness and bidirectional search are standard ingredients; the guarantee here is the complete rooted criterion at arbitrary specified length, its all-prime constraints and the all-root two-step exclusion. The separate global infinitude claim at every \\(k&gt;5\\), and equal-sum identities without termwise chaining, remain outside this result. The original questions and the precise answers are as fol",
+      "tags": [
+        "perfect powers",
+        "Diophantine chains",
+        "exact closure",
+        "divisor graphs",
+        "valuation constraints"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "Exact rooted closure of cyclic base-exponent chains",
+      "url": "https://zenodo.org/records/25141328"
+    },
+    {
+      "base_direction_id": "mirror_bidirectional_provenance",
+      "candidate_id": "b8707252fa1d224b3077987b",
+      "context_id": "4b5fe55a37a2f9a1cc27328b",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "mirror_bidirectional_provenance::COUNTEREVIDENCE",
+      "direction_title": "Mirrors / bidirectionality / provenance / identifiability [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "bias",
+        "bidirectional"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 5.7083,
+      "source": "zenodo",
+      "source_context_sha256": "b89e60408971b3efb2dcde3126d6cc87ab42d5036a5c489f5e5f22004a06bba9",
+      "source_published": "2026-12-13",
+      "source_updated": "",
+      "summary": "Individuals evaluating their own work outputs, consumption choices, or aesthetic objects frequently suffer from self-endowment bias, halo effects, and sensory immersion, rendering critical flaw detection difficult without external feedback. Meanwhile, formal preference-elicitation methods (e.g., incentivized Becker&ndash;DeGroot&ndash;Marschak auctions or Best&ndash;Worst Scaling) impose excessive procedural friction for rapid everyday self-correction. Extending Mental Pricing Metacognition (MPM) and its bidirectional cost-constraint framework (MPM 2.0), this methodological note systematically proposes and contrasts two price-stress heuristics designed to rupture subjective illusions and induce analytical scrutiny within seconds: (1) The Benchmark-Doubling Method , tailored for evaluators capable of baseline MPM valuation or requiring precision refinement of critical deliverables, which pairs an honest baseline valuation with a doubled counterfactual target to activate prefactual thinking and marginal deficit attribution; and (2) The Tenfold Bargaining Critique Method , a zero-training heuristic for general users that bypasses baseline estimation entirely, captures an existing sticker price or default market reference price, and simulates a seller raising it tenfold&mdash;leveraging everyday bargaining instincts to trigger reason-based rejection and price&ndash;quality expectancy violation. This paper explicitly distinguishes the proposed buyer-side defect-finding and de-enchantment mechanism from supply-side \"10x offer expansion\" exercises in business literature. For high-arousal or highly immersive targets, we further introduce domain-rationalized carrier translations and a personally painful yet gender-neutral everyday financial/commitment escalation protocol to force a state shift from passive sensory absorption to active multidimensional evaluation. A practical workplace micro-case, ethical boundaries, scale-mismatch constraints, and a falsifiable experimental comparison design are presented.",
+      "tags": [
+        "Mental Pricing Metacognition",
+        "Pain of Paying",
+        "Benchmark Doubling",
+        "Tenfold Critique",
+        "Prefactual Thinking",
+        "Reason-Based Rejection",
+        "Expectancy Violation"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "Dual-Path Price Stress Testing for Debiasing Self-Evaluation Filters: Benchmark Doubling and Tenfold Bargaining Critique in Mental Pricing Metacognition",
+      "url": "https://zenodo.org/records/25140575"
+    },
+    {
+      "base_direction_id": "mirror_bidirectional_provenance",
+      "candidate_id": "62db6046665278573338a8b5",
+      "context_id": "7bc80baa9422d7d43dd9df4e",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "mirror_bidirectional_provenance::COUNTEREVIDENCE",
+      "direction_title": "Mirrors / bidirectionality / provenance / identifiability [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "failure",
+        "symmetry"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 5.625,
+      "source": "zenodo",
+      "source_context_sha256": "11a5f6bdebf4190e74e4b1aeaf1f54ba9f863c0f6b217d0d40009735e52dd2c2",
+      "source_published": "2026-12-13",
+      "source_updated": "",
+      "summary": "&nbsp; Action-Research Lessons Learned from a Dis|mis Administrative Incident This book is an action-research study of lessons learned from a dis|mis administrative incident . It uses the incident as a situated case through which to examine how administrative uncertainty, informational asymmetry, technological mediation, institutional inertia, and contested interpretation can affect cognition, expression, dignity, and public trust. The project is guided by the attached work&rsquo;s progression from &ldquo;Fundamental Rights At Risk&rdquo; and &ldquo;On Partiality&rdquo; to &ldquo;On Liberty of Thinking,&rdquo; &ldquo;On Inner Peace &amp; Recensions,&rdquo; &ldquo;Introducing CogOps,&rdquo; &ldquo;On Cognitive Health,&rdquo; and the case studies on judicial impartiality, private affiliations, oath conflict, and SIS&ndash;Schengen transparency. The table of contents therefore provides the project&rsquo;s conceptual route: from rights and institutional balance, through cognition and inner life, towards administrative, technological, and governance risks. The research does not present the personal account as conclusive proof of intentional wrongdoing. Rather, it treats the incident as a source of lessons learned, research questions, provisional concepts, and methodological warnings . The purpose is to distinguish observed events from interpretation, allegation, metaphor, and hypothesis while asking how comparable vulnerabilities might arise in other administrative environments. From rights to cognition The first part of the research begins with fundamental rights and institutional impartiality. In the chapter &ldquo;On Partiality,&rdquo; the attached work states: &ldquo;It is also relational: whenever you are judged, a relationship is involved.&rdquo; This proposition provides an important starting point for action research. An administrative decision is not only a technical act; it occurs within a relationship involving a citizen, a public agent, an institution, a body of law, and a surrounding informational environment. A failure of communication, an absence of reasons, a delay, or an inability to challenge a decision can therefore produce effects extending beyond the immediate administrative matter. The same chapter gives a second guiding image: &ldquo;We are all equal under gravity.&rdquo; Here, the balance functions as a non-technical symbol of equality, impartiality, and the need to prevent power from becoming detached from rights. Within the proposed research, this image is translated into questions about procedural fairness, equal access to information, the visibility of relevant affiliations, and the ability of affected persons to participate meaningfully in decisions concerning them. Liberty of thinking The chapter &ldquo;On Liberty of Thinking&rdquo; provides the closest conceptual foundation for the study of inner ecology. It describes writing and symbolic expression as a means of creating distance from an overwhelming or difficult experience: &ldquo;Being able to formulate, express, and work on things symbolically helps us create emotional distance.&rdquo; This observation is central to the action-research design. Recension, writing, drawing, multilingual expression, and documentary reconstruction are not treated merely as literary devices. They are used as practical research instruments through which an individual experience can be reviewed, organised, questioned, and made accessible to others. The chapter also describes expression as a form of shelter: &ldquo;It was therefore a genuine shelter to be able to express ourselves through this &lsquo;way of the pencil.&rsquo;&rdquo; Adapted to a CERREV-oriented research programme, this becomes a question about the conditions under which citizens and public agents can formulate disagreement without escalation. The research therefore examines whether accessible forms of expression can reduce informational dissonance, support self-correction, and create a more reliable basis",
+      "tags": [],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "Ths Asylum : From Soft Corruption to Disruptive Cognitive Operations: Reaching Inner Peace",
+      "url": "https://zenodo.org/records/25166703"
+    },
+    {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "c2f88dcea856099f160b7915",
+      "context_id": "7a658074fa04ce01924e0ba0",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::COUNTEREVIDENCE",
+      "direction_title": "Cognition / memory / reverse models / representation [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "negative result"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 4.625,
+      "source": "zenodo",
+      "source_context_sha256": "bfbff3f62425ac949da1838d1c4010320131cf126aadb4451083b9105ec08e53",
+      "source_published": "2026-12-13",
+      "source_updated": "",
+      "summary": "A distance predictor may be arbitrarily wrong on a positive-measure region. The decisive issue is whether the searcher knows that region's geometry. We separate this information from a reliability bit available only at the current position. Let a fixed target lie outside a corrupt set \\(B\\subset\\mathbb R^d\\). On its complement the fixed oracle obeys \\(\\operatorname{dist}(p,t)\\le\\lambda(p)\\le c\\operatorname{dist}(p,t)\\); on \\(B\\) its values may be completely arbitrary. Write \\(G=\\mathbb R^d\\setminus B\\), take the start to be \\(0\\), and set \\(D=\\|t\\|\\). The competitive cost is travel to physical contact divided by \\(D&gt;0\\); a target at the start is reached immediately. For each finite grid used by the search, the disclosed geometry identifies the cells meeting \\(G\\) and supplies a point of \\(G\\) in each such cell. It also supplies an initial good-point selector. If \\(\\operatorname{dist}(0,G)&gt;0\\), the selector chooses \\(y\\in G\\) with \\(|y|\\le2\\operatorname{dist}(0,G)\\). If the start lies in \\(\\overline G\\setminus G\\), then for each requested dyadic scale \\(r=2^j\\), \\(j\\in\\mathbb Z\\), it chooses \\(y_r\\in G\\) with \\(\\|y_r\\|\\le r\\). Under this information, a deterministic strategy in \\(d\\ge2\\) has competitive travel \\(O_d(c^{d-1})\\) for known \\(c\\), and \\(O_d(c^d)\\) when the factor is unknown. The start may itself lie in the corrupt region. These bounds include travel to the chosen samples; they do not assert that selecting points in an arbitrary disclosed set is computationally free in a stronger algorithmic model. Without the geometric disclosure, no finite worst-case competitive guarantee exists in dimension at least two, even for the expected cost of randomised search. The obstruction persists for a fixed continuous predictor, a small bounded connected open corrupt region disjoint from the target, verifiable physical contact with the target, and a reliable good/bad bit at every visited point. For any fixed \\(c&gt;1\\), the corrupt region can have arbitrarily small relative volume \\(\\operatorname{vol}(B)/D^d\\), while the target-revealing puncture may shrink independently. A separate construction keeps the good readings exact \\((c=1)\\) and the corrupt region below any fixed positive absolute volume cap, while making its size large relative to \\(D\\). Both mechanisms show why the local bit does not supply the missing geometry; the two volume comparisons are different. In one dimension, a predetermined sweep retains a constant competitive bound when contact is recognisable. One such finite-speed path is \\(p(s)=s\\sin(\\log s)\\) for \\(s&gt;0\\), with \\(p(0)=0\\); it explores both signs at geometrically increasing scales. The claim uses the continuous length model and does not require trusting a reported zero inside \\(B\\). The proof of the positive result modifies grid exploration using actual good samples. The negative result retains one global oracle and a legal target throughout, rather than changing answers adaptively after the path has been chosen. The known upper bound for factor-unknown uncorrupted search is not imported without paying the corruption transfer: the stated unknown-factor bound here remains \\(O_d(c^d)\\). This answers the corrupt-prediction question in Cabello–Giannopoulos, §6 . The contribution is an information-level separation within the original travel-cost model, with both the global disclosure and the weaker local reliability signal stated explicitly.",
+      "tags": [
+        "corrupt predictions",
+        "geometric search",
+        "competitive analysis",
+        "information constraints"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "When disclosed corruption permits geometric search",
+      "url": "https://zenodo.org/records/25144613"
+    },
+    {
+      "base_direction_id": "mirror_bidirectional_provenance",
+      "candidate_id": "9c73e15e0d17454ddc281815",
+      "context_id": "7885ff9b43f9b56a24ef1844",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "mirror_bidirectional_provenance::COUNTEREVIDENCE",
+      "direction_title": "Mirrors / bidirectionality / provenance / identifiability [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "inverse problem"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 4.625,
+      "source": "zenodo",
+      "source_context_sha256": "eb5d1a62bba4b32271f69c70a77f126983d77856269b2f4d50aa3eae0a7c03af",
+      "source_published": "2026-12-13",
+      "source_updated": "",
+      "summary": "We study how accurately the hydraulic conductivity and specific storage of an aquitard can be estimated from a pumping test in the middle aquifer of a three-aquifer system. Drawdown was computed from the exact Laplace-domain solution; accuracy was assessed with the Fisher information matrix and checked by Monte Carlo fitting. The aquitard time constant ranged from 4 to 400 days. At early time, drawdown depends only on the product of the two parameters, which is estimated from a short test (relative standard deviation below 2% after one day with two observation wells in the pumped aquifer), whereas the parameters themselves are not separable. With a measurement error of 5 mm, separate estimation with a relative standard deviation of both parameters below 20% requires a test of at least 0.33–0.43 of the time constant with one observation well in the pumped aquifer, and 0.08–0.11 with an additional well in the adjacent aquifer. For a time constant of 40 days, Monte Carlo fitting confirmed the linear estimate; a very small finite-difference step for the Jacobian gave 3–4 times larger relative standard deviations. As a practical rule, the test should last at least 0.15 of the time constant with an adjacent-aquifer observation well and 0.8 without one, for which the relative standard deviation of both parameters is about 10% (linear estimate, measurement error 5 mm); this is a statistical measure of the scatter of the estimates, not a guaranteed error bound.",
+      "tags": [
+        "pumping test",
+        "aquitard",
+        "specific storage",
+        "parameter estimation",
+        "inverse problem",
+        "multilayer aquifer system",
+        "observation well",
+        "hydraulic conductivity",
+        "test duration",
+        "Monte Carlo method"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "ESTIMATING THE HYDRAULIC CONDUCTIVITY AND SPECIFIC STORAGE OF AN AQUITARD FROM PUMPING TEST DATA",
+      "url": "https://zenodo.org/records/25144794"
+    },
+    {
+      "base_direction_id": "mirror_bidirectional_provenance",
+      "candidate_id": "c2f88dcea856099f160b7915",
+      "context_id": "44c34d80dd585420b24b5041",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "mirror_bidirectional_provenance::COUNTEREVIDENCE",
+      "direction_title": "Mirrors / bidirectionality / provenance / identifiability [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "negative result"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 4.625,
+      "source": "zenodo",
+      "source_context_sha256": "437ecd46874cb6d74cdb0aae1a0362b5b30ca73c515c99ca600c582535fa82f3",
+      "source_published": "2026-12-13",
+      "source_updated": "",
+      "summary": "A distance predictor may be arbitrarily wrong on a positive-measure region. The decisive issue is whether the searcher knows that region's geometry. We separate this information from a reliability bit available only at the current position. Let a fixed target lie outside a corrupt set \\(B\\subset\\mathbb R^d\\). On its complement the fixed oracle obeys \\(\\operatorname{dist}(p,t)\\le\\lambda(p)\\le c\\operatorname{dist}(p,t)\\); on \\(B\\) its values may be completely arbitrary. Write \\(G=\\mathbb R^d\\setminus B\\), take the start to be \\(0\\), and set \\(D=\\|t\\|\\). The competitive cost is travel to physical contact divided by \\(D&gt;0\\); a target at the start is reached immediately. For each finite grid used by the search, the disclosed geometry identifies the cells meeting \\(G\\) and supplies a point of \\(G\\) in each such cell. It also supplies an initial good-point selector. If \\(\\operatorname{dist}(0,G)&gt;0\\), the selector chooses \\(y\\in G\\) with \\(|y|\\le2\\operatorname{dist}(0,G)\\). If the start lies in \\(\\overline G\\setminus G\\), then for each requested dyadic scale \\(r=2^j\\), \\(j\\in\\mathbb Z\\), it chooses \\(y_r\\in G\\) with \\(\\|y_r\\|\\le r\\). Under this information, a deterministic strategy in \\(d\\ge2\\) has competitive travel \\(O_d(c^{d-1})\\) for known \\(c\\), and \\(O_d(c^d)\\) when the factor is unknown. The start may itself lie in the corrupt region. These bounds include travel to the chosen samples; they do not assert that selecting points in an arbitrary disclosed set is computationally free in a stronger algorithmic model. Without the geometric disclosure, no finite worst-case competitive guarantee exists in dimension at least two, even for the expected cost of randomised search. The obstruction persists for a fixed continuous predictor, a small bounded connected open corrupt region disjoint from the target, verifiable physical contact with the target, and a reliable good/bad bit at every visited point. For any fixed \\(c&gt;1\\), the corrupt region can have arbitrarily small relative volume \\(\\operatorname{vol}(B)/D^d\\), while the target-revealing puncture may shrink independently. A separate construction keeps the good readings exact \\((c=1)\\) and the corrupt region below any fixed positive absolute volume cap, while making its size large relative to \\(D\\). Both mechanisms show why the local bit does not supply the missing geometry; the two volume comparisons are different. In one dimension, a predetermined sweep retains a constant competitive bound when contact is recognisable. One such finite-speed path is \\(p(s)=s\\sin(\\log s)\\) for \\(s&gt;0\\), with \\(p(0)=0\\); it explores both signs at geometrically increasing scales. The claim uses the continuous length model and does not require trusting a reported zero inside \\(B\\). The proof of the positive result modifies grid exploration using actual good samples. The negative result retains one global oracle and a legal target throughout, rather than changing answers adaptively after the path has been chosen. The known upper bound for factor-unknown uncorrupted search is not imported without paying the corruption transfer: the stated unknown-factor bound here remains \\(O_d(c^d)\\). This answers the corrupt-prediction question in Cabello–Giannopoulos, §6 . The contribution is an information-level separation within the original travel-cost model, with both the global disclosure and the weaker local reliability signal stated explicitly.",
+      "tags": [
+        "corrupt predictions",
+        "geometric search",
+        "competitive analysis",
+        "information constraints"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "When disclosed corruption permits geometric search",
+      "url": "https://zenodo.org/records/25144613"
+    },
+    {
+      "base_direction_id": "mirror_bidirectional_provenance",
+      "candidate_id": "9a2c1e53e4da719c67ee0224",
+      "context_id": "dd438cb335ddd0eb67b1fcce",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "mirror_bidirectional_provenance::COUNTEREVIDENCE",
+      "direction_title": "Mirrors / bidirectionality / provenance / identifiability [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "counterexample"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 4.5833,
+      "source": "zenodo",
+      "source_context_sha256": "99edd50cda6349edca7902205a37df2291ee1ad698c0bd9d7cecca53ee5cde16",
+      "source_published": "2026-12-13",
+      "source_updated": "",
+      "summary": "The published power-graph reconstruction routine has mixed behaviour on inputs outside its promise: some non-power graphs are reconstructed, while others are not. This answers Cameron's March 2026 question under \"Reconstructing directions\" . Reconstruction means that the returned digraph has the supplied undirected graph as its shadow; it does not require a group realising that digraph. For every \\(n\\ge3\\), the routine of Bubboloni–Pinzauti, Algorithms 1, 3 and 4 succeeds on the star \\(K_{1,n-1}\\). Each leaf is a singleton closed-neighbourhood class, and the algorithm outputs exactly the arcs from leaves to the universal centre. A star is a finite-group power graph precisely when its order is a power of two: every nonidentity group element must be an involution, so the group is elementary Abelian. Thus every other star order supplies a successful non-power input, beginning with \\(P_3\\). In contrast, for \\[ \\Gamma_n=K_2\\vee\\overline{K_{n-2}},\\qquad n\\ge5, \\] there are exactly two universal vertices. The routine selects its generalised-quaternion branch. If \\(n\\) is not a power of two, that group does not exist. If \\(n=2^k\\ge8\\), the quaternion power graph contains adjacent non-universal inverse elements, whereas the non-universal part of \\(\\Gamma_n\\) is independent. Hence the returned shadow is wrong in every remaining case. These inputs are themselves non-power graphs. The behaviour can also depend on traversal order. For the cone \\(K_1\\vee P_4\\), label the path vertices \\(a,b,d,e\\) in path order. Traversals \\((a,b,d,e)\\) and \\((a,d,b,e)\\) yield respectively a nontransitive and a transitive orientation, both with the correct shadow. Each path edge points from its earlier to its later vertex, and every path vertex points to the cone vertex. The two outputs cannot be isomorphic. The statements use the intended, type-correct partition update in Algorithm 4: adjoining a block \\(C\\) means taking the union with \\(\\{C\\}\\), not with the elements of \\(C\\). The separate within-block accumulator issue is immaterial to the singleton-block witnesses. The pseudocode is in the arXiv supplement, not a journal appendix. No new recognition test is inserted into the algorithm, and its correctness on genuine power graphs is unaffected.",
+      "tags": [
+        "power graph",
+        "graph reconstruction",
+        "promise problem",
+        "directed graph",
+        "counterexample"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "Power-graph reconstruction outside its input promise",
+      "url": "https://zenodo.org/records/25141341"
+    },
+    {
+      "base_direction_id": "mirror_bidirectional_provenance",
+      "candidate_id": "5e845ca4018dec8634e47487",
+      "context_id": "a434d33936c66c2766b0f5f5",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "mirror_bidirectional_provenance::COUNTEREVIDENCE",
+      "direction_title": "Mirrors / bidirectionality / provenance / identifiability [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "counterexample"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 4.5833,
+      "source": "zenodo",
+      "source_context_sha256": "6ccdc9784be9e6dc422675aede7c162ce2d8d0c71833f2a3b31b31857329cdf5",
+      "source_published": "2026-12-13",
+      "source_updated": "",
+      "summary": "An irreducible simultaneous Parikh transformation need not separate ordinary ME classes. A ten-letter counterexample gives both a short explicit path and exact minimality, resolving the conjecture at its smallest possible scale. On the ordered alphabet a&lt;b&lt;c, ordinary ME equivalence is generated in any context by E1: ac↔ca, and E2: \\(\\alpha b x b\\alpha\\leftrightarrow b\\alpha x\\alpha b\\), where α∈{a,c} and x uses only α,b. In the simultaneous convention, reducibility of a (2·2) step means a decomposition into two (2·1) steps; it is distinct from irreducibility defined through shortest paths in Salomaa's larger rewrite graph. The length-10 words \\(w=\\mathtt{cbbaacbcab}\\) and \\(v=\\mathtt{bcabaccbba}\\) are related by an irreducible simultaneous \\((2\\cdot2)\\) transformation, but they are ME-equivalent. This disproves the proposed separation between irreducible simultaneous transformations and ordinary ME equivalence. Length 10 is the smallest possible counterexample, and the shortest ME path between this pair has ten steps. The simultaneous transformation exchanges the four disjoint adjacent pairs beginning at positions \\(1,3,7,9\\). The two paired operations change the \\(abc\\) count by \\(-2,+2\\), so their combined action preserves the matrix. A reduction to two separate matrix-preserving paired steps is impossible: eight changed positions force precisely these supports, and each relevant interior contains the third letter. Nevertheless the following legal ME path exists: \\[\\begin{aligned} \\mathtt{cbbaacbcab}&amp;\\to\\mathtt{cbbacabcab}\\to\\mathtt{cbbcaabcab}\\to\\mathtt{bccbaabcab}\\\\ &amp;\\to\\mathtt{bccabbacab}\\to\\mathtt{bcacbbacab}\\to\\mathtt{bcacbbcaab}\\\\ &amp;\\to\\mathtt{bcabccbaab}\\to\\mathtt{bcabccabba}\\to\\mathtt{bcabcacbba}\\to\\mathtt{bcabaccbba}. \\end{aligned}\\] It contains six adjacent \\(ac\\) swaps and four ordinary paired swaps with empty interiors. Four disjoint adjacent pairs require at least eight positions. The exact finite enumeration leaves 4 ordered candidates at length 8 and 44 at length 9 after necessary matrix and two-step-reducibility filters; exact ME reachability excludes all of them. Breadth-first distance is 10 for the displayed pair. These two minimality assertions use the exhaustive finite certificate, while the negative answer and arbitrary-context extension already follow from the explicit proof and path. Arbitrary identical left and right contexts preserve this counterexample and its legal path; shortestness is asserted only for the displayed pair and the global minimum counterexample length. Ordinary ME equivalence allows a single adjacent \\(ac\\) swap. It is therefore distinct from strong elementary equivalence, where every step is a paired swap. Teh–Atanasiu Theorem 5.6 already excludes replacement using only paired E2 transformations. The counterexample exploits the additional E1 moves admitted by ordinary ME equivalence and therefore does not contradict that theorem. This addresses Teh–Atanasiu Conjecture 6.1: are irreducible simultaneous (2·2) transformations never ME-equivalent? .",
+      "tags": [
+        "Parikh matrices",
+        "ME equivalence",
+        "counterexample",
+        "simultaneous transformations",
+        "minimality"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "A shortest irreducible double transformation within an ME class",
+      "url": "https://zenodo.org/records/25141337"
+    },
+    {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "5e845ca4018dec8634e47487",
+      "context_id": "93f09771895cb793b508e931",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::COUNTEREVIDENCE",
+      "direction_title": "Cognition / memory / reverse models / representation [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "counterexample"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 4.5833,
+      "source": "zenodo",
+      "source_context_sha256": "1d2e160c95e227e9797a6185b15cb7c287ad51082b583634dca17882b497c180",
+      "source_published": "2026-12-13",
+      "source_updated": "",
+      "summary": "An irreducible simultaneous Parikh transformation need not separate ordinary ME classes. A ten-letter counterexample gives both a short explicit path and exact minimality, resolving the conjecture at its smallest possible scale. On the ordered alphabet a&lt;b&lt;c, ordinary ME equivalence is generated in any context by E1: ac↔ca, and E2: \\(\\alpha b x b\\alpha\\leftrightarrow b\\alpha x\\alpha b\\), where α∈{a,c} and x uses only α,b. In the simultaneous convention, reducibility of a (2·2) step means a decomposition into two (2·1) steps; it is distinct from irreducibility defined through shortest paths in Salomaa's larger rewrite graph. The length-10 words \\(w=\\mathtt{cbbaacbcab}\\) and \\(v=\\mathtt{bcabaccbba}\\) are related by an irreducible simultaneous \\((2\\cdot2)\\) transformation, but they are ME-equivalent. This disproves the proposed separation between irreducible simultaneous transformations and ordinary ME equivalence. Length 10 is the smallest possible counterexample, and the shortest ME path between this pair has ten steps. The simultaneous transformation exchanges the four disjoint adjacent pairs beginning at positions \\(1,3,7,9\\). The two paired operations change the \\(abc\\) count by \\(-2,+2\\), so their combined action preserves the matrix. A reduction to two separate matrix-preserving paired steps is impossible: eight changed positions force precisely these supports, and each relevant interior contains the third letter. Nevertheless the following legal ME path exists: \\[\\begin{aligned} \\mathtt{cbbaacbcab}&amp;\\to\\mathtt{cbbacabcab}\\to\\mathtt{cbbcaabcab}\\to\\mathtt{bccbaabcab}\\\\ &amp;\\to\\mathtt{bccabbacab}\\to\\mathtt{bcacbbacab}\\to\\mathtt{bcacbbcaab}\\\\ &amp;\\to\\mathtt{bcabccbaab}\\to\\mathtt{bcabccabba}\\to\\mathtt{bcabcacbba}\\to\\mathtt{bcabaccbba}. \\end{aligned}\\] It contains six adjacent \\(ac\\) swaps and four ordinary paired swaps with empty interiors. Four disjoint adjacent pairs require at least eight positions. The exact finite enumeration leaves 4 ordered candidates at length 8 and 44 at length 9 after necessary matrix and two-step-reducibility filters; exact ME reachability excludes all of them. Breadth-first distance is 10 for the displayed pair. These two minimality assertions use the exhaustive finite certificate, while the negative answer and arbitrary-context extension already follow from the explicit proof and path. Arbitrary identical left and right contexts preserve this counterexample and its legal path; shortestness is asserted only for the displayed pair and the global minimum counterexample length. Ordinary ME equivalence allows a single adjacent \\(ac\\) swap. It is therefore distinct from strong elementary equivalence, where every step is a paired swap. Teh–Atanasiu Theorem 5.6 already excludes replacement using only paired E2 transformations. The counterexample exploits the additional E1 moves admitted by ordinary ME equivalence and therefore does not contradict that theorem. This addresses Teh–Atanasiu Conjecture 6.1: are irreducible simultaneous (2·2) transformations never ME-equivalent? .",
+      "tags": [
+        "Parikh matrices",
+        "ME equivalence",
+        "counterexample",
+        "simultaneous transformations",
+        "minimality"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "A shortest irreducible double transformation within an ME class",
+      "url": "https://zenodo.org/records/25141337"
+    },
+    {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "9a2c1e53e4da719c67ee0224",
+      "context_id": "0b507789e28d310f0635c3bc",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::COUNTEREVIDENCE",
+      "direction_title": "Cognition / memory / reverse models / representation [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "counterexample"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 4.5833,
+      "source": "zenodo",
+      "source_context_sha256": "ffbcceefa9c8efe12fb2d766916b82f3f926b582d9fc99f64050ce15df3d6062",
+      "source_published": "2026-12-13",
+      "source_updated": "",
+      "summary": "The published power-graph reconstruction routine has mixed behaviour on inputs outside its promise: some non-power graphs are reconstructed, while others are not. This answers Cameron's March 2026 question under \"Reconstructing directions\" . Reconstruction means that the returned digraph has the supplied undirected graph as its shadow; it does not require a group realising that digraph. For every \\(n\\ge3\\), the routine of Bubboloni–Pinzauti, Algorithms 1, 3 and 4 succeeds on the star \\(K_{1,n-1}\\). Each leaf is a singleton closed-neighbourhood class, and the algorithm outputs exactly the arcs from leaves to the universal centre. A star is a finite-group power graph precisely when its order is a power of two: every nonidentity group element must be an involution, so the group is elementary Abelian. Thus every other star order supplies a successful non-power input, beginning with \\(P_3\\). In contrast, for \\[ \\Gamma_n=K_2\\vee\\overline{K_{n-2}},\\qquad n\\ge5, \\] there are exactly two universal vertices. The routine selects its generalised-quaternion branch. If \\(n\\) is not a power of two, that group does not exist. If \\(n=2^k\\ge8\\), the quaternion power graph contains adjacent non-universal inverse elements, whereas the non-universal part of \\(\\Gamma_n\\) is independent. Hence the returned shadow is wrong in every remaining case. These inputs are themselves non-power graphs. The behaviour can also depend on traversal order. For the cone \\(K_1\\vee P_4\\), label the path vertices \\(a,b,d,e\\) in path order. Traversals \\((a,b,d,e)\\) and \\((a,d,b,e)\\) yield respectively a nontransitive and a transitive orientation, both with the correct shadow. Each path edge points from its earlier to its later vertex, and every path vertex points to the cone vertex. The two outputs cannot be isomorphic. The statements use the intended, type-correct partition update in Algorithm 4: adjoining a block \\(C\\) means taking the union with \\(\\{C\\}\\), not with the elements of \\(C\\). The separate within-block accumulator issue is immaterial to the singleton-block witnesses. The pseudocode is in the arXiv supplement, not a journal appendix. No new recognition test is inserted into the algorithm, and its correctness on genuine power graphs is unaffected.",
+      "tags": [
+        "power graph",
+        "graph reconstruction",
+        "promise problem",
+        "directed graph",
+        "counterexample"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "Power-graph reconstruction outside its input promise",
+      "url": "https://zenodo.org/records/25141341"
+    },
+    {
+      "base_direction_id": "mirror_bidirectional_provenance",
+      "candidate_id": "b8707252fa1d224b3077987b",
+      "context_id": "5b9d2cb74c002d73f75a74d4",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "mirror_bidirectional_provenance::CONTROL",
+      "direction_title": "Mirrors / bidirectionality / provenance / identifiability [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "baseline",
+        "benchmark",
+        "bidirectional"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 13.25,
+      "source": "zenodo",
+      "source_context_sha256": "734cf2a67d790416e4067b41a705acd205a899f5a52df4683de3ba9d55a9c439",
+      "source_published": "2026-12-13",
+      "source_updated": "",
+      "summary": "Individuals evaluating their own work outputs, consumption choices, or aesthetic objects frequently suffer from self-endowment bias, halo effects, and sensory immersion, rendering critical flaw detection difficult without external feedback. Meanwhile, formal preference-elicitation methods (e.g., incentivized Becker&ndash;DeGroot&ndash;Marschak auctions or Best&ndash;Worst Scaling) impose excessive procedural friction for rapid everyday self-correction. Extending Mental Pricing Metacognition (MPM) and its bidirectional cost-constraint framework (MPM 2.0), this methodological note systematically proposes and contrasts two price-stress heuristics designed to rupture subjective illusions and induce analytical scrutiny within seconds: (1) The Benchmark-Doubling Method , tailored for evaluators capable of baseline MPM valuation or requiring precision refinement of critical deliverables, which pairs an honest baseline valuation with a doubled counterfactual target to activate prefactual thinking and marginal deficit attribution; and (2) The Tenfold Bargaining Critique Method , a zero-training heuristic for general users that bypasses baseline estimation entirely, captures an existing sticker price or default market reference price, and simulates a seller raising it tenfold&mdash;leveraging everyday bargaining instincts to trigger reason-based rejection and price&ndash;quality expectancy violation. This paper explicitly distinguishes the proposed buyer-side defect-finding and de-enchantment mechanism from supply-side \"10x offer expansion\" exercises in business literature. For high-arousal or highly immersive targets, we further introduce domain-rationalized carrier translations and a personally painful yet gender-neutral everyday financial/commitment escalation protocol to force a state shift from passive sensory absorption to active multidimensional evaluation. A practical workplace micro-case, ethical boundaries, scale-mismatch constraints, and a falsifiable experimental comparison design are presented.",
+      "tags": [
+        "Mental Pricing Metacognition",
+        "Pain of Paying",
+        "Benchmark Doubling",
+        "Tenfold Critique",
+        "Prefactual Thinking",
+        "Reason-Based Rejection",
+        "Expectancy Violation"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "Dual-Path Price Stress Testing for Debiasing Self-Evaluation Filters: Benchmark Doubling and Tenfold Bargaining Critique in Mental Pricing Metacognition",
+      "url": "https://zenodo.org/records/25140575"
+    },
+    {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "a55aea2ced363eff3109a64c",
+      "context_id": "cae6bc5224294d8b972e4d87",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::CONTROL",
+      "direction_title": "Cognition / memory / reverse models / representation [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "baseline",
+        "control",
+        "representation"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 10.2083,
+      "source": "zenodo",
+      "source_context_sha256": "b88f9cb83ba118fcf3cd5ca3fef2308b015b16acebcff50ff5a1ab9896352ce7",
+      "source_published": "2026-12-13",
+      "source_updated": "",
+      "summary": "The degree distribution of a spherical random polytope approaches the planar Poisson–Voronoi degree law at the sharp order \\(n^{-1}\\) in total variation. This quantifies the relation asked about in the original preprint and in Akopyan–Edelsbrunner–Nikitenko, Section 9, question 7 . The finite spherical law differs from the planar law at every sample size. Let \\(X_n\\) be the convex hull of \\(n\\ge4\\) independent uniform points on the unit sphere \\(S^2\\), and let \\(D_n\\) be the degree of a uniformly selected vertex. Every sampled point is exposed by its tangent plane, so selecting a sampled label gives the same law. Let \\(D_\\infty\\) be the number of sides of the typical planar Poisson–Voronoi cell under its Palm law. There are constants \\(0&lt;c&lt;C&lt;\\infty\\) such that \\[ \\frac cn\\le d_{\\mathrm{TV}}\\bigl(\\mathcal L(D_n),\\mathcal L(D_\\infty)\\bigr) \\le\\frac Cn. \\] The assertion controls the whole degree distribution. It does not specify the leading total-variation constant or a relative error for rare degrees growing together with \\(n\\). An explicit finite-probability representation supplies the computational baseline. Rotate the chosen vertex to the north pole and stereographically project the other \\(M=n-1\\) points. The degree is the number of vertices in their planar hull, and their density is \\[ \\mu(dx)=\\frac{dx}{\\pi(1+|x|^2)^2}. \\] For \\(3\\le k\\le M\\), let \\(\\mathcal D_k\\) be the set of tuples in counterclockwise order around a strictly convex \\(k\\)-gon, and let \\(m(x_1,\\ldots,x_k)\\) be its \\(\\mu\\)-mass. Then \\[ \\mathbb P(D_n=k)= \\binom Mk(k-1)! \\int_{\\mathcal D_k}m(x_1,\\ldots,x_k)^{M-k}\\prod_{i=1}^k\\mu(dx_i). \\] The mass is an elementary sum of edge contributions. For an oriented edge \\(a\\to b\\), let \\(\\tau=(b-a)/|b-a|\\), let \\(\\eta=(\\tau_2,-\\tau_1)\\) be the outward normal, and put \\(d=a\\cdot\\eta\\). Its contribution is \\[ \\frac{d}{2\\pi\\sqrt{1+d^2}} \\left[ \\arctan\\frac{b\\cdot\\tau}{\\sqrt{1+d^2}} -\\arctan\\frac{a\\cdot\\tau}{\\sqrt{1+d^2}} \\right]. \\] The signed value of \\(d\\) makes the formula valid when the origin lies outside the polygon. A radial probability coordinate and rotational invariance turn the integral into a bounded-cube quadrature of dimension \\(2k-1\\). The finite-law identification follows from Kabluchko–Thäle, Theorem 2.3 , together with classical conditioning on hull probability content. Geisz–Peterson–Shonkwiler, Sections 3–4 and Theorem 1.3 , supplies the projection, edge primitive and exact \\(n=6\\) values. These ingredients are inherited. The quantitative advance compares the finite point process with the Poisson hull of intensity \\(g(y)=1/(\\pi|y|^4)\\), whose polar corresponds to the planar Palm cell. Scale the \\(M\\) finite points by \\(M^{-1/2}\\), and inspect points outside radius \\(j^{-1/2}\\). Under the Poisson law their count is \\(K_j\\sim\\mathrm{Poisson}(j)\\). The finite-to-Poisson density ratio \\(L_j\\) obeys the one-sided bound \\[ (1-L_j)_+\\le \\frac{K_j(K_j-1)/2+2jK_j}{M}. \\] Four occupied sectors in a surrounding annulus certify that all discarded interior points lie inside the retained hull. Using the first successful level gives an exponentially decaying localisation cost and sums the displayed deficit to \\(O(M^{-1})\\), without a logarithmic loss from fixing a deterministic cutoff. For the lower bound, Euler's formula gives \\(\\mathbb E D_n=6-12/n\\), whereas \\(\\mathbb E D_\\infty=6\\). A mean difference alone would not control total variation for unbounded degrees. The same localisation estimate additionally shows that the large-degree contribution to the positive mass deficit is uniformly negligible on the \\(1/n\\) scale. The remaining finite set of degrees must therefore carry a total-variation difference of order \\(1/n\\). An additional configuration integral records the joint empirical degree counts by testing supporting triples on the same sampled hull. It preserves their dependence; the counts are not modelled as multinomial observations. Qualitative convergence and moment convergence are established ",
+      "tags": [
+        "spherical random polytope",
+        "vertex degree",
+        "Poisson–Voronoi cell",
+        "total variation",
+        "beta-prime hull",
+        "finite-size correction"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "A sharp finite-size comparison for spherical random-polytope degrees",
+      "url": "https://zenodo.org/records/25144525"
+    },
+    {
+      "base_direction_id": "mirror_bidirectional_provenance",
+      "candidate_id": "cc8d685464714e54800f06c9",
+      "context_id": "317a4d967aed802212ab2910",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "mirror_bidirectional_provenance::CONTROL",
+      "direction_title": "Mirrors / bidirectionality / provenance / identifiability [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "baseline",
+        "calibration",
+        "provenance"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 10.2083,
+      "source": "zenodo",
+      "source_context_sha256": "94f06e7cce8f39467c196910eb5e46178c48d224570d6c18e7076c3f29e1aba7",
+      "source_published": "2026-12-13",
+      "source_updated": "",
+      "summary": "This deposit accompanies the manuscript \"A provenance-first architecture for clinical acoustic voice analysis\" (PhonaLab platform). It contains the provenance and adjudication evidence behind the reference-value audit reported in the paper, and nothing else &mdash; no source code, implementation details, patient data, or audio. Contents: &nbsp;citation-register-public.yaml &mdash; the citation register: one entry per user-facing reference value (measure &times; threshold role &times; language) with its source, source pipeline (software, version, settings, speech task, language), measure kind, compatibility class, baseline citation status, disposition, and a short adjudication note. The header defines the fields, the compatibility rule, and the classes. audit-public.csv &mdash; the same register as a table (71 rows; the 23 rows with in_baseline and rendered both true are the audited baseline population). audit-summary.txt &mdash; counts derived from the register (baseline population by class, disposition, source status, and citation status; currently displayed values by class and measure kind). README.md &mdash; manifest mapping each file to its place in the manuscript, plus notes and license. Baseline release audited: 2026-07-17. The PVQD recordings referenced by the internal calibrations are not redistributed here; they are identified by their public file identifiers.",
+      "tags": [
+        "acoustic voice analysis",
+        "voice quality",
+        "clinical software",
+        "provenance",
+        "reference values"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "Reference-value provenance audit and citation register for PhonaLab, a clinical acoustic voice analysis platform",
+      "url": "https://zenodo.org/records/25140448"
+    },
+    {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "e987ac8d6f1962eba80b2d30",
+      "context_id": "e751ca31af64ff63ce2be7fe",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::CONTROL",
+      "direction_title": "Cognition / memory / reverse models / representation [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "baseline",
+        "calibration",
+        "control"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 10.0833,
+      "source": "zenodo",
+      "source_context_sha256": "56da6c713a38163032eca794140ae7c4967650ae7fa67dbd37fdd844d720e947",
+      "source_published": "2026-12-13",
+      "source_updated": "",
+      "summary": "Code, results and trained models for the article Where is the sex signal in maxillary occlusal photographs? A segmentation-guided, shortcut-controlled deep learning study (Sadik O, El Moutaouakkil A, Bourzgui F; BMC Oral Health, 2026). The study estimates biological sex from 742 maxillary occlusal photographs (530 female, 212 male). It tests which image content carries the signal. The analysis includes an acquisition-shortcut audit, patient-grouped partitions, teeth and palate segmentation, five input variants (full photograph, dental arch, teeth, arch silhouette, palate), four deep architectures and an elliptic-Fourier shape baseline, calibration, split-conformal abstention, region occlusion, quantitative Grad-CAM, robustness tests and a search for same-patient photographs across partitions. Files oralphoto-code.zip : the complete pipeline in Python, the configuration used in the article, the annotation tool and a Colab notebook (MIT licence). oralphoto-results.zip : data splits and labels identified by anonymous ids, per-photograph predictions of every experiment and fold, training logs, robustness, occlusion and Grad-CAM region outputs, tables, chart figures, the acquisition audit and the revision checks. models_&lt;experiment&gt;.zip : trained weights of the five cross-validation fold models of each experiment. For the DINOv2 linear-probe experiments only the trained head is stored; tools/restore_full_checkpoint.py rebuilds the full checkpoints from the public DINOv2 weights. segmenter.pt : the Lite R-ASPP MobileNetV3-Large teeth and palate segmentation network. MD5SUMS.txt : checksums. The photographs are not included. They are patient records whose use is restricted by the ethics approval (CCTD Ibn Rochd, Casablanca). They are available from the corresponding author on reasonable request, subject to approval by the ethics committee. No photograph, mask, original file name or acquisition date is contained in this record. Contact: Oussama Sadik, sadik.o837@ucd.ac.ma",
+      "tags": [
+        "forensic odontology",
+        "sex estimation",
+        "intraoral photography",
+        "deep learning",
+        "shortcut learning",
+        "explainable artificial intelligence",
+        "conformal prediction"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "Where is the sex signal in maxillary occlusal photographs? Code, results and trained models",
+      "url": "https://zenodo.org/records/25166042"
+    },
+    {
+      "base_direction_id": "mirror_bidirectional_provenance",
+      "candidate_id": "e987ac8d6f1962eba80b2d30",
+      "context_id": "7d7f4ec691f4bdee5efdd3a7",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "mirror_bidirectional_provenance::CONTROL",
+      "direction_title": "Mirrors / bidirectionality / provenance / identifiability [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "baseline",
+        "calibration",
+        "control"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 10.0833,
+      "source": "zenodo",
+      "source_context_sha256": "fdb3c5a7484b3ab9253302800eae7d3131e47961bd7573859765e54990e4fe63",
+      "source_published": "2026-12-13",
+      "source_updated": "",
+      "summary": "Code, results and trained models for the article Where is the sex signal in maxillary occlusal photographs? A segmentation-guided, shortcut-controlled deep learning study (Sadik O, El Moutaouakkil A, Bourzgui F; BMC Oral Health, 2026). The study estimates biological sex from 742 maxillary occlusal photographs (530 female, 212 male). It tests which image content carries the signal. The analysis includes an acquisition-shortcut audit, patient-grouped partitions, teeth and palate segmentation, five input variants (full photograph, dental arch, teeth, arch silhouette, palate), four deep architectures and an elliptic-Fourier shape baseline, calibration, split-conformal abstention, region occlusion, quantitative Grad-CAM, robustness tests and a search for same-patient photographs across partitions. Files oralphoto-code.zip : the complete pipeline in Python, the configuration used in the article, the annotation tool and a Colab notebook (MIT licence). oralphoto-results.zip : data splits and labels identified by anonymous ids, per-photograph predictions of every experiment and fold, training logs, robustness, occlusion and Grad-CAM region outputs, tables, chart figures, the acquisition audit and the revision checks. models_&lt;experiment&gt;.zip : trained weights of the five cross-validation fold models of each experiment. For the DINOv2 linear-probe experiments only the trained head is stored; tools/restore_full_checkpoint.py rebuilds the full checkpoints from the public DINOv2 weights. segmenter.pt : the Lite R-ASPP MobileNetV3-Large teeth and palate segmentation network. MD5SUMS.txt : checksums. The photographs are not included. They are patient records whose use is restricted by the ethics approval (CCTD Ibn Rochd, Casablanca). They are available from the corresponding author on reasonable request, subject to approval by the ethics committee. No photograph, mask, original file name or acquisition date is contained in this record. Contact: Oussama Sadik, sadik.o837@ucd.ac.ma",
+      "tags": [
+        "forensic odontology",
+        "sex estimation",
+        "intraoral photography",
+        "deep learning",
+        "shortcut learning",
+        "explainable artificial intelligence",
+        "conformal prediction"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "Where is the sex signal in maxillary occlusal photographs? Code, results and trained models",
+      "url": "https://zenodo.org/records/25166042"
+    },
+    {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "f01efc764150a027e22be752",
+      "context_id": "fc97f889fea895bc93216bb7",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::CONTROL",
+      "direction_title": "Cognition / memory / reverse models / representation [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "benchmark",
+        "replication"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 8.8333,
+      "source": "zenodo",
+      "source_context_sha256": "f3c1b734c018a57f228562d46640f34f58cdcc7fe7f668513d1b110f03db26a6",
+      "source_published": "2026-12-13",
+      "source_updated": "",
+      "summary": "This research replication package accompanies the manuscript entitled &ldquo;Digital Access, Labour Productivity Catch-up and Structural Transformation: Policy Evidence from Japan and Thailand&rdquo; , prepared for submission to Japan and the World Economy (Elsevier). The study investigates the relationship between digital access, labour productivity catch-up and structural transformation in Japan and Thailand using secondary data from the World Bank&rsquo;s World Development Indicators (WDI) and the Economic Transformation Database (ETD). The analytical framework integrates comparative growth accounting, sectoral shift&ndash;share decomposition, exploratory econometric modelling, rolling-origin forecasting, bootstrap simulations and conditional economic policy scenarios. The empirical findings indicate that Thailand&rsquo;s labour productivity relative to Japan increased from 27.47% in 2000 to 45.08% in 2025. Cross-source sectoral decomposition for 2000&ndash;2018 reveals substantially larger within-sector productivity contributions in Thailand, whereas Japan&rsquo;s midpoint labour reallocation contribution remains sensitive to sectoral aggregation. Changes in internet use are not statistically significant at the 5% level across the reported main regression specifications. Historical-growth forecasts reduce mean absolute error by 13.72% relative to a constant-ratio benchmark. Conditional policy scenarios suggest that Thailand&rsquo;s labour productivity could reach between 42.89% and 53.66% of Japan&rsquo;s productivity level by 2030 under alternative growth assumptions. The study also reports 1,200,000 bootstrap simulation paths to examine forecasting uncertainty and sensitivity. Contents of the replication package: Original and processed secondary research data Sectoral productivity and shift&ndash;share decomposition results Econometric estimates and robustness diagnostics ARIMA, exponential smoothing and benchmark forecasting results Bootstrap simulation results and conditional policy scenarios Python computational code Publication-quality figures in PNG format Supplementary research materials README documentation, file mapping and SHA-256 checksums The package is designed to promote research transparency, computational reproducibility, open science and evidence-informed economic policymaking. It provides supporting materials for researchers, policymakers and academic institutions interested in digital transformation, human capital development, labour productivity and structural economic change in Asia. The reported accounting contributions, exploratory statistical associations and conditional forecasts should not be interpreted as identified causal policy effects. The redistribution and reuse of third-party source data remain subject to the original data providers&rsquo; applicable terms and conditions. Authors: Kwanruetai Boonyasana Faculty of Business Administration, Rajamangala University of Technology Phra Nakhon, Thailand. Suppanunta Romprasert (Corresponding Author) Faculty of Economics, Srinakharinwirot University, Thailand. Keywords: Digital access; Labour productivity; Productivity catch-up; Structural transformation; Digital economy; Economic policy; Shift&ndash;share decomposition; Econometric modelling; Forecasting; Japan; Thailand; Open science; Reproducibility. JEL Classification: O33, O47, J24, O53, C53.",
+      "tags": [],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "Digital Access, Labour Productivity Catch-up and Structural Transformation: Policy Evidence from Japan and Thailand — Research Data, Computational Code and Replication Package",
+      "url": "https://zenodo.org/records/25140813"
+    },
+    {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "82d3e0d9d1345ba54c13d224",
+      "context_id": "e2f81865d4c5373319553e91",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::CONTROL",
+      "direction_title": "Cognition / memory / reverse models / representation [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "benchmark",
+        "replication"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 8.8333,
+      "source": "zenodo",
+      "source_context_sha256": "390cac482e20fdad7d7bfae0edb76cc00aa70435ba5298a7d1078aa5b1248395",
+      "source_published": "2026-12-13",
+      "source_updated": "",
+      "summary": "Code, frozen prompts, and item-level outputs for the study \"Sensitivity Is Not Fragility: Decomposing Prompt Effects in Instruction-Tuned and Base Language Models\". Version 3.0 contains the experiments reported in the journal version of the paper. All models were run again on one system (NVIDIA GB10), each in bfloat16 and with 4-bit NF4 weights. neurocomputing_v3.0.zip holds the inference and analysis scripts, the frozen prompts (850 discovery items and 2,072 replication items from MultiNLI, BIG-Bench Hard date understanding, and ARC-Challenge, and an instruction pool), the item-level outputs of 23 models and of further weight formats, the logit-lens arrays, all analysis files, the tables, and the figures. Start with neurocomputing_v3/README.md. The two other archives are kept from earlier versions and are superseded: llm-prompt-perturbation-audit-v1.0.zip (original experiment and first part of the extension study) and neurocomputing_extension_v2.3.zip (complete earlier extension study, used in the paper only for a comparison with an independent implementation). The benchmark texts in the item files remain under the licences of MultiNLI, BIG-Bench Hard, and ARC.",
+      "tags": [
+        "prompt sensitivity",
+        "large language models",
+        "robustness",
+        "instruction tuning",
+        "perturbation",
+        "evaluation"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "Code and item-level outputs for \"Sensitivity Is Not Fragility: Decomposing Prompt Effects in Instruction-Tuned and Base Language Models\"",
+      "url": "https://zenodo.org/records/25126335"
+    },
+    {
+      "base_direction_id": "mirror_bidirectional_provenance",
+      "candidate_id": "82d3e0d9d1345ba54c13d224",
+      "context_id": "4a4a7c707f7adaac955a6968",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "mirror_bidirectional_provenance::CONTROL",
+      "direction_title": "Mirrors / bidirectionality / provenance / identifiability [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "benchmark",
+        "replication"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 8.8333,
+      "source": "zenodo",
+      "source_context_sha256": "6e6b64c7046696fb14c6ebd3427695a2e4f973e34dc05aef1f606f49296d66ca",
+      "source_published": "2026-12-13",
+      "source_updated": "",
+      "summary": "Code, frozen prompts, and item-level outputs for the study \"Sensitivity Is Not Fragility: Decomposing Prompt Effects in Instruction-Tuned and Base Language Models\". Version 3.0 contains the experiments reported in the journal version of the paper. All models were run again on one system (NVIDIA GB10), each in bfloat16 and with 4-bit NF4 weights. neurocomputing_v3.0.zip holds the inference and analysis scripts, the frozen prompts (850 discovery items and 2,072 replication items from MultiNLI, BIG-Bench Hard date understanding, and ARC-Challenge, and an instruction pool), the item-level outputs of 23 models and of further weight formats, the logit-lens arrays, all analysis files, the tables, and the figures. Start with neurocomputing_v3/README.md. The two other archives are kept from earlier versions and are superseded: llm-prompt-perturbation-audit-v1.0.zip (original experiment and first part of the extension study) and neurocomputing_extension_v2.3.zip (complete earlier extension study, used in the paper only for a comparison with an independent implementation). The benchmark texts in the item files remain under the licences of MultiNLI, BIG-Bench Hard, and ARC.",
+      "tags": [
+        "prompt sensitivity",
+        "large language models",
+        "robustness",
+        "instruction tuning",
+        "perturbation",
+        "evaluation"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "Code and item-level outputs for \"Sensitivity Is Not Fragility: Decomposing Prompt Effects in Instruction-Tuned and Base Language Models\"",
+      "url": "https://zenodo.org/records/25126335"
+    },
+    {
+      "base_direction_id": "mirror_bidirectional_provenance",
+      "candidate_id": "f01efc764150a027e22be752",
+      "context_id": "31ad75a284cbe540bd962eeb",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "mirror_bidirectional_provenance::CONTROL",
+      "direction_title": "Mirrors / bidirectionality / provenance / identifiability [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "benchmark",
+        "replication"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 8.8333,
+      "source": "zenodo",
+      "source_context_sha256": "e5b31532cb668c0fd4ed65ed0cb74531d815aea7a320594c39c3edebb711afb7",
+      "source_published": "2026-12-13",
+      "source_updated": "",
+      "summary": "This research replication package accompanies the manuscript entitled &ldquo;Digital Access, Labour Productivity Catch-up and Structural Transformation: Policy Evidence from Japan and Thailand&rdquo; , prepared for submission to Japan and the World Economy (Elsevier). The study investigates the relationship between digital access, labour productivity catch-up and structural transformation in Japan and Thailand using secondary data from the World Bank&rsquo;s World Development Indicators (WDI) and the Economic Transformation Database (ETD). The analytical framework integrates comparative growth accounting, sectoral shift&ndash;share decomposition, exploratory econometric modelling, rolling-origin forecasting, bootstrap simulations and conditional economic policy scenarios. The empirical findings indicate that Thailand&rsquo;s labour productivity relative to Japan increased from 27.47% in 2000 to 45.08% in 2025. Cross-source sectoral decomposition for 2000&ndash;2018 reveals substantially larger within-sector productivity contributions in Thailand, whereas Japan&rsquo;s midpoint labour reallocation contribution remains sensitive to sectoral aggregation. Changes in internet use are not statistically significant at the 5% level across the reported main regression specifications. Historical-growth forecasts reduce mean absolute error by 13.72% relative to a constant-ratio benchmark. Conditional policy scenarios suggest that Thailand&rsquo;s labour productivity could reach between 42.89% and 53.66% of Japan&rsquo;s productivity level by 2030 under alternative growth assumptions. The study also reports 1,200,000 bootstrap simulation paths to examine forecasting uncertainty and sensitivity. Contents of the replication package: Original and processed secondary research data Sectoral productivity and shift&ndash;share decomposition results Econometric estimates and robustness diagnostics ARIMA, exponential smoothing and benchmark forecasting results Bootstrap simulation results and conditional policy scenarios Python computational code Publication-quality figures in PNG format Supplementary research materials README documentation, file mapping and SHA-256 checksums The package is designed to promote research transparency, computational reproducibility, open science and evidence-informed economic policymaking. It provides supporting materials for researchers, policymakers and academic institutions interested in digital transformation, human capital development, labour productivity and structural economic change in Asia. The reported accounting contributions, exploratory statistical associations and conditional forecasts should not be interpreted as identified causal policy effects. The redistribution and reuse of third-party source data remain subject to the original data providers&rsquo; applicable terms and conditions. Authors: Kwanruetai Boonyasana Faculty of Business Administration, Rajamangala University of Technology Phra Nakhon, Thailand. Suppanunta Romprasert (Corresponding Author) Faculty of Economics, Srinakharinwirot University, Thailand. Keywords: Digital access; Labour productivity; Productivity catch-up; Structural transformation; Digital economy; Economic policy; Shift&ndash;share decomposition; Econometric modelling; Forecasting; Japan; Thailand; Open science; Reproducibility. JEL Classification: O33, O47, J24, O53, C53.",
+      "tags": [],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "Digital Access, Labour Productivity Catch-up and Structural Transformation: Policy Evidence from Japan and Thailand — Research Data, Computational Code and Replication Package",
+      "url": "https://zenodo.org/records/25140813"
+    },
+    {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "00ce31b8f8b9ae0706139cdd",
+      "context_id": "fbafbc626afada902a4c514d",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::CONTROL",
+      "direction_title": "Cognition / memory / reverse models / representation [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "control",
+        "replication"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 8.75,
+      "source": "zenodo",
+      "source_context_sha256": "07439309dc1696ce07a7dff5b2f5830711627d7fa62ef42fe9bd80ee2759e8ea",
+      "source_published": "2026-12-12",
+      "source_updated": "",
+      "summary": "Annual and monthly Indonesian provincial banking panels (2014-2024) and Python scripts reproducing the tables and figures of the article \"MSME Credit and Branch Networks under Aceh's Sharia-Only Banking Mandate: Synthetic Control Evidence from Indonesian Provinces\", submitted to the Journal of Economic Studies (Manuscript ID JES-12-2026-1563). Source data are public statistics from the Financial Services Authority (OJK), Bank Indonesia and Statistics Indonesia (BPS). Funding: Doctoral Scholarship Program for Indonesian Lecturers (BPDDI), Center for Higher Education Funding and Assessment, Ministry of Higher Education, Science and Technology of the Republic of Indonesia, Grant 000491/PPAPT.1.2/BPI.07/09/2026.",
+      "tags": [
+        "Aceh",
+        "Qanun",
+        "Islamic banking",
+        "MSME credit",
+        "bank branches",
+        "synthetic control",
+        "Indonesia",
+        "replication"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "Replication package for \"MSME Credit and Branch Networks under Aceh's Sharia-Only Banking Mandate: Synthetic Control Evidence from Indonesian Provinces\"",
+      "url": "https://zenodo.org/records/25127933"
+    },
+    {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "a1361caf4b33fbeb0d8598a4",
+      "context_id": "f93597aaf3755b7f013d1a3a",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::CONTROL",
+      "direction_title": "Cognition / memory / reverse models / representation [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "control",
+        "world model"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 8.75,
+      "source": "arxiv",
+      "source_context_sha256": "37a9773425b034e3d3735efd3825f82e2c3dee1d36f9f2292a58be1f27e29261",
+      "source_published": "2026-12-10T04:09:08Z",
+      "source_updated": "2026-12-10T04:09:08Z",
+      "summary": "Effective visual planning with limited candidate budgets requires both executable control plans and goal-conditioned proposals that lead to favorable outcomes. We present ExFlow, a two-stage rollout-grounded framework for frozen action-conditioned world models. Stage 1 learns compact executable plans through a trajectory recognizer and history-aware decoder, supervised by action reconstruction and recursive multi-step rollouts. With this interface fixed, Stage 2 trains a goal-conditioned Flow through complete candidate rollouts, combining soft best-of-$N$ optimization with Flow Matching and paired-teacher regularization. At inference, ExFlow generates candidates in parallel, evaluates their predicted consequences, and executes the lowest-cost plan with observation feedback. On PushT, interface grounding reduces held-out recursive trajectory and endpoint errors by 59.8% and 74.7%, respectively. With the grounded interface fixed, proposal grounding raises Reacher success from 90.0% to 98.8%, averaged equally over candidate budgets $N \\in \\{2, 4, 8, 16, 32\\}$. Across five LeWM tasks, ExFlow achieves 98.37% macro-average success, outperforming all compared methods on every task. On four tasks, it delivers $61.8\\times$ to $84.0\\times$ speedups over LeWM+CEM in batch-amortized cumulative online inference time. Adaptations to DINO-WM and JEPA-WM further demonstrate strong control performance and substantially reduced inference costs across diverse world-model architectures.",
+      "tags": [
+        "cs.RO",
+        "cs.AI"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "ExFlow: Learning Executable Control Plans through Rollout-Grounded Training across Diverse World Models",
+      "url": "https://arxiv.org/abs/2612.16079v1"
+    },
+    {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "a5bb889ee9a3c54b0ecdf30e",
+      "context_id": "d76f692cd4fd1131c8c28258",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::CONTROL",
+      "direction_title": "Cognition / memory / reverse models / representation [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "control",
+        "world model"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 8.75,
+      "source": "arxiv",
+      "source_context_sha256": "d658d07de55335aed11db15bf1d397a504bb93a6be8d2bf03183da1e56ecc847",
+      "source_published": "2026-12-09T23:42:51Z",
+      "source_updated": "2026-12-09T23:42:51Z",
+      "summary": "Latent actions learned from unlabeled video are a promising alternative to action labels for training controllable video world models. However, a latent action only relates a pair of views, so a set of latent actions can be locally sound yet globally unsound: each is valid for its own pair of views, but together they may not correspond to any globally consistent whole. Recent methods address this by regularizing latent actions to be compositional, but such regularization is often too strict and does not necessarily make the model exploit this structure. We instead let compositionality emerge from the way the model uses latent actions. To this end, we introduce Latent Transform Attention (LTA), which represents latent actions as orthogonal matrices and uses them inside attention as relative transformations between views. In this way, reconstruction itself depends on compositions of latent actions, which encourages compositionality without explicit regularization. We learn compositional, order-dependent actions through novel view synthesis with only a reconstruction loss and transfer them to a pretrained video diffusion model to train the camera-controllable video world model. Across novel view synthesis and video world models, LTA controls camera motion more accurately than prior latent action models, with larger gains for more views and longer videos than seen in training. It is also competitive with conditioning on estimated SE(3) camera poses, suggesting that an explicit SE(3) parameterization may not be required.",
+      "tags": [
+        "cs.CV",
+        "cs.AI"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "Self-Supervised Camera-Controllable World Models with Latent Transform Attention",
+      "url": "https://arxiv.org/abs/2612.15909v1"
+    }
+  ],
+  "schema": "janus.beetle.repo_memory_batch.v1",
+  "selection": "BALANCED_LENS_ROLLING_TOP",
+  "snapshot_cap": 48,
+  "snapshot_items_total": 48,
+  "target_repository": "Hawkar-usls/iNaiHR"
+}
