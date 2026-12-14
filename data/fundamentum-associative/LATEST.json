@@ -1,11 +1,11 @@
 {
   "association_route_count": 3,
-  "associations_sha256": "9327f137d0aa64d47fc570f6e3b7fd67407a04c0b5702b8239265d6270c599b6",
+  "associations_sha256": "b9222dc5abd9418217ad9cc8a2f98868b19a7cde44f8fad42dba1f5436595929",
   "automatic_claim_promotion": false,
-  "full_index_sha256": "31b7b234d73f1ced7e80206c3fd755205b3858be78cc97e82fba168737d32c54",
+  "full_index_sha256": "cce5a5b4c7b42756df5d8d1718eb35c1c3b22072cdec89cea2a1d168e99ce4e1",
   "janus_access": "READ_ASSOCIATE_GENERATE_CANDIDATES_ONLY",
   "schema": "janus.inaihr.fundamentum_memory_pointer.v1",
-  "source_commit": "e2cb23c268d6fd5f8ab97e66fba49a35d3e3b082",
+  "source_commit": "ed4263e9e1f089d1df02bd4c0384d5899135a55c",
   "source_mutation": false,
   "status": "READY",
   "topa_query_seed_count": 6
