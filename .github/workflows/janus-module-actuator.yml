@@ -144,7 +144,26 @@ jobs:
           PY
           git config user.name 'janus-module-actuator'
           git config user.email 'janus-module-actuator@users.noreply.github.com'
-          git add -A
+          # Stage only the declared proposal paths, never runtime evidence or nested repos.
+          python - <<'PY'
+          import json, subprocess
+          from pathlib import Path
+          proposal=json.loads(Path('runtime/selected-proposal.json').read_text())
+          paths=[row['path'] for row in proposal['files']]
+          if len(paths)!=len(set(paths)) or any(x=='runtime' or x.startswith('runtime/') for x in paths):
+              raise SystemExit('PROPOSAL_STAGE_SCOPE_REJECTED')
+          def staged():
+              return subprocess.check_output(['git','diff','--cached','--name-only','-z']).decode('utf-8').strip('\0').split('\0')
+          if staged()!=['']:
+              raise SystemExit('UNEXPECTED_PREEXISTING_INDEX')
+          subprocess.run(['git','--literal-pathspecs','add','--',*paths],check=True)
+          if sorted(staged())!=sorted(paths):
+              raise SystemExit('PROPOSAL_STAGE_SCOPE_REJECTED')
+          entries=subprocess.check_output(['git','--literal-pathspecs','ls-files','--stage','-z','--',*paths]).split(b'\0')
+          if any(row and row.split(b' ',1)[0] not in (b'100644',b'100755') for row in entries):
+              raise SystemExit('PROPOSAL_STAGE_NONREGULAR_REJECTED')
+          print('JANUS_MODULE_STAGE_SCOPE=PASS')
+          PY
           git commit -m "JANUS module patch ${PROPOSAL_ID}"
           echo "PATCH_COMMIT=$(git rev-parse HEAD)" >> "$GITHUB_ENV"
           echo "JANUS_BRANCH=$BRANCH" >> "$GITHUB_ENV"
