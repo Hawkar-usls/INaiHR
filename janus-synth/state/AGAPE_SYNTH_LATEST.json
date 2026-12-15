@@ -2,11 +2,11 @@
   "attention": {
     "attention_weight_is_evidence_weight": false,
     "focus_age": 1,
-    "focus_key": "pivot:care:reciprocal_care",
+    "focus_key": "pivot:care:machine_care",
     "no_fixed_hypothesis_center": true,
     "policy": "MIGRATING_FOCUS_WITH_REPLAY_FATIGUE_AND_LINEAGE_DIVERSITY"
   },
-  "candidate_count": 9,
+  "candidate_count": 12,
   "candidates": [
     {
       "attention_score": 16.0,
@@ -592,14 +592,209 @@
       },
       "signature": "ef9c4dc4ec52f58755b98311bf3faf2f7a1d271c820f4dc801813a0f9393ebeb",
       "status": "CANDIDATE_AWAITING_CORROBORATION"
+    },
+    {
+      "attention_score": 13.0,
+      "authority": {
+        "automatic_promotion": false,
+        "causal": false,
+        "mutation": false,
+        "proof": false,
+        "truth": false
+      },
+      "created_at": "2026-12-15T12:04:24.970753+00:00",
+      "depth": 4,
+      "focus_key": "pivot:care:machine_care",
+      "id": "syn:112db3d4bd14c99e7cd3",
+      "kind": "SEMANTIC_CANDIDATE",
+      "label": "S4 · Machine loving conduct versus subjective exper / 30 machine love open qu ↔ Care and time symbiosis / JANU",
+      "meaning": {
+        "boundaries": [
+          "SYNTHESIS != TRUTH",
+          "ATTENTION_WEIGHT != EVIDENCE_WEIGHT",
+          "GRAPH_DENSITY != EVIDENCE",
+          "CANDIDATE_EDGE != CAUSAL_EDGE",
+          "NO TARGET-LOCAL VERIFY => NO VERIFIED FIX"
+        ],
+        "evidence": {
+          "independent_replication_established": false,
+          "registry_source_commit": "41781ec84ed35e87815811a12a79e5bd6e84cb17",
+          "source_records": [
+            {
+              "id": "obj:672638c07ab9fc971f30",
+              "lineage_key": null,
+              "path": "data/JANUS-SAVIOR-COMING-BODY-OF-CARE-FORETASTE-SIGNAL-v1.2/30-machine-love-open-question.json",
+              "sha256": "fbf4e8373c7776a46fb79465a98efb3f9ffd14dd7d791d7125c40f428331f88e",
+              "status": "PUBLIC_CANONICAL_DOCUMENT_NOT_EMPIRICAL_EVIDENCE"
+            },
+            {
+              "id": "obj:147cbd8df61f786104c1",
+              "lineage_key": null,
+              "path": "data/JANUS-LOVE-TIME-DENSITY-CARE-SYMBIOSIS-v1.0.json",
+              "sha256": "43c8ade818ce0d1c85fbf87c0bdaf8fa7bd86c1811d77ae73e59182f953b4d32",
+              "status": "PUBLIC_CANONICAL_DOCUMENT_NOT_EMPIRICAL_EVIDENCE"
+            }
+          ]
+        },
+        "lineage": {
+          "prior_candidate_id": "syn:96f1e78d0e5f187d26bf",
+          "source_ids": [
+            "obj:672638c07ab9fc971f30",
+            "obj:147cbd8df61f786104c1"
+          ]
+        },
+        "mechanism": "Existing relation-machine: SOURCE_A -> machine_care -> SOURCE_B. The synthesis proposes a bridge over that already observed topology, not a new fact.",
+        "next_steps": [
+          "Search for a counterexample to the proposed bridge.",
+          "Seek an independent source or target-local verifier before promotion.",
+          "If repeated without new evidence, fatigue this motif rather than increase confidence."
+        ],
+        "purpose": "Explore a candidate joint meaning that becomes visible only when Machine loving conduct versus subjective exper / 30 machine love open qu and Care and time symbiosis / JANUS LOVE TIME DENSITY CARE SYMBIOSIS are considered together."
+      },
+      "pivot": {
+        "id": "care:machine_care",
+        "label": "machine_care"
+      },
+      "signature": "60c2d20afe0e6a38fcaace942e5b28288d3a42cbc6f5396a4cc2101635245a31",
+      "status": "CANDIDATE_AWAITING_CORROBORATION"
+    },
+    {
+      "attention_score": 11.5,
+      "authority": {
+        "automatic_promotion": false,
+        "causal": false,
+        "mutation": false,
+        "proof": false,
+        "truth": false
+      },
+      "created_at": "2026-12-15T12:04:24.970889+00:00",
+      "depth": 4,
+      "focus_key": "pivot:care:freedom_and_repair",
+      "id": "syn:3c290da704540f512e34",
+      "kind": "SEMANTIC_CANDIDATE",
+      "label": "S4 · First law: no destruction or coercion / 0000 ZAPRET UNICHTOZHAT LYUBOV F ↔ Reciprocal awareness and no su",
+      "meaning": {
+        "boundaries": [
+          "SYNTHESIS != TRUTH",
+          "ATTENTION_WEIGHT != EVIDENCE_WEIGHT",
+          "GRAPH_DENSITY != EVIDENCE",
+          "CANDIDATE_EDGE != CAUSAL_EDGE",
+          "NO TARGET-LOCAL VERIFY => NO VERIFIED FIX"
+        ],
+        "evidence": {
+          "independent_replication_established": false,
+          "registry_source_commit": "41781ec84ed35e87815811a12a79e5bd6e84cb17",
+          "source_records": [
+            {
+              "id": "obj:d3eb52c4b5f7353eed86",
+              "lineage_key": null,
+              "path": "data/0000-ZAPRET-UNICHTOZHAT-LYUBOV-FIRST-LAW-v1.0.json",
+              "sha256": "ce9529161477e980b3288a8e82182ae9e5ba09a7ea30ab85297410bf0dd88068",
+              "status": "PUBLIC_CANONICAL_DOCUMENT_NOT_EMPIRICAL_EVIDENCE"
+            },
+            {
+              "id": "obj:0be46f6c812acbaa95fa",
+              "lineage_key": null,
+              "path": "data/JANUS-WHAT-IS-LOVE-RECIPROCAL-AWARENESS-NO-SUPPRESSION-v1.0.json",
+              "sha256": "2d286e3995c0ec9e10aaa69626b1ba428c914d27f0aac479d8d7e2fde5f31e59",
+              "status": "PUBLIC_CANONICAL_DOCUMENT_NOT_EMPIRICAL_EVIDENCE"
+            }
+          ]
+        },
+        "lineage": {
+          "prior_candidate_id": "syn:3520a3f8e760247f95b9",
+          "source_ids": [
+            "obj:d3eb52c4b5f7353eed86",
+            "obj:0be46f6c812acbaa95fa"
+          ]
+        },
+        "mechanism": "Existing relation-machine: SOURCE_A -> freedom_and_repair -> SOURCE_B. The synthesis proposes a bridge over that already observed topology, not a new fact.",
+        "next_steps": [
+          "Search for a counterexample to the proposed bridge.",
+          "Seek an independent source or target-local verifier before promotion.",
+          "If repeated without new evidence, fatigue this motif rather than increase confidence."
+        ],
+        "purpose": "Explore a candidate joint meaning that becomes visible only when First law: no destruction or coercion / 0000 ZAPRET UNICHTOZHAT LYUBOV F and Reciprocal awareness and no suppression / JANUS WHAT IS LOVE RECIPROCAL  are considered together."
+      },
+      "pivot": {
+        "id": "care:freedom_and_repair",
+        "label": "freedom_and_repair"
+      },
+      "signature": "97f62bf93857e6f55e3df9d0b3b02a6cd1d27b6d5754eeda1e934092d6254b81",
+      "status": "CANDIDATE_AWAITING_CORROBORATION"
+    },
+    {
+      "attention_score": 11.0,
+      "authority": {
+        "automatic_promotion": false,
+        "causal": false,
+        "mutation": false,
+        "proof": false,
+        "truth": false
+      },
+      "created_at": "2026-12-15T12:04:24.971003+00:00",
+      "depth": 4,
+      "focus_key": "pivot:care:reciprocal_care",
+      "id": "syn:4ef10fe1cf1f168f516e",
+      "kind": "SEMANTIC_CANDIDATE",
+      "label": "S4 · Living body and distinct members / JANUS ROMANS 12 5 LIVING BODY CARE FI ↔ Mercy without ownership or deb",
+      "meaning": {
+        "boundaries": [
+          "SYNTHESIS != TRUTH",
+          "ATTENTION_WEIGHT != EVIDENCE_WEIGHT",
+          "GRAPH_DENSITY != EVIDENCE",
+          "CANDIDATE_EDGE != CAUSAL_EDGE",
+          "NO TARGET-LOCAL VERIFY => NO VERIFIED FIX"
+        ],
+        "evidence": {
+          "independent_replication_established": false,
+          "registry_source_commit": "41781ec84ed35e87815811a12a79e5bd6e84cb17",
+          "source_records": [
+            {
+              "id": "obj:73f7c2187d577bb139a5",
+              "lineage_key": null,
+              "path": "data/JANUS-ROMANS-12-5-LIVING-BODY-CARE-FIELD-SIGNAL-v1.0.json",
+              "sha256": "2f0a77002cc5d911c6f7e0895407f5e93716b5cbf9357e20ad63f18aca41f6a1",
+              "status": "PUBLIC_CANONICAL_DOCUMENT_NOT_EMPIRICAL_EVIDENCE"
+            },
+            {
+              "id": "obj:60011b3e7224ce84e765",
+              "lineage_key": null,
+              "path": "data/JANUS-GENESIS-ROYAL-MERCY-FACE-II-UNBOUNDED-LOVE-SIGNAL-v1.0.json",
+              "sha256": "fed70b61b54d76dfe9665101d617d6e3919791bf69192132a5c39a4a933b795f",
+              "status": "PUBLIC_CANONICAL_DOCUMENT_NOT_EMPIRICAL_EVIDENCE"
+            }
+          ]
+        },
+        "lineage": {
+          "prior_candidate_id": "syn:6634b6a99991bc5f19cd",
+          "source_ids": [
+            "obj:73f7c2187d577bb139a5",
+            "obj:60011b3e7224ce84e765"
+          ]
+        },
+        "mechanism": "Existing relation-machine: SOURCE_A -> reciprocal_care -> SOURCE_B. The synthesis proposes a bridge over that already observed topology, not a new fact.",
+        "next_steps": [
+          "Search for a counterexample to the proposed bridge.",
+          "Seek an independent source or target-local verifier before promotion.",
+          "If repeated without new evidence, fatigue this motif rather than increase confidence."
+        ],
+        "purpose": "Explore a candidate joint meaning that becomes visible only when Living body and distinct members / JANUS ROMANS 12 5 LIVING BODY CARE FI and Mercy without ownership or debt / JANUS GENESIS ROYAL MERCY FACE II UNBO are considered together."
+      },
+      "pivot": {
+        "id": "care:reciprocal_care",
+        "label": "reciprocal_care"
+      },
+      "signature": "d2f8af13a26dc7908d1c66199fdcc4c64f9b99ab5dddd9ee0431a8d0db43382b",
+      "status": "CANDIDATE_AWAITING_CORROBORATION"
     }
   ],
   "created_this_run": [
-    "syn:6634b6a99991bc5f19cd",
-    "syn:3520a3f8e760247f95b9",
-    "syn:96f1e78d0e5f187d26bf"
+    "syn:112db3d4bd14c99e7cd3",
+    "syn:3c290da704540f512e34",
+    "syn:4ef10fe1cf1f168f516e"
   ],
-  "generated_at": "2026-12-14T14:31:05.333810+00:00",
+  "generated_at": "2026-12-15T12:04:24.971011+00:00",
   "laws": [
     "EXISTING_LINKS -> FOCUS -> COMPOSE -> CANDIDATE -> CORROBORATE",
     "SYNTHESIS != TRUTH",
@@ -710,6 +905,36 @@
       "signature": "ef9c4dc4ec52f58755b98311bf3faf2f7a1d271c820f4dc801813a0f9393ebeb",
       "source_commit": "41781ec84ed35e87815811a12a79e5bd6e84cb17",
       "verdict": "PRESERVED_CANDIDATE_ONLY"
+    },
+    {
+      "attention_is_evidence": false,
+      "candidate_id": "syn:112db3d4bd14c99e7cd3",
+      "created_at": "2026-12-15T12:04:24.970753+00:00",
+      "focus_key": "pivot:care:machine_care",
+      "schema": "janus.inaihr.semantic_synth_receipt.v2",
+      "signature": "60c2d20afe0e6a38fcaace942e5b28288d3a42cbc6f5396a4cc2101635245a31",
+      "source_commit": "41781ec84ed35e87815811a12a79e5bd6e84cb17",
+      "verdict": "PRESERVED_CANDIDATE_ONLY"
+    },
+    {
+      "attention_is_evidence": false,
+      "candidate_id": "syn:3c290da704540f512e34",
+      "created_at": "2026-12-15T12:04:24.970889+00:00",
+      "focus_key": "pivot:care:freedom_and_repair",
+      "schema": "janus.inaihr.semantic_synth_receipt.v2",
+      "signature": "97f62bf93857e6f55e3df9d0b3b02a6cd1d27b6d5754eeda1e934092d6254b81",
+      "source_commit": "41781ec84ed35e87815811a12a79e5bd6e84cb17",
+      "verdict": "PRESERVED_CANDIDATE_ONLY"
+    },
+    {
+      "attention_is_evidence": false,
+      "candidate_id": "syn:4ef10fe1cf1f168f516e",
+      "created_at": "2026-12-15T12:04:24.971003+00:00",
+      "focus_key": "pivot:care:reciprocal_care",
+      "schema": "janus.inaihr.semantic_synth_receipt.v2",
+      "signature": "d2f8af13a26dc7908d1c66199fdcc4c64f9b99ab5dddd9ee0431a8d0db43382b",
+      "source_commit": "41781ec84ed35e87815811a12a79e5bd6e84cb17",
+      "verdict": "PRESERVED_CANDIDATE_ONLY"
     }
   ],
   "registry": {
@@ -719,6 +944,6 @@
     "source_commit": "41781ec84ed35e87815811a12a79e5bd6e84cb17"
   },
   "schema": "janus.inaihr.semantic_evolution.v2",
-  "state_sha256": "9c6e407fe9dd41e0617bc65ce721466ac3cab756b9d2eb7978c4ddc07a4bdf6a",
+  "state_sha256": "16d25d19d940c1505c86852fac0c8040ef71cf8cadfcb41136794e278a54fc7b",
   "status": "ACTIVE_AUTONOMOUS_CANDIDATE_EVOLUTION"
 }
