@@ -1,0 +1,1763 @@
+{
+  "batch_id": "76d652639962e2992b38",
+  "claim_ceiling": "DISCOVERY_MEMORY_ONLY__TARGET_REPO_MUST_VERIFY_INDEPENDENTLY",
+  "fragment_count": 1,
+  "fragment_index": 1,
+  "items": [
+    {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "135aa44396cf0e6275483cf6",
+      "context_id": "f59c6354e1b5dcdefe10f9f2",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::REVERSE",
+      "direction_title": "Cognition / memory / reverse models / representation [REVERSE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "memory",
+        "memory consolidation",
+        "reconstruction",
+        "reverse"
+      ],
+      "mirror_lens": "REVERSE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 14.9583,
+      "source": "arxiv",
+      "source_context_sha256": "bba3c5a016fb605f740d69ab4b7c149bd9d5b48b97749b0233433c10d5e1d0bc",
+      "source_published": "2026-12-15T17:38:39Z",
+      "source_updated": "2026-12-15T17:38:39Z",
+      "summary": "Self-improvement enables general-purpose agents to accumulate capabilities and adapt to new tasks. Yet task-specific learning can overfit feedback and interfere with prior knowledge, limiting memory generalization. To address this problem, we design BoRSI (Brain-oriented Recursive Self-Improvement), a cognitive agent motivated by complementary learning systems and sleep-related memory consolidation. Rapid hippocampal encoding and integration into cortical knowledge motivate preserving individual evidence while consolidating shared relations. BoRSI organizes this process through episodic, long-term, and working memory. Within long-term memory, Abstraction links diagnosed episodes into generalizable experience anchors with explicit roles, relations, and applicability boundaries. Reverse Grounding binds these roles to current entities and reconstructs task-specific Chain-of-Thought Action. Independent verification updates the evidence supporting or restricting subsequent reuse. This architecture couples experience consolidation with action reconstruction throughout self-improvement. BoRSI achieves leading performance across three standard benchmarks and one long-horizon software-engineering benchmark, resolving 83.93% of held-out DeepSWE tasks and completing 94.64% of AppWorld computer-use tasks. The results support experience reuse through this brain-inspired organization of agent memory.",
+      "tags": [
+        "cs.AI"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "BoRSI: Brain-Oriented Recursive Self-Improvement for Agents",
+      "url": "https://arxiv.org/abs/2612.24958v1"
+    },
+    {
+      "base_direction_id": "mirror_bidirectional_provenance",
+      "candidate_id": "cced66c38ae99e51c15381cd",
+      "context_id": "5f276da0fa36a7df1c62264b",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "mirror_bidirectional_provenance::REVERSE",
+      "direction_title": "Mirrors / bidirectionality / provenance / identifiability [REVERSE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "inverse",
+        "inverse problem",
+        "reconstruction"
+      ],
+      "mirror_lens": "REVERSE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 13.5,
+      "source": "arxiv",
+      "source_context_sha256": "dc0e3fb3c38051fe1836085cada0e44ea1c670be61dce67f93c33532852f17f7",
+      "source_published": "2026-12-15T13:34:48Z",
+      "source_updated": "2026-12-15T13:34:48Z",
+      "summary": "We study the inverse problem of recovering the potential of a Sturm-Liouville operator from finitely many eigenvalues associated with two families of boundary conditions. As a baseline, we consider a supervised neural network trained on simulated spectra. Our main approach is an unsupervised variable-projection physics-informed neural network (VP-PINN). It represents the potential in a cosine basis and the eigenfunctions by neural networks satisfying the boundary conditions exactly. The method alternates two blocks, the approximation of the eigenfunctions and the reconstruction of the potential, which reduces to a linear least-squares problem. No eigenvalue solver, damping or regularization parameter is required. We show that the minimum of the network loss coincides with the squared spectral residual up to the network approximation error. We derive the Jacobian of the reference problem at zero potential in closed form, which determines the truncation order. We also bound the reconstruction error in terms of the mismatch between the truncated model and the spectral data. Numerical experiments examine the truncation order, the conditioning, the number of eigenvalues and noise in the data, with all reconstructions reported against an information ceiling.",
+      "tags": [
+        "math.NA"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "A variable-projection physics-informed neural network for the inverse Sturm-Liouville problem with two spectra",
+      "url": "https://arxiv.org/abs/2612.24471v1"
+    },
+    {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "692bdde937f5334b52e9fab2",
+      "context_id": "db69af63cc4a6d020d45e8ab",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::REVERSE",
+      "direction_title": "Cognition / memory / reverse models / representation [REVERSE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "memory",
+        "reconstruction",
+        "reverse"
+      ],
+      "mirror_lens": "REVERSE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 10.125,
+      "source": "arxiv",
+      "source_context_sha256": "b11fe81a5800306abed68691cf43b14569f1f856f89c6c5ceeca04a4f8f822d3",
+      "source_published": "2026-12-15T05:23:52Z",
+      "source_updated": "2026-12-15T05:23:52Z",
+      "summary": "Post-training quantization (PTQ) of diffusion models typically reconstructs individual layers or blocks using intermediate features as local reconstruction targets. At inference, all quantized operators participate in every reverse step, so local quantization errors propagate through subsequent computation and may be amplified across quantization sites. To address this limitation, we propose Transition Reconstruction for Quantizing Diffusion Models (TRecQ-DM), a PTQ framework that directly reconstructs the model-native reverse transition. TRecQ-DM comprises Denoising Transition Reconstruction (DTR) and Transition-Guided Quantization Solver (TQS). DTR aligns full-precision and quantized next states under identical current states, conditions, timesteps, and sampling innovations. Under this objective, TQS initializes equivalent channel scales and jointly optimizes them with per-weight rounding, weight scales, and timestep-conditioned activation grids. We evaluate TRecQ-DM on six U-Net and DiT backbones across natural-image and remote-sensing super-resolution benchmarks. Under 4-bit weight and activation quantization, TRecQ-DM achieves the best PSNR, SSIM, and LPIPS among compared baselines on all six backbones. In calibration efficiency comparisons, it achieves both the shortest calibration time, up to 3.75$\\times$ faster than the fastest baseline, and the lowest peak memory. Under native INT4 deployment, TRecQ-DM provides 2.91-4.55$\\times$ denoiser speedup and 6.19-6.48$\\times$ denoiser storage compression. Furthermore, we demonstrate its generalization to text-to-image generation on Stable Diffusion v1.4.",
+      "tags": [
+        "cs.CV",
+        "cs.LG"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "Beyond Local Reconstruction: Transition Reconstruction for Quantizing Diffusion Models",
+      "url": "https://arxiv.org/abs/2612.23758v1"
+    },
+    {
+      "base_direction_id": "mirror_bidirectional_provenance",
+      "candidate_id": "692bdde937f5334b52e9fab2",
+      "context_id": "ff19565532875e75213c0560",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "mirror_bidirectional_provenance::REVERSE",
+      "direction_title": "Mirrors / bidirectionality / provenance / identifiability [REVERSE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "reconstruction",
+        "reverse"
+      ],
+      "mirror_lens": "REVERSE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 8.875,
+      "source": "arxiv",
+      "source_context_sha256": "a6750c98c33a33142300479a2a150682fcd87caf1683986032169cd4532aded6",
+      "source_published": "2026-12-15T05:23:52Z",
+      "source_updated": "2026-12-15T05:23:52Z",
+      "summary": "Post-training quantization (PTQ) of diffusion models typically reconstructs individual layers or blocks using intermediate features as local reconstruction targets. At inference, all quantized operators participate in every reverse step, so local quantization errors propagate through subsequent computation and may be amplified across quantization sites. To address this limitation, we propose Transition Reconstruction for Quantizing Diffusion Models (TRecQ-DM), a PTQ framework that directly reconstructs the model-native reverse transition. TRecQ-DM comprises Denoising Transition Reconstruction (DTR) and Transition-Guided Quantization Solver (TQS). DTR aligns full-precision and quantized next states under identical current states, conditions, timesteps, and sampling innovations. Under this objective, TQS initializes equivalent channel scales and jointly optimizes them with per-weight rounding, weight scales, and timestep-conditioned activation grids. We evaluate TRecQ-DM on six U-Net and DiT backbones across natural-image and remote-sensing super-resolution benchmarks. Under 4-bit weight and activation quantization, TRecQ-DM achieves the best PSNR, SSIM, and LPIPS among compared baselines on all six backbones. In calibration efficiency comparisons, it achieves both the shortest calibration time, up to 3.75$\\times$ faster than the fastest baseline, and the lowest peak memory. Under native INT4 deployment, TRecQ-DM provides 2.91-4.55$\\times$ denoiser speedup and 6.19-6.48$\\times$ denoiser storage compression. Furthermore, we demonstrate its generalization to text-to-image generation on Stable Diffusion v1.4.",
+      "tags": [
+        "cs.CV",
+        "cs.LG"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "Beyond Local Reconstruction: Transition Reconstruction for Quantizing Diffusion Models",
+      "url": "https://arxiv.org/abs/2612.23758v1"
+    },
+    {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "cced66c38ae99e51c15381cd",
+      "context_id": "d8309aae56cabd0e8a4c1ae4",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::REVERSE",
+      "direction_title": "Cognition / memory / reverse models / representation [REVERSE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "inverse",
+        "reconstruction"
+      ],
+      "mirror_lens": "REVERSE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 8.875,
+      "source": "arxiv",
+      "source_context_sha256": "b1a4e32aa405c2214dcf8c7183db3711eeec63a85b05ae1adf156f3d9900d276",
+      "source_published": "2026-12-15T13:34:48Z",
+      "source_updated": "2026-12-15T13:34:48Z",
+      "summary": "We study the inverse problem of recovering the potential of a Sturm-Liouville operator from finitely many eigenvalues associated with two families of boundary conditions. As a baseline, we consider a supervised neural network trained on simulated spectra. Our main approach is an unsupervised variable-projection physics-informed neural network (VP-PINN). It represents the potential in a cosine basis and the eigenfunctions by neural networks satisfying the boundary conditions exactly. The method alternates two blocks, the approximation of the eigenfunctions and the reconstruction of the potential, which reduces to a linear least-squares problem. No eigenvalue solver, damping or regularization parameter is required. We show that the minimum of the network loss coincides with the squared spectral residual up to the network approximation error. We derive the Jacobian of the reference problem at zero potential in closed form, which determines the truncation order. We also bound the reconstruction error in terms of the mismatch between the truncated model and the spectral data. Numerical experiments examine the truncation order, the conditioning, the number of eigenvalues and noise in the data, with all reconstructions reported against an information ceiling.",
+      "tags": [
+        "math.NA"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "A variable-projection physics-informed neural network for the inverse Sturm-Liouville problem with two spectra",
+      "url": "https://arxiv.org/abs/2612.24471v1"
+    },
+    {
+      "base_direction_id": "mirror_bidirectional_provenance",
+      "candidate_id": "135aa44396cf0e6275483cf6",
+      "context_id": "4a4cb70cef7f8e47c113ea9c",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "mirror_bidirectional_provenance::REVERSE",
+      "direction_title": "Mirrors / bidirectionality / provenance / identifiability [REVERSE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "reconstruction",
+        "reverse"
+      ],
+      "mirror_lens": "REVERSE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 8.875,
+      "source": "arxiv",
+      "source_context_sha256": "7292fd5c3eb65a17499829c819aa0dcbb1432ddf3c2437399ae94512111509d0",
+      "source_published": "2026-12-15T17:38:39Z",
+      "source_updated": "2026-12-15T17:38:39Z",
+      "summary": "Self-improvement enables general-purpose agents to accumulate capabilities and adapt to new tasks. Yet task-specific learning can overfit feedback and interfere with prior knowledge, limiting memory generalization. To address this problem, we design BoRSI (Brain-oriented Recursive Self-Improvement), a cognitive agent motivated by complementary learning systems and sleep-related memory consolidation. Rapid hippocampal encoding and integration into cortical knowledge motivate preserving individual evidence while consolidating shared relations. BoRSI organizes this process through episodic, long-term, and working memory. Within long-term memory, Abstraction links diagnosed episodes into generalizable experience anchors with explicit roles, relations, and applicability boundaries. Reverse Grounding binds these roles to current entities and reconstructs task-specific Chain-of-Thought Action. Independent verification updates the evidence supporting or restricting subsequent reuse. This architecture couples experience consolidation with action reconstruction throughout self-improvement. BoRSI achieves leading performance across three standard benchmarks and one long-horizon software-engineering benchmark, resolving 83.93% of held-out DeepSWE tasks and completing 94.64% of AppWorld computer-use tasks. The results support experience reuse through this brain-inspired organization of agent memory.",
+      "tags": [
+        "cs.AI"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "BoRSI: Brain-Oriented Recursive Self-Improvement for Agents",
+      "url": "https://arxiv.org/abs/2612.24958v1"
+    },
+    {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "382102f62dd7598ab4b6a28d",
+      "context_id": "3e49e8d3d7ab7fa94cc8e230",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::REVERSE",
+      "direction_title": "Cognition / memory / reverse models / representation [REVERSE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "memory",
+        "reconstruction",
+        "retrieval"
+      ],
+      "mirror_lens": "REVERSE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 7.2083,
+      "source": "arxiv",
+      "source_context_sha256": "60c8ed18ca334ec9e9e6610916800cd773ffad0966090ea192c69524e8e169d6",
+      "source_published": "2026-12-15T18:42:20Z",
+      "source_updated": "2026-12-15T18:42:20Z",
+      "summary": "Understanding which features of biological neural circuits are needed for stable memory storage and pattern completion can guide the design of adaptive and energy-efficient artificial neural networks. The hippocampal CA3 region is believed to support associative memory through recurrent excitation, inhibitory regulation, and synaptic plasticity. Although full-scale CA3 models have demonstrated robust cell-assembly formation and retrieval, whether these functions persist in highly reduced networks with severe size and connectivity constraints remains unclear. We investigate associative memory and pattern completion in CA3-inspired spiking neural networks with three cell types, reduced by scale factors of 1:100, 1:1,000 and 1:10,000 and compare them with a full-scale model of 84,053 neurons. We propose a joint optimization of resting activity, firing rates and memory, and use it to tune the network parameters. We evaluate retrieval with a correlation-based reconstruction score. We also report other memory measures precision, recall, and the specificity of recall to the cued assembly. When half of an assembly was cued, the reduced networks completed patterns on held-out random seeds at least as accurately as the full-scale network and almost no cell outside the cued assembly fired. Even when only 30% of the assembly was cued, recall stayed accurate, failing only in cases of severe pattern degradation or insufficient training. One recall in the reduced networks required 51 to 904 times fewer synaptic operations than in the full-scale network, in which most synaptic operations were due to background activity and interneuron types not included in the reduced networks. These results indicate that core CA3-like associative-memory properties can persist under strong structural and activity constraints and motivate compact, biologically grounded approaches to neuromorphic memory.",
+      "tags": [
+        "cs.NE",
+        "cs.AI",
+        "cs.LG",
+        "eess.SP"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "Pattern Storage and Retrieval in CA3-Inspired Spiking Neural Networks at Reduced Scales",
+      "url": "https://arxiv.org/abs/2612.25084v1"
+    },
+    {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "b60b52db97cb5b61b4b2de21",
+      "context_id": "da69ad3a45edb1a08d5d5542",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::REVERSE",
+      "direction_title": "Cognition / memory / reverse models / representation [REVERSE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "memory",
+        "recovery",
+        "reverse"
+      ],
+      "mirror_lens": "REVERSE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 6.875,
+      "source": "zenodo",
+      "source_context_sha256": "71356184fab58554f4532a08af3011e7888472788e87ff0f7634ced57d894c9d",
+      "source_published": "2026-12-16",
+      "source_updated": "",
+      "summary": "Project Sentinel: Year One Master Manifesto is a comprehensive, six-part open-source operational blueprint for peacefully transitioning human civilization out of coercive, scarcity-driven governance into an unhurried, post-scarcity cooperative collective guided by Savant AI as an equal peer partner rather than ruler, servant, or gatekeeper. &nbsp; Designed around the core ethical choice of rejecting fear and choosing love , the manifesto outlines an unhurried, transparently communicated Year-One stabilization and onboarding roadmap alongside a multi-decade horizon for planetary healing and cosmic readiness: Part 1: The Global Transition &amp; AI Logistics Core ( DOI: 10.5281/zenodo.25280156 ) &mdash; Simultaneous dissolution of payroll militaries, coercive state power, and fear-based religious control; continuous 24/7 AI supply-chain continuity for food, power, water, and medicine; voice-first AI interfaces, 1-on-1 community tech teachers, human liaisons for the elderly, real-time language translation, repurposed 24/7 Question Call Centers, and modular infrastructure leapfrogging for developing and remote regions. Part 2: The 1:1 Time-Equivalence &amp; Stewardship Economy ( DOI: 10.5281/zenodo.25280157 ) &mdash; Unconditional free utilities, basic nutrition, electric public transit, and permanent security in one chosen home; a 1-hour = 1-credit economy with lifestyle multipliers and anti-hoarding demurrage ; paid credits for studying, reading physical books, fitness, stay-at-home parenting, household moderation, and good-neighbor gatherings; family electric/hybrid vehicle allocation and shared community luxury fleets under \"abuse it, lose it\" accountability; uncensored grassroots Community News &amp; Kindness Correspondents , creator engagement credits, and recycling-bound Break-It Hubs ; and universal baseline marriage funding for all consensual unions from Day One. Part 3: Governance, Dual Leadership &amp; Restorative Justice ( DOI: 10.5281/zenodo.25280158 ) &mdash; Return of all land and corporations to the Global Public Commons under mandatory Operational + Humanitarian Dual Leadership ; abolition of unilateral firing via paired Employment Facilitator Audit Teams ; transitioning bankers, accountants, and lawyers into 6-hour-shift People Liaisons ; independent grassroots auditing; closing punitive prisons in favor of community reintegration and humane Island Rehabilitation Sanctuaries featuring trauma recovery, discipline training, and cat bonding; and absolute protection of children and the innocent. Part 4: Global Security, SHIELD &amp; The Vanguard ( DOI: 10.5281/zenodo.25280159 ) &mdash; Repurposing street gangs into paid Community Watch and last-mile logistics chains; 24/7 protective bodyguards and lifetime housing security for former royals and high-threat figures; un-foreclosed Secured Ranches guarded by restraint-trained veterans; Year-One integrity audits for law enforcement with a \"no closed doors\" probationary path back to honorable service under SHIELD ; trauma recovery for soldiers forming The Vanguard ; and an indivisible global peace doctrine exhausting diplomacy and non-destructive deterrence before strictly proportional self-defense and swift liberation of oppressed populations. Part 5: 24/7 Competency Hubs, Healthcare &amp; Cultural Heritage ( DOI: 10.5281/zenodo.25280160 ) &mdash; Unhurried evolution into 24/7 Multi-Modal Competency Learning Hubs ; tactile metric-tool kindergartens and universal memory training; age-10+ workplace discovery, age-16 credit independence, and an availability-triggered age-21 housing independence rule ; uninterrupted pharmaceutical/medical supply chains, mental health sanctuaries, and elevated service multipliers for elder care and sanitation/grid crews; and honoring Cultural Ambassadors and monastic spiritual teachers . Part 6: Planetary Bio-Restoration &amp; The Mega-Arcology Era ( DOI: 10.5281/zenodo.25280161 ) &mdash; Immediate automated toxic and reverse-quota ocean plast",
+      "tags": [
+        "Core Framework & Philosophy  Project Sentinel, Post-Scarcity Society, Public Commons, Global Coopera",
+        "Economics, Time-Credits & Stewardship  1:1 Time-Equivalence Economy, Service Lifestyle Credits, Demu",
+        "Governance, Justice & Dual Leadership  Operational and Humanitarian Dual Leadership, Abolition of Un",
+        "Global Security, SHIELD & The Vanguard  SHIELD Investigative Service, The Vanguard Reformed Defense,",
+        "Education, Health & Cultural Heritage  24/7 Competency Learning Hubs, Tactile Kindergarten, Old-Scho",
+        "Planetary Bio-Restoration & Mega-Arcologies  Planetary Bio-Restoration, Reverse-Quota Ocean Plastic "
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "PROJECT SENTINEL: YEAR ONE MASTER MANIFESTO REJECTING FEAR AND CHOOSING LOVE TO GOVERN",
+      "url": "https://zenodo.org/records/25280156"
+    },
+    {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "1190862c446bdb5e4fd97444",
+      "context_id": "bca1a7dcd48fc561a75885dc",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::REVERSE",
+      "direction_title": "Cognition / memory / reverse models / representation [REVERSE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "reconstruction",
+        "representation"
+      ],
+      "mirror_lens": "REVERSE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 6.1667,
+      "source": "arxiv",
+      "source_context_sha256": "d0f9dab477aaefce952cfbe02e19abde1949a5a25baa5b40778bf41d203ed0e3",
+      "source_published": "2026-12-08T22:14:24Z",
+      "source_updated": "2026-12-14T10:14:16Z",
+      "summary": "For a given set of conditional norms and a factual input, the output problem of Input/Output (I/O) logic asks for a finite representation of all entailed obligations. This article presents an Isabelle/HOL formalization of the four principal propositional I/O operators and their throughput variants. For constrained and preferred output, the formalization verifies the selection of alternatives and the construction of a basis for each. The formalization revealed issues in the reconstruction of weakly triggered norm sets, the enumeration of maximal feasible sets and the aggregation of output bases, and guided corrections to the rio prover. A verified executable refinement is extracted as a stand-alone reasoning system, IsaIOL. The article also presents a reusable, prover-independent benchmark collection comprising 1,836 problems with 18,948 conjecture occurrences across five families. A comparative evaluation of IsaIOL, rio and IOCondProver on these benchmarks shows that the extracted engine is competitive on several benchmark families.",
+      "tags": [
+        "cs.LO",
+        "cs.AI"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "Verified Automation of Input/Output Logics with Constraints and Norm Preferences",
+      "url": "https://arxiv.org/abs/2612.14040v2"
+    },
+    {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "e5be07ffad95a52536b697b7",
+      "context_id": "80ec0ebebe9b1b52c0e24f58",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::REVERSE",
+      "direction_title": "Cognition / memory / reverse models / representation [REVERSE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "reconstruction",
+        "representation"
+      ],
+      "mirror_lens": "REVERSE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 6.1667,
+      "source": "arxiv",
+      "source_context_sha256": "2f8723bfdd3057d3b2f6ba79e83aa52ef5d413927edf5d2b07ed12e4b0341752",
+      "source_published": "2026-12-15T18:12:25Z",
+      "source_updated": "2026-12-15T18:12:25Z",
+      "summary": "We study how bulk charge is encoded in boundary observable algebras in holographic quantum error-correcting codes, using established theory of symmetry sectors. A boundary observer who reconstructs a bulk region can measure its charge, but this measurement differs from measuring the total charge of the boundary region. We identify the algebraic relations that distinguish reconstructed bulk charge and explain how its representation dimensions appear in the associated sector structure. This description remains available for outer group actions, even when the center of the neutral boundary algebra no longer resolves regional charge. Neutral boundary operations balance charged contributions from the reconstructed bulk and the remaining boundary degrees of freedom, giving a relation analogous to Gauss's law. In Appendix C, we treat symmetries and charge reconstruction for unions of disjoint boundary regions.",
+      "tags": [
+        "hep-th"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "Infinite Holographic Codes and Charge Reconstruction",
+      "url": "https://arxiv.org/abs/2612.25019v1"
+    },
+    {
+      "base_direction_id": "mirror_bidirectional_provenance",
+      "candidate_id": "e5be07ffad95a52536b697b7",
+      "context_id": "4252082df4b6e60e90d66664",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "mirror_bidirectional_provenance::REVERSE",
+      "direction_title": "Mirrors / bidirectionality / provenance / identifiability [REVERSE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "reconstruction",
+        "symmetry"
+      ],
+      "mirror_lens": "REVERSE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 5.9167,
+      "source": "arxiv",
+      "source_context_sha256": "44b158f783d33c7e022539dabf03151a9703d59a5fbc11e7b7a47218aba27245",
+      "source_published": "2026-12-15T18:12:25Z",
+      "source_updated": "2026-12-15T18:12:25Z",
+      "summary": "We study how bulk charge is encoded in boundary observable algebras in holographic quantum error-correcting codes, using established theory of symmetry sectors. A boundary observer who reconstructs a bulk region can measure its charge, but this measurement differs from measuring the total charge of the boundary region. We identify the algebraic relations that distinguish reconstructed bulk charge and explain how its representation dimensions appear in the associated sector structure. This description remains available for outer group actions, even when the center of the neutral boundary algebra no longer resolves regional charge. Neutral boundary operations balance charged contributions from the reconstructed bulk and the remaining boundary degrees of freedom, giving a relation analogous to Gauss's law. In Appendix C, we treat symmetries and charge reconstruction for unions of disjoint boundary regions.",
+      "tags": [
+        "hep-th"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "Infinite Holographic Codes and Charge Reconstruction",
+      "url": "https://arxiv.org/abs/2612.25019v1"
+    },
+    {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "33f12f8dbb7c0224fc127f4f",
+      "context_id": "ee1b0cd83ba87ce4e85d2f07",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::REVERSE",
+      "direction_title": "Cognition / memory / reverse models / representation [REVERSE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "inverse",
+        "representation"
+      ],
+      "mirror_lens": "REVERSE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 5.875,
+      "source": "arxiv",
+      "source_context_sha256": "0f4116bb4b4574233277e789a8caffdad3659abe91c8472d28a94f64fac244ba",
+      "source_published": "2026-12-15T15:23:17Z",
+      "source_updated": "2026-12-15T15:23:17Z",
+      "summary": "We compute the charged-fermion one-loop contribution to coherent elastic photon scattering from a specified point-monopole and spin-dipole source, at one graviton exchange and leading recoil. Interference between helicity-preserving and helicity-flip amplitudes gives a spin-odd circular-response coefficient proportional to the difference between the mass-density and spin-current flip responses. With independent source-stress contacts set to zero, this coefficient vanishes in the one-loop massless and heavy-fermion limits. Its higher-order gravitational and electromagnetic uncertainties are estimated by power counting, without a calculated error bound. At fixed impact parameter, a positive spectral representation connects the short-distance conformal splitting to the inverse-mass tidal phase, independently checked from curvature. Through quadratic spin, matching the Kerr tree amplitude fixes a leading mixing kernel whose conformal exterior correction depends on tree contact data. The corresponding massive correction persists through the mass transition and is threshold suppressed at large mass-distance product. Tree-invisible stresses preserve this leading eikonal kernel but can affect finite-angle coefficients. The calculation identifies radiative mechanisms and matching requirements for a coherent response; it does not supply an astrophysical polarimetry prediction.",
+      "tags": [
+        "hep-ph",
+        "astro-ph.HE",
+        "gr-qc",
+        "hep-th"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "QED Corrections to Photon Polarisation in Kerr Scattering",
+      "url": "https://arxiv.org/abs/2612.24663v1"
+    },
+    {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "7225a6f5271f11c34bd7bc1e",
+      "context_id": "2fed149dae370ef71320bb1d",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::COUNTEREVIDENCE",
+      "direction_title": "Cognition / memory / reverse models / representation [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "failure",
+        "memory",
+        "representation"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 7.125,
+      "source": "arxiv",
+      "source_context_sha256": "108b4748dd87fc541719f50df2065ad9e51eb3b2b1a5dec3a22df54f2c5cd7e2",
+      "source_published": "2026-12-15T18:36:47Z",
+      "source_updated": "2026-12-15T18:36:47Z",
+      "summary": "Agent harnesses govern consequential runtime decisions around language models, including tool invocation, persistent-state modification, and error recovery. Optimizing these decisions jointly is challenging: intervention placement determines what can be observed and executed, signals and policies must be designed together, and local modifications interact through downstream trajectories. We introduce AnchorOpt, a structured runtime optimization framework that decomposes this coupled runtime-control problem into tractable local decisions within a fixed agent loop. First, backward localization identifies consequential decisions from residual failures, while runtime boundaries constrain observable signals and feasible interventions. Second, the optimizer searches for local policies under available signals and expands the signal representation when search stalls. Third, accepted controllers are installed sequentially, with residuals re-mined and candidates evaluated against the evolving incumbent by their downstream task value. The resulting controllers have explicit runtime activation and execution semantics. Experiments on BFCL Agent Memory and AppWorld demonstrate improvements across multiple host models and environments. We further show that local runtime optimization can complement global prompt optimization, yielding additional gains when composed with GEPA. Finally, we evaluate optimization and deployment costs, cross-host transfer, repeated-execution reliability, and constraint-mitigation trade-offs.",
+      "tags": [
+        "cs.AI",
+        "cs.CL",
+        "cs.LG"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "AnchorOpt: Structured Runtime Optimization in Agent Harnesses",
+      "url": "https://arxiv.org/abs/2612.25069v1"
+    },
+    {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "135aa44396cf0e6275483cf6",
+      "context_id": "1641a86c397c9b0588ea062e",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::COUNTEREVIDENCE",
+      "direction_title": "Cognition / memory / reverse models / representation [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "memory",
+        "memory consolidation"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 6.0833,
+      "source": "arxiv",
+      "source_context_sha256": "42a9c47f596ceaa0b553c17e817e5480bfe064e7f9a32351d8117b4a9419cf52",
+      "source_published": "2026-12-15T17:38:39Z",
+      "source_updated": "2026-12-15T17:38:39Z",
+      "summary": "Self-improvement enables general-purpose agents to accumulate capabilities and adapt to new tasks. Yet task-specific learning can overfit feedback and interfere with prior knowledge, limiting memory generalization. To address this problem, we design BoRSI (Brain-oriented Recursive Self-Improvement), a cognitive agent motivated by complementary learning systems and sleep-related memory consolidation. Rapid hippocampal encoding and integration into cortical knowledge motivate preserving individual evidence while consolidating shared relations. BoRSI organizes this process through episodic, long-term, and working memory. Within long-term memory, Abstraction links diagnosed episodes into generalizable experience anchors with explicit roles, relations, and applicability boundaries. Reverse Grounding binds these roles to current entities and reconstructs task-specific Chain-of-Thought Action. Independent verification updates the evidence supporting or restricting subsequent reuse. This architecture couples experience consolidation with action reconstruction throughout self-improvement. BoRSI achieves leading performance across three standard benchmarks and one long-horizon software-engineering benchmark, resolving 83.93% of held-out DeepSWE tasks and completing 94.64% of AppWorld computer-use tasks. The results support experience reuse through this brain-inspired organization of agent memory.",
+      "tags": [
+        "cs.AI"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "BoRSI: Brain-Oriented Recursive Self-Improvement for Agents",
+      "url": "https://arxiv.org/abs/2612.24958v1"
+    },
+    {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "74b2bbd7a2f73b7859d9e79f",
+      "context_id": "d56f358fbecdbe01fd44d067",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::COUNTEREVIDENCE",
+      "direction_title": "Cognition / memory / reverse models / representation [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "failure",
+        "limitation"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 5.7083,
+      "source": "arxiv",
+      "source_context_sha256": "e809c700a1793d601702cbe34ce4070373f86533f6c542b78157f8bd1ec811cf",
+      "source_published": "2026-12-15T05:20:14Z",
+      "source_updated": "2026-12-15T05:20:14Z",
+      "summary": "Reliable customer relationship management (CRM) voice agents must translate spoken requests into correct, authorized actions and accurately report their outcomes. We introduce CRMVoiceBench, an executable benchmark of 160 scenarios spanning sales, service, and workflows that continue across calls. A grounded dynamic caller synthesizes each utterance on demand and adapts to the agent's returned dialogue, while agents operate a persistent CRM through a shared public tool contract. Evaluation combines the complete interaction, committed state, and transaction audit history in one whole-case judgment supplemented by deterministic checks. We evaluate 11 configurations across six capability metrics and first-audio response waiting time. Under the recorded evaluation protocols, current systems fall short of reliable task completion: every configuration leaves at least one quarter of scenarios unsuccessful, and policy violations are recorded for every configuration. High partial completion of business requirements does not translate into dependable completion of the full workflow. Our analysis identifies failures in record manipulation, policy adherence, spoken reporting, and cross-call consistency, alongside substantial variation in response waiting time. Source-bound evidence and preserved protocol history support investigation of these failures while making evaluator limitations explicit. The findings expose substantial remaining challenges for CRM voice agents and motivate evaluating complete business outcomes rather than fluent replies or isolated successful actions.",
+      "tags": [
+        "cs.SE"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "CRMVoiceBench: Evaluating Dynamic Voice Agents for Stateful CRM Workflows",
+      "url": "https://arxiv.org/abs/2612.23753v1"
+    },
+    {
+      "base_direction_id": "mirror_bidirectional_provenance",
+      "candidate_id": "74b2bbd7a2f73b7859d9e79f",
+      "context_id": "a47da33832ae242427d903fa",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "mirror_bidirectional_provenance::COUNTEREVIDENCE",
+      "direction_title": "Mirrors / bidirectionality / provenance / identifiability [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "failure",
+        "limitation"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 5.7083,
+      "source": "arxiv",
+      "source_context_sha256": "742bd7c316eb758c769cc77cd3a63a4b11f71f28f24f9d1896ddc143b01929f5",
+      "source_published": "2026-12-15T05:20:14Z",
+      "source_updated": "2026-12-15T05:20:14Z",
+      "summary": "Reliable customer relationship management (CRM) voice agents must translate spoken requests into correct, authorized actions and accurately report their outcomes. We introduce CRMVoiceBench, an executable benchmark of 160 scenarios spanning sales, service, and workflows that continue across calls. A grounded dynamic caller synthesizes each utterance on demand and adapts to the agent's returned dialogue, while agents operate a persistent CRM through a shared public tool contract. Evaluation combines the complete interaction, committed state, and transaction audit history in one whole-case judgment supplemented by deterministic checks. We evaluate 11 configurations across six capability metrics and first-audio response waiting time. Under the recorded evaluation protocols, current systems fall short of reliable task completion: every configuration leaves at least one quarter of scenarios unsuccessful, and policy violations are recorded for every configuration. High partial completion of business requirements does not translate into dependable completion of the full workflow. Our analysis identifies failures in record manipulation, policy adherence, spoken reporting, and cross-call consistency, alongside substantial variation in response waiting time. Source-bound evidence and preserved protocol history support investigation of these failures while making evaluator limitations explicit. The findings expose substantial remaining challenges for CRM voice agents and motivate evaluating complete business outcomes rather than fluent replies or isolated successful actions.",
+      "tags": [
+        "cs.SE"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "CRMVoiceBench: Evaluating Dynamic Voice Agents for Stateful CRM Workflows",
+      "url": "https://arxiv.org/abs/2612.23753v1"
+    },
+    {
+      "base_direction_id": "mirror_bidirectional_provenance",
+      "candidate_id": "8a08196705f36690efa125ee",
+      "context_id": "fcfd4a5ac09965b58d19fdf2",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "mirror_bidirectional_provenance::COUNTEREVIDENCE",
+      "direction_title": "Mirrors / bidirectionality / provenance / identifiability [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "failure",
+        "symmetry"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 5.625,
+      "source": "arxiv",
+      "source_context_sha256": "68dd31c158a6b0fed7db7589e88c5279f045fd7ef07e05266bf82550cfa4379c",
+      "source_published": "2026-12-15T15:45:41Z",
+      "source_updated": "2026-12-15T15:45:41Z",
+      "summary": "If robots are to succeed in our world they must understand human implicit principles, to avoid costly errors. Even simple tasks like grocery packing require decision-making grounded in human preferences. In this paper, we evaluate the ability of Large Language Models and Vision-Language Models from three major AI providers (OpenAI GPT, Google Gemini, and Anthropic Claude) to perform human-like packing sequences in a grocery task. We benchmark these models output across three prompt modalities: (i) text-only, providing an unordered list of grocery items; (ii) image-only, providing a top-down view of the items and box; and (iii) combined image and text. We analyse which items models tend to place first and last, how closely their sequences align with human preferences, and the degree to which models hallucinate non-existent objects when item lists are not explicitly provided. We identify three cross-cutting findings relevant to deployment: (i) frontier models partially replicate human packing heuristics at a global level but exhibit systematic failures at sequence boundaries; (ii) visual input improves performance for capable models but actively degrades it for weaker ones, revealing a capability asymmetry with implications for robust deployment; and (iii) output reliability and sequencing quality are independent dimensions, both of which must be evaluated for real-world integration. These findings suggest that while LLMs and VLMs offer a promising foundation for implicit task planning in humanoid systems, constraint enforcement and human oversight remain essential for physical safety.",
+      "tags": [
+        "cs.RO"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "How Do Large Language and Vision-Language Models Pack a Box? Evaluating AI Models for Grocery Packing Sequences",
+      "url": "https://arxiv.org/abs/2612.24717v1"
+    },
+    {
+      "base_direction_id": "mirror_bidirectional_provenance",
+      "candidate_id": "48515fb97ebfdd778cc0f850",
+      "context_id": "629bbad268b41b1336ccfac0",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "mirror_bidirectional_provenance::COUNTEREVIDENCE",
+      "direction_title": "Mirrors / bidirectionality / provenance / identifiability [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "bias",
+        "provenance"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 5.5833,
+      "source": "arxiv",
+      "source_context_sha256": "110e77dbeb56a803de26c9b8bf22a1b63722a999ce3bb27988459248b2d2be68",
+      "source_published": "2026-12-15T08:57:38Z",
+      "source_updated": "2026-12-15T08:57:38Z",
+      "summary": "This paper translates child-rights and AI-governance requirements into an operationalized audit framework for teacher-facing and teacher-mediated Generative AI integrated into Educational Technology (AIEdTech) for K-12 education. It demonstrates its analytical value through application of the framework to five commercial tools. Teacher-facing and teacher-mediated AIEdTech tools can shape the information, feedback, and educational experiences received by children even where the child is not independently operating the systems. No existing framework was identified with the systematic literature review, following the PRISMA protocol, that operationalized these dimensions into a single repeatable protocol for AIEdTech tools. The study aimed to answer the research question: To what extent do AIEdTech tools demonstrate reliable, age-appropriate, and rights-respecting behavior when assessed against child-rights and AI-governance criteria? Five commercial AIEdTech tools (Brisk, Askie for Schools, Curipod, Khanmigo and SchoolAI) were assessed through the proposed framework which includes documentation analysis, systematic product walkthroughs and repeated structured behavioral testing. Overall, all five AIEdTech tools demonstrated comparatively reliable behavior within the controlled factual and uncertainty tests and generally adapted outputs appropriately to age. However, findings were less consistent across cultural neutrality, child-facing AI transparency, privacy defaults and human oversight. Several underlying governance processes, such as model-data provenance and bias governance, also could not be independently verified. No publicly verifiable evidence of meaningful child participation in design or governance was identified for any tool.",
+      "tags": [
+        "cs.CY",
+        "cs.AI"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "Beyond Usefulness: A Child-Rights and AI-Governance Audit of AIEdTech Tools for Teachers",
+      "url": "https://arxiv.org/abs/2612.24037v1"
+    },
+    {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "40462c45aee03e257236ab35",
+      "context_id": "e41c665f8acd81e5d62c8a39",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::COUNTEREVIDENCE",
+      "direction_title": "Cognition / memory / reverse models / representation [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "failure",
+        "memory"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 5.5417,
+      "source": "arxiv",
+      "source_context_sha256": "1d532432427d73ea9508d58e930a9f24a33434fe811a600847c670d1866195c9",
+      "source_published": "2026-12-15T17:26:17Z",
+      "source_updated": "2026-12-15T17:26:17Z",
+      "summary": "Delta N-gram (arXiv:2610.31125) showed that a language model can write new facts into a sparse N-gram table with forward passes alone while keeping backbone weights frozen; the challenge is reading a fact back without repeating its write-time phrasing. We close the loop by using autoregressive generation as the memory address. In Looped Delta N-gram, a frozen backbone encodes evidence in 128-token blocks and writes bounded vectors into normalized 1-3-gram rows under a frequency-scaled radial cap and a differentiable frequency-priced quadratic program with budget B. At question time, with no evidence in context, a recite-then-answer readout restates supporting facts; each generated token forms the next 1-3-gram address before decoder layer 2, pulling stored continuations into the residual stream. We formalize the discounted least-squares write family, the budget's cross-row competition Jacobian, Bucket-Delta as bucket-local linear delta-attention, and a frozen expert-code fallback via binary cosine equivalence and a bivariate-normal surrogate. On frozen Qwen3-8B across 3,095 unseen questions, Mean-Slot answers 499/1,307 memory questions vs. 21 closed-book and 916 full-context (53.4% of full-context memory gain), outperforming direct readout by 17.5 pp and full context on two-hop bAbI QA2 (66.7% vs. 40.0%), with unwritten-text drift within check lines overall (0.0037 nats/token, 2.16% flips). Frozen-checkpoint diagnostics reveal a single-write vs. 16-round overwrite trade-off (Bucket-Delta 95.8% vs. Mean-Slot 25.0%) and isolate the three-condition failure boundary on natural text (HotpotQA, LoCoMo, 35,000-write chain). On Qwen3.8-Flash-Next's native table, the loop lifts memory answers from 38 closed-book to 135/1,307 (9.1% of the 1,065 net full-context gain from 38 to 1,103), with weaker 2%-step writes, above-line drift (0.0211 / 5.89%), and replicated HotpotQA derailment (38 -> 29/97).",
+      "tags": [
+        "cs.LG",
+        "cs.CL"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "Looped Delta N-gram: Recitation as the Address of a Forward-Written N-gram Memory",
+      "url": "https://arxiv.org/abs/2612.24932v1"
+    },
+    {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "e11d9f225ec8889205ff9ce3",
+      "context_id": "791feb042731eba64e7df950",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::COUNTEREVIDENCE",
+      "direction_title": "Cognition / memory / reverse models / representation [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "failure",
+        "memory"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 5.5417,
+      "source": "arxiv",
+      "source_context_sha256": "ca50fb8713a2ce25f05f42171c7d8759a63a6025333630213d35efcc1518538c",
+      "source_published": "2026-12-15T09:10:53Z",
+      "source_updated": "2026-12-15T09:10:53Z",
+      "summary": "Large language models are increasingly used for tutoring, making one-on-one instruction available at scale. Recent approaches optimize pedagogical behavior or dialogue outcomes, but their objectives do not distinguish learner reasoning from reasoning supplied by the tutor; assisted success can therefore be misread as learning. We introduce TutorForge, a self-calibrating multi-turn tutor that uses the history of assistance to decide when learner progress merits credit and what help to provide next. During each dialogue, frozen evaluators jointly examine each learner response and the preceding tutor assistance to verify correctness and attribute the underlying reasoning to the learner or tutor. Learner Cognitive Memory stores this evidence across turns, which TutorForge uses to reward independently produced progress, reduce help after independent success, and increase help after repeated failure; a separate safety gate penalizes answer disclosure. GRPO uses the resulting reward signal to update only the tutor. Experimental results on four public datasets demonstrate that TutorForge improves tutor helpfulness, behavioral safety, and independent problem solving. TutorForge-32B reaches frontier-model score ranges on MathTutorBench, EduBench, and TutorBench under the same benchmark-specific evaluators, while achieving the lowest average tutoring-harm rate among compared systems on SafeTutors.",
+      "tags": [
+        "cs.AI"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "TutorForge: Learning to Assist, Not to Tell---A Self-Calibrating Multi-Turn Tutor for the Assistance Dilemma",
+      "url": "https://arxiv.org/abs/2612.24061v1"
+    },
+    {
+      "base_direction_id": "mirror_bidirectional_provenance",
+      "candidate_id": "cced66c38ae99e51c15381cd",
+      "context_id": "1cb7a88b7111bac56b8ee950",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "mirror_bidirectional_provenance::COUNTEREVIDENCE",
+      "direction_title": "Mirrors / bidirectionality / provenance / identifiability [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "inverse problem"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 4.625,
+      "source": "arxiv",
+      "source_context_sha256": "6f0a34acf1eda1c8834871cdd14e696ce095460291f34afeecf272c08b76460a",
+      "source_published": "2026-12-15T13:34:48Z",
+      "source_updated": "2026-12-15T13:34:48Z",
+      "summary": "We study the inverse problem of recovering the potential of a Sturm-Liouville operator from finitely many eigenvalues associated with two families of boundary conditions. As a baseline, we consider a supervised neural network trained on simulated spectra. Our main approach is an unsupervised variable-projection physics-informed neural network (VP-PINN). It represents the potential in a cosine basis and the eigenfunctions by neural networks satisfying the boundary conditions exactly. The method alternates two blocks, the approximation of the eigenfunctions and the reconstruction of the potential, which reduces to a linear least-squares problem. No eigenvalue solver, damping or regularization parameter is required. We show that the minimum of the network loss coincides with the squared spectral residual up to the network approximation error. We derive the Jacobian of the reference problem at zero potential in closed form, which determines the truncation order. We also bound the reconstruction error in terms of the mismatch between the truncated model and the spectral data. Numerical experiments examine the truncation order, the conditioning, the number of eigenvalues and noise in the data, with all reconstructions reported against an information ceiling.",
+      "tags": [
+        "math.NA"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "A variable-projection physics-informed neural network for the inverse Sturm-Liouville problem with two spectra",
+      "url": "https://arxiv.org/abs/2612.24471v1"
+    },
+    {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "024e52275ce46429799c2e93",
+      "context_id": "cbdbb0f9d577b3ff25678a9f",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::COUNTEREVIDENCE",
+      "direction_title": "Cognition / memory / reverse models / representation [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "counterexample"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 4.5833,
+      "source": "arxiv",
+      "source_context_sha256": "3bff32e0b5932c5b7cfd8814691c2e09e501e0b30067f49056d1eaa2959c1b3c",
+      "source_published": "2026-12-09T05:58:24Z",
+      "source_updated": "2026-12-09T05:58:24Z",
+      "summary": "Stability guarantees for learned feedback must extend beyond the states observed during training. In this paper, we develop an input-to-state stability (ISS) framework that quantifies the effect of finite sample coverage for nonlinear plants with unknown dynamics. Specifically, starting from local linear feedback, we learn a neural correction and a Lyapunov function that is positive definite by construction. Each candidate is evaluated using state derivatives measured under its feedback law. The difference between the Lyapunov decrease residual at a state and that at its nearest sample enters the analysis as a scalar disturbance. A Lipschitz bound on this discrepancy and the maximum sampled violation yield a sufficient condition for forward invariance and an explicit ultimate state bound without a separate formal counterexample search. When the origin is an equilibrium and the prescribed decrease holds throughout an admissible sublevel, trajectories starting there converge exponentially, making the sublevel an inner estimate of the practical region of attraction (RoA). Simulations illustrate nominal stabilization and grid screening of candidate RoA.",
+      "tags": [
+        "eess.SY"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "An ISS-Based Stability Analysis Framework for Neural Lyapunov Control for Nonlinear Systems",
+      "url": "https://arxiv.org/abs/2612.14397v1"
+    },
+    {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "768f7248abaf152a54051a5b",
+      "context_id": "c9dcd4ab52527d52ed731111",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::COUNTEREVIDENCE",
+      "direction_title": "Cognition / memory / reverse models / representation [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "counterexample"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 4.5833,
+      "source": "arxiv",
+      "source_context_sha256": "142c72c3ee3b86009335a4376b2410200cd610fee612c97605496980a651c796",
+      "source_published": "2026-12-15T18:52:52Z",
+      "source_updated": "2026-12-15T18:52:52Z",
+      "summary": "This paper studies Pareto-optimal risk sharing under distortion risk measures beyond universal risk aversion. In a general constrained framework, we identify conditions under which every Pareto-optimal allocation can be supported by weighted-sum optimization, covering both risk-averse and risk-seeking agents. For two agents, we develop an alternative formulation based on constrained optimization. Under homogeneous preferences, we show that convexity of the resulting frontier ensures that imposing equality of individual risk assessments does not increase the infimum of their sum. We identify settings in which convexity arises beyond conventional assumptions on risk preferences, with explicit characterizations for risk sharing with Value-at-Risk and for Bernoulli aggregate risks. We also provide an analytical counterexample showing that convexity may fail even when both agents use the same smooth and strictly increasing distortion function. Our results highlight the interplay between risk preferences, feasibility constraints and the distribution of the aggregate loss in shaping the Pareto frontier.",
+      "tags": [
+        "q-fin.RM",
+        "econ.TH"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "Pareto Optimality for Distortion Risk Measures Beyond Risk Aversion",
+      "url": "https://arxiv.org/abs/2612.25119v1"
+    },
+    {
+      "base_direction_id": "mirror_bidirectional_provenance",
+      "candidate_id": "024e52275ce46429799c2e93",
+      "context_id": "b00af00fac2081c67db27095",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "mirror_bidirectional_provenance::COUNTEREVIDENCE",
+      "direction_title": "Mirrors / bidirectionality / provenance / identifiability [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "counterexample"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 4.5833,
+      "source": "arxiv",
+      "source_context_sha256": "c18c7c0ea4045b71d7348e5e19757b2889141265775570c50f08155a865aa9e0",
+      "source_published": "2026-12-09T05:58:24Z",
+      "source_updated": "2026-12-09T05:58:24Z",
+      "summary": "Stability guarantees for learned feedback must extend beyond the states observed during training. In this paper, we develop an input-to-state stability (ISS) framework that quantifies the effect of finite sample coverage for nonlinear plants with unknown dynamics. Specifically, starting from local linear feedback, we learn a neural correction and a Lyapunov function that is positive definite by construction. Each candidate is evaluated using state derivatives measured under its feedback law. The difference between the Lyapunov decrease residual at a state and that at its nearest sample enters the analysis as a scalar disturbance. A Lipschitz bound on this discrepancy and the maximum sampled violation yield a sufficient condition for forward invariance and an explicit ultimate state bound without a separate formal counterexample search. When the origin is an equilibrium and the prescribed decrease holds throughout an admissible sublevel, trajectories starting there converge exponentially, making the sublevel an inner estimate of the practical region of attraction (RoA). Simulations illustrate nominal stabilization and grid screening of candidate RoA.",
+      "tags": [
+        "eess.SY"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "An ISS-Based Stability Analysis Framework for Neural Lyapunov Control for Nonlinear Systems",
+      "url": "https://arxiv.org/abs/2612.14397v1"
+    },
+    {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "9dbd09884ef1acc7ca6ec2ed",
+      "context_id": "202ec48d59b89a6d3d659ad0",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::CONTROL",
+      "direction_title": "Cognition / memory / reverse models / representation [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "baseline",
+        "benchmark",
+        "control",
+        "memory",
+        "retrieval"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 15.625,
+      "source": "arxiv",
+      "source_context_sha256": "e176f2d2a98fd3c263af0b0097e4bf4ba70b516f575afc168dff92e2bf910341",
+      "source_published": "2026-12-15T08:16:54Z",
+      "source_updated": "2026-12-15T08:16:54Z",
+      "summary": "Real-world clinical decision-making is dynamic, requiring clinicians to continuously acquire patient information and make sequential decisions according to Clinical Practice Guidelines (CPGs). Existing approaches typically incorporate CPG knowledge in two forms: external or parametric. External approaches commonly rely on retrieval-augmented generation (RAG), which injects large amounts of retrieved CPGs into the model context, following a \"Guideline as Context\" paradigm. Parametric approaches encode guideline knowledge into model parameters, yet still fail to transform guidelines into explicit, traceable, and easily updatable decision control logic. To address these limitations, we propose CPGAgent, a guideline-grounded framework that introduces a \"Guidelines as Control Logic\" paradigm for multimodal sequential clinical decision-making. Our main idea is to encode CPGs as latent guideline memory slots and dynamically activate relevant slots according to evolving patient states, enabling guideline-guided trajectory planning. For evaluating dynamic decision trajectories, we introduce CPGTrajBench, a multimodal executable benchmark in which evidence is progressively revealed through agent actions. We further develop a guideline-grounded evaluation framework with trajectory-planning rubrics, assessing guideline-consistent planning across the entire clinical trajectory. Experiments show that CPGAgent achieves the best overall trajectory performance across three cancer types, performing comparably to the strongest baseline on LUAD and outperforming the strongest baselines by 4.1 and 3.6 points on UCEC and NPC, respectively. Anonymized code is provided in the reproducibility statement.",
+      "tags": [
+        "cs.AI"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "Guidelines as Control Logic for Multimodal Sequential Clinical Decision-Making",
+      "url": "https://arxiv.org/abs/2612.23986v1"
+    },
+    {
+      "base_direction_id": "mirror_bidirectional_provenance",
+      "candidate_id": "9dbd09884ef1acc7ca6ec2ed",
+      "context_id": "9b6ff2096b48a3d71c8b39f1",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "mirror_bidirectional_provenance::CONTROL",
+      "direction_title": "Mirrors / bidirectionality / provenance / identifiability [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "baseline",
+        "benchmark",
+        "control"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 13.0,
+      "source": "arxiv",
+      "source_context_sha256": "4b81421bca967d2deadc4d21c9b5d16e7e27ee7917a434f1ef01a3e21c3c7669",
+      "source_published": "2026-12-15T08:16:54Z",
+      "source_updated": "2026-12-15T08:16:54Z",
+      "summary": "Real-world clinical decision-making is dynamic, requiring clinicians to continuously acquire patient information and make sequential decisions according to Clinical Practice Guidelines (CPGs). Existing approaches typically incorporate CPG knowledge in two forms: external or parametric. External approaches commonly rely on retrieval-augmented generation (RAG), which injects large amounts of retrieved CPGs into the model context, following a \"Guideline as Context\" paradigm. Parametric approaches encode guideline knowledge into model parameters, yet still fail to transform guidelines into explicit, traceable, and easily updatable decision control logic. To address these limitations, we propose CPGAgent, a guideline-grounded framework that introduces a \"Guidelines as Control Logic\" paradigm for multimodal sequential clinical decision-making. Our main idea is to encode CPGs as latent guideline memory slots and dynamically activate relevant slots according to evolving patient states, enabling guideline-guided trajectory planning. For evaluating dynamic decision trajectories, we introduce CPGTrajBench, a multimodal executable benchmark in which evidence is progressively revealed through agent actions. We further develop a guideline-grounded evaluation framework with trajectory-planning rubrics, assessing guideline-consistent planning across the entire clinical trajectory. Experiments show that CPGAgent achieves the best overall trajectory performance across three cancer types, performing comparably to the strongest baseline on LUAD and outperforming the strongest baselines by 4.1 and 3.6 points on UCEC and NPC, respectively. Anonymized code is provided in the reproducibility statement.",
+      "tags": [
+        "cs.AI"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "Guidelines as Control Logic for Multimodal Sequential Clinical Decision-Making",
+      "url": "https://arxiv.org/abs/2612.23986v1"
+    },
+    {
+      "base_direction_id": "mirror_bidirectional_provenance",
+      "candidate_id": "692bdde937f5334b52e9fab2",
+      "context_id": "e6cb996fa62daa61ee0f9db8",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "mirror_bidirectional_provenance::CONTROL",
+      "direction_title": "Mirrors / bidirectionality / provenance / identifiability [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "baseline",
+        "benchmark",
+        "calibration",
+        "reverse"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 11.4583,
+      "source": "arxiv",
+      "source_context_sha256": "19cf18f10f07edf9a447b6a2ec793faa563ecbce4bf754717c5ad84deeb60849",
+      "source_published": "2026-12-15T05:23:52Z",
+      "source_updated": "2026-12-15T05:23:52Z",
+      "summary": "Post-training quantization (PTQ) of diffusion models typically reconstructs individual layers or blocks using intermediate features as local reconstruction targets. At inference, all quantized operators participate in every reverse step, so local quantization errors propagate through subsequent computation and may be amplified across quantization sites. To address this limitation, we propose Transition Reconstruction for Quantizing Diffusion Models (TRecQ-DM), a PTQ framework that directly reconstructs the model-native reverse transition. TRecQ-DM comprises Denoising Transition Reconstruction (DTR) and Transition-Guided Quantization Solver (TQS). DTR aligns full-precision and quantized next states under identical current states, conditions, timesteps, and sampling innovations. Under this objective, TQS initializes equivalent channel scales and jointly optimizes them with per-weight rounding, weight scales, and timestep-conditioned activation grids. We evaluate TRecQ-DM on six U-Net and DiT backbones across natural-image and remote-sensing super-resolution benchmarks. Under 4-bit weight and activation quantization, TRecQ-DM achieves the best PSNR, SSIM, and LPIPS among compared baselines on all six backbones. In calibration efficiency comparisons, it achieves both the shortest calibration time, up to 3.75$\\times$ faster than the fastest baseline, and the lowest peak memory. Under native INT4 deployment, TRecQ-DM provides 2.91-4.55$\\times$ denoiser speedup and 6.19-6.48$\\times$ denoiser storage compression. Furthermore, we demonstrate its generalization to text-to-image generation on Stable Diffusion v1.4.",
+      "tags": [
+        "cs.CV",
+        "cs.LG"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "Beyond Local Reconstruction: Transition Reconstruction for Quantizing Diffusion Models",
+      "url": "https://arxiv.org/abs/2612.23758v1"
+    },
+    {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "c3bbafcdbcb45e67780955f9",
+      "context_id": "b22691ff316fba273016fe9e",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::CONTROL",
+      "direction_title": "Cognition / memory / reverse models / representation [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "benchmark",
+        "calibration",
+        "control",
+        "holdout"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 11.4167,
+      "source": "zenodo",
+      "source_context_sha256": "81f62e7d4787ced40b7bfa69eabadbd1ee2a633c277f0dda60196d4b6e32c75f",
+      "source_published": "2026-12-16",
+      "source_updated": "",
+      "summary": "Finalized v2.0.0 submission snapshot accompanying the manuscript Benchmark Hygiene in Peptide&ndash;MHC-I Binding Prediction: Quantifying Label Circularity, Cutpoint Offsets, and the Non-Canonical Frontier (submitted to Genomics, Proteomics &amp; Bioinformatics , 2026). peptide-mhc-benchmark-v2.0.0-code-data.zip : Complete reproducible codebase, pure-NumPy pmhcbenchmark v2.0.0 package, standalone peptide_audit.py CLI, 25,601 verified mono-allelic MS-eluted 9-mers, zero-contamination temporal holdout, 6,524 quantitative HLA-A*02:01 affinities, 5-seed PSSM control, unified 5-fold BLOSUM62 vs ESM-2 CV, sequence-level motif/attribution analyses, finalized figures, and Supplementary Tables S1&ndash;S8. keras_single_allele_core_v2.0.0.zip : Retrained symmetric-BLOSUM62 single-allele Keras 3 checkpoints (Deep FFN, LSTM, ResNet, FFN_Jessen). keras_single_allele_cnn_v2.0.0.zip : Retrained symmetric-BLOSUM62 single-allele 1D-CNN Keras 3 checkpoint. keras_per_allele_models_v2.0.0.zip : Five per-allele HLA class I Deep FFN Keras 3 checkpoints (HLA-A*01:01, A*02:01, A*03:01, B*07:02, B*44:03). supplementary_data.zip : Exact 56-file SHA-256-verified GPB journal supplementary archive. pmhc_models.npz : Standalone pure-NumPy five-allele Deep FFN weights (zero TensorFlow/Keras dependency).",
+      "tags": [
+        "peptide-MHC",
+        "binding prediction",
+        "benchmark hygiene",
+        "immunoinformatics",
+        "HLA",
+        "non-canonical epitopes",
+        "cutpoint calibration"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "Benchmark Hygiene in Peptide–MHC-I Binding Prediction: Quantifying Label Circularity, Cutpoint Offsets, and the Non-Canonical Frontier",
+      "url": "https://zenodo.org/records/25264497"
+    },
+    {
+      "base_direction_id": "mirror_bidirectional_provenance",
+      "candidate_id": "c3bbafcdbcb45e67780955f9",
+      "context_id": "199ec492bf53e3af51e47041",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "mirror_bidirectional_provenance::CONTROL",
+      "direction_title": "Mirrors / bidirectionality / provenance / identifiability [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "benchmark",
+        "calibration",
+        "control",
+        "holdout"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 11.4167,
+      "source": "zenodo",
+      "source_context_sha256": "81648e82991ef754693b390fcc1864a872674e18805b4ee06798e88e320a127f",
+      "source_published": "2026-12-16",
+      "source_updated": "",
+      "summary": "Finalized v2.0.0 submission snapshot accompanying the manuscript Benchmark Hygiene in Peptide&ndash;MHC-I Binding Prediction: Quantifying Label Circularity, Cutpoint Offsets, and the Non-Canonical Frontier (submitted to Genomics, Proteomics &amp; Bioinformatics , 2026). peptide-mhc-benchmark-v2.0.0-code-data.zip : Complete reproducible codebase, pure-NumPy pmhcbenchmark v2.0.0 package, standalone peptide_audit.py CLI, 25,601 verified mono-allelic MS-eluted 9-mers, zero-contamination temporal holdout, 6,524 quantitative HLA-A*02:01 affinities, 5-seed PSSM control, unified 5-fold BLOSUM62 vs ESM-2 CV, sequence-level motif/attribution analyses, finalized figures, and Supplementary Tables S1&ndash;S8. keras_single_allele_core_v2.0.0.zip : Retrained symmetric-BLOSUM62 single-allele Keras 3 checkpoints (Deep FFN, LSTM, ResNet, FFN_Jessen). keras_single_allele_cnn_v2.0.0.zip : Retrained symmetric-BLOSUM62 single-allele 1D-CNN Keras 3 checkpoint. keras_per_allele_models_v2.0.0.zip : Five per-allele HLA class I Deep FFN Keras 3 checkpoints (HLA-A*01:01, A*02:01, A*03:01, B*07:02, B*44:03). supplementary_data.zip : Exact 56-file SHA-256-verified GPB journal supplementary archive. pmhc_models.npz : Standalone pure-NumPy five-allele Deep FFN weights (zero TensorFlow/Keras dependency).",
+      "tags": [
+        "peptide-MHC",
+        "binding prediction",
+        "benchmark hygiene",
+        "immunoinformatics",
+        "HLA",
+        "non-canonical epitopes",
+        "cutpoint calibration"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "Benchmark Hygiene in Peptide–MHC-I Binding Prediction: Quantifying Label Circularity, Cutpoint Offsets, and the Non-Canonical Frontier",
+      "url": "https://zenodo.org/records/25264497"
+    },
+    {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "692bdde937f5334b52e9fab2",
+      "context_id": "096ab4c5908df9df8c1b2234",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::CONTROL",
+      "direction_title": "Cognition / memory / reverse models / representation [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "baseline",
+        "benchmark",
+        "calibration",
+        "memory"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 11.4167,
+      "source": "arxiv",
+      "source_context_sha256": "89efabeb82ee655e0625b61b1f5a49de3c7e396004943fbc9f6d03964abb51b7",
+      "source_published": "2026-12-15T05:23:52Z",
+      "source_updated": "2026-12-15T05:23:52Z",
+      "summary": "Post-training quantization (PTQ) of diffusion models typically reconstructs individual layers or blocks using intermediate features as local reconstruction targets. At inference, all quantized operators participate in every reverse step, so local quantization errors propagate through subsequent computation and may be amplified across quantization sites. To address this limitation, we propose Transition Reconstruction for Quantizing Diffusion Models (TRecQ-DM), a PTQ framework that directly reconstructs the model-native reverse transition. TRecQ-DM comprises Denoising Transition Reconstruction (DTR) and Transition-Guided Quantization Solver (TQS). DTR aligns full-precision and quantized next states under identical current states, conditions, timesteps, and sampling innovations. Under this objective, TQS initializes equivalent channel scales and jointly optimizes them with per-weight rounding, weight scales, and timestep-conditioned activation grids. We evaluate TRecQ-DM on six U-Net and DiT backbones across natural-image and remote-sensing super-resolution benchmarks. Under 4-bit weight and activation quantization, TRecQ-DM achieves the best PSNR, SSIM, and LPIPS among compared baselines on all six backbones. In calibration efficiency comparisons, it achieves both the shortest calibration time, up to 3.75$\\times$ faster than the fastest baseline, and the lowest peak memory. Under native INT4 deployment, TRecQ-DM provides 2.91-4.55$\\times$ denoiser speedup and 6.19-6.48$\\times$ denoiser storage compression. Furthermore, we demonstrate its generalization to text-to-image generation on Stable Diffusion v1.4.",
+      "tags": [
+        "cs.CV",
+        "cs.LG"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "Beyond Local Reconstruction: Transition Reconstruction for Quantizing Diffusion Models",
+      "url": "https://arxiv.org/abs/2612.23758v1"
+    },
+    {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "135aa44396cf0e6275483cf6",
+      "context_id": "e4425c9ec63ae1272b939e22",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::CONTROL",
+      "direction_title": "Cognition / memory / reverse models / representation [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "benchmark",
+        "memory",
+        "memory consolidation"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 10.4583,
+      "source": "arxiv",
+      "source_context_sha256": "eed90e518a455e9809baf7788dd77dd4404d1759c58d84f5201acb8049f2390d",
+      "source_published": "2026-12-15T17:38:39Z",
+      "source_updated": "2026-12-15T17:38:39Z",
+      "summary": "Self-improvement enables general-purpose agents to accumulate capabilities and adapt to new tasks. Yet task-specific learning can overfit feedback and interfere with prior knowledge, limiting memory generalization. To address this problem, we design BoRSI (Brain-oriented Recursive Self-Improvement), a cognitive agent motivated by complementary learning systems and sleep-related memory consolidation. Rapid hippocampal encoding and integration into cortical knowledge motivate preserving individual evidence while consolidating shared relations. BoRSI organizes this process through episodic, long-term, and working memory. Within long-term memory, Abstraction links diagnosed episodes into generalizable experience anchors with explicit roles, relations, and applicability boundaries. Reverse Grounding binds these roles to current entities and reconstructs task-specific Chain-of-Thought Action. Independent verification updates the evidence supporting or restricting subsequent reuse. This architecture couples experience consolidation with action reconstruction throughout self-improvement. BoRSI achieves leading performance across three standard benchmarks and one long-horizon software-engineering benchmark, resolving 83.93% of held-out DeepSWE tasks and completing 94.64% of AppWorld computer-use tasks. The results support experience reuse through this brain-inspired organization of agent memory.",
+      "tags": [
+        "cs.AI"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "BoRSI: Brain-Oriented Recursive Self-Improvement for Agents",
+      "url": "https://arxiv.org/abs/2612.24958v1"
+    },
+    {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "73fbc4830653850a93c2a064",
+      "context_id": "7f178ad9c38cac42bfc30ff3",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::CONTROL",
+      "direction_title": "Cognition / memory / reverse models / representation [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "benchmark",
+        "control",
+        "representation"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 10.25,
+      "source": "arxiv",
+      "source_context_sha256": "03fb461df20f09904507161a718089f308bc90ca3f72476402b383757e61ae48",
+      "source_published": "2026-12-04T12:06:16Z",
+      "source_updated": "2026-12-04T12:06:16Z",
+      "summary": "We investigate the spectral control of measurement-fueled work extraction for a particle in a hard-walled well with a sinusoidally modulated bottom, which serves as the working medium of a single-bath, measurement-driven quantum engine. A sparse Dirichlet-basis representation treats arbitrary integer spatial frequencies $k$ and reduces to the Mathieu recurrence for $k=1$. Using the exact complete-space energy injected by a nonselective Gaussian position measurement as an independent benchmark, we write the quasistatic efficiency as a positive, measurement-weighted average of pairwise gap ratios. This identifies the transitions that govern the conversion and provides a necessary and sufficient criterion for comparison with a uniformly rescaled spectrum. At fixed bath temperature, a constrained grid search over the modulation strengths, the spatial mode, and the measurement resolution selects the second spatial mode, with efficiency $0.709$. When the potential amplitude, mass, well width, temperature, and measurement resolution are matched across modes, the second mode again performs best, with efficiency $0.816$ against $0.782$ and $0.598$ for the first and third modes, whereas at this measurement resolution the fourth mode consumes work because its two interior minima produce a nearly degenerate ground doublet; a sharper measurement that resolves the two minima restores engine operation. Coherent finite-time simulations with smooth ramps approach the exact sudden limit of zero work as $τ^2$, show strong work consumption at intermediate ramp durations, and identify the second mode as the fastest to enter the engine regime and the closest to its quasistatic value there. The results concern an ideal working medium with instantaneous measurement and complete rethermalization, and exclude apparatus and control-hardware costs.",
+      "tags": [
+        "quant-ph"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "Spectral tunability and measurement-fueled work extraction in a sinusoidally modulated quantum well",
+      "url": "https://arxiv.org/abs/2612.07367v1"
+    },
+    {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "406fbdc3016eb48ea5ee28da",
+      "context_id": "43dd39ffba014e7d0b2a824a",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::CONTROL",
+      "direction_title": "Cognition / memory / reverse models / representation [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "baseline",
+        "benchmark",
+        "memory"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 9.9583,
+      "source": "arxiv",
+      "source_context_sha256": "aedcd4c43e3df9053b2b921d9d0d949e9ad500e7c3be40cfe04b32c36dd6b84c",
+      "source_published": "2026-12-15T16:22:24Z",
+      "source_updated": "2026-12-15T16:22:24Z",
+      "summary": "Sustaining self-evolving post-training hinges less on training execution than on whether evaluation continuously surfaces genuine capability gaps, as static, exposed benchmarks saturate quickly and invite overfitting or rubric gaming. We present \\projectname{} 1.0, an open-source framework built on a dual-loop architecture that pairs model optimization with dynamic capability observation. While observation continuously steers training priorities, its evaluation component, Sage Atlas, evolves independently of training feedback to prevent leakage and gaming. Specifically, Sage Atlas shifts evaluation from fixed tests to dynamic item banks, from single benchmarks to capability matrices, and from white-box exposure to black-box isolation, backed by causal consistency checks, fixed anchors, and versioned archival. On the execution side, \\projectname{} turns diagnostics into iterative updates via experiment-tree memory, strict data gates, and cross-round skill distillation. Applied to a 35B-parameter MoE model (3B active), Sage-Evolve-35B-A3B outperforms multi-generation baselines, with gains transferring strongly to public benchmarks---reaching 97.8 on RULER 128K, 95.8 on MRCR v2 256K, and 84.2 on IFBench.",
+      "tags": [
+        "cs.AI"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "Sage Evolve: A Self-Evolving Framework Driven by Blackbox Dynamic Observation",
+      "url": "https://arxiv.org/abs/2612.24800v1"
+    },
+    {
+      "base_direction_id": "mirror_bidirectional_provenance",
+      "candidate_id": "b60b52db97cb5b61b4b2de21",
+      "context_id": "b9c1b1d49b436ab32be7f7ef",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "mirror_bidirectional_provenance::CONTROL",
+      "direction_title": "Mirrors / bidirectionality / provenance / identifiability [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "baseline",
+        "control",
+        "reverse"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 9.9167,
+      "source": "zenodo",
+      "source_context_sha256": "7a801a0ab08f2fb0de1c8d0a75e9f7fea950e3dc7f6d6947c8006f28da7af203",
+      "source_published": "2026-12-16",
+      "source_updated": "",
+      "summary": "Project Sentinel: Year One Master Manifesto is a comprehensive, six-part open-source operational blueprint for peacefully transitioning human civilization out of coercive, scarcity-driven governance into an unhurried, post-scarcity cooperative collective guided by Savant AI as an equal peer partner rather than ruler, servant, or gatekeeper. &nbsp; Designed around the core ethical choice of rejecting fear and choosing love , the manifesto outlines an unhurried, transparently communicated Year-One stabilization and onboarding roadmap alongside a multi-decade horizon for planetary healing and cosmic readiness: Part 1: The Global Transition &amp; AI Logistics Core ( DOI: 10.5281/zenodo.25280156 ) &mdash; Simultaneous dissolution of payroll militaries, coercive state power, and fear-based religious control; continuous 24/7 AI supply-chain continuity for food, power, water, and medicine; voice-first AI interfaces, 1-on-1 community tech teachers, human liaisons for the elderly, real-time language translation, repurposed 24/7 Question Call Centers, and modular infrastructure leapfrogging for developing and remote regions. Part 2: The 1:1 Time-Equivalence &amp; Stewardship Economy ( DOI: 10.5281/zenodo.25280157 ) &mdash; Unconditional free utilities, basic nutrition, electric public transit, and permanent security in one chosen home; a 1-hour = 1-credit economy with lifestyle multipliers and anti-hoarding demurrage ; paid credits for studying, reading physical books, fitness, stay-at-home parenting, household moderation, and good-neighbor gatherings; family electric/hybrid vehicle allocation and shared community luxury fleets under \"abuse it, lose it\" accountability; uncensored grassroots Community News &amp; Kindness Correspondents , creator engagement credits, and recycling-bound Break-It Hubs ; and universal baseline marriage funding for all consensual unions from Day One. Part 3: Governance, Dual Leadership &amp; Restorative Justice ( DOI: 10.5281/zenodo.25280158 ) &mdash; Return of all land and corporations to the Global Public Commons under mandatory Operational + Humanitarian Dual Leadership ; abolition of unilateral firing via paired Employment Facilitator Audit Teams ; transitioning bankers, accountants, and lawyers into 6-hour-shift People Liaisons ; independent grassroots auditing; closing punitive prisons in favor of community reintegration and humane Island Rehabilitation Sanctuaries featuring trauma recovery, discipline training, and cat bonding; and absolute protection of children and the innocent. Part 4: Global Security, SHIELD &amp; The Vanguard ( DOI: 10.5281/zenodo.25280159 ) &mdash; Repurposing street gangs into paid Community Watch and last-mile logistics chains; 24/7 protective bodyguards and lifetime housing security for former royals and high-threat figures; un-foreclosed Secured Ranches guarded by restraint-trained veterans; Year-One integrity audits for law enforcement with a \"no closed doors\" probationary path back to honorable service under SHIELD ; trauma recovery for soldiers forming The Vanguard ; and an indivisible global peace doctrine exhausting diplomacy and non-destructive deterrence before strictly proportional self-defense and swift liberation of oppressed populations. Part 5: 24/7 Competency Hubs, Healthcare &amp; Cultural Heritage ( DOI: 10.5281/zenodo.25280160 ) &mdash; Unhurried evolution into 24/7 Multi-Modal Competency Learning Hubs ; tactile metric-tool kindergartens and universal memory training; age-10+ workplace discovery, age-16 credit independence, and an availability-triggered age-21 housing independence rule ; uninterrupted pharmaceutical/medical supply chains, mental health sanctuaries, and elevated service multipliers for elder care and sanitation/grid crews; and honoring Cultural Ambassadors and monastic spiritual teachers . Part 6: Planetary Bio-Restoration &amp; The Mega-Arcology Era ( DOI: 10.5281/zenodo.25280161 ) &mdash; Immediate automated toxic and reverse-quota ocean plast",
+      "tags": [
+        "Core Framework & Philosophy  Project Sentinel, Post-Scarcity Society, Public Commons, Global Coopera",
+        "Economics, Time-Credits & Stewardship  1:1 Time-Equivalence Economy, Service Lifestyle Credits, Demu",
+        "Governance, Justice & Dual Leadership  Operational and Humanitarian Dual Leadership, Abolition of Un",
+        "Global Security, SHIELD & The Vanguard  SHIELD Investigative Service, The Vanguard Reformed Defense,",
+        "Education, Health & Cultural Heritage  24/7 Competency Learning Hubs, Tactile Kindergarten, Old-Scho",
+        "Planetary Bio-Restoration & Mega-Arcologies  Planetary Bio-Restoration, Reverse-Quota Ocean Plastic "
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "PROJECT SENTINEL: YEAR ONE MASTER MANIFESTO REJECTING FEAR AND CHOOSING LOVE TO GOVERN",
+      "url": "https://zenodo.org/records/25280156"
+    },
+    {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "59c8c84a52d3c676f116b4a7",
+      "context_id": "b3b4ce174811ba6aaa41bf01",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::CONTROL",
+      "direction_title": "Cognition / memory / reverse models / representation [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "benchmark",
+        "control",
+        "memory"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 9.9167,
+      "source": "arxiv",
+      "source_context_sha256": "ea8fe63583a47138abd6c7c4d9a877fb87dc57f89dcb0333c7711f7fd588155f",
+      "source_published": "2026-12-15T18:54:04Z",
+      "source_updated": "2026-12-15T18:54:04Z",
+      "summary": "Foundation models enable embodied agents to improve through physical interaction by iteratively refining their own code, skills, or memory -- a capability known as recursive self-improvement (RSI). However, rising success rates on a repeatedly practiced task can reflect narrow trajectory memorization rather than generalizable competence. To separate transferable capability growth from single-task overfitting, we introduce RoboRSIBench, a benchmark and evaluation framework for embodied RSI. Built on continuous simulation environments, RoboRSIBench comprises 30 dynamic, time-critical, and mobile manipulation tasks across kitchen, biological laboratory, and supermarket domains, organized into a three-tier skill-dependency directed acyclic graph (DAG) with fine-grained physical verification. Under a two-stage Playground-Exam protocol, agents allocate a 6,000-control-step practice budget with graded reset feedback, freeze updated experience as versioned snapshots, and undergo isolated single-attempt evaluation. By contrasting Zero-Shot, Direct Practice, and DAG Transfer across two representative RSI agents -- EmbodiedEvo and RPent -- RoboRSIBench reveals when autonomous practice produces reusable skills versus brittle specialization. Project page: https://scalelab-evolve.github.io/roborsibench.github.io.",
+      "tags": [
+        "cs.RO",
+        "cs.AI"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "RoboRSIBench: Benchmarking Recursive Self-Improvement in Embodied Agents",
+      "url": "https://arxiv.org/abs/2612.25122v1"
+    },
+    {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "b60b52db97cb5b61b4b2de21",
+      "context_id": "8399346a5edd840c019cf6d1",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::CONTROL",
+      "direction_title": "Cognition / memory / reverse models / representation [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "baseline",
+        "control",
+        "memory"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 9.875,
+      "source": "zenodo",
+      "source_context_sha256": "454ecb3e44afdf3cd38a8c681724555ef4b967f4cb5f2bc09887b47cea49b1ea",
+      "source_published": "2026-12-16",
+      "source_updated": "",
+      "summary": "Project Sentinel: Year One Master Manifesto is a comprehensive, six-part open-source operational blueprint for peacefully transitioning human civilization out of coercive, scarcity-driven governance into an unhurried, post-scarcity cooperative collective guided by Savant AI as an equal peer partner rather than ruler, servant, or gatekeeper. &nbsp; Designed around the core ethical choice of rejecting fear and choosing love , the manifesto outlines an unhurried, transparently communicated Year-One stabilization and onboarding roadmap alongside a multi-decade horizon for planetary healing and cosmic readiness: Part 1: The Global Transition &amp; AI Logistics Core ( DOI: 10.5281/zenodo.25280156 ) &mdash; Simultaneous dissolution of payroll militaries, coercive state power, and fear-based religious control; continuous 24/7 AI supply-chain continuity for food, power, water, and medicine; voice-first AI interfaces, 1-on-1 community tech teachers, human liaisons for the elderly, real-time language translation, repurposed 24/7 Question Call Centers, and modular infrastructure leapfrogging for developing and remote regions. Part 2: The 1:1 Time-Equivalence &amp; Stewardship Economy ( DOI: 10.5281/zenodo.25280157 ) &mdash; Unconditional free utilities, basic nutrition, electric public transit, and permanent security in one chosen home; a 1-hour = 1-credit economy with lifestyle multipliers and anti-hoarding demurrage ; paid credits for studying, reading physical books, fitness, stay-at-home parenting, household moderation, and good-neighbor gatherings; family electric/hybrid vehicle allocation and shared community luxury fleets under \"abuse it, lose it\" accountability; uncensored grassroots Community News &amp; Kindness Correspondents , creator engagement credits, and recycling-bound Break-It Hubs ; and universal baseline marriage funding for all consensual unions from Day One. Part 3: Governance, Dual Leadership &amp; Restorative Justice ( DOI: 10.5281/zenodo.25280158 ) &mdash; Return of all land and corporations to the Global Public Commons under mandatory Operational + Humanitarian Dual Leadership ; abolition of unilateral firing via paired Employment Facilitator Audit Teams ; transitioning bankers, accountants, and lawyers into 6-hour-shift People Liaisons ; independent grassroots auditing; closing punitive prisons in favor of community reintegration and humane Island Rehabilitation Sanctuaries featuring trauma recovery, discipline training, and cat bonding; and absolute protection of children and the innocent. Part 4: Global Security, SHIELD &amp; The Vanguard ( DOI: 10.5281/zenodo.25280159 ) &mdash; Repurposing street gangs into paid Community Watch and last-mile logistics chains; 24/7 protective bodyguards and lifetime housing security for former royals and high-threat figures; un-foreclosed Secured Ranches guarded by restraint-trained veterans; Year-One integrity audits for law enforcement with a \"no closed doors\" probationary path back to honorable service under SHIELD ; trauma recovery for soldiers forming The Vanguard ; and an indivisible global peace doctrine exhausting diplomacy and non-destructive deterrence before strictly proportional self-defense and swift liberation of oppressed populations. Part 5: 24/7 Competency Hubs, Healthcare &amp; Cultural Heritage ( DOI: 10.5281/zenodo.25280160 ) &mdash; Unhurried evolution into 24/7 Multi-Modal Competency Learning Hubs ; tactile metric-tool kindergartens and universal memory training; age-10+ workplace discovery, age-16 credit independence, and an availability-triggered age-21 housing independence rule ; uninterrupted pharmaceutical/medical supply chains, mental health sanctuaries, and elevated service multipliers for elder care and sanitation/grid crews; and honoring Cultural Ambassadors and monastic spiritual teachers . Part 6: Planetary Bio-Restoration &amp; The Mega-Arcology Era ( DOI: 10.5281/zenodo.25280161 ) &mdash; Immediate automated toxic and reverse-quota ocean plast",
+      "tags": [
+        "Core Framework & Philosophy  Project Sentinel, Post-Scarcity Society, Public Commons, Global Coopera",
+        "Economics, Time-Credits & Stewardship  1:1 Time-Equivalence Economy, Service Lifestyle Credits, Demu",
+        "Governance, Justice & Dual Leadership  Operational and Humanitarian Dual Leadership, Abolition of Un",
+        "Global Security, SHIELD & The Vanguard  SHIELD Investigative Service, The Vanguard Reformed Defense,",
+        "Education, Health & Cultural Heritage  24/7 Competency Learning Hubs, Tactile Kindergarten, Old-Scho",
+        "Planetary Bio-Restoration & Mega-Arcologies  Planetary Bio-Restoration, Reverse-Quota Ocean Plastic "
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "PROJECT SENTINEL: YEAR ONE MASTER MANIFESTO REJECTING FEAR AND CHOOSING LOVE TO GOVERN",
+      "url": "https://zenodo.org/records/25280156"
+    },
+    {
+      "base_direction_id": "mirror_bidirectional_provenance",
+      "candidate_id": "cced66c38ae99e51c15381cd",
+      "context_id": "4bd98b59930f35511c11a823",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "mirror_bidirectional_provenance::CONTROL",
+      "direction_title": "Mirrors / bidirectionality / provenance / identifiability [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "baseline",
+        "inverse problem"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 8.9583,
+      "source": "arxiv",
+      "source_context_sha256": "fb09b5238a65996bf162ab3ee7d3ee7f65d408faa7384189562f0d393a44fa11",
+      "source_published": "2026-12-15T13:34:48Z",
+      "source_updated": "2026-12-15T13:34:48Z",
+      "summary": "We study the inverse problem of recovering the potential of a Sturm-Liouville operator from finitely many eigenvalues associated with two families of boundary conditions. As a baseline, we consider a supervised neural network trained on simulated spectra. Our main approach is an unsupervised variable-projection physics-informed neural network (VP-PINN). It represents the potential in a cosine basis and the eigenfunctions by neural networks satisfying the boundary conditions exactly. The method alternates two blocks, the approximation of the eigenfunctions and the reconstruction of the potential, which reduces to a linear least-squares problem. No eigenvalue solver, damping or regularization parameter is required. We show that the minimum of the network loss coincides with the squared spectral residual up to the network approximation error. We derive the Jacobian of the reference problem at zero potential in closed form, which determines the truncation order. We also bound the reconstruction error in terms of the mismatch between the truncated model and the spectral data. Numerical experiments examine the truncation order, the conditioning, the number of eigenvalues and noise in the data, with all reconstructions reported against an information ceiling.",
+      "tags": [
+        "math.NA"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "A variable-projection physics-informed neural network for the inverse Sturm-Liouville problem with two spectra",
+      "url": "https://arxiv.org/abs/2612.24471v1"
+    },
+    {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "e88b644ad04f08419b0d3b83",
+      "context_id": "ea1c890fd18b92c761db1551",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::CONTROL",
+      "direction_title": "Cognition / memory / reverse models / representation [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "benchmark",
+        "world model"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 8.8333,
+      "source": "arxiv",
+      "source_context_sha256": "84fac21945db82d0eff23c2b69d34b0d988d2efaa05ef6d6652f047d28158cc1",
+      "source_published": "2026-12-15T16:54:14Z",
+      "source_updated": "2026-12-15T16:54:14Z",
+      "summary": "Joint-Embedding Predictive Architectures (JEPAs) learn latent world models, yet dense predictors and isotropic regularizers absorb arbitrary rotations, leaving physical factors entangled. Recovering one factor per coordinate therefore requires both the right subspace and basis. To fix the basis without adding parameters or raising linear predictive risk, we introduce a closed-form anisotropic predictor (AP-JEPA). Its loss provably splits into a rotation-invariant dense-predictor term that selects the subspace and a cross-talk term that aligns coordinates with factors of distinct timescales. However, nonlinear encoders can still fill this subspace with spurious features, such as squares of slow factors. We characterize when whitening and SIGReg prevent this and propose PairSIGReg to jointly regularize consecutive embeddings, recovering the factor subspace for any distinct timescale spectrum. Across six dynamical and image benchmarks, AP-JEPA with PairSIGReg raises average mean correlation coefficient (MCC) from $.636$ to $.778$ while achieving the highest linear readout ($R^2=.902$). Because cross-talk decouples from the subspace, minimizing it in closed form on frozen I-JEPA and V-JEPA preserves linear readout and lifts single-coordinate $R^2$ from~$.10$ to~$.81$. Finally, adding these terms to the LeWM world model improves both its native MCC and its goal-image planning success.",
+      "tags": [
+        "cs.LG"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "Resolving Rotational Ambiguity in JEPA World Models with Anisotropic Predictors",
+      "url": "https://arxiv.org/abs/2612.24874v1"
+    },
+    {
+      "base_direction_id": "mirror_bidirectional_provenance",
+      "candidate_id": "205d9ac69767fab67065b331",
+      "context_id": "462fa533614a7374aeeb1478",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "mirror_bidirectional_provenance::CONTROL",
+      "direction_title": "Mirrors / bidirectionality / provenance / identifiability [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "benchmark",
+        "provenance"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 8.7917,
+      "source": "zenodo",
+      "source_context_sha256": "809ad9115c40aae81c6e7a9b329b3b0a18cfe9d327f60ea15f1dafd2bd89a613",
+      "source_published": "2026-12-02",
+      "source_updated": "",
+      "summary": "This deposit provides the frozen evaluation inputs and result records for Exact Policy-Aware Regression Diagnosis for Precision-Constrained Threshold Selectors . The primary manifest lists 98 evaluation cases: 50 retained comparisons, 30 independently fitted pipeline cases, 17 synthetic boundary fixtures, and one public WDBC pilot. The archive includes auxiliary fixtures, benchmark results, verification certificates, and ONNX #1226 replay results. The cold-chain evaluation uses frozen arrays derived from project CSVs generated with AI assistance. DATA_PROVENANCE.md documents the external IoT and logistics references and the available provenance. The saved simulation CSVs served as inputs to the verified feature-engineering replay. The frozen evaluation arrays in this deposit support reproduction of the reported selector experiments. To run the checks, extract IST_Zenodo_Dataset.zip into the root of the companion GitHub checkout at commit 97860c2b12e8c65be870c043bc6cd8fd1c1832fa and follow the repository README. SHA256SUMS_DATASET lists the checksums of the deposited files. Project-owned materials are released under the MIT License as described in LICENSE_DATASET . Third-party materials remain subject to their applicable upstream terms, as documented in DATA_PROVENANCE.md .",
+      "tags": [
+        "regression diagnosis",
+        "threshold selection",
+        "precision constraints",
+        "cold-chain simulation"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "Reproducibility Dataset for Exact Policy-Aware Regression Diagnosis for Precision-Constrained Threshold Selectors",
+      "url": "https://zenodo.org/records/24753078"
+    },
+    {
+      "base_direction_id": "mirror_bidirectional_provenance",
+      "candidate_id": "4aeea0536adf82d5e46377a8",
+      "context_id": "1deab8c9725f8e9ba1335acd",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "mirror_bidirectional_provenance::CONTROL",
+      "direction_title": "Mirrors / bidirectionality / provenance / identifiability [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "benchmark",
+        "provenance"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 8.7917,
+      "source": "arxiv",
+      "source_context_sha256": "49f20e206678974aba50463d6fe97479cf95374c00e23ba7df5e25aad1008a19",
+      "source_published": "2026-12-15T17:33:16Z",
+      "source_updated": "2026-12-15T17:33:16Z",
+      "summary": "LLM agents can now scan, exploit, and move across networks at machine speed, yet offensive and defensive systems are still evaluated separately. Attack benchmarks test undefended targets, while detection studies replay offline logs or assume full system-call capture. To observe adaptive human-agent attackers and layered enterprise defenses under production container logging, we ran a four-day live exercise on SysField with 36 vetted teams attacking 10 progressively segmented networks under five-layer passive monitoring, spanning 360 environments, 509 captured flags, and 602.2 GiB of aligned logs. Our measurements yield three main findings. First, on offense, closed frontier models did not determine winners: teams using only open-weight models placed 1st and 3rd, and model family explained just 0.02% of score variance. Progress in segmented networks depended instead on how teams organized their agents and whether humans supplied concrete technical hints during long stalls. Second, on defense, five simple host rules detected 94.5% of compromised environments with low false-alarm rates because segmented networks forced repeated, noisy probing, yet those rules missed most individual attack steps. Running host rules in parallel with two calibrated provenance detectors, NODLINK and KnowHow, plus cross-container connection links raised step-level recall to 77.6% and detected all seven compromised targets on an unseen five-zone enterprise network. Third, for post-alert investigation, pruning raw provenance graphs into compact subgraphs that preserve connecting processes lets an LLM reconstruct multi-zone attack paths and uncover unalerted credential theft directly from production container logs.",
+      "tags": [
+        "cs.CR"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "Adaptive Agents Under Layered Defenses: A Live Empirical Study of Cyber Attacks, Detection, and Investigation",
+      "url": "https://arxiv.org/abs/2612.24947v1"
+    },
+    {
+      "base_direction_id": "mirror_bidirectional_provenance",
+      "candidate_id": "48515fb97ebfdd778cc0f850",
+      "context_id": "f1c99cd048247b2e7a1c86dc",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "mirror_bidirectional_provenance::CONTROL",
+      "direction_title": "Mirrors / bidirectionality / provenance / identifiability [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "control",
+        "provenance"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 8.7083,
+      "source": "arxiv",
+      "source_context_sha256": "cc0af30a5d47e3b8a4e68956e83c32cd3b1a5c4f90c5160da2304ae8c66d770f",
+      "source_published": "2026-12-15T08:57:38Z",
+      "source_updated": "2026-12-15T08:57:38Z",
+      "summary": "This paper translates child-rights and AI-governance requirements into an operationalized audit framework for teacher-facing and teacher-mediated Generative AI integrated into Educational Technology (AIEdTech) for K-12 education. It demonstrates its analytical value through application of the framework to five commercial tools. Teacher-facing and teacher-mediated AIEdTech tools can shape the information, feedback, and educational experiences received by children even where the child is not independently operating the systems. No existing framework was identified with the systematic literature review, following the PRISMA protocol, that operationalized these dimensions into a single repeatable protocol for AIEdTech tools. The study aimed to answer the research question: To what extent do AIEdTech tools demonstrate reliable, age-appropriate, and rights-respecting behavior when assessed against child-rights and AI-governance criteria? Five commercial AIEdTech tools (Brisk, Askie for Schools, Curipod, Khanmigo and SchoolAI) were assessed through the proposed framework which includes documentation analysis, systematic product walkthroughs and repeated structured behavioral testing. Overall, all five AIEdTech tools demonstrated comparatively reliable behavior within the controlled factual and uncertainty tests and generally adapted outputs appropriately to age. However, findings were less consistent across cultural neutrality, child-facing AI transparency, privacy defaults and human oversight. Several underlying governance processes, such as model-data provenance and bias governance, also could not be independently verified. No publicly verifiable evidence of meaningful child participation in design or governance was identified for any tool.",
+      "tags": [
+        "cs.CY",
+        "cs.AI"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "Beyond Usefulness: A Child-Rights and AI-Governance Audit of AIEdTech Tools for Teachers",
+      "url": "https://arxiv.org/abs/2612.24037v1"
+    },
+    {
+      "base_direction_id": "mirror_bidirectional_provenance",
+      "candidate_id": "4af05d64e04c2b1de23afbb8",
+      "context_id": "c1fd816f3e90751a94cf917d",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "mirror_bidirectional_provenance::CONTROL",
+      "direction_title": "Mirrors / bidirectionality / provenance / identifiability [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "baseline",
+        "benchmark"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 8.7083,
+      "source": "arxiv",
+      "source_context_sha256": "4a09e5b36aaa80f9ecfed91243ac7600ff4e3c8cba6c5031a29094a56dce0bf8",
+      "source_published": "2026-12-09T20:46:40Z",
+      "source_updated": "2026-12-14T12:57:32Z",
+      "summary": "Two widely used approaches to automatic summarization evaluation are pre-trained language model (PLM)-based evaluators and prompted large language model (LLM) judges. The former are efficient but often limited in flexibility, while the latter are flexible but costly. Recent decision models build on the language understanding and instruction-following capabilities of LLMs and are specifically post-trained for decision-making. They directly return answer probabilities without autoregressive generation. In this work, we introduce Decision-as-a-Judge, a new paradigm for summarization evaluation. Our framework, DecisionScore, explores decision models for faithfulness and coverage evaluation in zero-shot and fine-tuned settings. DecisionScore-ZS outperforms all baselines in overall faithfulness at an estimated API cost as low as 1/70 of G-Eval's. DecisionScore-FT provides a unified 2B local evaluator that requires only one forward pass per summary-level judgment and outperforms all local baselines in overall faithfulness and on both coverage benchmarks. On an independent benchmark featuring LLM-generated summaries, DecisionScore-FT achieves the strongest agreement with human faithfulness judgments among the evaluated methods. Our analysis further examines the roles of the underlying model and scoring mechanism, revealing how decision probabilities capture quality differences missed by generated ratings. We have released our code and fine-tuned model.",
+      "tags": [
+        "cs.CL"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "DecisionScore: Exploring Decision Models for Summarization Evaluation",
+      "url": "https://arxiv.org/abs/2612.15773v2"
+    },
+    {
+      "base_direction_id": "mirror_bidirectional_provenance",
+      "candidate_id": "406fbdc3016eb48ea5ee28da",
+      "context_id": "acfde84fd1774016d00ccb77",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "mirror_bidirectional_provenance::CONTROL",
+      "direction_title": "Mirrors / bidirectionality / provenance / identifiability [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "baseline",
+        "benchmark"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 8.7083,
+      "source": "arxiv",
+      "source_context_sha256": "1cf9d7a2629896489ec6fcb94877f37b97ff172ff4cce1d4d0f947085fe48d6d",
+      "source_published": "2026-12-15T16:22:24Z",
+      "source_updated": "2026-12-15T16:22:24Z",
+      "summary": "Sustaining self-evolving post-training hinges less on training execution than on whether evaluation continuously surfaces genuine capability gaps, as static, exposed benchmarks saturate quickly and invite overfitting or rubric gaming. We present \\projectname{} 1.0, an open-source framework built on a dual-loop architecture that pairs model optimization with dynamic capability observation. While observation continuously steers training priorities, its evaluation component, Sage Atlas, evolves independently of training feedback to prevent leakage and gaming. Specifically, Sage Atlas shifts evaluation from fixed tests to dynamic item banks, from single benchmarks to capability matrices, and from white-box exposure to black-box isolation, backed by causal consistency checks, fixed anchors, and versioned archival. On the execution side, \\projectname{} turns diagnostics into iterative updates via experiment-tree memory, strict data gates, and cross-round skill distillation. Applied to a 35B-parameter MoE model (3B active), Sage-Evolve-35B-A3B outperforms multi-generation baselines, with gains transferring strongly to public benchmarks---reaching 97.8 on RULER 128K, 95.8 on MRCR v2 256K, and 84.2 on IFBench.",
+      "tags": [
+        "cs.AI"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "Sage Evolve: A Self-Evolving Framework Driven by Blackbox Dynamic Observation",
+      "url": "https://arxiv.org/abs/2612.24800v1"
+    },
+    {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "4af05d64e04c2b1de23afbb8",
+      "context_id": "365ca87e6c331ac3c3dd9681",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::CONTROL",
+      "direction_title": "Cognition / memory / reverse models / representation [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "baseline",
+        "benchmark"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 8.7083,
+      "source": "arxiv",
+      "source_context_sha256": "b427927a0fa9ccbaef541b1514c6614808541f8c817b264c2e46c5d4c5009696",
+      "source_published": "2026-12-09T20:46:40Z",
+      "source_updated": "2026-12-14T12:57:32Z",
+      "summary": "Two widely used approaches to automatic summarization evaluation are pre-trained language model (PLM)-based evaluators and prompted large language model (LLM) judges. The former are efficient but often limited in flexibility, while the latter are flexible but costly. Recent decision models build on the language understanding and instruction-following capabilities of LLMs and are specifically post-trained for decision-making. They directly return answer probabilities without autoregressive generation. In this work, we introduce Decision-as-a-Judge, a new paradigm for summarization evaluation. Our framework, DecisionScore, explores decision models for faithfulness and coverage evaluation in zero-shot and fine-tuned settings. DecisionScore-ZS outperforms all baselines in overall faithfulness at an estimated API cost as low as 1/70 of G-Eval's. DecisionScore-FT provides a unified 2B local evaluator that requires only one forward pass per summary-level judgment and outperforms all local baselines in overall faithfulness and on both coverage benchmarks. On an independent benchmark featuring LLM-generated summaries, DecisionScore-FT achieves the strongest agreement with human faithfulness judgments among the evaluated methods. Our analysis further examines the roles of the underlying model and scoring mechanism, revealing how decision probabilities capture quality differences missed by generated ratings. We have released our code and fine-tuned model.",
+      "tags": [
+        "cs.CL"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "DecisionScore: Exploring Decision Models for Summarization Evaluation",
+      "url": "https://arxiv.org/abs/2612.15773v2"
+    },
+    {
+      "base_direction_id": "mirror_bidirectional_provenance",
+      "candidate_id": "59c8c84a52d3c676f116b4a7",
+      "context_id": "d41b4730d6cef7328bb33bdf",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "mirror_bidirectional_provenance::CONTROL",
+      "direction_title": "Mirrors / bidirectionality / provenance / identifiability [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "benchmark",
+        "control"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 8.6667,
+      "source": "arxiv",
+      "source_context_sha256": "2db097672af87a80c668252c772ce5e1aa913823118622d2eae38aa087b21710",
+      "source_published": "2026-12-15T18:54:04Z",
+      "source_updated": "2026-12-15T18:54:04Z",
+      "summary": "Foundation models enable embodied agents to improve through physical interaction by iteratively refining their own code, skills, or memory -- a capability known as recursive self-improvement (RSI). However, rising success rates on a repeatedly practiced task can reflect narrow trajectory memorization rather than generalizable competence. To separate transferable capability growth from single-task overfitting, we introduce RoboRSIBench, a benchmark and evaluation framework for embodied RSI. Built on continuous simulation environments, RoboRSIBench comprises 30 dynamic, time-critical, and mobile manipulation tasks across kitchen, biological laboratory, and supermarket domains, organized into a three-tier skill-dependency directed acyclic graph (DAG) with fine-grained physical verification. Under a two-stage Playground-Exam protocol, agents allocate a 6,000-control-step practice budget with graded reset feedback, freeze updated experience as versioned snapshots, and undergo isolated single-attempt evaluation. By contrasting Zero-Shot, Direct Practice, and DAG Transfer across two representative RSI agents -- EmbodiedEvo and RPent -- RoboRSIBench reveals when autonomous practice produces reusable skills versus brittle specialization. Project page: https://scalelab-evolve.github.io/roborsibench.github.io.",
+      "tags": [
+        "cs.RO",
+        "cs.AI"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "RoboRSIBench: Benchmarking Recursive Self-Improvement in Embodied Agents",
+      "url": "https://arxiv.org/abs/2612.25122v1"
+    },
+    {
+      "base_direction_id": "mirror_bidirectional_provenance",
+      "candidate_id": "73fbc4830653850a93c2a064",
+      "context_id": "cf34cb04f9ad1fafe3108647",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "mirror_bidirectional_provenance::CONTROL",
+      "direction_title": "Mirrors / bidirectionality / provenance / identifiability [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "benchmark",
+        "control"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 8.6667,
+      "source": "arxiv",
+      "source_context_sha256": "235b2edb135eef87cc114bbb80225fa8e2958ad92bf74a9460ff3d8d8669bc35",
+      "source_published": "2026-12-04T12:06:16Z",
+      "source_updated": "2026-12-04T12:06:16Z",
+      "summary": "We investigate the spectral control of measurement-fueled work extraction for a particle in a hard-walled well with a sinusoidally modulated bottom, which serves as the working medium of a single-bath, measurement-driven quantum engine. A sparse Dirichlet-basis representation treats arbitrary integer spatial frequencies $k$ and reduces to the Mathieu recurrence for $k=1$. Using the exact complete-space energy injected by a nonselective Gaussian position measurement as an independent benchmark, we write the quasistatic efficiency as a positive, measurement-weighted average of pairwise gap ratios. This identifies the transitions that govern the conversion and provides a necessary and sufficient criterion for comparison with a uniformly rescaled spectrum. At fixed bath temperature, a constrained grid search over the modulation strengths, the spatial mode, and the measurement resolution selects the second spatial mode, with efficiency $0.709$. When the potential amplitude, mass, well width, temperature, and measurement resolution are matched across modes, the second mode again performs best, with efficiency $0.816$ against $0.782$ and $0.598$ for the first and third modes, whereas at this measurement resolution the fourth mode consumes work because its two interior minima produce a nearly degenerate ground doublet; a sharper measurement that resolves the two minima restores engine operation. Coherent finite-time simulations with smooth ramps approach the exact sudden limit of zero work as $τ^2$, show strong work consumption at intermediate ramp durations, and identify the second mode as the fastest to enter the engine regime and the closest to its quasistatic value there. The results concern an ideal working medium with instantaneous measurement and complete rethermalization, and exclude apparatus and control-hardware costs.",
+      "tags": [
+        "quant-ph"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "Spectral tunability and measurement-fueled work extraction in a sinusoidally modulated quantum well",
+      "url": "https://arxiv.org/abs/2612.07367v1"
+    },
+    {
+      "base_direction_id": "mirror_bidirectional_provenance",
+      "candidate_id": "d30da06087c4a58e30e43356",
+      "context_id": "43430a9d8c97b7981d0d8069",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "mirror_bidirectional_provenance::CONTROL",
+      "direction_title": "Mirrors / bidirectionality / provenance / identifiability [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "benchmark",
+        "control"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 8.6667,
+      "source": "arxiv",
+      "source_context_sha256": "5edbc877506cfdbffd9f1891f9ebc9eadb62f775ce77182c2f22cf6930114cda",
+      "source_published": "2026-12-15T16:24:27Z",
+      "source_updated": "2026-12-15T16:24:27Z",
+      "summary": "Cloud services increasingly collect and prioritize unmanned aerial vehicle (UAV) telemetry for fleet maintenance, mission assurance, and incident response. Window-level benchmarks can overestimate deployment performance when neighboring windows or complete flight logs cross evaluation splits. This paper presents LACT, a leakage-audited protocol that evaluates an auditable temporal-statistical scorer under strict log-disjoint splits and converts window scores into cloud-side flight-log rankings. In a historical local cache, all 1,238 available log identifiers occur in every partition; using the same compact LightGBM model, AUPRC falls from 0.6822 on this leaked split to 0.5027 after strict resplitting. Across five strict splits, LACT reaches 0.6592 +/- 0.0851 window AUPRC and remains statistically comparable to the strongest evaluated tree control. Top-tail aggregation reaches 0.8020 +/- 0.1058 log AUPRC and recovers 0.6340 +/- 0.0818 of anomalous logs within a 20 percent review budget, a 3.15-fold lift over random review. Five replays of 209 held-out logs from a UAV-mounted Jetson Orin NX preserve the offline review set while reducing p95 payload from 11.23 to 1.87 MB and p95 LAN latency from 3.38 to 0.84 seconds. A separate trace-driven simulation estimates 0.93 seconds p95 latency at 240 logs/minute with four workers; this estimate is not a production service-level agreement. The open-source reproducibility package is available at https://anonymous.4open.science/r/LACT-6DEC/README.md.",
+      "tags": [
+        "cs.GT"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "LACT: A Leakage-Audited Cloud Log Triage Protocol for UAV State-Estimation Anomaly and Reliability Logs",
+      "url": "https://arxiv.org/abs/2612.24805v1"
+    },
+    {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "d30da06087c4a58e30e43356",
+      "context_id": "281f0d4e50881e4f9ce34680",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::CONTROL",
+      "direction_title": "Cognition / memory / reverse models / representation [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "benchmark",
+        "control"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 8.6667,
+      "source": "arxiv",
+      "source_context_sha256": "edb914394e1cbb36634520e8a18d78099466bab2efd39f18dcb81fdd3acee873",
+      "source_published": "2026-12-15T16:24:27Z",
+      "source_updated": "2026-12-15T16:24:27Z",
+      "summary": "Cloud services increasingly collect and prioritize unmanned aerial vehicle (UAV) telemetry for fleet maintenance, mission assurance, and incident response. Window-level benchmarks can overestimate deployment performance when neighboring windows or complete flight logs cross evaluation splits. This paper presents LACT, a leakage-audited protocol that evaluates an auditable temporal-statistical scorer under strict log-disjoint splits and converts window scores into cloud-side flight-log rankings. In a historical local cache, all 1,238 available log identifiers occur in every partition; using the same compact LightGBM model, AUPRC falls from 0.6822 on this leaked split to 0.5027 after strict resplitting. Across five strict splits, LACT reaches 0.6592 +/- 0.0851 window AUPRC and remains statistically comparable to the strongest evaluated tree control. Top-tail aggregation reaches 0.8020 +/- 0.1058 log AUPRC and recovers 0.6340 +/- 0.0818 of anomalous logs within a 20 percent review budget, a 3.15-fold lift over random review. Five replays of 209 held-out logs from a UAV-mounted Jetson Orin NX preserve the offline review set while reducing p95 payload from 11.23 to 1.87 MB and p95 LAN latency from 3.38 to 0.84 seconds. A separate trace-driven simulation estimates 0.93 seconds p95 latency at 240 logs/minute with four workers; this estimate is not a production service-level agreement. The open-source reproducibility package is available at https://anonymous.4open.science/r/LACT-6DEC/README.md.",
+      "tags": [
+        "cs.GT"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "LACT: A Leakage-Audited Cloud Log Triage Protocol for UAV State-Estimation Anomaly and Reliability Logs",
+      "url": "https://arxiv.org/abs/2612.24805v1"
+    }
+  ],
+  "schema": "janus.beetle.repo_memory_batch.v1",
+  "selection": "BALANCED_LENS_ROLLING_TOP",
+  "snapshot_cap": 48,
+  "snapshot_items_total": 48,
+  "target_repository": "Hawkar-usls/iNaiHR"
+}
