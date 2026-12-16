@@ -1,11 +1,7 @@
 {
   "authority_delta": 0,
   "claim_ceiling": "ASSOCIATIVE_CANDIDATES_NOT_EVIDENCE_OR_LEARNED_EMPATHY",
-  "created_this_run": [
-    "syn:0a4949fd538acc3c2663",
-    "syn:68359b5596be858b7ee4",
-    "syn:95fc3b1bf8d36efb9f09"
-  ],
+  "created_this_run": [],
   "engine": "janus.inaihr.semantic_evolution.v2",
   "external_effect_permitted": false,
   "provider_calls": 0,
@@ -324,9 +320,9 @@
     }
   ],
   "schema": "janus.inaihr.agape.associative_empathy.v1",
-  "sha256": "7d5683f24c13ed66d02b72a15dd81b9cc351bba52383c789454a2ffe5a84ae47",
+  "sha256": "cd5e6695e58422185b6b2a478bddf3659e0e119703fd17a44a8d05286c797b2b",
   "source_commit": "41781ec84ed35e87815811a12a79e5bd6e84cb17",
   "source_count": 9,
   "source_mutation": false,
-  "state_sha256": "78038e9503bb1c5cb91a492551d8d31550d78df5ed1e131179318f7a68f6c2a4"
+  "state_sha256": "3d8f0dd2ef01dcfd86270bdc71693d387cf8e5bd485fdc37dd47b01d7c99cebf"
 }

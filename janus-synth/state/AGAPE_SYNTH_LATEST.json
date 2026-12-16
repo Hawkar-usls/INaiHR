@@ -1,8 +1,8 @@
 {
   "attention": {
     "attention_weight_is_evidence_weight": false,
-    "focus_age": 1,
-    "focus_key": "pivot:care:reciprocal_care",
+    "focus_age": 0,
+    "focus_key": null,
     "no_fixed_hypothesis_center": true,
     "policy": "MIGRATING_FOCUS_WITH_REPLAY_FATIGUE_AND_LINEAGE_DIVERSITY"
   },
@@ -984,12 +984,8 @@
       "status": "CANDIDATE_AWAITING_CORROBORATION"
     }
   ],
-  "created_this_run": [
-    "syn:0a4949fd538acc3c2663",
-    "syn:68359b5596be858b7ee4",
-    "syn:95fc3b1bf8d36efb9f09"
-  ],
-  "generated_at": "2026-12-16T05:59:57.090193+00:00",
+  "created_this_run": [],
+  "generated_at": "2026-12-16T17:24:50.395876+00:00",
   "laws": [
     "EXISTING_LINKS -> FOCUS -> COMPOSE -> CANDIDATE -> CORROBORATE",
     "SYNTHESIS != TRUTH",
@@ -1169,6 +1165,6 @@
     "source_commit": "41781ec84ed35e87815811a12a79e5bd6e84cb17"
   },
   "schema": "janus.inaihr.semantic_evolution.v2",
-  "state_sha256": "78038e9503bb1c5cb91a492551d8d31550d78df5ed1e131179318f7a68f6c2a4",
+  "state_sha256": "3d8f0dd2ef01dcfd86270bdc71693d387cf8e5bd485fdc37dd47b01d7c99cebf",
   "status": "ACTIVE_AUTONOMOUS_CANDIDATE_EVOLUTION"
 }
