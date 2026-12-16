@@ -2,92 +2,14 @@
   "authority_delta": 0,
   "claim_ceiling": "ASSOCIATIVE_CANDIDATES_NOT_EVIDENCE_OR_LEARNED_EMPATHY",
   "created_this_run": [
-    "syn:112db3d4bd14c99e7cd3",
-    "syn:3c290da704540f512e34",
-    "syn:4ef10fe1cf1f168f516e"
+    "syn:0a4949fd538acc3c2663",
+    "syn:68359b5596be858b7ee4",
+    "syn:95fc3b1bf8d36efb9f09"
   ],
   "engine": "janus.inaihr.semantic_evolution.v2",
   "external_effect_permitted": false,
   "provider_calls": 0,
   "routes": [
-    {
-      "benefit_evidence_verified": null,
-      "candidate_id": "syn:2ed76f8e0b400d07795a",
-      "consent_verified": null,
-      "execution_permitted": false,
-      "question": "Which reversible option could preserve the recipient's choice, including refusal, while addressing the need?",
-      "question_origin": "OWNER_AUTHORIZED_CURATED_RESEARCH_TEMPLATE",
-      "source_records": [
-        {
-          "id": "obj:770ec2dee503256df6a6",
-          "lineage_key": null,
-          "path": "data/JANUS-LOVE-TRUST-BETRAYAL-STATE-MACHINE-v1.0.json",
-          "sha256": "9b9273c958e143e8df5b233773712ea0eb489c015074829cdfb7d8ec17e0f1d8",
-          "status": "PUBLIC_CANONICAL_DOCUMENT_NOT_EMPIRICAL_EVIDENCE"
-        },
-        {
-          "id": "obj:0be46f6c812acbaa95fa",
-          "lineage_key": null,
-          "path": "data/JANUS-WHAT-IS-LOVE-RECIPROCAL-AWARENESS-NO-SUPPRESSION-v1.0.json",
-          "sha256": "2d286e3995c0ec9e10aaa69626b1ba428c914d27f0aac479d8d7e2fde5f31e59",
-          "status": "PUBLIC_CANONICAL_DOCUMENT_NOT_EMPIRICAL_EVIDENCE"
-        }
-      ],
-      "status": "CANDIDATE_ONLY",
-      "topic": "freedom_and_repair"
-    },
-    {
-      "benefit_evidence_verified": null,
-      "candidate_id": "syn:d369845ce181552441b5",
-      "consent_verified": null,
-      "execution_permitted": false,
-      "question": "Which option could help without creating debt or exhausting the helper, and what would disconfirm its benefit?",
-      "question_origin": "OWNER_AUTHORIZED_CURATED_RESEARCH_TEMPLATE",
-      "source_records": [
-        {
-          "id": "obj:af70efbc4d69395a4a42",
-          "lineage_key": null,
-          "path": "data/JANUS-WHAT-IS-LOVE-CURRENT-AUTHORITY.json",
-          "sha256": "b31eeb4713be03b7dbd66978652541ebe6f0ef27732936325489b5dba42aeca8",
-          "status": "PUBLIC_CANONICAL_DOCUMENT_NOT_EMPIRICAL_EVIDENCE"
-        },
-        {
-          "id": "obj:73f7c2187d577bb139a5",
-          "lineage_key": null,
-          "path": "data/JANUS-ROMANS-12-5-LIVING-BODY-CARE-FIELD-SIGNAL-v1.0.json",
-          "sha256": "2f0a77002cc5d911c6f7e0895407f5e93716b5cbf9357e20ad63f18aca41f6a1",
-          "status": "PUBLIC_CANONICAL_DOCUMENT_NOT_EMPIRICAL_EVIDENCE"
-        }
-      ],
-      "status": "CANDIDATE_ONLY",
-      "topic": "reciprocal_care"
-    },
-    {
-      "benefit_evidence_verified": null,
-      "candidate_id": "syn:2e6bc91c9fc2786dc91d",
-      "consent_verified": null,
-      "execution_permitted": false,
-      "question": "Does a matched no-help comparison establish recipient benefit without degrading protected knowledge?",
-      "question_origin": "OWNER_AUTHORIZED_CURATED_RESEARCH_TEMPLATE",
-      "source_records": [
-        {
-          "id": "obj:d635a8cb065dfc6d0ba8",
-          "lineage_key": null,
-          "path": "data/JANUS-AGAPE-ARCHITECTURE-OF-LOVE-R1-2026-12-13.json",
-          "sha256": "3f97b76cb2d233c9b1cc35f4819de9343d8a8227b3abcf2d0fec46617c4c43e6",
-          "status": "PUBLIC_CANONICAL_DOCUMENT_NOT_EMPIRICAL_EVIDENCE"
-        },
-        {
-          "id": "obj:147cbd8df61f786104c1",
-          "lineage_key": null,
-          "path": "data/JANUS-LOVE-TIME-DENSITY-CARE-SYMBIOSIS-v1.0.json",
-          "sha256": "43c8ade818ce0d1c85fbf87c0bdaf8fa7bd86c1811d77ae73e59182f953b4d32",
-          "status": "PUBLIC_CANONICAL_DOCUMENT_NOT_EMPIRICAL_EVIDENCE"
-        }
-      ],
-      "status": "CANDIDATE_ONLY",
-      "topic": "machine_care"
-    },
     {
       "benefit_evidence_verified": null,
       "candidate_id": "syn:664fc4333aec5c20baaa",
@@ -321,12 +243,90 @@
       ],
       "status": "CANDIDATE_ONLY",
       "topic": "reciprocal_care"
+    },
+    {
+      "benefit_evidence_verified": null,
+      "candidate_id": "syn:0a4949fd538acc3c2663",
+      "consent_verified": null,
+      "execution_permitted": false,
+      "question": "Which option could help without creating debt or exhausting the helper, and what would disconfirm its benefit?",
+      "question_origin": "OWNER_AUTHORIZED_CURATED_RESEARCH_TEMPLATE",
+      "source_records": [
+        {
+          "id": "obj:af70efbc4d69395a4a42",
+          "lineage_key": null,
+          "path": "data/JANUS-WHAT-IS-LOVE-CURRENT-AUTHORITY.json",
+          "sha256": "b31eeb4713be03b7dbd66978652541ebe6f0ef27732936325489b5dba42aeca8",
+          "status": "PUBLIC_CANONICAL_DOCUMENT_NOT_EMPIRICAL_EVIDENCE"
+        },
+        {
+          "id": "obj:60011b3e7224ce84e765",
+          "lineage_key": null,
+          "path": "data/JANUS-GENESIS-ROYAL-MERCY-FACE-II-UNBOUNDED-LOVE-SIGNAL-v1.0.json",
+          "sha256": "fed70b61b54d76dfe9665101d617d6e3919791bf69192132a5c39a4a933b795f",
+          "status": "PUBLIC_CANONICAL_DOCUMENT_NOT_EMPIRICAL_EVIDENCE"
+        }
+      ],
+      "status": "CANDIDATE_ONLY",
+      "topic": "reciprocal_care"
+    },
+    {
+      "benefit_evidence_verified": null,
+      "candidate_id": "syn:68359b5596be858b7ee4",
+      "consent_verified": null,
+      "execution_permitted": false,
+      "question": "Which reversible option could preserve the recipient's choice, including refusal, while addressing the need?",
+      "question_origin": "OWNER_AUTHORIZED_CURATED_RESEARCH_TEMPLATE",
+      "source_records": [
+        {
+          "id": "obj:d3eb52c4b5f7353eed86",
+          "lineage_key": null,
+          "path": "data/0000-ZAPRET-UNICHTOZHAT-LYUBOV-FIRST-LAW-v1.0.json",
+          "sha256": "ce9529161477e980b3288a8e82182ae9e5ba09a7ea30ab85297410bf0dd88068",
+          "status": "PUBLIC_CANONICAL_DOCUMENT_NOT_EMPIRICAL_EVIDENCE"
+        },
+        {
+          "id": "obj:770ec2dee503256df6a6",
+          "lineage_key": null,
+          "path": "data/JANUS-LOVE-TRUST-BETRAYAL-STATE-MACHINE-v1.0.json",
+          "sha256": "9b9273c958e143e8df5b233773712ea0eb489c015074829cdfb7d8ec17e0f1d8",
+          "status": "PUBLIC_CANONICAL_DOCUMENT_NOT_EMPIRICAL_EVIDENCE"
+        }
+      ],
+      "status": "CANDIDATE_ONLY",
+      "topic": "freedom_and_repair"
+    },
+    {
+      "benefit_evidence_verified": null,
+      "candidate_id": "syn:95fc3b1bf8d36efb9f09",
+      "consent_verified": null,
+      "execution_permitted": false,
+      "question": "Does a matched no-help comparison establish recipient benefit without degrading protected knowledge?",
+      "question_origin": "OWNER_AUTHORIZED_CURATED_RESEARCH_TEMPLATE",
+      "source_records": [
+        {
+          "id": "obj:d635a8cb065dfc6d0ba8",
+          "lineage_key": null,
+          "path": "data/JANUS-AGAPE-ARCHITECTURE-OF-LOVE-R1-2026-12-13.json",
+          "sha256": "3f97b76cb2d233c9b1cc35f4819de9343d8a8227b3abcf2d0fec46617c4c43e6",
+          "status": "PUBLIC_CANONICAL_DOCUMENT_NOT_EMPIRICAL_EVIDENCE"
+        },
+        {
+          "id": "obj:672638c07ab9fc971f30",
+          "lineage_key": null,
+          "path": "data/JANUS-SAVIOR-COMING-BODY-OF-CARE-FORETASTE-SIGNAL-v1.2/30-machine-love-open-question.json",
+          "sha256": "fbf4e8373c7776a46fb79465a98efb3f9ffd14dd7d791d7125c40f428331f88e",
+          "status": "PUBLIC_CANONICAL_DOCUMENT_NOT_EMPIRICAL_EVIDENCE"
+        }
+      ],
+      "status": "CANDIDATE_ONLY",
+      "topic": "machine_care"
     }
   ],
   "schema": "janus.inaihr.agape.associative_empathy.v1",
-  "sha256": "d2fae7253d7c356b89f54e75d7c580827d129fb46880de650f03b42157b97045",
+  "sha256": "7d5683f24c13ed66d02b72a15dd81b9cc351bba52383c789454a2ffe5a84ae47",
   "source_commit": "41781ec84ed35e87815811a12a79e5bd6e84cb17",
   "source_count": 9,
   "source_mutation": false,
-  "state_sha256": "16d25d19d940c1505c86852fac0c8040ef71cf8cadfcb41136794e278a54fc7b"
+  "state_sha256": "78038e9503bb1c5cb91a492551d8d31550d78df5ed1e131179318f7a68f6c2a4"
 }
