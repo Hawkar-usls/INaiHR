@@ -1,257 +1,9 @@
 {
-  "batch_id": "1d5faaf2b5fe3739ce5f",
+  "batch_id": "729ae75bf5da6db9bd4c",
   "claim_ceiling": "DISCOVERY_MEMORY_ONLY__TARGET_REPO_MUST_VERIFY_INDEPENDENTLY",
   "fragment_count": 1,
   "fragment_index": 1,
   "items": [
-    {
-      "base_direction_id": "cognition_memory_reverse",
-      "candidate_id": "b7909ae7fffeda67a5847a24",
-      "context_id": "0806f0a21266b6ad3fae7940",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "cognition_memory_reverse::REVERSE",
-      "direction_title": "Cognition / memory / reverse models / representation [REVERSE]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "reconstruction",
-        "representation"
-      ],
-      "mirror_lens": "REVERSE",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 6.1667,
-      "source": "zenodo",
-      "source_context_sha256": "bc0d23c545ab40bef7e766ac5fecf5f645e3c6d576faa86dd393bdb6dd35b6e9",
-      "source_published": "2026-12-17",
-      "source_updated": "",
-      "summary": "Type specimens and their associated localities connect zoological nomenclature with the historical geography of collecting, scientific institutions, and natural-history collections. We reconstructed the history of mammalian nomenclature based on name-bearing material originating from present-day Ecuador by integrating original descriptions, subsequent taxonomic literature, museum records, historical geographic evidence, and institutional information. The dataset comprises 302 species-group nomenclatural acts spanning 1812–2026. Nomenclatural activity was strongly concentrated between 1890 and 1929, when 66.2% of all acts were established. Of the complete historical record, 43.7% of names are currently treated as synonyms, underscoring the information lost when historical analyses are restricted to currently valid taxa. Only 53 acts (17.5%) retained coordinates directly recoverable from original evidence, whereas documentary reconstruction enabled defensible modern spatial representations for 284 acts (94.0%), including contextual geographic anchors. Name-bearing material remains predominantly documented in repositories outside Ecuador, particularly in the United Kingdom and United States, but repository geography changed markedly during the twenty-first century: 36 of the 46 nomenclatural acts established between 2000 and 2026 (78.3%) were associated with Ecuadorian repositories. Institutional authorship followed a parallel but distinct trajectory. Whereas all 169 acts established during 1812–1919 were authored exclusively by researchers institutionally based outside Ecuador, mixed Ecuador-based and international authorship first appeared in 1996 and accounted for 18 of 21 acts (85.7%) during 2020–2026. Together, these patterns reveal an asynchronous transformation: the historical maximum of nomenclatural production preceded by decades the contemporary growth of national representation in type repositories and Ecuador-based participation in international taxonomic networks. By distinguishing the geographic origin of types, their documented present repositories, and the institutional location of nomenclatural authorship, our framework provides a reproducible basis for documenting changes in the production and stewardship of taxonomic knowledge.",
-      "tags": [
-        "Ecuador",
-        "mammalogy",
-        "natural-history collections",
-        "nomenclature",
-        "type localities",
-        "type specimens"
-      ],
-      "target_repository": "Hawkar-usls/iNaiHR",
-      "title": "Two centuries of mammalian taxonomy in Ecuador: type localities, collections, and the changing geography of taxonomic research",
-      "url": "https://zenodo.org/records/25410305"
-    },
-    {
-      "base_direction_id": "cognition_memory_reverse",
-      "candidate_id": "c2d425492eebcbcd6c5f4083",
-      "context_id": "904dca9b1d2c2b9f2c3031e1",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "cognition_memory_reverse::REVERSE",
-      "direction_title": "Cognition / memory / reverse models / representation [REVERSE]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "memory",
-        "memory consolidation"
-      ],
-      "mirror_lens": "REVERSE",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 6.0833,
-      "source": "zenodo",
-      "source_context_sha256": "d930c5a171288cf9fe909649889b82ca06fb1ab6a8f1931a8830ab5aa66f27f0",
-      "source_published": "2021-10-31",
-      "source_updated": "",
-      "summary": "Sleep is a reversible behavioural state of perceptual disengagement from and unresponsiveness to the environment, which is required for neural plasticity and memory consolidation. Sleep disorders are common in patients with epilepsy. The main causes of sleep disturbances are coexisting sleep disorders, impact of seizures and epileptic activity, and the effects of antiepileptic drugs. Sleep and epilepsy have reciprocal effects – on one hand electrical brain activity during sleep is a strong modulator of epileptic activity and on the other epileptic activity during sleep may disrupt sleep architecture. The most common side effects of anticonvulsants include alterations in sleep architecture and variation in the degree of daytime sleepiness. Their effects on sleep and daytime sleepiness are variable and it is often difficult to distinguish whether the improved seizure control and epileptic activity is a direct result of anticonvulsants or associated with improved sleep quality. Levetiracetam is a new generation anticonvulsant used to treat both focal and generalized epilepsy. Its satisfactory safety and tolerability explain its wide usage in the clinical practice and necessitates more profound knowledge on its effects on sleep quality. There have been few reports about its effects on sleep architecture and daytime sleepiness. A short summary of the studies concerning this topic is presented. Main disadvantages of the studies are: the small sample size, comparison of the results obtained in healthy volunteers with patients with epilepsy, short observation duration, variations of dosage, different evaluation modalities and concomitant AED therapy. Future prospective studies on subjective and objective effects of Levetiracetam on sleep architecture and daytime sleepiness are needed to better understand its impact on sleep in order to improve epilepsy patients' quality of life, seizure control and sleep disturbances.",
-      "tags": [
-        "daytime sleepiness",
-        "epilepsy",
-        "levetiracetam",
-        "sleep architecture"
-      ],
-      "target_repository": "Hawkar-usls/iNaiHR",
-      "title": "Effects of levetiracetam on sleep architecture and daytime sleepiness",
-      "url": "https://zenodo.org/records/25410580"
-    },
-    {
-      "base_direction_id": "cognition_memory_reverse",
-      "candidate_id": "371a11e508c16ec8341fe901",
-      "context_id": "759ec6c9600162ced5f0b005",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "cognition_memory_reverse::REVERSE",
-      "direction_title": "Cognition / memory / reverse models / representation [REVERSE]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "reconstruction",
-        "retrieval"
-      ],
-      "mirror_lens": "REVERSE",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 5.9583,
-      "source": "zenodo",
-      "source_context_sha256": "ce2132ce289d8217f72ae397dd66cb7f862061d14cd932d205f05a187bfe7d8d",
-      "source_published": "2026-12-18",
-      "source_updated": "",
-      "summary": "Analysis code and derived data supporting Architectura Composita: Thresholds Built from Thresholds &mdash; from Base-Pair Opening to the Replication Initiation Decision (Rahman). The manuscript treats replication initiation as a decision whose input terms are themselves the outputs of lower thresholds, composed across insulated levels, with a power-mean exponent at each level reporting how that level's steps are arranged. This deposit holds the computational material behind that account. It contains two kinds of material, and the distinction is stated explicitly rather than left to the reader. The reanalysis of Yoshida et al. (2014) reported in Section 6.2 is reproducible end to end from architectura_composita_yoshida.py , which retrieves the tracks from GEO, masks positions lacking coverage, extracts per-origin activity, and computes the disattenuated rank correlations and the exponent profile. The simulations of Sections 2, 4 and 5 are present as an independent reconstruction: the original scripts were not retained, and exponent_benchmark_reconstruction.py rebuilds the combination-exponent benchmark from the methods described in the manuscript, with constants chosen afresh. Under that independent parameterization every tested mechanism returns an exponent on the expected side of zero, while the magnitudes depend on the operating point &mdash; the result described in Section 4.2 as operating-point confounding. Also included are the surviving original data-retrieval and extraction scripts, unedited; the derived tables underlying Figures 7 to 9; and a manifest with a SHA-256 for every file. Primary data are public: GEO GSE40696 and GSE57617, SRA SRP040498, and the ARS annotations of the Saccharomyces Genome Database R64.",
-      "tags": [
-        "DNA replication initiation",
-        "origin firing",
-        "threshold model",
-        "indentifiability",
-        "Saccharomyces cerevisiae",
-        "Escherichia coli,",
-        "power mean",
-        "combination rules",
-        "origin efficiency metric",
-        "profile likelihood",
-        "computational reproducibility"
-      ],
-      "target_repository": "Hawkar-usls/iNaiHR",
-      "title": "Architectura Composita: analysis code and derived data",
-      "url": "https://zenodo.org/records/25401776"
-    },
-    {
-      "base_direction_id": "cognition_memory_reverse",
-      "candidate_id": "63aabc2842ddff5ebdf97c24",
-      "context_id": "29357e2c96236891ae683b19",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "cognition_memory_reverse::REVERSE",
-      "direction_title": "Cognition / memory / reverse models / representation [REVERSE]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "reconstruction",
-        "retrieval"
-      ],
-      "mirror_lens": "REVERSE",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 5.9583,
-      "source": "zenodo",
-      "source_context_sha256": "90b1400db32ea02c9fef271c4d7f71d36424daa2c3c4704d8d08e82d0baf462e",
-      "source_published": "2026-12-19",
-      "source_updated": "",
-      "summary": "Analysis code and derived data supporting Architectura Composita: Thresholds Built from Thresholds &mdash; from Base-Pair Opening to the Replication Initiation Decision (Rahman). The manuscript treats replication initiation as a decision whose input terms are themselves the outputs of lower thresholds, composed across insulated levels, with a power-mean exponent at each level reporting how that level's steps are arranged. This deposit holds the computational material behind that account. It contains two kinds of material, and the distinction is stated explicitly rather than left to the reader. The reanalysis of Yoshida et al. (2014) reported in Section 6.2 is reproducible end to end from architectura_composita_yoshida.py , which retrieves the tracks from GEO, masks positions lacking coverage, extracts per-origin activity, and computes the disattenuated rank correlations and the exponent profile. The simulations of Sections 2, 4 and 5 are present as an independent reconstruction: the original scripts were not retained, and exponent_benchmark_reconstruction.py rebuilds the combination-exponent benchmark from the methods described in the manuscript, with constants chosen afresh. Under that independent parameterization every tested mechanism returns an exponent on the expected side of zero, while the magnitudes depend on the operating point &mdash; the result described in Section 4.2 as operating-point confounding. A second analysis, added in this version, tests the Section 6.2 account by prediction rather than inspection. Competing accounts of what raising the limiting initiation factors does &mdash; a shared drive with fixed origin-specific terms, against competition for a recycling pool &mdash; are fitted to four fifths of the origins and scored on the held-out fifth, against a measurement noise floor estimated from replicate agreement. Neither predicts individual origins, because both assume each origin keeps a fixed term of its own; corrected for noise, about a third of the origin ordering changes when the factors are raised. Also included are the surviving original data-retrieval and extraction scripts, unedited; the derived tables underlying Figures 7 to 10; and a manifest with a SHA-256 for every file. Primary data are public: GEO GSE40696 and GSE57617, SRA SRP040498, and the ARS annotations of the Saccharomyces Genome Database R64.",
-      "tags": [
-        "DNA replication initiation",
-        "origin firing",
-        "threshold model",
-        "indentifiability",
-        "Saccharomyces cerevisiae",
-        "Escherichia coli,",
-        "power mean",
-        "combination rules",
-        "origin efficiency metric",
-        "profile likelihood",
-        "computational reproducibility",
-        "replication timing",
-        "cross validation"
-      ],
-      "target_repository": "Hawkar-usls/iNaiHR",
-      "title": "Architectura Composita: analysis code and derived data",
-      "url": "https://zenodo.org/records/25402878"
-    },
-    {
-      "base_direction_id": "cognition_memory_reverse",
-      "candidate_id": "ddaddfff31b883105e8e62a5",
-      "context_id": "c614cfb37eb7832a6ad5bd77",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "cognition_memory_reverse::REVERSE",
-      "direction_title": "Cognition / memory / reverse models / representation [REVERSE]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "reconstruction",
-        "recovery"
-      ],
-      "mirror_lens": "REVERSE",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 5.9167,
-      "source": "zenodo",
-      "source_context_sha256": "4d5d9ff391dd7b2eba6867e212007bcc2dda0ab33a5a17e71a674ad78453148e",
-      "source_published": "2026-12-17",
-      "source_updated": "",
-      "summary": "ContextGuard recovers failed sensor channels from their synchronized peers before an unchanged probabilistic forecaster is called. It estimates regularized cross-channel structure on an early training segment, calibrates a bounded per-channel weight on a later segment, and activates recovery only when the calibrated improvement over the pooled-mean fallback exceeds a fixed threshold. Observed coordinates and clean contexts are returned unchanged, and the method is fitted in closed form from historical data without gradient-based training. This record contains seven files. contextguard-v5.0.0.zip: snapshot of https://github.com/XingjianZhang-dev/contextguard at tag v5.0.0. It holds the method as a Python package; the evaluators, job scripts and pinned environments of all experiments; the analysis scripts that regenerate every table and figure of the article from the run records; the derived per-run metrics, statistical summaries, LaTeX tables and figures; and unit, reference-equivalence and record-consistency tests. contextguard_records_v3.0.0.zip: run records (manifest and window-level result arrays) of 1,760 runs of the original study and 3,184 runs of the first revision: ridge-regression and Ledoit-Wolf reconstruction with and without the calibration gate, a cross-fitted gate, six held-out GIFT-Eval configurations, a third frozen forecaster (TiRex), and native missing-value input. This file is unchanged since version 3.0.0. contextguard_records_v4.0.0_new_sources.zip, contextguard_records_v4.0.0_calibration_baseline.zip and contextguard_records_v4.0.0_helix.zip: run records of 1,761 runs of the second revision. They cover four sensor networks from outside GIFT-Eval (UCI Appliances Energy; Beijing Multi-Site Air Quality with PM2.5, PM10 and NO2) with three forecasters; every ContextGuard cell of the study with the gate calibrated against the deployed fallback; HELIX trained with a ten-times larger budget and three seeds on the primary configurations, and HELIX on held-out configurations and the new networks, with all training logs; and the reference cells of the evaluator checks. These files are unchanged since version 4.0.0. contextguard_records_v5.0.0_gate_variants_primary.zip and contextguard_records_v5.0.0_gate_variants_new_sources.zip: run records of 1,300 runs of the third revision. They separate the two components of the calibration gate, the continuous weight and the threshold, in a 2 x 2 design (ungated, weight only, threshold only, complete gate, with the topology reference) on the 160 primary cells and on 80 cells of the four sensor networks, with Chronos-2 and TimesFM 2.5, and include 100 runs that check the reuse of forecasts in the evaluator. Every run records its dataset fingerprint and model hash, and every record file carries SHA-256 checksums of its contents. In the repository, \"make records\" downloads the six record files, verifies them and unpacks them into one folder. Benchmark data (GIFT-Eval; UCI Machine Learning Repository) and model weights (Chronos-2, TimesFM 2.5, TiRex) are not redistributed; they are referenced by pinned revisions and hashes.",
-      "tags": [
-        "time-series foundation models",
-        "sensor dropout",
-        "missing data",
-        "probabilistic forecasting",
-        "reproducibility"
-      ],
-      "target_repository": "Hawkar-usls/iNaiHR",
-      "title": "ContextGuard: Reliability-gated repair for frozen time-series foundation models under sensor dropout",
-      "url": "https://zenodo.org/records/25400777"
-    },
-    {
-      "base_direction_id": "mirror_bidirectional_provenance",
-      "candidate_id": "ddaddfff31b883105e8e62a5",
-      "context_id": "71473e91b71354aa591ef603",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "mirror_bidirectional_provenance::REVERSE",
-      "direction_title": "Mirrors / bidirectionality / provenance / identifiability [REVERSE]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "reconstruction",
-        "recovery"
-      ],
-      "mirror_lens": "REVERSE",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 5.9167,
-      "source": "zenodo",
-      "source_context_sha256": "b0cd44259a32cf850e6af1c02a6da840f68436298b4bb6b634e5dc51f2c7f6eb",
-      "source_published": "2026-12-17",
-      "source_updated": "",
-      "summary": "ContextGuard recovers failed sensor channels from their synchronized peers before an unchanged probabilistic forecaster is called. It estimates regularized cross-channel structure on an early training segment, calibrates a bounded per-channel weight on a later segment, and activates recovery only when the calibrated improvement over the pooled-mean fallback exceeds a fixed threshold. Observed coordinates and clean contexts are returned unchanged, and the method is fitted in closed form from historical data without gradient-based training. This record contains seven files. contextguard-v5.0.0.zip: snapshot of https://github.com/XingjianZhang-dev/contextguard at tag v5.0.0. It holds the method as a Python package; the evaluators, job scripts and pinned environments of all experiments; the analysis scripts that regenerate every table and figure of the article from the run records; the derived per-run metrics, statistical summaries, LaTeX tables and figures; and unit, reference-equivalence and record-consistency tests. contextguard_records_v3.0.0.zip: run records (manifest and window-level result arrays) of 1,760 runs of the original study and 3,184 runs of the first revision: ridge-regression and Ledoit-Wolf reconstruction with and without the calibration gate, a cross-fitted gate, six held-out GIFT-Eval configurations, a third frozen forecaster (TiRex), and native missing-value input. This file is unchanged since version 3.0.0. contextguard_records_v4.0.0_new_sources.zip, contextguard_records_v4.0.0_calibration_baseline.zip and contextguard_records_v4.0.0_helix.zip: run records of 1,761 runs of the second revision. They cover four sensor networks from outside GIFT-Eval (UCI Appliances Energy; Beijing Multi-Site Air Quality with PM2.5, PM10 and NO2) with three forecasters; every ContextGuard cell of the study with the gate calibrated against the deployed fallback; HELIX trained with a ten-times larger budget and three seeds on the primary configurations, and HELIX on held-out configurations and the new networks, with all training logs; and the reference cells of the evaluator checks. These files are unchanged since version 4.0.0. contextguard_records_v5.0.0_gate_variants_primary.zip and contextguard_records_v5.0.0_gate_variants_new_sources.zip: run records of 1,300 runs of the third revision. They separate the two components of the calibration gate, the continuous weight and the threshold, in a 2 x 2 design (ungated, weight only, threshold only, complete gate, with the topology reference) on the 160 primary cells and on 80 cells of the four sensor networks, with Chronos-2 and TimesFM 2.5, and include 100 runs that check the reuse of forecasts in the evaluator. Every run records its dataset fingerprint and model hash, and every record file carries SHA-256 checksums of its contents. In the repository, \"make records\" downloads the six record files, verifies them and unpacks them into one folder. Benchmark data (GIFT-Eval; UCI Machine Learning Repository) and model weights (Chronos-2, TimesFM 2.5, TiRex) are not redistributed; they are referenced by pinned revisions and hashes.",
-      "tags": [
-        "time-series foundation models",
-        "sensor dropout",
-        "missing data",
-        "probabilistic forecasting",
-        "reproducibility"
-      ],
-      "target_repository": "Hawkar-usls/iNaiHR",
-      "title": "ContextGuard: Reliability-gated repair for frozen time-series foundation models under sensor dropout",
-      "url": "https://zenodo.org/records/25400777"
-    },
     {
       "base_direction_id": "mirror_bidirectional_provenance",
       "candidate_id": "52692ab5a13b6638183d79bb",
@@ -400,13 +152,13 @@
       "url": "https://zenodo.org/records/25401914"
     },
     {
-      "base_direction_id": "cognition_memory_reverse",
-      "candidate_id": "fd091c98ac4c131da5df94d4",
-      "context_id": "ffcaa3d00ccd707a32b39665",
+      "base_direction_id": "mirror_bidirectional_provenance",
+      "candidate_id": "bc42b02b7823a2ac6dc2d4ab",
+      "context_id": "f99a90cae9efdb158296810f",
       "delivery_preview_only": true,
       "delivery_preview_truncated": false,
-      "direction_id": "cognition_memory_reverse::REVERSE",
-      "direction_title": "Cognition / memory / reverse models / representation [REVERSE]",
+      "direction_id": "mirror_bidirectional_provenance::REVERSE",
+      "direction_title": "Mirrors / bidirectionality / provenance / identifiability [REVERSE]",
       "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
       "firewall": [
         "ROUTED_NE_VERIFIED",
@@ -416,37 +168,349 @@
         "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
       ],
       "keyword_hits": [
-        "inverse",
-        "memory"
+        "reconstruction"
       ],
       "mirror_lens": "REVERSE",
       "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 5.5417,
+      "score": 4.5833,
       "source": "zenodo",
-      "source_context_sha256": "06155a2ee43a421ef757a3ac1dee3b858074fc0853a6ecd00d41aab4ee857406",
-      "source_published": "2026-12-13",
+      "source_context_sha256": "cd3e2937969f8a1b05013dd6004a238e1ea8c97687819be326d1710739945492",
+      "source_published": "2022-02-28",
       "source_updated": "",
-      "summary": "Abstract How much program memory does a fixed channel need to realize a family of states while keeping a reference marginal nearly maximally mixed on every input? For unitary Choi states and projective measurements we determine the joint dependence on accuracy and small marginal tolerance at fixed dimension. A fixed positive tolerance in this regime changes the memory from logarithmic to doubly logarithmic in inverse error. We derive a convex hull formula for randomized classical flags, the threshold for finite exact preparation with and without an auxiliary system, and the sharp dependence on the number of classical labels just above the stabilized threshold. A separate tradeoff applies to growing reference dimension. The paper builds on the zero-tolerance setting of DOI 10.5281/zenodo.25145317. Verification scope Analytical preprint. Local checks cover selected steps only. No theorem-level machine verification or external peer review is claimed. These results concern a fixed universal channel and place no time lower bound on unrestricted decision algorithms.",
+      "summary": "We present some clinical cases of autogenous tooth graft – a modern method in which the extracted teeth are processed into a demineralised dentin matrix (DDM) and are then immediately transplanted into the post-extraction sockets or bone defects. We included patients with jaw lesions due to chronic inflammatory conditions, cystic formations, or peri-implantitis. After removing the pathological processes and tissues, we performed curettage with an Er-YAG laser and treated the bone structures in the borderline area. Then auto-tooth bone (ATB) graft material was applied. The clinical results showed favourable wound healing and good bone integration of implants. Radiological studies showed stimulation and acceleration of bone regeneration with alveolar crest resorption of graft material of no more than 10%. Histological examination found new bone formation which was induced by the osteo-inductive material. On the basis of the clinical outcomes and the favourable healing process with a very good bone integration of the DDM, we can recommend this method as an option for bone defect reconstruction. The satisfactory quantity (up to 3 grams per molar) and quality of the demineralised dentin matrix determine a relatively low cost of bone grafting.",
       "tags": [
-        "quantum information",
-        "quantum programming",
-        "quantum channels",
-        "Choi states",
-        "quantum measurements",
-        "diamond norm"
+        "auto-tooth bone graft system",
+        "guided tissue regeneration with autogenous bone graft",
+        "demineralised dentin matrix"
       ],
       "target_repository": "Hawkar-usls/iNaiHR",
-      "title": "Programming quantum states with a nearly fixed marginal",
-      "url": "https://zenodo.org/records/25407379"
+      "title": "Auto-tooth bone graft material for reconstruction of bone defects in the oral region: case reports",
+      "url": "https://zenodo.org/records/25410447"
+    },
+    {
+      "base_direction_id": "mirror_bidirectional_provenance",
+      "candidate_id": "63aabc2842ddff5ebdf97c24",
+      "context_id": "f49b3686a261215758afdfee",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "mirror_bidirectional_provenance::REVERSE",
+      "direction_title": "Mirrors / bidirectionality / provenance / identifiability [REVERSE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "reconstruction"
+      ],
+      "mirror_lens": "REVERSE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 4.5833,
+      "source": "zenodo",
+      "source_context_sha256": "60f978663304cf0e3bdcb3f15c9372ef6511dd740db2b1fe9da808bd48b83e17",
+      "source_published": "2026-12-19",
+      "source_updated": "",
+      "summary": "Analysis code and derived data supporting Architectura Composita: Thresholds Built from Thresholds &mdash; from Base-Pair Opening to the Replication Initiation Decision (Rahman). The manuscript treats replication initiation as a decision whose input terms are themselves the outputs of lower thresholds, composed across insulated levels, with a power-mean exponent at each level reporting how that level's steps are arranged. This deposit holds the computational material behind that account. It contains two kinds of material, and the distinction is stated explicitly rather than left to the reader. The reanalysis of Yoshida et al. (2014) reported in Section 6.2 is reproducible end to end from architectura_composita_yoshida.py , which retrieves the tracks from GEO, masks positions lacking coverage, extracts per-origin activity, and computes the disattenuated rank correlations and the exponent profile. The simulations of Sections 2, 4 and 5 are present as an independent reconstruction: the original scripts were not retained, and exponent_benchmark_reconstruction.py rebuilds the combination-exponent benchmark from the methods described in the manuscript, with constants chosen afresh. Under that independent parameterization every tested mechanism returns an exponent on the expected side of zero, while the magnitudes depend on the operating point &mdash; the result described in Section 4.2 as operating-point confounding. A second analysis, added in this version, tests the Section 6.2 account by prediction rather than inspection. Competing accounts of what raising the limiting initiation factors does &mdash; a shared drive with fixed origin-specific terms, against competition for a recycling pool &mdash; are fitted to four fifths of the origins and scored on the held-out fifth, against a measurement noise floor estimated from replicate agreement. Neither predicts individual origins, because both assume each origin keeps a fixed term of its own; corrected for noise, about a third of the origin ordering changes when the factors are raised. Also included are the surviving original data-retrieval and extraction scripts, unedited; the derived tables underlying Figures 7 to 10; and a manifest with a SHA-256 for every file. Primary data are public: GEO GSE40696 and GSE57617, SRA SRP040498, and the ARS annotations of the Saccharomyces Genome Database R64.",
+      "tags": [
+        "DNA replication initiation",
+        "origin firing",
+        "threshold model",
+        "indentifiability",
+        "Saccharomyces cerevisiae",
+        "Escherichia coli,",
+        "power mean",
+        "combination rules",
+        "origin efficiency metric",
+        "profile likelihood",
+        "computational reproducibility",
+        "replication timing",
+        "cross validation"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "Architectura Composita: analysis code and derived data",
+      "url": "https://zenodo.org/records/25402878"
+    },
+    {
+      "base_direction_id": "mirror_bidirectional_provenance",
+      "candidate_id": "640276bc61616c24d43725cd",
+      "context_id": "e1cbaad5b0be2119a57707e6",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "mirror_bidirectional_provenance::REVERSE",
+      "direction_title": "Mirrors / bidirectionality / provenance / identifiability [REVERSE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "reconstruction"
+      ],
+      "mirror_lens": "REVERSE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 4.5833,
+      "source": "zenodo",
+      "source_context_sha256": "074abe9f1b652e4682431d5dd6268ec59d9c37bb9397c53916d9291d527d8bf8",
+      "source_published": "2021-08-31",
+      "source_updated": "",
+      "summary": "Introduction: Surgical treatment of urethral strictures is a constantly evolving process. There are various treatment options like internal urethrotomy (IUT) and open surgery. A variety of techniques for urethral reconstruction are available (grafts, flaps, and excision-reanastomosis). Functional results of urethral reconstructive surgery are very satisfying and with low rate of complications. Aim: We assessed the early open surgical reconstruction in comparison with the continuation with the endourological treatment &ndash; IUTs. Materials and methods: The study included 129 patients with urethral strictures referred to our center. At that time point, they had received two unsuccessful IUTs and were divided into two groups &ndash; consecutive IUT and surgical repair, which included excision and reanastomosis or augmented urethroplasty. These patients were evaluated at 12 months using urethrography and uroflowmetry. Sexual function was evaluated using the international index of erectile function questionnaire 5-IIEF. Chi-squared test for statistical analysis was used. Results: Successful outcomes (urethrography presented equal caliber and Qmax was &gt;15 ml/sec 12 months after the procedure) were achieved in 59 (88%) of the patients using reconstructive surgery versus 26 (41.9%) of the patients with consecutive IUT (p&lt;0.001). Mild sexual dysfunction was reported by 12 (17.9%) patients from the group with open surgery and 7 (11.3%) from the group with continuous IUT (p=0.289). Conclusions: Early open surgery seems a reasonable solution to the problem of urethral strictures as there are only a few complications from this surgery and the functional results are satisfactory. The success rate using open surgery was found to be significantly greater than that in the consecutive IUT group, whereas no differences in the complication rates regarding sexual function were observed.",
+      "tags": [
+        "IUT",
+        "long-term results",
+        "urethral stricture",
+        "urethroplasty"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "Surgical treatment of urethral stricture disease – the earlier, the better",
+      "url": "https://zenodo.org/records/25410634"
+    },
+    {
+      "base_direction_id": "mirror_bidirectional_provenance",
+      "candidate_id": "454af5d33bdf98079f0767d9",
+      "context_id": "76afea899da2dd0b8e607f5a",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "mirror_bidirectional_provenance::REVERSE",
+      "direction_title": "Mirrors / bidirectionality / provenance / identifiability [REVERSE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "reconstruction"
+      ],
+      "mirror_lens": "REVERSE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 4.5833,
+      "source": "zenodo",
+      "source_context_sha256": "b86a02b8258e707b1e0e21489e5a7557768bad273cc6e6302713ff8bcb531c2c",
+      "source_published": "2026-12-19",
+      "source_updated": "",
+      "summary": "This software archive accompanies the study entitled &ldquo;Cross-Cancer Transcriptional Architecture Reveals Distinct Patterns of Gene-Contribution Concordance in Three Gynecologic Malignancies.&rdquo; The study investigates dominant transcriptional organization and functional gene-contribution concordance across 1,271 primary tumors from three publicly available The Cancer Genome Atlas (TCGA) cohorts: cervical cancer (TCGA-CESC, n = 304), ovarian cancer (TCGA-OV, n = 426), and uterine corpus endometrial carcinoma (TCGA-UCEC, n = 541). The analytical framework integrates independent within-cancer principal component analysis, principal-angle-based subspace comparisons, gene-contribution quantification, Hallmark-based functional attribution, normalization sensitivity, tumor-purity-associated transcriptional analyses, and clinicopathological associations. Additional analyses conducted during manuscript revision include conditional gene-label permutation calibration, constant-direction sensitivity analysis, expression- and variance-matched gene-set background calibration, and quantitative assessment of the influence of excluding five ovarian samples flagged for measurement heterogeneity. Archive contents The computational reproducibility package contains: 10 R analytical source-code files. 15 archived analytical data objects. A README document describing analytical components, execution requirements, and verification procedures. A file manifest containing file-integrity information. The archive supports the reconstruction and verification of key analytical components and provides documented analytical resources associated with the study. Computational verification was conducted using R version 4.5.2 (ucrt) in a Windows environment. Relevant software versions include edgeR version 4.8.2 and msigdbr version 26.1.0. All 27 files in the final archive passed post-extraction MD5 checksum verification. Original data source The original TCGA transcriptomic and associated clinical data are available through the National Cancer Institute Genomic Data Commons (GDC): https://portal.gdc.cancer.gov/ Release information Version: 1.0.0 This release provides the computational code, archived analytical resources, and supporting documentation associated with the revised manuscript. The MIT License applies to the original analytical code. Third-party data and resources remain subject to their respective terms of use.",
+      "tags": [
+        "Gynecologic malignancies",
+        "Cross-cancer transcriptomics",
+        "Transcriptional architecture",
+        "Gene-contribution concordance",
+        "Principal component analysis",
+        "Hallmark gene sets",
+        "Tumor purity",
+        "The Cancer Genome Atlas",
+        "Bulk RNA sequencing",
+        "Computational reproducibility",
+        "R programming",
+        "Subspace geometry"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "Computational Code and Resources for Cross-Cancer Transcriptional Architecture Analysis in Three Gynecologic Malignancies",
+      "url": "https://zenodo.org/records/25407839"
+    },
+    {
+      "base_direction_id": "mirror_bidirectional_provenance",
+      "candidate_id": "e9228e46a3bb72347fc7db1a",
+      "context_id": "6e9ec6022c2ecb3449eac56b",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "mirror_bidirectional_provenance::REVERSE",
+      "direction_title": "Mirrors / bidirectionality / provenance / identifiability [REVERSE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "reconstruction"
+      ],
+      "mirror_lens": "REVERSE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 4.5833,
+      "source": "zenodo",
+      "source_context_sha256": "fcf79d2b052fe39a84eab11e5f25f7a4dfea2d209bb5da6cc36457e3a03189d4",
+      "source_published": "2026-12-19",
+      "source_updated": "",
+      "summary": "Can an algorithm recover the exact future state of a recurrent computational system after&nbsp; \\(T\\) updates when its evolving internal state determines both the next transformation and when that transformation occurs? LHE-&Omega; III - Iri&eacute; ∿ Haenūl introduces a specialized algorithmic architecture for exact fast-forwarding of state-dependent, aperiodic computational systems, combining compressed temporal grammars, finite-state transduction, graph spectral filtering, algebraic invariants and infinite-horizon synchronization certificates. For fixed controller parameters, the temporal component reduces sequential computational complexity from \\[ \\boxed{O(T)\\longrightarrow O(\\log T)} \\] in arithmetic operations, with integer precision growing logarithmically with the requested horizon. The architecture demonstrates substantial potential for advancing the state of the art in exact long-horizon simulation, compressed computation, symbolic dynamics and recurrent computational architectures. 1. Demonstrated computational superiority Experiments involving 65,536 vertices, 4,096 computational layers and one billion state-dependent updates produced the following results. Performance metric Periodic grid Irregular graph Optimized sequential replay 4,594.466 ms 4,585.854 ms LHE-&Omega; III single-thread 2.823 ms 3.787 ms Measured speedup 1,627&times; 1,211&times; Eight-worker execution 0.887 ms 1.113 ms Exact output agreement 100% 100% These comparisons use an optimized sequential baseline that already incorporates algebraic state reduction, precomputed transitions and efficient output reconstruction. Both algorithms begin with prepared graph data. The results demonstrate a substantial advantage even after eliminating most conventional computational redundancy. 2. Exact computation beyond conventional simulation horizons The architecture successfully computed complete final-state arrays after an event count exceeding \\[ \\boxed{10^{1000}} \\] with median end-to-end execution times of 1.019 seconds and 0.903 seconds , including graph loading, numerical proposals, certified threshold compilation, arbitrary-precision temporal computation and output reconstruction. Independent verification reproduced all 131,072 final output words and checked 8,388,608 graph threshold intervals. Both benchmark trajectories were mathematically established to be aperiodic, excluding eventual cycle repetition as an explanation for the acceleration. 3. Exponential computational equivalence A central mathematical contribution establishes the exact cardinality of the initial-state equivalence class preserving an entire sensor history: \\[ |\\mathcal E|=2^{64n-k(1+\\operatorname{rank}_2J)}. \\] For the two experimental systems, this yields \\[ 2^{4,188,370} \\quad\\text{and}\\quad 2^{4,188,994} \\] distinct initial arrays sharing their respective feedback histories. This enables extensive reuse of compiled computational trajectories across different qualified inputs, with measured execution times of 16.34 and 20.31 microseconds per array after preparation and qualification. 4. Infinite-horizon computational prediction The architecture additionally establishes exact synchronization certificates and classifies control levels according to their behavior over infinite time. Control classification Grid Irregular Infinitely recurring 971 884 Transient exclusively 17 0 Permanently unreachable 3,108 3,212 These results enable mathematically justified identification of permanently unreachable computational branches without exhaustive temporal simulation. 5. Where LHE-&Omega; III has the strongest SOTA potential Exact algorithmic fast-forwarding of structured nonlinear feedback systems. Compressed temporal computation across extremely large computational horizons. Aperiodic dynamical system prediction without eventual periodicity assumptions. Infinite-time reachability analysis and symbolic verification. Computational equivalence classification across exponential input spaces. ",
+      "tags": [],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "LHE-Ω III - Exact Fast-Forwarding of Aperiodic Graph Feedback via Compressed Transducers, with 1,211×-1,627× Speedups over Projected Replay at One Billion Updates",
+      "url": "https://zenodo.org/records/25419617"
+    },
+    {
+      "base_direction_id": "mirror_bidirectional_provenance",
+      "candidate_id": "371a11e508c16ec8341fe901",
+      "context_id": "39f6456f8c8c99ee90f97a77",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "mirror_bidirectional_provenance::REVERSE",
+      "direction_title": "Mirrors / bidirectionality / provenance / identifiability [REVERSE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "reconstruction"
+      ],
+      "mirror_lens": "REVERSE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 4.5833,
+      "source": "zenodo",
+      "source_context_sha256": "13eb0091543c0f27c1d699b31375d9cd8a549896276838982eb2a057fc06d411",
+      "source_published": "2026-12-18",
+      "source_updated": "",
+      "summary": "Analysis code and derived data supporting Architectura Composita: Thresholds Built from Thresholds &mdash; from Base-Pair Opening to the Replication Initiation Decision (Rahman). The manuscript treats replication initiation as a decision whose input terms are themselves the outputs of lower thresholds, composed across insulated levels, with a power-mean exponent at each level reporting how that level's steps are arranged. This deposit holds the computational material behind that account. It contains two kinds of material, and the distinction is stated explicitly rather than left to the reader. The reanalysis of Yoshida et al. (2014) reported in Section 6.2 is reproducible end to end from architectura_composita_yoshida.py , which retrieves the tracks from GEO, masks positions lacking coverage, extracts per-origin activity, and computes the disattenuated rank correlations and the exponent profile. The simulations of Sections 2, 4 and 5 are present as an independent reconstruction: the original scripts were not retained, and exponent_benchmark_reconstruction.py rebuilds the combination-exponent benchmark from the methods described in the manuscript, with constants chosen afresh. Under that independent parameterization every tested mechanism returns an exponent on the expected side of zero, while the magnitudes depend on the operating point &mdash; the result described in Section 4.2 as operating-point confounding. Also included are the surviving original data-retrieval and extraction scripts, unedited; the derived tables underlying Figures 7 to 9; and a manifest with a SHA-256 for every file. Primary data are public: GEO GSE40696 and GSE57617, SRA SRP040498, and the ARS annotations of the Saccharomyces Genome Database R64.",
+      "tags": [
+        "DNA replication initiation",
+        "origin firing",
+        "threshold model",
+        "indentifiability",
+        "Saccharomyces cerevisiae",
+        "Escherichia coli,",
+        "power mean",
+        "combination rules",
+        "origin efficiency metric",
+        "profile likelihood",
+        "computational reproducibility"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "Architectura Composita: analysis code and derived data",
+      "url": "https://zenodo.org/records/25401776"
+    },
+    {
+      "base_direction_id": "mirror_bidirectional_provenance",
+      "candidate_id": "b7909ae7fffeda67a5847a24",
+      "context_id": "1ca095dc67f4a04adf74073a",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "mirror_bidirectional_provenance::REVERSE",
+      "direction_title": "Mirrors / bidirectionality / provenance / identifiability [REVERSE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "reconstruction"
+      ],
+      "mirror_lens": "REVERSE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 4.5833,
+      "source": "zenodo",
+      "source_context_sha256": "c625b458c62ec6559fc8ad2d506ee46f40a7fd105b41da0f0314995dd6c9fa02",
+      "source_published": "2026-12-17",
+      "source_updated": "",
+      "summary": "Type specimens and their associated localities connect zoological nomenclature with the historical geography of collecting, scientific institutions, and natural-history collections. We reconstructed the history of mammalian nomenclature based on name-bearing material originating from present-day Ecuador by integrating original descriptions, subsequent taxonomic literature, museum records, historical geographic evidence, and institutional information. The dataset comprises 302 species-group nomenclatural acts spanning 1812–2026. Nomenclatural activity was strongly concentrated between 1890 and 1929, when 66.2% of all acts were established. Of the complete historical record, 43.7% of names are currently treated as synonyms, underscoring the information lost when historical analyses are restricted to currently valid taxa. Only 53 acts (17.5%) retained coordinates directly recoverable from original evidence, whereas documentary reconstruction enabled defensible modern spatial representations for 284 acts (94.0%), including contextual geographic anchors. Name-bearing material remains predominantly documented in repositories outside Ecuador, particularly in the United Kingdom and United States, but repository geography changed markedly during the twenty-first century: 36 of the 46 nomenclatural acts established between 2000 and 2026 (78.3%) were associated with Ecuadorian repositories. Institutional authorship followed a parallel but distinct trajectory. Whereas all 169 acts established during 1812–1919 were authored exclusively by researchers institutionally based outside Ecuador, mixed Ecuador-based and international authorship first appeared in 1996 and accounted for 18 of 21 acts (85.7%) during 2020–2026. Together, these patterns reveal an asynchronous transformation: the historical maximum of nomenclatural production preceded by decades the contemporary growth of national representation in type repositories and Ecuador-based participation in international taxonomic networks. By distinguishing the geographic origin of types, their documented present repositories, and the institutional location of nomenclatural authorship, our framework provides a reproducible basis for documenting changes in the production and stewardship of taxonomic knowledge.",
+      "tags": [
+        "Ecuador",
+        "mammalogy",
+        "natural-history collections",
+        "nomenclature",
+        "type localities",
+        "type specimens"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "Two centuries of mammalian taxonomy in Ecuador: type localities, collections, and the changing geography of taxonomic research",
+      "url": "https://zenodo.org/records/25410305"
+    },
+    {
+      "base_direction_id": "mirror_bidirectional_provenance",
+      "candidate_id": "37414ff1cc66ccedbe5a06ac",
+      "context_id": "0dda4aec02e21c452ad958f7",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "mirror_bidirectional_provenance::REVERSE",
+      "direction_title": "Mirrors / bidirectionality / provenance / identifiability [REVERSE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "reconstruction"
+      ],
+      "mirror_lens": "REVERSE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 4.5833,
+      "source": "zenodo",
+      "source_context_sha256": "e3b9418c03dd1d293e30259a3e211f6095dad37983d45fb089e9f4581c8f8b5f",
+      "source_published": "2026-12-19",
+      "source_updated": "",
+      "summary": "The foundations of the formal and empirical sciences are conventionally treated as independent: mathematics rests on its axioms, physics on a system of units and calibration, chemistry on the classification of elements, and the life sciences on taxonomic and molecular nomenclature. Each discipline regards its own foundation as primitive, and whether these foundations share a common origin has remained outside the remit of any single field.&nbsp;Here we show that they do. Starting from the principle of identity alone, we construct a single dependency chain that extends from formal reasoning to empirical inference. Within mathematics, the chain unifies the competing foundational frameworks, set theory, type theory, homotopy type theory and category theory, together with classical, intuitionistic and quantum logic, as readings of one structure, and it recovers the incompleteness phenomena as a consequence rather than a premise. The entire formal development, from logic through the foundational systems to arithmetic, is machine-checked in Lean 4, Cubical Agda and Rocq without invoking any axiom. Building on this development, heavy work is in progress in the Lean kernel on the Millennium Prize Problems, including P versus NP, Navier&ndash;Stokes existence and smoothness, Yang&ndash;Mills existence and mass gap, the Hodge conjecture and the Birch and Swinnerton-Dyer conjecture, and on the complete Langlands program as a unifying framework for mathematics. We expect to complete these proofs soon. As the proofs are long, each verified part is made publicly available with its source code as the work proceeds, so that every step can be checked independently by the Lean kernel. We then test the chain against primary data rather than published results, reprocessing records from gravitational-wave interferometry, collider calorimetry, cosmic microwave background radiometry, spectroscopy, nucleic-acid sequencing, optical microscopy and clinical imaging, among others. Across these datasets, the reported entity, whether a particle, an element, a gene, a cell type or a diagnosis, is determined by the measurement and classification procedure and is not invariant under its admissible alternatives. In chemistry, this leads to a fundamental reconstruction of the periodic classification of the elements, rebuilt directly from raw spectra.&nbsp;These findings indicate that the foundational commitments of distinct disciplines are instances of one underlying form, and they open the prospect of a unified account of knowledge across the sciences. Notice: This paper is currently undergoing extensive revisions. Due to its considerable length and the large volume of material, revising takes a significant amount of time. The paper is therefore still being continuously revised and updated. Thank you for your understanding. Because of its length and file size, this PDF may show incorrect page numbers, jump while scrolling, or load slowly in browser-based viewers such as Chrome, even at reduced zoom. For the best experience, open it in Adobe Acrobat Reader. An HTML version is available at the link below. It scrolls and navigates more smoothly than browser PDF viewers and reads comfortably at standard zoom. HTML Version: https://yoonsulee.org Living document. This is not a finished paper but an ongoing process, updated continually. The web edition is served at https://yoonsulee.org and is the most current version; each Zenodo release is a dated snapshot. &nbsp; Open collaboration.&nbsp; This work is a single dependency chain built from the bottom, and it is too large for me to complete alone. The open Millennium Prize problems and general Langlands reciprocity in the chain are published as Lean statements at https://github.com/Edward388/totality-open. Anyone may submit a Lean proof; proofs that compile are merged into the work, with full credit to the contributor. Proofs may use Lean's three standard axioms (propext, Classical.choice, Quot.sound), as Mathlib doe",
+      "tags": [
+        "quantum gravity",
+        "observer problem",
+        "measurement problem"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "The Totality Theorem: Resolution of the Closed Universe Paradox through Observer-Universe Equivalence",
+      "url": "https://zenodo.org/records/25404821"
+    },
+    {
+      "base_direction_id": "mirror_bidirectional_provenance",
+      "candidate_id": "c2f665b946c58dbc33618076",
+      "context_id": "9e3240038c0b932697023953",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "mirror_bidirectional_provenance::COUNTEREVIDENCE",
+      "direction_title": "Mirrors / bidirectionality / provenance / identifiability [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "counterexample",
+        "failure"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 8.875,
+      "source": "zenodo",
+      "source_context_sha256": "a0565f54e09dc05604ed51ef1b6da8d4d73fc74a27208dddbfb7745502eba381",
+      "source_published": "2026-12-19",
+      "source_updated": "",
+      "summary": "We refute Shi, Yau and Zuo's Conjecture 4.79 (Izvestiya: Mathematics 88, 2024, §4.6, p. 1217) over every finite field by realizing Draisma's diagonal matrix pencil on a square-zero ideal. Over a field of order q the criterion holds through q ideal generators when dependence means that some generating tuple passes the colon test. At q+1 generators every failure contains this pencil up to changes of bases. Two value ideals then suffice.",
+      "tags": [
+        "trureturing",
+        "short note",
+        "trureturing-note:shi-yau-zuo-t-principal-4-79"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "A sharp finite-field counterexample to the T-principality conjecture of Shi, Yau and Zuo",
+      "url": "https://zenodo.org/records/25419793"
     },
     {
       "base_direction_id": "cognition_memory_reverse",
-      "candidate_id": "9ab9cbb08826d826e842f035",
-      "context_id": "9d3f684de9f7e8f8ce7d925a",
+      "candidate_id": "c2f665b946c58dbc33618076",
+      "context_id": "8041f5a1c2dbbc679730788c",
       "delivery_preview_only": true,
       "delivery_preview_truncated": false,
-      "direction_id": "cognition_memory_reverse::REVERSE",
-      "direction_title": "Cognition / memory / reverse models / representation [REVERSE]",
+      "direction_id": "cognition_memory_reverse::COUNTEREVIDENCE",
+      "direction_title": "Cognition / memory / reverse models / representation [COUNTEREVIDENCE]",
       "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
       "firewall": [
         "ROUTED_NE_VERIFIED",
@@ -456,21 +520,25 @@
         "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
       ],
       "keyword_hits": [
-        "memory",
-        "reverse"
+        "counterexample",
+        "failure"
       ],
-      "mirror_lens": "REVERSE",
+      "mirror_lens": "COUNTEREVIDENCE",
       "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 5.5417,
+      "score": 8.875,
       "source": "zenodo",
-      "source_context_sha256": "03d12fe42adda4501732e545aa4bc134df1470b3354248c05a060f48c1ac5f9f",
-      "source_published": "2026-12-18",
+      "source_context_sha256": "e262689f1db0b6663f6478e61849aa5a369e44304bc045acae6bca5b14dfaa75",
+      "source_published": "2026-12-19",
       "source_updated": "",
-      "summary": "Zenodo repository description: processed data General information This repository contains processed data from the manuscript Clonally restricted reversal of exhaustion yields functional memory T cells . The manuscript is currently under review, so file access is Restricted . Publication information will be added here upon release. Abstract Chronic antigen exposure drives T cell exhaustion, resulting in permanent impairment of T cell function. Whether some exhausted clones can regain effector and memory potential after antigen clearance remains unresolved. We performed single-cell RNA sequencing of antigen-specific CD8+ T cells after the peripheral clearance of chronic LCMV infection and found that a subset adopts a T central memory (Tcm) cell state. These chronic Tcm show minimal exhaustion-associated epigenetic imprinting, which is associated with robust host protection upon pathogen rechallenge. Through clonal tracing, we show that the functional Tcm develop through a novel trajectory. Clones that maintain a progenitor exhausted state maintain plasticity throughout chronic stimulation, differentiate into Tcm after clearance, and preferentially form effectors with rechallenge. We show that exhausted cells from tumors also differentiate into Tcm, that these plastic progenitor exhaustion biased clones exist across human cancer samples, and demonstrate their function in vivo. Finally, we demonstrate that chronic Tcm delay tumor growth in the context of tumor vaccination. These data reveal that select T cell clones reverse exhaustion in both chronic infection and cancer and form functional memory despite chronic stimulation. Cells in this trajectory present a promising target for vaccination and other therapies to enable long-lived immunity to chronic infections and tumors. Raw sequencing data Raw sequencing data (FASTQ) are deposited on NCBI GEO. The table lists the GEO series for each experiment. Experiment GEO series scRNA/TCR-seq atlas of GP33+ cells (LCMV-Arm and LCMV-Cl13) GSE285411 scRNA/TCR-seq, &alpha;PD-L1 (35 dpi) GSE361207 scRNA/TCR-seq, &alpha;PD-L1 (100+ dpi) GSE285412 scRNA/TCR-seq, polyclonal Tcm rechallenge GSE361205 scRNA/TCR-seq, tumor Tex-Prog rechallenge GSE361208 scRNA/TCR-seq, SIINFEKL+ T cells from B16-OVA GSE361199 scATAC-seq of GP33+ cells GSE361203 Repository outline This repo contains 17 datasets listed in the following table. Additional info for each dataset is detailed below. ID Dataset Related manuscript figures 01 GP33+ atlas, LCMV-Arm and LCMV-Cl13 Fig. 1B-E; Supp. Fig. 1D; Supp. Fig. 2H-I 02 GP33+ cells, LCMV-Cl13 at 100+ dpi Fig. 5A-D 03 Polyclonal Tcm rechallenge (cTcm and aTcm), 7 dpi after LCMV-Arm Fig. 5G-K; Supp. Fig. 8E-H 04 GP33+ cells, LCMV-Cl13 at 21-26 dpi Fig. 6A-D 05 SIINFEKL+ T cells from B16-OVA tumors, 17 days after implant Fig. 7E; Supp. Fig. 13C-E 06 B16-OVA Tex-Prog rechallenge with LM-OVA, 8 dpi Fig. 7J-K; Supp. Fig. 13J-L 07 GP33+ cells with quantified TCR avidity Supp. Fig. 10L-O 08 GP33+ cells at 35 dpi after &alpha;PD-L1 or PBS Supp. Fig. 11E,G,H 09 GP33+ cells at 100+ dpi after &alpha;PD-L1 or PBS Supp. Fig. 11F,G,I 10 GP33+ atlas including &alpha;PD-L1-treated samples N/A 11 scATAC-seq of GP33+ cells Supp. Fig. 4 12 Cl13 longitudinal clone tracing: GP33+ and GP276+ spleen at 100+ dpi, GP33+ blood at 28 dpi Fig. 5A-C; Supp. Figs. 8B, 9A-D 13 Polyclonal rechallenge, pre-transfer subsets Fig. 5F-K; Supp. Fig. 8C 14 B16-OVA Tex-Prog rechallenge, pre-transfer tumor subsets Fig. 7H-L; Supp. Fig. 13 15 &alpha;PD-L1 longitudinal clone tracing (21, 35, 100+ dpi) Supp. Fig. 11J-M 16 Hemisplenectomy clone tracing, 28 dpi to 100+ dpi Fig. 6E-H; Supp. Fig. 9F-H 17 Pooled TCR avidity screen Supp. Fig. 10 Dataset details: single-cell RNA/TCR-seq (datasets 01-10) scRNATCR-seq: Seurat objects Sample preparation and processing: See GEO. Ten (10) Seurat objects are available in the scRNATCR-seq folder: 01_scRNA_GP33_atlas_Arm_Cl13.rds : GP33+ atlas from LCMV-Arm and LCMV-Cl13 infection. F",
-      "tags": [],
+      "summary": "We refute Shi, Yau and Zuo's Conjecture 4.79 (Izvestiya: Mathematics 88, 2024, §4.6, p. 1217) over every finite field by realizing Draisma's diagonal matrix pencil on a square-zero ideal. Over a field of order q the criterion holds through q ideal generators when dependence means that some generating tuple passes the colon test. At q+1 generators every failure contains this pencil up to changes of bases. Two value ideals then suffice.",
+      "tags": [
+        "trureturing",
+        "short note",
+        "trureturing-note:shi-yau-zuo-t-principal-4-79"
+      ],
       "target_repository": "Hawkar-usls/iNaiHR",
-      "title": "Clonally restricted reversal of exhaustion yields functional memory T cells [Processed Data]",
-      "url": "https://zenodo.org/records/25396170"
+      "title": "A sharp finite-field counterexample to the T-principality conjecture of Shi, Yau and Zuo",
+      "url": "https://zenodo.org/records/25419793"
     },
     {
       "base_direction_id": "mirror_bidirectional_provenance",
@@ -819,13 +887,13 @@
       "url": "https://zenodo.org/records/25390913"
     },
     {
-      "base_direction_id": "cognition_memory_reverse",
-      "candidate_id": "670a4ce5e95853cc7e6ee3fb",
-      "context_id": "f721514582d27e6089c29c0b",
+      "base_direction_id": "mirror_bidirectional_provenance",
+      "candidate_id": "52692ab5a13b6638183d79bb",
+      "context_id": "fe3d75256f852f8a12944dac",
       "delivery_preview_only": true,
       "delivery_preview_truncated": false,
-      "direction_id": "cognition_memory_reverse::COUNTEREVIDENCE",
-      "direction_title": "Cognition / memory / reverse models / representation [COUNTEREVIDENCE]",
+      "direction_id": "mirror_bidirectional_provenance::COUNTEREVIDENCE",
+      "direction_title": "Mirrors / bidirectionality / provenance / identifiability [COUNTEREVIDENCE]",
       "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
       "firewall": [
         "ROUTED_NE_VERIFIED",
@@ -835,132 +903,61 @@
         "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
       ],
       "keyword_hits": [
-        "world model"
+        "provenance"
       ],
       "mirror_lens": "COUNTEREVIDENCE",
       "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 4.4583,
-      "source": "arxiv",
-      "source_context_sha256": "8435b88ad6e466345256c6b9b7ba4b799a5c4873261eeb63131311d5bc5eb1df",
-      "source_published": "2026-12-17T17:57:48Z",
-      "source_updated": "2026-12-17T17:57:48Z",
-      "summary": "Model-free multi-agent reinforcement learning (MARL) methods, such as multi-agent proximal policy optimization (MAPPO), learn from simulator rollouts and estimate each agent's policy gradient from sampled returns. Multi-agent teams make both simulation and gradient estimation costly. Simulation slows down with more agents and with contact between them. Moreover, under team reward, each agent's gradient estimate drowns in its teammates' exploration noise. We present MA-BPTT, which learns a differentiable world model of one agent and composes copies of it into a model of the team. MA-BPTT then trains the team's policies by backpropagation through time (BPTT) through the model's autoregressive rollouts instead of through simulation. Imagination supplies data faster than simulation, and differentiation assigns credit: each agent receives the gradient of the team return with respect to its own action, free of its teammates' exploration noise at any team size. We apply MA-BPTT to three tasks for teams of humanoid robots: in Formation, 2,000 agents spell text from local views; in Counterflow, two groups of 30 agents pass each other in opposite directions through one narrow opening, in full-body contact; in Football, 13 defenders with separate policies divide the work by position without being told any roles. With the same team reward and less training time, MA-BPTT outperforms MAPPO on all three tasks: 93% vs. 1% of the text covered in Formation, 73% vs. 0% of test worlds with all 60 through within 45 s in Counterflow, and 2.68 vs. 8.19 m conceded per play in Football. In all three tasks, cooperation emerges from the team reward alone, suggesting that differentiable world models offer a new route to emergent cooperation in MARL.",
-      "tags": [
-        "cs.RO",
-        "cs.LG",
-        "cs.MA"
-      ],
-      "target_repository": "Hawkar-usls/iNaiHR",
-      "title": "MA-BPTT: Scaling Multi-Agent Reinforcement Learning with Differentiable World Models",
-      "url": "https://arxiv.org/abs/2612.29267v1"
-    },
-    {
-      "base_direction_id": "cognition_memory_reverse",
-      "candidate_id": "a55dc09ea408258cfe788ba2",
-      "context_id": "d6ff1dd87c246737ed13a81d",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "cognition_memory_reverse::COUNTEREVIDENCE",
-      "direction_title": "Cognition / memory / reverse models / representation [COUNTEREVIDENCE]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "world model"
-      ],
-      "mirror_lens": "COUNTEREVIDENCE",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 4.4583,
-      "source": "arxiv",
-      "source_context_sha256": "11f0cf85e1afd068a85e3b9632f349576dbc899079e579fd5d21c37074b31e8b",
-      "source_published": "2026-12-17T17:55:10Z",
-      "source_updated": "2026-12-17T17:55:10Z",
-      "summary": "World models enable robots to predict the dynamics of their environment, opening up new avenues for policy improvement and evaluation. One of the most important drivers for the accuracy of a world model is its training data -- a robust dynamics model requires training data that covers a diverse spectrum of physical interactions. A viable method for acquiring such training data is collecting exploratory \"play\" data through teleoperation. However, this is a costly approach due to the human labor required. In this work, we investigate the possibility of learning an autonomous play policy from a small amount of human-teleoperated play, using modern behavior cloning techniques. We measure the training utility of the data collected by such imitative auto-play (IAP) policies and compare it to teleoperated play data. The results show that IAP provides a promising pathway towards more efficient data collection with reduced human involvement.",
-      "tags": [
-        "cs.RO",
-        "cs.CV",
-        "cs.LG"
-      ],
-      "target_repository": "Hawkar-usls/iNaiHR",
-      "title": "Imitative Autonomous Play for Robotic World Model Data Collection",
-      "url": "https://arxiv.org/abs/2612.29261v1"
-    },
-    {
-      "base_direction_id": "cognition_memory_reverse",
-      "candidate_id": "3f5b49b68bc1df841558ebcc",
-      "context_id": "2ec4e543c14fa1db775ae146",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "cognition_memory_reverse::COUNTEREVIDENCE",
-      "direction_title": "Cognition / memory / reverse models / representation [COUNTEREVIDENCE]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "world model"
-      ],
-      "mirror_lens": "COUNTEREVIDENCE",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 4.4583,
+      "score": 4.4167,
       "source": "zenodo",
-      "source_context_sha256": "0ab9df84ca9516672d46df0659d9f2649710eb0276cc811c7a4150aff28b8049",
+      "source_context_sha256": "943bb480ea05a1edafcf0d87558a3bf3f061e63c3a2340826b6a9c14ed5f0e07",
+      "source_published": "2026-12-19",
+      "source_updated": "",
+      "summary": "An empirical and experimental study comparing literal text deduplication, causal dependency-tracked node retention, and full-turn regeneration across 113 firm human corrections in 61 coding-agent thread families (November 1 through December 15, 2026, America/Chicago; 7,278 pre-correction model calls and 972,500,066 pre-correction tokens; 14,621 immediate recovery calls and 2,110,637,476 immediate recovery tokens) paired with a controlled 20-case, 160-decision GPU selective-retry benchmark on an AMD Radeon AI PRO R9700 workstation. Literal post-correction block substitution removes only 0.12% to 1.47% of eligible recovery tool text (13,059 to 164,904 of 11,218,121 tokens), and byte-identical whole-read prevention matches at most 2 preceding-attempt reads (116,084 tokens). By contrast, exhaustive causal dependency partitioning of pre-correction attempts [pt, t) into read-only primary evidence (a), unaffected sibling sub-results (b), and invalidated downstream work (c) establishes that between 8.95% and 29.04% of pre-correction tokens (87.06M to 282.43M) and between 9.14% and 31.29% of pre-correction calls (665 to 2,277; 22.13% median per attempt) remain dependency-valid at correction time, with 99.61% (508/510) to 99.81% (1,026/1,028) of surviving digest-bearing tool outputs never repeating verbatim post-correction. On the 20-case (160-decision) controlled GPU benchmark where every initial response contained an error, 35 of 160 first-pass sub-decisions (21.88%) were already valid; full-turn regeneration destroyed 25 of those 35 valid decisions (71.43% spoilage), whereas dependency-checked selective retention preserved all 35 with zero spoilage, reduced retry output tokens by 21.43% (980 to 770), and cut GPU retry wall-clock time by 20.84% (58.704 s to 46.469 s; 26.08% across the 16 cases with at least one valid first-pass sub-decision). Accompanied by supplementary_reproducibility.zip.",
+      "tags": [
+        "AI coding agents",
+        "human-AI interaction",
+        "selective retry",
+        "dependency tracking",
+        "incremental computation",
+        "rewrite spoilage",
+        "provenance verification",
+        "reproducibility"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "What Survives a Correction: Dependency-Tracked Sub-Decision Retention Versus Full-Turn Regeneration in Stateful Human-AI Engineering",
+      "url": "https://zenodo.org/records/25410139"
+    },
+    {
+      "base_direction_id": "mirror_bidirectional_provenance",
+      "candidate_id": "06f4e46d0ede5ca677bb7a22",
+      "context_id": "d8d27ef2c68f9ec1943da020",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "mirror_bidirectional_provenance::COUNTEREVIDENCE",
+      "direction_title": "Mirrors / bidirectionality / provenance / identifiability [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "provenance"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 4.4167,
+      "source": "zenodo",
+      "source_context_sha256": "cfdb8241ebfb502541a873dafc0c84ce5978ac8910de38f1e410390770686adc",
       "source_published": "2026-12-18",
       "source_updated": "",
-      "summary": "Concluding the ⁶&Pi;₄&ndash;⁶&Pi;₃ architecture. A theoretical model remains an unfinished bridge until observation meets geometry. I leave these complete notes as a tribute to women in science, hoping that one day a woman physicist will be the first to find these signatures in nature and bring this framework to life, and wishing still to witness it.&nbsp; Time to let the model breathe beyond the boundaries of physics... ----------- Added 18-19th Dec, 2026 Atomic Masses and Spectra: Protonic and Neutronic Shell Configurations and Germanium-73 Spectroscopy This section analyzes the internal geometric torsion of the protonic icosahedral structure and its projection onto nuclear magic numbers, multi-nucleon shell configurations, and high-precision atomic spectroscopy. 1. Fractal Torsion Scales and Nuclear Magic Numbers The internal torsion mechanism of the proton is governed by the logarithmic fractal scale log₁₀(9) &asymp; 0.9542425, which projects via a 5/3 geometric factor onto the fundamental 1.59 GeV scale and couples to the leptonic loop through the charge invariant 102 and the &pi;-excess excitation (&asymp; 0.00226225). Within the 10 torsional axes of the icosahedron: The lower magic numbers (2, 8, 20) define the internal torsional capacity of the icosahedral core. The upper magic closures (28, 50, 82, 126) and the theoretical superheavy shell at 186 (= 114 + 72) emerge from the collective torsional action of the icosahedron against the 233.25 GeV bounding membrane, following nested base-3 decompositions. Neutronic shell configurations arise when internal protonic torsion suctions the 108 antimatter membrane&mdash;anchored to the 3D&ndash;6D boundary (216 = 126 + 90) with a tunnel winding number of 5&mdash;into an inverted ziggurat or bellows topology. 2. High-Precision Spectral Analysis of Germanium-73 (⁷&sup3;Ge) Applying this 3D&ndash;6D geometric framework to ⁷&sup3;Ge (Z = 32, N = 41, A = 73; nuclear mass energy 67.92 GeV; effective mass scaling m = 1.59 m₀) reproduces key experimental observables across nuclear and solid-state regimes: Detector Ionization and High-Energy Gamma Transitions: The charge-to-membrane ratio Z/108 = 0.296296... (scaled to 2.96) directly yields the standard experimental mean electron-hole pair creation energy in cryogenic high-purity germanium (HPGe) detectors (&epsilon; = 2.96 eV at 77 K), the relaxation timescale of the first isomeric state (⁷&sup3;ᵐ&sup1;Ge, T₁/₂ &asymp; 2.91&ndash;2.96 &mu;s), and&mdash;upon doubling&mdash;the 5.9 MeV high-energy photon transition (2 &times; 2.96 MeV = 5.92 MeV). Nuclear Recoil Thresholds: Combining the 1.02 charge invariant with the 3.975 residual anchoring factor (0.3975 = 1.59 / 4) reproduces the 255 eVₙᵣ nuclear recoil threshold alongside the 168 eVₙᵣ low-energy calibration threshold measured in coherent elastic neutrino-nucleus scattering (CE&nu;NS) experiments. Isomeric States, Gamma Cascades, and n_TOF Cross Sections: Scaling the primary 7/2⁺ &rarr; 9/2⁺ transition (68.7544 keV) and the metastable levels (e₁ = 13.2845 keV and eₘ₂ = 66.725 keV) against the 0.3975 reference recovers the isotopic atomic mass of ⁷&sup3;Ge (72.92346 u), the 168 keV gamma harmonic, and the 0.0036255 excitation residual&mdash;matching the 3625.5 keV nuclear resonance fluorescence level, the 362.5 keV thermal-neutron capture line, and the CERN n_TOF Maxwellian-averaged capture cross sections (⟨&sigma;⟩₃₀ ₖₑᵥ = 362 mb and ⟨&sigma;⟩₄₀ ₖₑᵥ = 296 mb). Nucleon Separation and Binding Energies: Scaling the one-neutron separation energy (Sₙ = 6.78294 MeV), one-proton separation energy (Sₚ = 9.9982 MeV), and total nuclear binding energy (B = 635.468588 MeV) by 1.59 GeV isolates the exact integer scale 4 =1.59/0.3975 and the 1/3 quark torsional defect. Furthermore, comparing the baseline evaluated uncertainty (&plusmn; 0.0144 keV) of the 68.7544 keV transition against recent reevaluations (&plusmn; 0.0037 keV, Todd et al., arXiv:2612.16131) confirms that the intrinsic dispersion i",
-      "tags": [
-        "Beyond Standard Model (BSM), Extra Dimensions, Brane-world Models, Higgs Mechanism, Tau Lepton Decay",
-        "3D-6D Higgs membrane, 6Π4-6Π3 architecture, 39.75 MeV threshold, Proton decay, Proton decay channels",
-        "Atomic masses, Nuclear spectroscopy, Nuclear magic numbers, Icosahedral proton structure, Germanium-"
-      ],
+      "summary": "This archive supports independent verification of the building classification benchmark. It includes the fixed 7,604-tile manifest (6,084 training, 760 validation and 760 test), split and geographic group assignments, analysis and training code, environment requirements, and saved predictions, metrics and histories for 31 runs. It also includes segmentation and geographic sensitivity summaries, figure provenance, and scripts that recalculate the reported classification statistics from saved outputs. The archive excludes third-party imagery, imagery-bearing example panels, rasterized masks and trained weights. The corresponding author can provide seed-0 classifier weights on request.",
+      "tags": [],
       "target_repository": "Hawkar-usls/iNaiHR",
-      "title": "The $39.75\\text{ MeV}$ Boundary Scale: Mass Injection and Couplings in the 3D-6D Higgs Membrane",
-      "url": "https://zenodo.org/records/25400565"
-    },
-    {
-      "base_direction_id": "cognition_memory_reverse",
-      "candidate_id": "f02ce286291b0f740747ccc8",
-      "context_id": "294d95cafae547b88dd0f5fe",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "cognition_memory_reverse::COUNTEREVIDENCE",
-      "direction_title": "Cognition / memory / reverse models / representation [COUNTEREVIDENCE]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "world model"
-      ],
-      "mirror_lens": "COUNTEREVIDENCE",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 4.4583,
-      "source": "arxiv",
-      "source_context_sha256": "af44bba9f62935e76c4442158c537f4fc2012abdf60d7b1bd78674fbfb2a49ab",
-      "source_published": "2026-12-17T17:21:22Z",
-      "source_updated": "2026-12-17T17:21:22Z",
-      "summary": "Feature-space world models predict image features that a planner can compare with a goal image, but they do not generate video. Video diffusion world models generate video, but need tens of denoising steps per prediction, too many for a planner that compares thousands of candidates. We show that one network can be both a feature-space world model, for planning, and a video world model, for generation. First, we introduce DualWM, a video diffusion world model that also predicts the features of a vision foundation model (DINOv2) in its first denoising step, from the past frames and the candidate actions alone. These features capture the content and layout of the scene rather than its exact appearance, so a planner can compare the prediction directly with the goal image after a single denoising step, without generating the video. Second, we show that DualWM plans more accurately than three feature-space world models. On held-out DROID episodes, it reduces the error of the planned motion from 4.3 cm for the best of them to 2.6 cm, and it reaches the goal more often in closed loop, both in simulation and on a real robot. Third, we show that the network also generates better video than the same model trained for video alone, most clearly on the wrist camera, by feeding the predicted features back during generation.",
-      "tags": [
-        "cs.RO",
-        "cs.CV",
-        "cs.LG"
-      ],
-      "target_repository": "Hawkar-usls/iNaiHR",
-      "title": "DualWM: Feature-Space Planning and Video Generation from a Single Diffusion Network",
-      "url": "https://arxiv.org/abs/2612.29191v1"
+      "title": "GeoAI for Cities: Building Class Identification via Neural Network-Based Analysis of Overhead Imagery — Reproducibility data and code",
+      "url": "https://zenodo.org/records/25399905"
     },
     {
       "base_direction_id": "mirror_bidirectional_provenance",
@@ -1004,6 +1001,74 @@
       "target_repository": "Hawkar-usls/iNaiHR",
       "title": "What Survives a Correction: Dependency-Tracked Sub-Decision Retention Versus Full-Turn Regeneration in Stateful Human-AI Engineering",
       "url": "https://zenodo.org/records/25410139"
+    },
+    {
+      "base_direction_id": "mirror_bidirectional_provenance",
+      "candidate_id": "e9228e46a3bb72347fc7db1a",
+      "context_id": "e60cd6eca8f2ae8b2af01ada",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "mirror_bidirectional_provenance::CONTROL",
+      "direction_title": "Mirrors / bidirectionality / provenance / identifiability [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "baseline",
+        "benchmark",
+        "control"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 13.0,
+      "source": "zenodo",
+      "source_context_sha256": "2485503a462bc3c9ae2df6272ebd5c1a97527d43d2b8bf3a66d5b13f5f57a577",
+      "source_published": "2026-12-19",
+      "source_updated": "",
+      "summary": "Can an algorithm recover the exact future state of a recurrent computational system after&nbsp; \\(T\\) updates when its evolving internal state determines both the next transformation and when that transformation occurs? LHE-&Omega; III - Iri&eacute; ∿ Haenūl introduces a specialized algorithmic architecture for exact fast-forwarding of state-dependent, aperiodic computational systems, combining compressed temporal grammars, finite-state transduction, graph spectral filtering, algebraic invariants and infinite-horizon synchronization certificates. For fixed controller parameters, the temporal component reduces sequential computational complexity from \\[ \\boxed{O(T)\\longrightarrow O(\\log T)} \\] in arithmetic operations, with integer precision growing logarithmically with the requested horizon. The architecture demonstrates substantial potential for advancing the state of the art in exact long-horizon simulation, compressed computation, symbolic dynamics and recurrent computational architectures. 1. Demonstrated computational superiority Experiments involving 65,536 vertices, 4,096 computational layers and one billion state-dependent updates produced the following results. Performance metric Periodic grid Irregular graph Optimized sequential replay 4,594.466 ms 4,585.854 ms LHE-&Omega; III single-thread 2.823 ms 3.787 ms Measured speedup 1,627&times; 1,211&times; Eight-worker execution 0.887 ms 1.113 ms Exact output agreement 100% 100% These comparisons use an optimized sequential baseline that already incorporates algebraic state reduction, precomputed transitions and efficient output reconstruction. Both algorithms begin with prepared graph data. The results demonstrate a substantial advantage even after eliminating most conventional computational redundancy. 2. Exact computation beyond conventional simulation horizons The architecture successfully computed complete final-state arrays after an event count exceeding \\[ \\boxed{10^{1000}} \\] with median end-to-end execution times of 1.019 seconds and 0.903 seconds , including graph loading, numerical proposals, certified threshold compilation, arbitrary-precision temporal computation and output reconstruction. Independent verification reproduced all 131,072 final output words and checked 8,388,608 graph threshold intervals. Both benchmark trajectories were mathematically established to be aperiodic, excluding eventual cycle repetition as an explanation for the acceleration. 3. Exponential computational equivalence A central mathematical contribution establishes the exact cardinality of the initial-state equivalence class preserving an entire sensor history: \\[ |\\mathcal E|=2^{64n-k(1+\\operatorname{rank}_2J)}. \\] For the two experimental systems, this yields \\[ 2^{4,188,370} \\quad\\text{and}\\quad 2^{4,188,994} \\] distinct initial arrays sharing their respective feedback histories. This enables extensive reuse of compiled computational trajectories across different qualified inputs, with measured execution times of 16.34 and 20.31 microseconds per array after preparation and qualification. 4. Infinite-horizon computational prediction The architecture additionally establishes exact synchronization certificates and classifies control levels according to their behavior over infinite time. Control classification Grid Irregular Infinitely recurring 971 884 Transient exclusively 17 0 Permanently unreachable 3,108 3,212 These results enable mathematically justified identification of permanently unreachable computational branches without exhaustive temporal simulation. 5. Where LHE-&Omega; III has the strongest SOTA potential Exact algorithmic fast-forwarding of structured nonlinear feedback systems. Compressed temporal computation across extremely large computational horizons. Aperiodic dynamical system prediction without eventual periodicity assumptions. Infinite-time reachability analysis and symbolic verification. Computational equivalence classification across exponential input spaces. ",
+      "tags": [],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "LHE-Ω III - Exact Fast-Forwarding of Aperiodic Graph Feedback via Compressed Transducers, with 1,211×-1,627× Speedups over Projected Replay at One Billion Updates",
+      "url": "https://zenodo.org/records/25419617"
+    },
+    {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "e9228e46a3bb72347fc7db1a",
+      "context_id": "d350c36300d19c60dfa03ca0",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::CONTROL",
+      "direction_title": "Cognition / memory / reverse models / representation [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "baseline",
+        "benchmark",
+        "control"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 13.0,
+      "source": "zenodo",
+      "source_context_sha256": "0d8a7a18172b47450eebd66a0315625e4837f7e4631ece985226bd08e4bbe0cd",
+      "source_published": "2026-12-19",
+      "source_updated": "",
+      "summary": "Can an algorithm recover the exact future state of a recurrent computational system after&nbsp; \\(T\\) updates when its evolving internal state determines both the next transformation and when that transformation occurs? LHE-&Omega; III - Iri&eacute; ∿ Haenūl introduces a specialized algorithmic architecture for exact fast-forwarding of state-dependent, aperiodic computational systems, combining compressed temporal grammars, finite-state transduction, graph spectral filtering, algebraic invariants and infinite-horizon synchronization certificates. For fixed controller parameters, the temporal component reduces sequential computational complexity from \\[ \\boxed{O(T)\\longrightarrow O(\\log T)} \\] in arithmetic operations, with integer precision growing logarithmically with the requested horizon. The architecture demonstrates substantial potential for advancing the state of the art in exact long-horizon simulation, compressed computation, symbolic dynamics and recurrent computational architectures. 1. Demonstrated computational superiority Experiments involving 65,536 vertices, 4,096 computational layers and one billion state-dependent updates produced the following results. Performance metric Periodic grid Irregular graph Optimized sequential replay 4,594.466 ms 4,585.854 ms LHE-&Omega; III single-thread 2.823 ms 3.787 ms Measured speedup 1,627&times; 1,211&times; Eight-worker execution 0.887 ms 1.113 ms Exact output agreement 100% 100% These comparisons use an optimized sequential baseline that already incorporates algebraic state reduction, precomputed transitions and efficient output reconstruction. Both algorithms begin with prepared graph data. The results demonstrate a substantial advantage even after eliminating most conventional computational redundancy. 2. Exact computation beyond conventional simulation horizons The architecture successfully computed complete final-state arrays after an event count exceeding \\[ \\boxed{10^{1000}} \\] with median end-to-end execution times of 1.019 seconds and 0.903 seconds , including graph loading, numerical proposals, certified threshold compilation, arbitrary-precision temporal computation and output reconstruction. Independent verification reproduced all 131,072 final output words and checked 8,388,608 graph threshold intervals. Both benchmark trajectories were mathematically established to be aperiodic, excluding eventual cycle repetition as an explanation for the acceleration. 3. Exponential computational equivalence A central mathematical contribution establishes the exact cardinality of the initial-state equivalence class preserving an entire sensor history: \\[ |\\mathcal E|=2^{64n-k(1+\\operatorname{rank}_2J)}. \\] For the two experimental systems, this yields \\[ 2^{4,188,370} \\quad\\text{and}\\quad 2^{4,188,994} \\] distinct initial arrays sharing their respective feedback histories. This enables extensive reuse of compiled computational trajectories across different qualified inputs, with measured execution times of 16.34 and 20.31 microseconds per array after preparation and qualification. 4. Infinite-horizon computational prediction The architecture additionally establishes exact synchronization certificates and classifies control levels according to their behavior over infinite time. Control classification Grid Irregular Infinitely recurring 971 884 Transient exclusively 17 0 Permanently unreachable 3,108 3,212 These results enable mathematically justified identification of permanently unreachable computational branches without exhaustive temporal simulation. 5. Where LHE-&Omega; III has the strongest SOTA potential Exact algorithmic fast-forwarding of structured nonlinear feedback systems. Compressed temporal computation across extremely large computational horizons. Aperiodic dynamical system prediction without eventual periodicity assumptions. Infinite-time reachability analysis and symbolic verification. Computational equivalence classification across exponential input spaces. ",
+      "tags": [],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "LHE-Ω III - Exact Fast-Forwarding of Aperiodic Graph Feedback via Compressed Transducers, with 1,211×-1,627× Speedups over Projected Replay at One Billion Updates",
+      "url": "https://zenodo.org/records/25419617"
     },
     {
       "base_direction_id": "cognition_memory_reverse",
@@ -1180,44 +1245,6 @@
     },
     {
       "base_direction_id": "cognition_memory_reverse",
-      "candidate_id": "3f5b49b68bc1df841558ebcc",
-      "context_id": "ca2591ec43037d487bb71dcf",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "cognition_memory_reverse::CONTROL",
-      "direction_title": "Cognition / memory / reverse models / representation [CONTROL]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "baseline",
-        "calibration",
-        "world model"
-      ],
-      "mirror_lens": "CONTROL",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 10.25,
-      "source": "zenodo",
-      "source_context_sha256": "323ea977b971fa217e67f9b87ec8614bca4668f75a21f39df536c14bef38a26f",
-      "source_published": "2026-12-18",
-      "source_updated": "",
-      "summary": "Concluding the ⁶&Pi;₄&ndash;⁶&Pi;₃ architecture. A theoretical model remains an unfinished bridge until observation meets geometry. I leave these complete notes as a tribute to women in science, hoping that one day a woman physicist will be the first to find these signatures in nature and bring this framework to life, and wishing still to witness it.&nbsp; Time to let the model breathe beyond the boundaries of physics... ----------- Added 18-19th Dec, 2026 Atomic Masses and Spectra: Protonic and Neutronic Shell Configurations and Germanium-73 Spectroscopy This section analyzes the internal geometric torsion of the protonic icosahedral structure and its projection onto nuclear magic numbers, multi-nucleon shell configurations, and high-precision atomic spectroscopy. 1. Fractal Torsion Scales and Nuclear Magic Numbers The internal torsion mechanism of the proton is governed by the logarithmic fractal scale log₁₀(9) &asymp; 0.9542425, which projects via a 5/3 geometric factor onto the fundamental 1.59 GeV scale and couples to the leptonic loop through the charge invariant 102 and the &pi;-excess excitation (&asymp; 0.00226225). Within the 10 torsional axes of the icosahedron: The lower magic numbers (2, 8, 20) define the internal torsional capacity of the icosahedral core. The upper magic closures (28, 50, 82, 126) and the theoretical superheavy shell at 186 (= 114 + 72) emerge from the collective torsional action of the icosahedron against the 233.25 GeV bounding membrane, following nested base-3 decompositions. Neutronic shell configurations arise when internal protonic torsion suctions the 108 antimatter membrane&mdash;anchored to the 3D&ndash;6D boundary (216 = 126 + 90) with a tunnel winding number of 5&mdash;into an inverted ziggurat or bellows topology. 2. High-Precision Spectral Analysis of Germanium-73 (⁷&sup3;Ge) Applying this 3D&ndash;6D geometric framework to ⁷&sup3;Ge (Z = 32, N = 41, A = 73; nuclear mass energy 67.92 GeV; effective mass scaling m = 1.59 m₀) reproduces key experimental observables across nuclear and solid-state regimes: Detector Ionization and High-Energy Gamma Transitions: The charge-to-membrane ratio Z/108 = 0.296296... (scaled to 2.96) directly yields the standard experimental mean electron-hole pair creation energy in cryogenic high-purity germanium (HPGe) detectors (&epsilon; = 2.96 eV at 77 K), the relaxation timescale of the first isomeric state (⁷&sup3;ᵐ&sup1;Ge, T₁/₂ &asymp; 2.91&ndash;2.96 &mu;s), and&mdash;upon doubling&mdash;the 5.9 MeV high-energy photon transition (2 &times; 2.96 MeV = 5.92 MeV). Nuclear Recoil Thresholds: Combining the 1.02 charge invariant with the 3.975 residual anchoring factor (0.3975 = 1.59 / 4) reproduces the 255 eVₙᵣ nuclear recoil threshold alongside the 168 eVₙᵣ low-energy calibration threshold measured in coherent elastic neutrino-nucleus scattering (CE&nu;NS) experiments. Isomeric States, Gamma Cascades, and n_TOF Cross Sections: Scaling the primary 7/2⁺ &rarr; 9/2⁺ transition (68.7544 keV) and the metastable levels (e₁ = 13.2845 keV and eₘ₂ = 66.725 keV) against the 0.3975 reference recovers the isotopic atomic mass of ⁷&sup3;Ge (72.92346 u), the 168 keV gamma harmonic, and the 0.0036255 excitation residual&mdash;matching the 3625.5 keV nuclear resonance fluorescence level, the 362.5 keV thermal-neutron capture line, and the CERN n_TOF Maxwellian-averaged capture cross sections (⟨&sigma;⟩₃₀ ₖₑᵥ = 362 mb and ⟨&sigma;⟩₄₀ ₖₑᵥ = 296 mb). Nucleon Separation and Binding Energies: Scaling the one-neutron separation energy (Sₙ = 6.78294 MeV), one-proton separation energy (Sₚ = 9.9982 MeV), and total nuclear binding energy (B = 635.468588 MeV) by 1.59 GeV isolates the exact integer scale 4 =1.59/0.3975 and the 1/3 quark torsional defect. Furthermore, comparing the baseline evaluated uncertainty (&plusmn; 0.0144 keV) of the 68.7544 keV transition against recent reevaluations (&plusmn; 0.0037 keV, Todd et al., arXiv:2612.16131) confirms that the intrinsic dispersion i",
-      "tags": [
-        "Beyond Standard Model (BSM), Extra Dimensions, Brane-world Models, Higgs Mechanism, Tau Lepton Decay",
-        "3D-6D Higgs membrane, 6Π4-6Π3 architecture, 39.75 MeV threshold, Proton decay, Proton decay channels",
-        "Atomic masses, Nuclear spectroscopy, Nuclear magic numbers, Icosahedral proton structure, Germanium-"
-      ],
-      "target_repository": "Hawkar-usls/iNaiHR",
-      "title": "The $39.75\\text{ MeV}$ Boundary Scale: Mass Injection and Couplings in the 3D-6D Higgs Membrane",
-      "url": "https://zenodo.org/records/25400565"
-    },
-    {
-      "base_direction_id": "cognition_memory_reverse",
       "candidate_id": "371a11e508c16ec8341fe901",
       "context_id": "5eb5c495284b45f836ee1458",
       "delivery_preview_only": true,
@@ -1309,86 +1336,6 @@
       "target_repository": "Hawkar-usls/iNaiHR",
       "title": "Architectura Composita: analysis code and derived data",
       "url": "https://zenodo.org/records/25402878"
-    },
-    {
-      "base_direction_id": "cognition_memory_reverse",
-      "candidate_id": "ddaddfff31b883105e8e62a5",
-      "context_id": "fec715fbe88b55768d34a84e",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "cognition_memory_reverse::CONTROL",
-      "direction_title": "Cognition / memory / reverse models / representation [CONTROL]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "baseline",
-        "benchmark",
-        "calibration"
-      ],
-      "mirror_lens": "CONTROL",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 10.1667,
-      "source": "zenodo",
-      "source_context_sha256": "6547c7257aa1d0421b0a857e5ea634bda49f60216725cf7a1ace99dd376f1dac",
-      "source_published": "2026-12-17",
-      "source_updated": "",
-      "summary": "ContextGuard recovers failed sensor channels from their synchronized peers before an unchanged probabilistic forecaster is called. It estimates regularized cross-channel structure on an early training segment, calibrates a bounded per-channel weight on a later segment, and activates recovery only when the calibrated improvement over the pooled-mean fallback exceeds a fixed threshold. Observed coordinates and clean contexts are returned unchanged, and the method is fitted in closed form from historical data without gradient-based training. This record contains seven files. contextguard-v5.0.0.zip: snapshot of https://github.com/XingjianZhang-dev/contextguard at tag v5.0.0. It holds the method as a Python package; the evaluators, job scripts and pinned environments of all experiments; the analysis scripts that regenerate every table and figure of the article from the run records; the derived per-run metrics, statistical summaries, LaTeX tables and figures; and unit, reference-equivalence and record-consistency tests. contextguard_records_v3.0.0.zip: run records (manifest and window-level result arrays) of 1,760 runs of the original study and 3,184 runs of the first revision: ridge-regression and Ledoit-Wolf reconstruction with and without the calibration gate, a cross-fitted gate, six held-out GIFT-Eval configurations, a third frozen forecaster (TiRex), and native missing-value input. This file is unchanged since version 3.0.0. contextguard_records_v4.0.0_new_sources.zip, contextguard_records_v4.0.0_calibration_baseline.zip and contextguard_records_v4.0.0_helix.zip: run records of 1,761 runs of the second revision. They cover four sensor networks from outside GIFT-Eval (UCI Appliances Energy; Beijing Multi-Site Air Quality with PM2.5, PM10 and NO2) with three forecasters; every ContextGuard cell of the study with the gate calibrated against the deployed fallback; HELIX trained with a ten-times larger budget and three seeds on the primary configurations, and HELIX on held-out configurations and the new networks, with all training logs; and the reference cells of the evaluator checks. These files are unchanged since version 4.0.0. contextguard_records_v5.0.0_gate_variants_primary.zip and contextguard_records_v5.0.0_gate_variants_new_sources.zip: run records of 1,300 runs of the third revision. They separate the two components of the calibration gate, the continuous weight and the threshold, in a 2 x 2 design (ungated, weight only, threshold only, complete gate, with the topology reference) on the 160 primary cells and on 80 cells of the four sensor networks, with Chronos-2 and TimesFM 2.5, and include 100 runs that check the reuse of forecasts in the evaluator. Every run records its dataset fingerprint and model hash, and every record file carries SHA-256 checksums of its contents. In the repository, \"make records\" downloads the six record files, verifies them and unpacks them into one folder. Benchmark data (GIFT-Eval; UCI Machine Learning Repository) and model weights (Chronos-2, TimesFM 2.5, TiRex) are not redistributed; they are referenced by pinned revisions and hashes.",
-      "tags": [
-        "time-series foundation models",
-        "sensor dropout",
-        "missing data",
-        "probabilistic forecasting",
-        "reproducibility"
-      ],
-      "target_repository": "Hawkar-usls/iNaiHR",
-      "title": "ContextGuard: Reliability-gated repair for frozen time-series foundation models under sensor dropout",
-      "url": "https://zenodo.org/records/25400777"
-    },
-    {
-      "base_direction_id": "mirror_bidirectional_provenance",
-      "candidate_id": "ddaddfff31b883105e8e62a5",
-      "context_id": "1029a5529166bcd1182fe213",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "mirror_bidirectional_provenance::CONTROL",
-      "direction_title": "Mirrors / bidirectionality / provenance / identifiability [CONTROL]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "baseline",
-        "benchmark",
-        "calibration"
-      ],
-      "mirror_lens": "CONTROL",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 10.1667,
-      "source": "zenodo",
-      "source_context_sha256": "806a1672ab8b56e952ed0aadcaf44804a1d96f281d92384d1f9bda1b7c24ab4b",
-      "source_published": "2026-12-17",
-      "source_updated": "",
-      "summary": "ContextGuard recovers failed sensor channels from their synchronized peers before an unchanged probabilistic forecaster is called. It estimates regularized cross-channel structure on an early training segment, calibrates a bounded per-channel weight on a later segment, and activates recovery only when the calibrated improvement over the pooled-mean fallback exceeds a fixed threshold. Observed coordinates and clean contexts are returned unchanged, and the method is fitted in closed form from historical data without gradient-based training. This record contains seven files. contextguard-v5.0.0.zip: snapshot of https://github.com/XingjianZhang-dev/contextguard at tag v5.0.0. It holds the method as a Python package; the evaluators, job scripts and pinned environments of all experiments; the analysis scripts that regenerate every table and figure of the article from the run records; the derived per-run metrics, statistical summaries, LaTeX tables and figures; and unit, reference-equivalence and record-consistency tests. contextguard_records_v3.0.0.zip: run records (manifest and window-level result arrays) of 1,760 runs of the original study and 3,184 runs of the first revision: ridge-regression and Ledoit-Wolf reconstruction with and without the calibration gate, a cross-fitted gate, six held-out GIFT-Eval configurations, a third frozen forecaster (TiRex), and native missing-value input. This file is unchanged since version 3.0.0. contextguard_records_v4.0.0_new_sources.zip, contextguard_records_v4.0.0_calibration_baseline.zip and contextguard_records_v4.0.0_helix.zip: run records of 1,761 runs of the second revision. They cover four sensor networks from outside GIFT-Eval (UCI Appliances Energy; Beijing Multi-Site Air Quality with PM2.5, PM10 and NO2) with three forecasters; every ContextGuard cell of the study with the gate calibrated against the deployed fallback; HELIX trained with a ten-times larger budget and three seeds on the primary configurations, and HELIX on held-out configurations and the new networks, with all training logs; and the reference cells of the evaluator checks. These files are unchanged since version 4.0.0. contextguard_records_v5.0.0_gate_variants_primary.zip and contextguard_records_v5.0.0_gate_variants_new_sources.zip: run records of 1,300 runs of the third revision. They separate the two components of the calibration gate, the continuous weight and the threshold, in a 2 x 2 design (ungated, weight only, threshold only, complete gate, with the topology reference) on the 160 primary cells and on 80 cells of the four sensor networks, with Chronos-2 and TimesFM 2.5, and include 100 runs that check the reuse of forecasts in the evaluator. Every run records its dataset fingerprint and model hash, and every record file carries SHA-256 checksums of its contents. In the repository, \"make records\" downloads the six record files, verifies them and unpacks them into one folder. Benchmark data (GIFT-Eval; UCI Machine Learning Repository) and model weights (Chronos-2, TimesFM 2.5, TiRex) are not redistributed; they are referenced by pinned revisions and hashes.",
-      "tags": [
-        "time-series foundation models",
-        "sensor dropout",
-        "missing data",
-        "probabilistic forecasting",
-        "reproducibility"
-      ],
-      "target_repository": "Hawkar-usls/iNaiHR",
-      "title": "ContextGuard: Reliability-gated repair for frozen time-series foundation models under sensor dropout",
-      "url": "https://zenodo.org/records/25400777"
     },
     {
       "base_direction_id": "mirror_bidirectional_provenance",
@@ -1921,13 +1868,13 @@
       "url": "https://zenodo.org/records/25401944"
     },
     {
-      "base_direction_id": "mirror_bidirectional_provenance",
-      "candidate_id": "4c143607222f2492ce4821d7",
-      "context_id": "c8b2e9cebee0646e31b6035f",
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "52692ab5a13b6638183d79bb",
+      "context_id": "a7d40f69ca8a3083a06415ae",
       "delivery_preview_only": true,
       "delivery_preview_truncated": false,
-      "direction_id": "mirror_bidirectional_provenance::CONTROL",
-      "direction_title": "Mirrors / bidirectionality / provenance / identifiability [CONTROL]",
+      "direction_id": "cognition_memory_reverse::CONTROL",
+      "direction_title": "Cognition / memory / reverse models / representation [CONTROL]",
       "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
       "firewall": [
         "ROUTED_NE_VERIFIED",
@@ -1944,14 +1891,63 @@
       "schema": "janus.beetle.repo_memory_item.v2",
       "score": 8.6667,
       "source": "zenodo",
-      "source_context_sha256": "2737506a4e62386d787d7758ddd0386069230d0d184282cffc639ba8075ea45c",
+      "source_context_sha256": "25aea18076be74122055fd393abf6bcc10eff0084f56a1dc2ecd2e4b5f4ebc0e",
       "source_published": "2026-12-19",
       "source_updated": "",
-      "summary": "Ostruzioni Coomologiche e Path Homology su Fasci Deduttivi: Un Framework Neuro-Simbolico per la Sintesi Guidata di Congetture Formali Titolo inglese per indicizzazione arXiv: Cohomological Obstructions and Path Homology on Deductive Sheaves: A Neuro-Symbolic Framework for Topologically Guided Formal Conjecture Synthesis Classificazione MSC 2020: 55N30 (Coomologia dei fasci), 18G90 (Path homology e complessi orientati), 68T15 (Dimostrazione automatica di teoremi), 03B35 (Meccanizzazione delle dimostrazioni) Parole chiave: B-iperdigrafi deduttivi, Path Homology, Fasci cellulari, Laplaciano di fascio, Autoformalizzazione, Lean 4, Geometria euclidea. Abstract L'applicazione dell'analisi topologica dei dati (TDA) allo spazio della conoscenza scientifica si &egrave; finora basata prevalentemente su complessi simpliciali non orientati costruiti tramite la co-occorrenza lessicale nei testi. Sebbene efficaci in ambito scientometrico, tali modelli risultano strutturalmente inadeguati per i sistemi deduttivi formali: la simmetrizzazione delle inferenze distrugge la causalit&agrave; logica e genera falsi cicli omologici ( $\\beta_1 \\neq 0$ ) in corrispondenza di ordinarie convergenze dimostrative ( diamanti deduttivi ). Parallelamente, i recenti modelli di Knowledge Sheaves per grafi di conoscenza operano su relazioni binarie continue senza vincoli di verificabilit&agrave; formale del tipo. In questo lavoro introduciamo i Fasci Deduttivi su B-Iperdigrafi , un'architettura neuro-simbolica che accoppia la path homology orientata con la teoria spettrale dei fasci cellulari e la verifica formale in Lean 4. Dimostriamo algebricamente che la path homology annulla i diamanti deduttivi elementari preservando invece le ostruzioni associate a biforcazioni teoriche asimmetriche o prive di lemmi-ponte. Sul bordo di tali ostruzioni, formuliamo l'inferenza della segnatura del lemma mancante come un problema di estensione armonica di Dirichlet rispetto al Laplaciano di fascio $\\Delta_{\\mathcal{F}}^0$ , il cui output vincola un generatore neuro-simbolico sottoposto a controllo di non-banalit&agrave; ed equivalenza logica. Infine, definiamo un protocollo sperimentale riproducibile di riscoperta per ablazione sulle 48 proposizioni del Libro I degli Elementi di Euclide formalizzate nel benchmark LeanEuclid . 1. Introduzione e Problema di Identificabilit&agrave; L'idea che l'innovazione matematica corrisponda alla chiusura di \"cavit&agrave;\" nello spazio concettuale ha ricevuto una prima formulazione quantitativa con lo studio dei complessi simpliciali di co-occorrenza su articoli scientifici. In tale approccio, i concetti formano i vertici di un grafo e la loro presenza congiunta in un documento genera un simplesso; le classi non banali nei gruppi di omologia simpliciale segnalano regioni concettuali scarsamente integrate. Tuttavia, quando si passa dall'analisi bibliometrica alla scoperta matematica automatizzata &mdash; ambito che ha visto progressi rilevanti con motori neuro-simbolici come AlphaGeometry per la geometria olimpica e benchmark di autoformalizzazione in Lean 4 come LeanEuclid &mdash; emerge un problema fondamentale di identificabilit&agrave; : distinguere una lacuna della rappresentazione da una lacuna epistemica o deduttiva . L'impiego ingenuo di complessi simpliciali standard su un corpus matematico soffre di tre limiti strutturali: Violazione della chiusura ereditaria (downward closure): Un passo dimostrativo che deduce la proposizione $C$ dall'uso congiunto delle premesse $A$ e $B$ costituisce una relazione multi-premessa orientata $\\{A, B\\} \\to C$ . Trattarla come un 2-simplesso $\\{A, B, C\\}$ imporrebbe l'esistenza simmetrica delle facce $\\{A, B\\}$ , $\\{A, C\\}$ e $\\{B, C\\}$ , confondendo l'indipendenza degli assiomi con la loro derivabilit&agrave; reciproca. Proliferazione di falsi cicli (diamanti deduttivi): In qualsiasi teoria assiomatica non banale, due catene deduttive distinte possono diramarsi da un lemma comune $u$ (ad esempio la c",
-      "tags": [],
+      "summary": "An empirical and experimental study comparing literal text deduplication, causal dependency-tracked node retention, and full-turn regeneration across 113 firm human corrections in 61 coding-agent thread families (November 1 through December 15, 2026, America/Chicago; 7,278 pre-correction model calls and 972,500,066 pre-correction tokens; 14,621 immediate recovery calls and 2,110,637,476 immediate recovery tokens) paired with a controlled 20-case, 160-decision GPU selective-retry benchmark on an AMD Radeon AI PRO R9700 workstation. Literal post-correction block substitution removes only 0.12% to 1.47% of eligible recovery tool text (13,059 to 164,904 of 11,218,121 tokens), and byte-identical whole-read prevention matches at most 2 preceding-attempt reads (116,084 tokens). By contrast, exhaustive causal dependency partitioning of pre-correction attempts [pt, t) into read-only primary evidence (a), unaffected sibling sub-results (b), and invalidated downstream work (c) establishes that between 8.95% and 29.04% of pre-correction tokens (87.06M to 282.43M) and between 9.14% and 31.29% of pre-correction calls (665 to 2,277; 22.13% median per attempt) remain dependency-valid at correction time, with 99.61% (508/510) to 99.81% (1,026/1,028) of surviving digest-bearing tool outputs never repeating verbatim post-correction. On the 20-case (160-decision) controlled GPU benchmark where every initial response contained an error, 35 of 160 first-pass sub-decisions (21.88%) were already valid; full-turn regeneration destroyed 25 of those 35 valid decisions (71.43% spoilage), whereas dependency-checked selective retention preserved all 35 with zero spoilage, reduced retry output tokens by 21.43% (980 to 770), and cut GPU retry wall-clock time by 20.84% (58.704 s to 46.469 s; 26.08% across the 16 cases with at least one valid first-pass sub-decision). Accompanied by supplementary_reproducibility.zip.",
+      "tags": [
+        "AI coding agents",
+        "human-AI interaction",
+        "selective retry",
+        "dependency tracking",
+        "incremental computation",
+        "rewrite spoilage",
+        "provenance verification",
+        "reproducibility"
+      ],
       "target_repository": "Hawkar-usls/iNaiHR",
-      "title": "Ostruzioni Coomologiche e Path Homology su Fasci Deduttivi: Un Framework Neuro-Simbolico per la Sintesi Guidata di Congetture Formali",
-      "url": "https://zenodo.org/records/25400843"
+      "title": "What Survives a Correction: Dependency-Tracked Sub-Decision Retention Versus Full-Turn Regeneration in Stateful Human-AI Engineering",
+      "url": "https://zenodo.org/records/25410139"
+    },
+    {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "03b585bc2d669deb85765875",
+      "context_id": "6e16f9b4a6cc82bbdeef2c5d",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::CONTROL",
+      "direction_title": "Cognition / memory / reverse models / representation [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "benchmark",
+        "control"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 8.6667,
+      "source": "zenodo",
+      "source_context_sha256": "d1fb3bf0f9c4598546aa833eb91d319c60ac236088d8d10d1f01a3a14187ed2b",
+      "source_published": "2026-12-19",
+      "source_updated": "",
+      "summary": "The FBT spectral-capacity action is the heat trace of one specified geometric Dirac&nbsp;operator at fixed spectral resolution. This paper states its domain and trace hypotheses,&nbsp;exact first and second variations, stationarity tests, coupled relative-torus 4 + 2 expression,&nbsp;and complete finite-computation requirements. The current application uses the embeddingto-operator map already supplied by DCQ6 and FBT10D on the closed coherent product.&nbsp;No second source map is required. The degree-24 regular magnetic realization, its singular-end analysis and the separate torus numerical benchmark are removed from the main development. Their removal leaves&nbsp;the functional and the relative-torus geometry intact. The global line-extension obstruction is retained to explain this separation. The inherited twist, its closed domain and all metric, spin&nbsp;and connection variations are used together. Exact fibre integration preserves the full heat&nbsp;trace; the four-dimensional quadratic action and normal stability certificates are cited from&nbsp;FBT10D with their original scope. General spectral error bounds retain feedback through&nbsp;omitted modes and distinguish affine connection tests from nonlinear geometric families. A&nbsp;final ledger separates established results from resolution selection, balance-layer selection, full&nbsp;nonlinear control and real-time interpretation. This revision introduces no new numerical&nbsp;sign certificate or physical mass prediction.",
+      "tags": [
+        "spectral capacity",
+        "geometric Dirac operator",
+        "inherited variations",
+        "relative torus",
+        "quadratic stability",
+        "spectral error"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "FBT10A: The Spectral–Capacity Action of the Fracture–Berry–Tension Framework",
+      "url": "https://zenodo.org/records/25401944"
     }
   ],
   "schema": "janus.beetle.repo_memory_batch.v1",
