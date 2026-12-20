@@ -33,7 +33,7 @@
     }
   ],
   "schema": "janus.inaihr.fundamentum_associations.v1",
-  "source_commit": "d8ce13c834f84226238508dd1f842678cbf4608e",
+  "source_commit": "08968cb909db2bc803b45783bc7182f8519f2a2d",
   "source_index_entry_count": 1423,
   "source_repository": "Hawkar-usls/Janus-Fundamentum",
   "topa_query_seeds": [
