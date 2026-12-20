@@ -985,7 +985,7 @@
     }
   ],
   "created_this_run": [],
-  "generated_at": "2026-12-20T05:18:14.580313+00:00",
+  "generated_at": "2026-12-20T12:37:39.044471+00:00",
   "laws": [
     "EXISTING_LINKS -> FOCUS -> COMPOSE -> CANDIDATE -> CORROBORATE",
     "SYNTHESIS != TRUTH",
@@ -1165,6 +1165,6 @@
     "source_commit": "41781ec84ed35e87815811a12a79e5bd6e84cb17"
   },
   "schema": "janus.inaihr.semantic_evolution.v2",
-  "state_sha256": "b77bd3d53294e33cc27e9928af6e3fc50d7edad587fa3387222e16fb84cee116",
+  "state_sha256": "c480176d3fb8c885020c4ae2c72fd7fc36b5132ffdf8328d7b52fef6552c9bfd",
   "status": "ACTIVE_AUTONOMOUS_CANDIDATE_EVOLUTION"
 }
