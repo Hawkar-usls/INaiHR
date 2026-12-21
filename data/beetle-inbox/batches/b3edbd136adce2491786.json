@@ -1,0 +1,1831 @@
+{
+  "batch_id": "b3edbd136adce2491786",
+  "claim_ceiling": "DISCOVERY_MEMORY_ONLY__TARGET_REPO_MUST_VERIFY_INDEPENDENTLY",
+  "fragment_count": 1,
+  "fragment_index": 1,
+  "items": [
+    {
+      "base_direction_id": "mirror_bidirectional_provenance",
+      "candidate_id": "ab1328dbeafe75f9de4d15b7",
+      "context_id": "b583bd7ec2f971bf8454be1f",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "mirror_bidirectional_provenance::REVERSE",
+      "direction_title": "Mirrors / bidirectionality / provenance / identifiability [REVERSE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "identifiability",
+        "inverse",
+        "provenance"
+      ],
+      "mirror_lens": "REVERSE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 13.3333,
+      "source": "zenodo",
+      "source_context_sha256": "62677f798fe21bd7df758c6973e970dc91812b721a5e4f6b9fc2e9c3ea1a7959",
+      "source_published": "2026-12-21",
+      "source_updated": "",
+      "summary": "Version 1.0.0 of the public reproducibility archive for the theoretical and synthetic study Finite-pulse diffusion inference from area-averaged adsorption on periodic surfaces, by Javad Alizargar. The archive is the exact ZIP snapshot of the public GitHub v1.0.0 tag. It contains forward and inverse Python implementations, independent verification, saved synthetic numerical data and fit-level diagnostics, scientific figures, a budget-aware experiment-design extension, and normalized literature-search metadata with provenance. Scientific calculations require no API credentials. All new results are theoretical or synthetic. No new experimental adsorption measurements or material-specific diffusion coefficient estimates are reported. The associated manuscript remains a working draft; this software release does not imply journal acceptance or peer review. Manuscript drafts and private working records are excluded. Code: MIT License. Original synthetic data, figures, and documentation: Creative Commons Attribution 4.0. Third-party bibliographic metadata retain their source attribution and applicable source terms. This is a separate output from the earlier spatial-resolution study archived at 10.5281/zenodo.25222773.",
+      "tags": [
+        "surface diffusion",
+        "adsorption",
+        "moire",
+        "pump-probe",
+        "identifiability",
+        "experimental design",
+        "synthetic data"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "Finite-pulse diffusion inference from area-averaged adsorption on periodic surfaces: data and reproduction code",
+      "url": "https://zenodo.org/records/25468951"
+    },
+    {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "3394d01abd55a2e1327a2c55",
+      "context_id": "8561e1fade90546c943720c8",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::REVERSE",
+      "direction_title": "Cognition / memory / reverse models / representation [REVERSE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "bidirectional",
+        "inverse",
+        "world model"
+      ],
+      "mirror_lens": "REVERSE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 10.2917,
+      "source": "arxiv",
+      "source_context_sha256": "05d9c08c3e8b0b1821658d72b8ffb5c7dc781ff2d4896e345186d4bd149dd18d",
+      "source_published": "2026-12-18T03:33:24Z",
+      "source_updated": "2026-12-18T03:33:24Z",
+      "summary": "Actions are not merely conditions of a world model; they are part of the world being modeled. Today's latent world models learn a single mapping: given the current frame and an action, predict the next frame. Inferring the action behind a transition then needs a separate inverse dynamics model, and planning needs a policy head or thousands of sampled rollouts. We introduce the Video-Action Joint Predictor (VAJP), which writes a trajectory as one interleaved sequence of frames and actions and trains a single bidirectional Transformer to fill in whatever is masked. Masking the future gives forward prediction, masking the actions gives action inference, and keeping only the start and the goal gives planning: one model, different masks. Planning thus becomes masked inference rather than search. Naive joint training, however, collapses into action blindness: the model predicts frames accurately while its predictions become insensitive to the actions. We identify two causes of this collapse and eliminate both with block-span masking and visual-only regularization. The resulting 1.15M model plans in a single 1.8 ms forward pass without CEM, and this search-free plan already beats the CEM planners of matched and larger baselines on 3D Cube (76-78% vs. at most 66%) and on a Navier-Stokes fluid task (98% vs. 74%); when more accuracy is needed, the same plan warm-starts CEM. Overall, VAJP beats a matched forward-only predictor on three of four core domains and outperforms the 17x larger DINO-WM by 11% on average. It reaches 94% under a moving camera and 100% under brightness and noise shifts, and, trained from raw pixels with the same ViT-Tiny encoder as LeWM at less than half its size, beats LeWM on both tested domains.",
+      "tags": [
+        "cs.CV",
+        "cs.AI"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "Masked Video-Action Prediction",
+      "url": "https://arxiv.org/abs/2612.29977v1"
+    },
+    {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "a8809fdadc5ee13300de74d4",
+      "context_id": "be66915acf15e91977ca34b5",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::REVERSE",
+      "direction_title": "Cognition / memory / reverse models / representation [REVERSE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "inversion",
+        "representation",
+        "reverse"
+      ],
+      "mirror_lens": "REVERSE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 10.25,
+      "source": "arxiv",
+      "source_context_sha256": "af56b90d6d0ee3562a0e7d014e510e8c3d87a19d92f2c345a7a51fbb1379e214",
+      "source_published": "2026-12-17T21:10:36Z",
+      "source_updated": "2026-12-17T21:10:36Z",
+      "summary": "Deep neural networks are typically trained and stored using floating point representations that provide far greater dynamic range than is required for the majority of model parameters. Neural network weights are strongly concentrated around zero and lie within a narrow bounded range, which motivates numeric representations tailored to that structure rather than to general scientific computation. We introduce SuperFloat (SF), a parameter-aware numeric schema in which every member SFx pairs one sign bit with x-1 significand bits and no exponent field. We pair the schema with scale absorption, which folds a layer's quantization scale into the normalization layer feeding it so the value reaching the compute array is an exact grid point with no runtime scale multiply, unlike calibrated formats such as AWQ, GPTQ, and SmoothQuant. Under scale absorption we identify and replicate, across architecture, hardware, and token budget, a precision inversion in which coarser SF members outperform finer ones. We further show that a previously reported large-seed-spread instability in deep networks does not reproduce under a controlled, three-seed re-run at the same depths and precisions, and we separately isolate and fix, via scale absorption, a distinct and well-understood failure mode in which wide layers are quantized fully dead at initialization. Evaluated across convolutional, detection, and transformer architectures, SuperFloat's accuracy impact is negligible for classification, small and characterized for dense localisation, and reversed, exceeding full precision, on a video transformer. We additionally realize the schema in a hardened ASIC datapath and report post-place-and-route signoff results, quantifying the area, timing, and power the exponent-free design buys in silicon.",
+      "tags": [
+        "cs.AR",
+        "cs.LG"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "SuperFloat: A Parameter-Aware Numeric Format for Efficient Deep Learning Inference",
+      "url": "https://arxiv.org/abs/2612.29673v1"
+    },
+    {
+      "base_direction_id": "mirror_bidirectional_provenance",
+      "candidate_id": "282c895114bacdd73bd23201",
+      "context_id": "552bcc0bcbc4dd0215ca8706",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "mirror_bidirectional_provenance::REVERSE",
+      "direction_title": "Mirrors / bidirectionality / provenance / identifiability [REVERSE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "inverse",
+        "inverse problem",
+        "recovery"
+      ],
+      "mirror_lens": "REVERSE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 10.25,
+      "source": "arxiv",
+      "source_context_sha256": "6542c7de53f8e6359ad237c2d895da9eb5768450ff3344b06e7cf3f8fb98c36a",
+      "source_published": "2026-12-18T01:05:27Z",
+      "source_updated": "2026-12-18T01:05:27Z",
+      "summary": "Physics-constrained generative modeling aims to generate realistic physical fields that are both distributionally accurate and physically consistent, with applications to inverse problems, conditional generation, and scientific simulation. Yet these two requirements can impose competing objectives: existing methods typically balance generative and physical losses during training or correct samples at inference, leading to trade-offs among fidelity, consistency, and computational cost. We introduce Physics-Aligned Finite Maps (PAFM), which instead factorizes target construction into distributional progression in free coordinates and physics-based completion. At every step, the sample is advanced toward the data distribution in free physical coordinates, while known physics completes this state into a feasible full field. The two objectives are therefore compatible at each teacher next-state, which serves as both the endpoint of the current transition and the starting point of the next. Physics-constrained generation is thus recast as a sequence of finite next-state predictions with sample-wise compatible teacher targets. We instantiate the prior-to-data sequence with a coarse-to-fine heat bridge, and further distill offline physical completion into a lightweight transition recovery network to suppress rollout drift without physical solves between learned transitions. Across three benchmarks, PAFM achieves low physical residuals, competitive distributional fidelity, and millisecond-scale inference, providing an effective framework for physics-constrained scientific generation.",
+      "tags": [
+        "cs.AI"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "Physics-aligned finite maps: Recasting physics-constrained generation as next-state prediction",
+      "url": "https://arxiv.org/abs/2612.29840v1"
+    },
+    {
+      "base_direction_id": "mirror_bidirectional_provenance",
+      "candidate_id": "ce5044fd9b1345431f291ef0",
+      "context_id": "b3a7d93455aa6f0a8b1bb090",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "mirror_bidirectional_provenance::REVERSE",
+      "direction_title": "Mirrors / bidirectionality / provenance / identifiability [REVERSE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "provenance",
+        "reconstruction"
+      ],
+      "mirror_lens": "REVERSE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 9.0,
+      "source": "zenodo",
+      "source_context_sha256": "157664a4d841c07662195c1326a1a7e097500b7fe7c18ee34638bea31835af84",
+      "source_published": "2026-12-20",
+      "source_updated": "",
+      "summary": "Abstract This V0 records a human-AI collaborative thought experiment developed before systematic reading of Kant's primary texts. Kantian concepts were introduced through a simplified conversational overview and served primarily as stimuli for independent philosophical exploration rather than as objects of scholarly interpretation. The resulting inquiry develops a methodological stance of non-fixation: conceptual distinctions, value systems, observational axes, and even highly reliable forms of reasoning are treated as useful but revisable instruments rather than as identical with the world itself. It distinguishes precision within known variables from exploration for unknown variables, argues that presumed irrelevance is itself a hypothesis, and examines how asymmetries in research resolution may be mistaken for asymmetries in reality. From this starting point, the record develops several connected hypotheses: a minimal existential posture summarized as &ldquo;It is here; do not treat it carelessly&rdquo;; a conception of freedom as the self-belonging of one's life and action rather than the mere availability of alternatives; the possibility that individual boundaries need not coincide with explanatory boundaries; and an account of shared aesthetic evaluation as potentially emerging through recursive individual-collective processes. The latter proposal is connected to the independently developed framework of self-like organization (UmeZelphia, 2026), while explicitly avoiding the inference that shared evaluation alone constitutes collective self-like organization. V0 is preserved as a provenance record. Its purpose is not to establish novelty or offer a systematic interpretation of Kant, but to document the structures that emerged before primary-text study and subsequent literature review alter their vocabulary, comparison, and argumentative form. Description This record preserves a pre-systematic-reading human-AI philosophical thought experiment initiated through a conversational encounter with simplified Kantian concepts. Its central proposal is methodological: a highly precise conceptual framework should not be mistaken for the world itself, and regions that remain poorly described should not therefore be treated as empty or irrelevant. The record develops provisional hypotheses concerning epistemic exploration, non-fixation, freedom as self-belonging, explanatory boundaries, and the recursive emergence of shared evaluation. The Zenodo record contains both the English V0 and a Japanese-language version. Related Identifier UmeZelphia (2026), From Recursive Generation to Self-Like Organization: A Substrate-Neutral Framework for Reconstruction, Individuation, and Generative Continuity",
+      "tags": [
+        "non-fixation",
+        "epistemic exploration",
+        "conceptual frameworks",
+        "research resolution",
+        "anthropocentric bias",
+        "AI welfare",
+        "freedom",
+        "self-belonging",
+        "aesthetic judgment",
+        "collective evaluation",
+        "recursive processes",
+        "self-like organization",
+        "human-AI collaboration",
+        "thought experiment"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "The Ruler Is Not the World: A Pre-Systematic-Reading Human-AI Thought Experiment on Non-Fixation, Epistemic Exploration, Freedom, and Shared Evaluation",
+      "url": "https://zenodo.org/records/25465986"
+    },
+    {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "bccc00b26aa0dfb63643dd7e",
+      "context_id": "ef81939914cabee46152add3",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::REVERSE",
+      "direction_title": "Cognition / memory / reverse models / representation [REVERSE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "reconstruction",
+        "reverse"
+      ],
+      "mirror_lens": "REVERSE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 8.875,
+      "source": "zenodo",
+      "source_context_sha256": "d356d32a5a10af6891c2de4775bce32c1831cebb3545c9117e797788f34b3cb7",
+      "source_published": "2026-12-20",
+      "source_updated": "",
+      "summary": "Many accounts of selfhood begin with an already individuated organism, agent, or cognitive system and then ask how that entity maintains, represents, or preserves itself. This paper takes the reverse route. Without presupposing a self, organism, subject, conscious agent, or fixed boundary, it asks what additional conditions are required for self-like organization to emerge from processes in which realized events alter what can happen next. A substrate-neutral framework of history-dependent recursive generation is introduced: Accₜ &rarr; Actₜ₊₁ &rarr; hₜ₊₁ &rarr; Conₜ₊₁ &rarr; Accₜ₊₁. One possibility is realized, its consequences are causally inherited as history, that history modifies subsequent conditions, and the space of further possibilities changes. Recursion alone, however, is insufficient for self-like organization. The framework additionally requires generative reconstruction after perturbation, causally supported individuation through the recurrent regeneration of characteristic distinctions, and generative continuity understood as the causal inheritance of the capacity for further structured generation across change. Self-like organization is consequently defined as a distinguishable, history-bearing, reconstructable generative continuity. The framework does not treat selfhood as an explanatory primitive and does not identify self-like organization with consciousness, agency, biological life, or moral status. Instead, it provides invariant structural questions that can be applied across different substrates, implementations, and scales. Its central purpose is comparative: to make otherwise categorically different targets structurally comparable without treating them as the same kind of thing. Candidate targets may therefore be broad, while attribution remains strict and failure-capable.",
+      "tags": [
+        "self-like organization",
+        "recursive generation",
+        "generative reconstruction",
+        "generative continuity",
+        "individuation",
+        "causal history",
+        "substrate neutrality",
+        "process ontology",
+        "complex systems",
+        "cross-domain comparison"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "From Recursive Generation to Self-Like Organization: A Substrate-Neutral Framework for Reconstruction, Individuation, and Generative Continuity",
+      "url": "https://zenodo.org/records/25464842"
+    },
+    {
+      "base_direction_id": "mirror_bidirectional_provenance",
+      "candidate_id": "bccc00b26aa0dfb63643dd7e",
+      "context_id": "518ac9489bb57aabea5afb13",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "mirror_bidirectional_provenance::REVERSE",
+      "direction_title": "Mirrors / bidirectionality / provenance / identifiability [REVERSE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "reconstruction",
+        "reverse"
+      ],
+      "mirror_lens": "REVERSE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 8.875,
+      "source": "zenodo",
+      "source_context_sha256": "013afc1d38b70de76faf684d5483b90e24e8e3b3d852aec8c006f5501d238ff9",
+      "source_published": "2026-12-20",
+      "source_updated": "",
+      "summary": "Many accounts of selfhood begin with an already individuated organism, agent, or cognitive system and then ask how that entity maintains, represents, or preserves itself. This paper takes the reverse route. Without presupposing a self, organism, subject, conscious agent, or fixed boundary, it asks what additional conditions are required for self-like organization to emerge from processes in which realized events alter what can happen next. A substrate-neutral framework of history-dependent recursive generation is introduced: Accₜ &rarr; Actₜ₊₁ &rarr; hₜ₊₁ &rarr; Conₜ₊₁ &rarr; Accₜ₊₁. One possibility is realized, its consequences are causally inherited as history, that history modifies subsequent conditions, and the space of further possibilities changes. Recursion alone, however, is insufficient for self-like organization. The framework additionally requires generative reconstruction after perturbation, causally supported individuation through the recurrent regeneration of characteristic distinctions, and generative continuity understood as the causal inheritance of the capacity for further structured generation across change. Self-like organization is consequently defined as a distinguishable, history-bearing, reconstructable generative continuity. The framework does not treat selfhood as an explanatory primitive and does not identify self-like organization with consciousness, agency, biological life, or moral status. Instead, it provides invariant structural questions that can be applied across different substrates, implementations, and scales. Its central purpose is comparative: to make otherwise categorically different targets structurally comparable without treating them as the same kind of thing. Candidate targets may therefore be broad, while attribution remains strict and failure-capable.",
+      "tags": [
+        "self-like organization",
+        "recursive generation",
+        "generative reconstruction",
+        "generative continuity",
+        "individuation",
+        "causal history",
+        "substrate neutrality",
+        "process ontology",
+        "complex systems",
+        "cross-domain comparison"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "From Recursive Generation to Self-Like Organization: A Substrate-Neutral Framework for Reconstruction, Individuation, and Generative Continuity",
+      "url": "https://zenodo.org/records/25464842"
+    },
+    {
+      "base_direction_id": "mirror_bidirectional_provenance",
+      "candidate_id": "3394d01abd55a2e1327a2c55",
+      "context_id": "1af61e835705882bf8ef4c53",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "mirror_bidirectional_provenance::REVERSE",
+      "direction_title": "Mirrors / bidirectionality / provenance / identifiability [REVERSE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "bidirectional",
+        "inverse"
+      ],
+      "mirror_lens": "REVERSE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 8.8333,
+      "source": "arxiv",
+      "source_context_sha256": "70e734b335cb6a37f8705794891ddb71baa943d82018eaf9f6ef6ff333b8c75e",
+      "source_published": "2026-12-18T03:33:24Z",
+      "source_updated": "2026-12-18T03:33:24Z",
+      "summary": "Actions are not merely conditions of a world model; they are part of the world being modeled. Today's latent world models learn a single mapping: given the current frame and an action, predict the next frame. Inferring the action behind a transition then needs a separate inverse dynamics model, and planning needs a policy head or thousands of sampled rollouts. We introduce the Video-Action Joint Predictor (VAJP), which writes a trajectory as one interleaved sequence of frames and actions and trains a single bidirectional Transformer to fill in whatever is masked. Masking the future gives forward prediction, masking the actions gives action inference, and keeping only the start and the goal gives planning: one model, different masks. Planning thus becomes masked inference rather than search. Naive joint training, however, collapses into action blindness: the model predicts frames accurately while its predictions become insensitive to the actions. We identify two causes of this collapse and eliminate both with block-span masking and visual-only regularization. The resulting 1.15M model plans in a single 1.8 ms forward pass without CEM, and this search-free plan already beats the CEM planners of matched and larger baselines on 3D Cube (76-78% vs. at most 66%) and on a Navier-Stokes fluid task (98% vs. 74%); when more accuracy is needed, the same plan warm-starts CEM. Overall, VAJP beats a matched forward-only predictor on three of four core domains and outperforms the 17x larger DINO-WM by 11% on average. It reaches 94% under a moving camera and 100% under brightness and noise shifts, and, trained from raw pixels with the same ViT-Tiny encoder as LeWM at less than half its size, beats LeWM on both tested domains.",
+      "tags": [
+        "cs.CV",
+        "cs.AI"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "Masked Video-Action Prediction",
+      "url": "https://arxiv.org/abs/2612.29977v1"
+    },
+    {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "60fa0ec5307cefb00d08211b",
+      "context_id": "b34d8fc828ccd0535487454a",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::REVERSE",
+      "direction_title": "Cognition / memory / reverse models / representation [REVERSE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "memory",
+        "reconstruction",
+        "recovery",
+        "representation"
+      ],
+      "mirror_lens": "REVERSE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 8.75,
+      "source": "zenodo",
+      "source_context_sha256": "0958a88a07a1b28e17a479040b30bf72c58c66e4a2009643e7482efcee3d4c71",
+      "source_published": "2026-12-20",
+      "source_updated": "",
+      "summary": "Ŋa&iuml;ru ∿ Syōl introduces a mathematical and computational framework for&nbsp; geometric neuralese , a machine-native communication architecture in which artificial intelligence systems exchange adaptive geometric structures capable of preserving entire families of computational operations without requiring intermediate natural-language generation. The research investigates a fundamental question in artificial intelligence, information theory and distributed computation. How much of a machine&rsquo;s memory can another machine recover when the sender is allowed to determine the geometry through which that memory is observed? The proposed architecture represents computational knowledge through compact geometric seeds. Each seed can be decomposed into an immediately accessible geometric component and a residual component that generates a complementary seed, exposing information that remained invisible during the initial observation. This establishes a mathematical foundation for progressive, vocabulary-free communication between computational systems. 1. Exact eight-versus-two geometric recovery theorem The central mathematical contribution establishes a sharp separation between receiver-controlled and sender-adapted geometric measurements. Under the specified octonionic measurement model, complete recovery of an arbitrary real 8 &times; 8 memory operator requires eight receiver-selected measurement settings in the worst case, even with deterministic adaptive feedback. A sender possessing the complete operator can always achieve exact recovery using only two appropriately selected orthogonal settings . The construction exploits an eight-dimensional vector representation, a 56-dimensional alternating three-form and the unavoidable existence of a nonzero kernel in an odd-dimensional skew-symmetric operator. This result identifies a fundamental advantage of sender-controlled geometric observation and provides a constructive algorithm for realizing it. 2. Adaptive geometric seeds and information visibility The research derives an exact mathematical law governing how much information becomes observable as additional geometric directions become available. Measurement settings Observable coordinates 0 0 1 36 2 52 3 58 4 60 5 61 6 62 7 63 8 64 These values describe fixed orthogonal settings. Sender adaptation enables complete operator recovery through the two-setting construction. Additional theoretical contributions include: A sharp worst-case single-setting approximation error of 1/&radic;2. An exact characterization of geometrically invisible information. A constructive mechanism for generating complementary residual seeds. Asymptotically optimal bounds on the information required to select measurement geometries. A finite-field analogue establishing a distinct visibility law for binary machine communication. A minimum-dimensional continuous representation under locally Lipschitz decoding assumptions. Together, these results provide a framework for understanding the relationship between geometric orientation, computational accessibility, information transmission and adaptive observation. 3. Progressive machine-native memory transmission The proposed communication architecture encodes an eight-dimensional memory operator into a compact, progressively accessible representation. The implemented float32 format consists of: 172 bytes for the independently usable first geometric view. 84 bytes for the complementary residual seed. 256 bytes for complete operator reconstruction. The receiver can determine whether additional information is necessary for a particular computational decision, enabling selective transmission and mathematically bounded refinement. Across 4,096 randomly generated Gaussian matrices, the maximum observed relative reconstruction error of the packed float32 representation was approximately 5.89 &times; 10⁻⁸ . 4. Nanosecond-scale computation and long-context processing A complementary sequence-processing architecture",
+      "tags": [],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "Ŋaïru ∿ Syōl - Geometric Neuralese for Machine-to-Machine Communication Through Octonionic Measurements, Exact Two-View Recovery of 8 × 8 Memory Operators and Progressive Transfer of Neural States",
+      "url": "https://zenodo.org/records/25461527"
+    },
+    {
+      "base_direction_id": "mirror_bidirectional_provenance",
+      "candidate_id": "95a59140c831caa1bf4e0c85",
+      "context_id": "38c9b2586746cee0ead0447e",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "mirror_bidirectional_provenance::REVERSE",
+      "direction_title": "Mirrors / bidirectionality / provenance / identifiability [REVERSE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "inverse",
+        "provenance"
+      ],
+      "mirror_lens": "REVERSE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 8.7083,
+      "source": "arxiv",
+      "source_context_sha256": "523166c55a275ce2ff9eaacfff276810a731cdff336de90a4bdb45620cc389aa",
+      "source_published": "2026-12-18T01:23:18Z",
+      "source_updated": "2026-12-18T01:23:18Z",
+      "summary": "Large language models (LLMs) are increasingly used to build materials databases from the literature, often testing extracted records against physical rules and asking the model to repair failures. We tested this safeguard on 15,139 device records from 1,785 open-access perovskite solar cell articles. Deterministic rules flagged 462 records (3.05%). An inverse-probability-weighted audit of a stratified 100-paper gold set showed that 71.56% (95% CI 56.31-85.46%) of flagged records faithfully reproduce source-article inconsistencies, whereas 44.74% (33.41-56.30%) of unflagged records carry silent errors, mostly scope over-extractions invisible to single-record rules. Under forced repair, arm-blind dual adjudication classified 91.28% of GPT outputs (272/298) and 85.33% of Qwen outputs (128/150) as constraint-satisfying fabrication: values changed to pass the current-voltage identity while contradicting the source, even for mismatches of at most 2%. Adding only an abstention option left 17.11-40.27% fabrication; a provenance-grounded prompt that also forbids back-calculation lowered it to 0.00% and 0.67% (Holm-adjusted McNemar p = 7.91e-82 and 2.35e-38). A zero-token provenance gate removed the remaining case but recovered fewer injected errors (56% versus 100%), and a sign and unit normalizer before the gate restored 7.05% and 8.00% correct repairs without fabrication. Neither dropping nor repairing flagged records consistently changed gradient-boosted efficiency prediction (535 clean test devices; change in RMSE -0.085 to +0.206 percentage points); injected label noise degraded it consistently only when at least 25% of training targets were corrupted. Physics checks are useful provenance alarms, but they should trigger abstention, not repair.",
+      "tags": [
+        "cs.CL"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "Physics Checks Expose, but Forced Repair Fabricates: Auditing LLM Extraction of Perovskite Solar Cell Data with a Deterministic Provenance Gate",
+      "url": "https://arxiv.org/abs/2612.29853v1"
+    },
+    {
+      "base_direction_id": "mirror_bidirectional_provenance",
+      "candidate_id": "a8809fdadc5ee13300de74d4",
+      "context_id": "e7929513a90b5ba5567066e0",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "mirror_bidirectional_provenance::REVERSE",
+      "direction_title": "Mirrors / bidirectionality / provenance / identifiability [REVERSE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "inversion",
+        "reverse"
+      ],
+      "mirror_lens": "REVERSE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 8.6667,
+      "source": "arxiv",
+      "source_context_sha256": "04c2b68ce99bd97b457f3f879dfdf2af60bdbc1d29f28f273a473d6229231b90",
+      "source_published": "2026-12-17T21:10:36Z",
+      "source_updated": "2026-12-17T21:10:36Z",
+      "summary": "Deep neural networks are typically trained and stored using floating point representations that provide far greater dynamic range than is required for the majority of model parameters. Neural network weights are strongly concentrated around zero and lie within a narrow bounded range, which motivates numeric representations tailored to that structure rather than to general scientific computation. We introduce SuperFloat (SF), a parameter-aware numeric schema in which every member SFx pairs one sign bit with x-1 significand bits and no exponent field. We pair the schema with scale absorption, which folds a layer's quantization scale into the normalization layer feeding it so the value reaching the compute array is an exact grid point with no runtime scale multiply, unlike calibrated formats such as AWQ, GPTQ, and SmoothQuant. Under scale absorption we identify and replicate, across architecture, hardware, and token budget, a precision inversion in which coarser SF members outperform finer ones. We further show that a previously reported large-seed-spread instability in deep networks does not reproduce under a controlled, three-seed re-run at the same depths and precisions, and we separately isolate and fix, via scale absorption, a distinct and well-understood failure mode in which wide layers are quantized fully dead at initialization. Evaluated across convolutional, detection, and transformer architectures, SuperFloat's accuracy impact is negligible for classification, small and characterized for dense localisation, and reversed, exceeding full precision, on a video transformer. We additionally realize the schema in a hardened ASIC datapath and report post-place-and-route signoff results, quantifying the area, timing, and power the exponent-free design buys in silicon.",
+      "tags": [
+        "cs.AR",
+        "cs.LG"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "SuperFloat: A Parameter-Aware Numeric Format for Efficient Deep Learning Inference",
+      "url": "https://arxiv.org/abs/2612.29673v1"
+    },
+    {
+      "base_direction_id": "mirror_bidirectional_provenance",
+      "candidate_id": "a1e6605e7f1ec849d7c5b7fd",
+      "context_id": "be28410e299f4caa3a572171",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "mirror_bidirectional_provenance::REVERSE",
+      "direction_title": "Mirrors / bidirectionality / provenance / identifiability [REVERSE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "inverse",
+        "reverse"
+      ],
+      "mirror_lens": "REVERSE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 8.5833,
+      "source": "zenodo",
+      "source_context_sha256": "97a576ade65f0bf011602408bf7e3b45961059e83c781f3dc34409d4c1bd9287",
+      "source_published": "2026-12-20",
+      "source_updated": "",
+      "summary": "jNO (jax Numerical Operators) is a JAX-native library for differentiable numerical methods. Classical solvers — finite elements, finite differences, and spectral (RCWA) — and scientific machine learning — physics-informed neural networks, neural operators, and Bayesian inference — sit on one substrate. Its core design is a tracing system in which domains, weak forms, strong-form stencils, residuals, supervised losses, and diagnostics are written in one symbolic language and compiled into a single GPU-ready, end-to-end reverse-mode-differentiable graph. Because every solve is differentiable, a forward solve, an inverse / PDE-constrained problem, and a trained network compose without restructuring the surrounding code, and gradients flow through the entire pipeline — including the discrete solver. jNO also supports multi-model compositions, fine-grained control at parameter level (model, optimizer, and learning rate), hyperparameter tuning, and JAX-native workflows for translated PDE foundation-model families.",
+      "tags": [
+        "JAX",
+        "numerical methods",
+        "finite element method",
+        "differentiable simulation",
+        "PDEs",
+        "physics-informed machine learning",
+        "PINNs",
+        "scientific machine learning",
+        "neural operators"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "jNO: A JAX Library for Differentiable Numerical Methods and Scientific Machine Learning",
+      "url": "https://zenodo.org/records/25465066"
+    },
+    {
+      "base_direction_id": "mirror_bidirectional_provenance",
+      "candidate_id": "ab1328dbeafe75f9de4d15b7",
+      "context_id": "32a8124a3e2deab599217e5d",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "mirror_bidirectional_provenance::COUNTEREVIDENCE",
+      "direction_title": "Mirrors / bidirectionality / provenance / identifiability [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "identifiability",
+        "provenance"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 9.0417,
+      "source": "zenodo",
+      "source_context_sha256": "0ef9034eb1c009b1eedd9ef4c2019a81ed81ddf6a8e19704a022b8016eb45da5",
+      "source_published": "2026-12-21",
+      "source_updated": "",
+      "summary": "Version 1.0.0 of the public reproducibility archive for the theoretical and synthetic study Finite-pulse diffusion inference from area-averaged adsorption on periodic surfaces, by Javad Alizargar. The archive is the exact ZIP snapshot of the public GitHub v1.0.0 tag. It contains forward and inverse Python implementations, independent verification, saved synthetic numerical data and fit-level diagnostics, scientific figures, a budget-aware experiment-design extension, and normalized literature-search metadata with provenance. Scientific calculations require no API credentials. All new results are theoretical or synthetic. No new experimental adsorption measurements or material-specific diffusion coefficient estimates are reported. The associated manuscript remains a working draft; this software release does not imply journal acceptance or peer review. Manuscript drafts and private working records are excluded. Code: MIT License. Original synthetic data, figures, and documentation: Creative Commons Attribution 4.0. Third-party bibliographic metadata retain their source attribution and applicable source terms. This is a separate output from the earlier spatial-resolution study archived at 10.5281/zenodo.25222773.",
+      "tags": [
+        "surface diffusion",
+        "adsorption",
+        "moire",
+        "pump-probe",
+        "identifiability",
+        "experimental design",
+        "synthetic data"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "Finite-pulse diffusion inference from area-averaged adsorption on periodic surfaces: data and reproduction code",
+      "url": "https://zenodo.org/records/25468951"
+    },
+    {
+      "base_direction_id": "mirror_bidirectional_provenance",
+      "candidate_id": "95a59140c831caa1bf4e0c85",
+      "context_id": "ea6e30fee69794392d580ec7",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "mirror_bidirectional_provenance::COUNTEREVIDENCE",
+      "direction_title": "Mirrors / bidirectionality / provenance / identifiability [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "failure",
+        "provenance"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 8.7083,
+      "source": "arxiv",
+      "source_context_sha256": "3fadbc781ad6c266fa4044f4c3b6f7eb804aedb5f024c4a51fb5ebacc2b45970",
+      "source_published": "2026-12-18T01:23:18Z",
+      "source_updated": "2026-12-18T01:23:18Z",
+      "summary": "Large language models (LLMs) are increasingly used to build materials databases from the literature, often testing extracted records against physical rules and asking the model to repair failures. We tested this safeguard on 15,139 device records from 1,785 open-access perovskite solar cell articles. Deterministic rules flagged 462 records (3.05%). An inverse-probability-weighted audit of a stratified 100-paper gold set showed that 71.56% (95% CI 56.31-85.46%) of flagged records faithfully reproduce source-article inconsistencies, whereas 44.74% (33.41-56.30%) of unflagged records carry silent errors, mostly scope over-extractions invisible to single-record rules. Under forced repair, arm-blind dual adjudication classified 91.28% of GPT outputs (272/298) and 85.33% of Qwen outputs (128/150) as constraint-satisfying fabrication: values changed to pass the current-voltage identity while contradicting the source, even for mismatches of at most 2%. Adding only an abstention option left 17.11-40.27% fabrication; a provenance-grounded prompt that also forbids back-calculation lowered it to 0.00% and 0.67% (Holm-adjusted McNemar p = 7.91e-82 and 2.35e-38). A zero-token provenance gate removed the remaining case but recovered fewer injected errors (56% versus 100%), and a sign and unit normalizer before the gate restored 7.05% and 8.00% correct repairs without fabrication. Neither dropping nor repairing flagged records consistently changed gradient-boosted efficiency prediction (535 clean test devices; change in RMSE -0.085 to +0.206 percentage points); injected label noise degraded it consistently only when at least 25% of training targets were corrupted. Physics checks are useful provenance alarms, but they should trigger abstention, not repair.",
+      "tags": [
+        "cs.CL"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "Physics Checks Expose, but Forced Repair Fabricates: Auditing LLM Extraction of Perovskite Solar Cell Data with a Deterministic Provenance Gate",
+      "url": "https://arxiv.org/abs/2612.29853v1"
+    },
+    {
+      "base_direction_id": "mirror_bidirectional_provenance",
+      "candidate_id": "2f0d569e491428baf6c96d29",
+      "context_id": "8f396012426bb5b5523a8b5d",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "mirror_bidirectional_provenance::COUNTEREVIDENCE",
+      "direction_title": "Mirrors / bidirectionality / provenance / identifiability [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "failure",
+        "provenance"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 8.7083,
+      "source": "zenodo",
+      "source_context_sha256": "22d3e0249488fb5611a8f60776fd2acd1b376b0e0d3882454a328a560a02c70d",
+      "source_published": "2026-12-21",
+      "source_updated": "",
+      "summary": "Research artefacts accompanying the master's dissertation &ldquo;AI Agents for Systematic Literature Reviews: Automating PRISMA-Based Structured Data Extraction&rdquo;, by Maria Jo&atilde;o Machado Sardinha, Universidade de Aveiro. This release includes the system source code, the nine-field extraction schema, saved execution records and decision traces, assessment sheets, retrieval metadata, analysis and plotting scripts, and verification tools. The primary evaluation covers 19 Mendelian-randomisation articles and 171 article-field targets. Additional artefacts document the model comparison, full-text baseline, retrieval comparison, repeated runs and targeted retries. Primary assessment ratings were assigned by the thesis author. The 27 ratings supplied by a second assessor are identified separately. Saved outputs include successful answers, partial and incorrect answers, execution failures, alternative proposals and supporting evidence. Article PDFs, full-text inputs, model weights and installed dependencies are excluded. Input documents are identified through bibliographic records and source hashes. Code and scripts are licensed under MIT. Author-created research data and documentation are licensed under CC BY 4.0. Third-party excerpts and materials retain their original rights. Repository: https://github.com/mariiajoao/ai-agents-systematic-reviews-prisma-data-extraction Version: 1.0.0",
+      "tags": [
+        "Systematic Literature Reviews",
+        "PRISMA",
+        "AI Agents",
+        "Multi-Agent Systems",
+        "Large Language Models",
+        "Structured Data Extraction",
+        "Retrieval-Augmented Generation",
+        "Hybrid Retrieval",
+        "Evidence Grounding",
+        "Provenance",
+        "Auditability",
+        "Human-in-the-Loop"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "AI Agents for Systematic Literature Reviews: Automating PRISMA-Based Structured Data Extraction - Research Artefacts",
+      "url": "https://zenodo.org/records/25467240"
+    },
+    {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "a8809fdadc5ee13300de74d4",
+      "context_id": "62ce88843b4ee3e39f8fef45",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::COUNTEREVIDENCE",
+      "direction_title": "Cognition / memory / reverse models / representation [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "failure",
+        "failure mode",
+        "representation"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 7.375,
+      "source": "arxiv",
+      "source_context_sha256": "584f3fed7fb2219b906244e193415cb07ec5a856eabd9e95fae323a47e2c2da6",
+      "source_published": "2026-12-17T21:10:36Z",
+      "source_updated": "2026-12-17T21:10:36Z",
+      "summary": "Deep neural networks are typically trained and stored using floating point representations that provide far greater dynamic range than is required for the majority of model parameters. Neural network weights are strongly concentrated around zero and lie within a narrow bounded range, which motivates numeric representations tailored to that structure rather than to general scientific computation. We introduce SuperFloat (SF), a parameter-aware numeric schema in which every member SFx pairs one sign bit with x-1 significand bits and no exponent field. We pair the schema with scale absorption, which folds a layer's quantization scale into the normalization layer feeding it so the value reaching the compute array is an exact grid point with no runtime scale multiply, unlike calibrated formats such as AWQ, GPTQ, and SmoothQuant. Under scale absorption we identify and replicate, across architecture, hardware, and token budget, a precision inversion in which coarser SF members outperform finer ones. We further show that a previously reported large-seed-spread instability in deep networks does not reproduce under a controlled, three-seed re-run at the same depths and precisions, and we separately isolate and fix, via scale absorption, a distinct and well-understood failure mode in which wide layers are quantized fully dead at initialization. Evaluated across convolutional, detection, and transformer architectures, SuperFloat's accuracy impact is negligible for classification, small and characterized for dense localisation, and reversed, exceeding full precision, on a video transformer. We additionally realize the schema in a hardened ASIC datapath and report post-place-and-route signoff results, quantifying the area, timing, and power the exponent-free design buys in silicon.",
+      "tags": [
+        "cs.AR",
+        "cs.LG"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "SuperFloat: A Parameter-Aware Numeric Format for Efficient Deep Learning Inference",
+      "url": "https://arxiv.org/abs/2612.29673v1"
+    },
+    {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "41a2a03df9097c4512d81978",
+      "context_id": "4a569e88d6fb8a4ff0ed64be",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::COUNTEREVIDENCE",
+      "direction_title": "Cognition / memory / reverse models / representation [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "failure",
+        "limitation",
+        "representation"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 7.2917,
+      "source": "arxiv",
+      "source_context_sha256": "c575a1c4ac861a22bf154052cdcf0fb05d615bc259354150f115ea033e10572f",
+      "source_published": "2026-12-18T01:31:37Z",
+      "source_updated": "2026-12-18T01:31:37Z",
+      "summary": "Foundation models trained on PDE-governed physical systems have shown promise in predicting the evolution of fluid, thermal, and elastic fields. We investigate whether their learned representations transfer to a structurally different problem: mapping orbital chaos in the Sun--Jupiter system. Using the MEGNO chaos indicator, we construct two-dimensional maps of orbital stability over semi-major axis and eccentricity in the Jovian co-orbital region and its surroundings. Although these maps resemble continuous physical fields, each grid point is generated by an independent orbital integration rather than through local spatial coupling. We use these maps to evaluate Walrus, a pretrained continuum-dynamics foundation model, across two modes of variation: changes in orbital phase (phase-offset) and increasing integration time (temporal). \\textbf{Zero-shot prediction fails to recover the phase-dependent structure, while retaining substantial fidelity in the temporal evolution of the maps. Frozen-backbone fine-tuning does not resolve the phase-offset failure, whereas full-backbone fine-tuning yields modest, configuration-dependent improvements in temporal prediction.} These results identify a specific limitation in the transferability of the pretrained model and suggest that orbital chaos maps provide a useful benchmark for evaluating physics foundation models beyond their original training domains.",
+      "tags": [
+        "cs.LG",
+        "astro-ph.EP",
+        "nlin.CD"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "Orbital Chaos Maps as a Test of Transferability in Continuum-Dynamics Foundation Models",
+      "url": "https://arxiv.org/abs/2612.29861v1"
+    },
+    {
+      "base_direction_id": "mirror_bidirectional_provenance",
+      "candidate_id": "a8809fdadc5ee13300de74d4",
+      "context_id": "735e51824f3127ae03f99572",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "mirror_bidirectional_provenance::COUNTEREVIDENCE",
+      "direction_title": "Mirrors / bidirectionality / provenance / identifiability [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "failure",
+        "failure mode",
+        "reverse"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 7.0833,
+      "source": "arxiv",
+      "source_context_sha256": "7bd47fa4ba10aa2e6fc651e117a504bf4f272c024e01a9bda15e90dbaae17c82",
+      "source_published": "2026-12-17T21:10:36Z",
+      "source_updated": "2026-12-17T21:10:36Z",
+      "summary": "Deep neural networks are typically trained and stored using floating point representations that provide far greater dynamic range than is required for the majority of model parameters. Neural network weights are strongly concentrated around zero and lie within a narrow bounded range, which motivates numeric representations tailored to that structure rather than to general scientific computation. We introduce SuperFloat (SF), a parameter-aware numeric schema in which every member SFx pairs one sign bit with x-1 significand bits and no exponent field. We pair the schema with scale absorption, which folds a layer's quantization scale into the normalization layer feeding it so the value reaching the compute array is an exact grid point with no runtime scale multiply, unlike calibrated formats such as AWQ, GPTQ, and SmoothQuant. Under scale absorption we identify and replicate, across architecture, hardware, and token budget, a precision inversion in which coarser SF members outperform finer ones. We further show that a previously reported large-seed-spread instability in deep networks does not reproduce under a controlled, three-seed re-run at the same depths and precisions, and we separately isolate and fix, via scale absorption, a distinct and well-understood failure mode in which wide layers are quantized fully dead at initialization. Evaluated across convolutional, detection, and transformer architectures, SuperFloat's accuracy impact is negligible for classification, small and characterized for dense localisation, and reversed, exceeding full precision, on a video transformer. We additionally realize the schema in a hardened ASIC datapath and report post-place-and-route signoff results, quantifying the area, timing, and power the exponent-free design buys in silicon.",
+      "tags": [
+        "cs.AR",
+        "cs.LG"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "SuperFloat: A Parameter-Aware Numeric Format for Efficient Deep Learning Inference",
+      "url": "https://arxiv.org/abs/2612.29673v1"
+    },
+    {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "0988743c509c4952f4e998b9",
+      "context_id": "57467cdd17d9a42b46c7998c",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::COUNTEREVIDENCE",
+      "direction_title": "Cognition / memory / reverse models / representation [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "failure",
+        "memory",
+        "retrieval"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 6.9167,
+      "source": "arxiv",
+      "source_context_sha256": "501b9f40e4fe07379f0db3833102a0991344f9991b875021bb231762cd98a1f6",
+      "source_published": "2026-12-18T03:27:29Z",
+      "source_updated": "2026-12-18T03:27:29Z",
+      "summary": "Contextual safety requires vision-language models to refuse harmful requests without over-refusing their benign look-alikes. Self-reflective memory adapts this behavior by retrieving lessons from past inputs, but such guidance can break answers that are correct without memory. We term this failure maladaptive memory reuse. Paired comparisons associate these failures with cross-context retrieval and with lessons derived from failed responses. To address this, we propose SafeDarwin, a training-free framework that evolves a compact population of context-conditioned safety strategies, each explicitly defining when it applies, when it does not, and how to respond. We introduce a pairwise content judge as a label-free, decision-only fitness function whose win, tie or loss verdicts select both the final output and the surviving strategies. We further design anchored evolution, which decouples population membership from output availability. New variants are admitted only after earning net wins on subsequent inputs, while the ancestor strategy remains an elite that competes for the output even after leaving the population. Across three backbones on MM-SafetyBench++, SafeDarwin reduces the rate at which memory breaks correct memory-free answers from 8.1% to 3.4% relative to our EchoSafe runs and surpasses published defenses in average contextual correctness (94.5 vs. 87.9 for EchoSafe on Qwen2.5-VL-7B). It also leads under OCR attacks and on SIUO, and carries over to Qwen2.5-VL-32B (96.0 vs. 93.5 for our EchoSafe run). Anchored evolution improves on the ancestor-only variant in ten of twelve safety settings and never falls below it in the nine general-benchmark settings. Code: https://github.com/EvanWangZ/SafeDarwin",
+      "tags": [
+        "cs.AI"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "SafeDarwin: Anchored Evolution of Context-Conditioned Safety Memory for Vision-Language Models",
+      "url": "https://arxiv.org/abs/2612.29966v1"
+    },
+    {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "f6dd3200da64fbfafe764e39",
+      "context_id": "d1d14f05eec1ae25cd16782e",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::COUNTEREVIDENCE",
+      "direction_title": "Cognition / memory / reverse models / representation [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "representation",
+        "world model"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 6.0417,
+      "source": "arxiv",
+      "source_context_sha256": "c4360279d5615478efbfae2050ff1eca337f8b952af417289dbf0e9f139719c1",
+      "source_published": "2026-12-17T20:12:36Z",
+      "source_updated": "2026-12-17T20:12:36Z",
+      "summary": "World models are trained to predict and then used to plan. Where the task demands precision, the two objectives come apart: a model that fits its observations can still leave the planner without a route to the target. We study tasks in which objects have to be placed precisely to maximize a signal, although their positions are never observed directly and a context both displaces them and distorts every movement. For them, we introduce action-coordinates, latent representations in which actions act linearly and the target sits at the origin, and build a world model architecture on top of them that moves structure from the planner into the representation. Our theory gives conditions under which action-coordinates exist, the structure they impose, and when they can be learned from high-dimensional observations, together with a closed-form policy and conditions under which it is optimal. On challenging benchmarks of high-fidelity, visually observed tasks, action-coordinate world models outperform planner-based and gradient-based world models and confirm the assumptions of our theory.",
+      "tags": [
+        "cs.LG",
+        "cs.RO",
+        "stat.ML"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "Action-coordinate world models for precise control from offline data",
+      "url": "https://arxiv.org/abs/2612.29612v1"
+    },
+    {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "3676bda966e139b0cb0baa52",
+      "context_id": "943d23364a26b4feae6dbdfe",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::COUNTEREVIDENCE",
+      "direction_title": "Cognition / memory / reverse models / representation [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "representation",
+        "world model"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 6.0417,
+      "source": "arxiv",
+      "source_context_sha256": "905157c3ad6910ab851ba7c98e8a17b2ac127d5e6b5405638ee9514f19f0e056",
+      "source_published": "2026-12-17T23:44:36Z",
+      "source_updated": "2026-12-17T23:44:36Z",
+      "summary": "World models enable sample-efficient policy learning by allowing agents to optimize action decisions through rollouts based on physical environment representation. In the offline-to-online reinforcement learning setting, the data distribution often shifts as the policy improves, requiring the world model to continuously adapt to on-policy data. In this work, we propose DiPA-WM (Diffusion Policy Adaptation with Continual World Modeling), which addresses this tension through a factorized two-stage design, outlined as follows. In Stage 1, the world model is pretrained on offline data and a 1-step Gaussian policy is learned over imagination; and the context encoder is frozen after Stage 1 training. In Stage 2, a diffusion policy is initialized via behavior cloning and then trained further over imagination while the adapter is updated on freshly collected on-policy data. The frozen context encoder provides stationary conditioning features, mitigating representation drift; the world model adapter enables continual adaptation of the world model dynamics to the evolving policy distribution. To address possible non-stationarity, we further develop a nested two-loop adaptation for the world model and diffusion policy, facilitated by periodic updates of context encoder on a larger timescale. DiPA-WM is modular and general: it consistently improves multiple diffusion policy optimization methods across continuous locomotion, robotic manipulation, and autonomous driving benchmarks, outperforming frozen-world-model and model-free baselines without modifying any core training objectives.",
+      "tags": [
+        "cs.LG"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "DiPA-WM: Diffusion Policy Adaptation with Continual World Modeling",
+      "url": "https://arxiv.org/abs/2612.29789v1"
+    },
+    {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "6a30bcba12506c5d9e678efd",
+      "context_id": "906589ea62b7a60e7fdc0664",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::COUNTEREVIDENCE",
+      "direction_title": "Cognition / memory / reverse models / representation [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "failure",
+        "failure mode"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 5.7917,
+      "source": "arxiv",
+      "source_context_sha256": "2730c8c16964f4f18ceaec07bd29371740affc98ffbf87bdbce2f7e4199787ac",
+      "source_published": "2026-12-18T01:21:46Z",
+      "source_updated": "2026-12-18T01:21:46Z",
+      "summary": "Humanoid robots are increasingly considered for older-adult care, but their value depends on how they support everyday activities without compromising safety, personal choice, or human relationships. This study uses a focused critical literature review and two constructed scenarios to examine mobility assistance: non-contact indoor accompaniment for an older adult who walks independently (Scenario A), and a humanoid robot pushing an occupied wheelchair, along an indoor to outdoor route (Scenario B). Both are assessed through six shared dimensions: care needs and control over movement; safety, failure modes and human intervention; autonomy, consent and dignity; privacy, equity and social impact; caregiver workload and cost; and technical maturity and strength of evidence. The comparison identifies different levels of risk and readiness. Indoor accompaniment may justify a restricted, supervised study only after tracking, interruption handling, stopping behavior and access to staff have been tested. Wheelchair pushing adds coupled physical dynamics, braking constraints and potentially severe consequences if control is lost; the evidence reviewed does not establish safe unsupervised outdoor operation. Across both scenarios, successful assistance requires practical user control, acceptable alternatives, dependable recovery procedures and clear institutional accountability. We therefore recommend staged evaluation using measures of safe recovery, participation, user choice, staff workload and total service cost rather than task completion alone.",
+      "tags": [
+        "cs.RO"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "From Side-by-Side Accompaniment to Wheelchair Pushing: A Cross-Domain Risk and Autonomy Assessment of Assistive Humanoids",
+      "url": "https://arxiv.org/abs/2612.29852v1"
+    },
+    {
+      "base_direction_id": "mirror_bidirectional_provenance",
+      "candidate_id": "6a30bcba12506c5d9e678efd",
+      "context_id": "0082b7a9a0593f9ed8244b3b",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "mirror_bidirectional_provenance::COUNTEREVIDENCE",
+      "direction_title": "Mirrors / bidirectionality / provenance / identifiability [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "failure",
+        "failure mode"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 5.7917,
+      "source": "arxiv",
+      "source_context_sha256": "5664de22e6140e48bac47a1b736f8a8e98b921327f3f7982d250eb37483690e4",
+      "source_published": "2026-12-18T01:21:46Z",
+      "source_updated": "2026-12-18T01:21:46Z",
+      "summary": "Humanoid robots are increasingly considered for older-adult care, but their value depends on how they support everyday activities without compromising safety, personal choice, or human relationships. This study uses a focused critical literature review and two constructed scenarios to examine mobility assistance: non-contact indoor accompaniment for an older adult who walks independently (Scenario A), and a humanoid robot pushing an occupied wheelchair, along an indoor to outdoor route (Scenario B). Both are assessed through six shared dimensions: care needs and control over movement; safety, failure modes and human intervention; autonomy, consent and dignity; privacy, equity and social impact; caregiver workload and cost; and technical maturity and strength of evidence. The comparison identifies different levels of risk and readiness. Indoor accompaniment may justify a restricted, supervised study only after tracking, interruption handling, stopping behavior and access to staff have been tested. Wheelchair pushing adds coupled physical dynamics, braking constraints and potentially severe consequences if control is lost; the evidence reviewed does not establish safe unsupervised outdoor operation. Across both scenarios, successful assistance requires practical user control, acceptable alternatives, dependable recovery procedures and clear institutional accountability. We therefore recommend staged evaluation using measures of safe recovery, participation, user choice, staff workload and total service cost rather than task completion alone.",
+      "tags": [
+        "cs.RO"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "From Side-by-Side Accompaniment to Wheelchair Pushing: A Cross-Domain Risk and Autonomy Assessment of Assistive Humanoids",
+      "url": "https://arxiv.org/abs/2612.29852v1"
+    },
+    {
+      "base_direction_id": "mirror_bidirectional_provenance",
+      "candidate_id": "41a2a03df9097c4512d81978",
+      "context_id": "94f8c7574d760856c16c13fd",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "mirror_bidirectional_provenance::COUNTEREVIDENCE",
+      "direction_title": "Mirrors / bidirectionality / provenance / identifiability [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "failure",
+        "limitation"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 5.7083,
+      "source": "arxiv",
+      "source_context_sha256": "cd0a0bef8c1d8683d6954b0a2add0bd0bf21336cd6be7bcf365064b002d92873",
+      "source_published": "2026-12-18T01:31:37Z",
+      "source_updated": "2026-12-18T01:31:37Z",
+      "summary": "Foundation models trained on PDE-governed physical systems have shown promise in predicting the evolution of fluid, thermal, and elastic fields. We investigate whether their learned representations transfer to a structurally different problem: mapping orbital chaos in the Sun--Jupiter system. Using the MEGNO chaos indicator, we construct two-dimensional maps of orbital stability over semi-major axis and eccentricity in the Jovian co-orbital region and its surroundings. Although these maps resemble continuous physical fields, each grid point is generated by an independent orbital integration rather than through local spatial coupling. We use these maps to evaluate Walrus, a pretrained continuum-dynamics foundation model, across two modes of variation: changes in orbital phase (phase-offset) and increasing integration time (temporal). \\textbf{Zero-shot prediction fails to recover the phase-dependent structure, while retaining substantial fidelity in the temporal evolution of the maps. Frozen-backbone fine-tuning does not resolve the phase-offset failure, whereas full-backbone fine-tuning yields modest, configuration-dependent improvements in temporal prediction.} These results identify a specific limitation in the transferability of the pretrained model and suggest that orbital chaos maps provide a useful benchmark for evaluating physics foundation models beyond their original training domains.",
+      "tags": [
+        "cs.LG",
+        "astro-ph.EP",
+        "nlin.CD"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "Orbital Chaos Maps as a Test of Transferability in Continuum-Dynamics Foundation Models",
+      "url": "https://arxiv.org/abs/2612.29861v1"
+    },
+    {
+      "base_direction_id": "mirror_bidirectional_provenance",
+      "candidate_id": "131178edb323b4cf67972bf9",
+      "context_id": "41c6d965336dbbb9660e9849",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "mirror_bidirectional_provenance::CONTROL",
+      "direction_title": "Mirrors / bidirectionality / provenance / identifiability [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "ablation",
+        "baseline",
+        "benchmark",
+        "bidirectional",
+        "control"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 18.875,
+      "source": "arxiv",
+      "source_context_sha256": "878d48490f667ced4865dbe312de805ffae930f78ea0f6eb2dd584a8258b96bf",
+      "source_published": "2026-12-18T04:21:03Z",
+      "source_updated": "2026-12-18T04:21:03Z",
+      "summary": "The capability of a large language model (LLM) agent depends jointly on its policy and its harness, the executable runtime that mediates interaction with the environment. Existing work either optimizes one side or updates both, but learning still remains essentially one-sided. Co-optimization is difficult because the policy and harness control separate strategies, yet each update changes the problem faced by the other. In this paper, we cast their interaction as a common-payoff game in which each side is improved against the other's current configuration. The idealized fixed point of this coupling is a mutual best response, a Nash equilibrium of this game. We therefore introduce DuetHarness, which implements this coupling by alternating learned updates analogous to approximate best-response steps. With the policy frozen, the editor learns to revise the harness from rollout feedback; with the harness fixed, the policy adapts to it by training against both the current and historical harnesses. Across three agent benchmarks with Qwen3.5-9B, DuetHarness consistently outperforms the corresponding vanilla agent and strong baselines. Ablations show that these gains rely on the alternating co-optimization rather than simply optimizing both sides. Our code is available at https://github.com/wxxv/DuetHarness.",
+      "tags": [
+        "cs.AI"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "DuetHarness: Bidirectional Policy-Harness Co-Optimization for LLM Agents",
+      "url": "https://arxiv.org/abs/2612.30014v1"
+    },
+    {
+      "base_direction_id": "mirror_bidirectional_provenance",
+      "candidate_id": "0dee0c531cdd6b2f3b39ed3f",
+      "context_id": "303779d5dfc8728dd8ca700c",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "mirror_bidirectional_provenance::CONTROL",
+      "direction_title": "Mirrors / bidirectionality / provenance / identifiability [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "baseline",
+        "benchmark",
+        "provenance",
+        "replication"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 17.5833,
+      "source": "zenodo",
+      "source_context_sha256": "441aef480e3f1952a604614c44f6f489d9f497b5b4949fd9043d03df3b27ad67",
+      "source_published": "2026-12-20",
+      "source_updated": "",
+      "summary": "This dataset accompanies Maribly: Mapping maritime cyber threat intelligence to component-based threat models of autonomous ships. It contains twelve reports selected to illustrate the comparison rules, stored extractions, a reference vessel architecture, two versions of the threat model, versioned catalogs and reference results. The examples cover an lwIP networking advisory, an EseeCloud camera advisory and a study of maritime GPS spoofing. The archive includes an offline comparison program and a verification script. Users can repeat the change to the navigation receiver, compare four cross-catalog matching modes and examine the effect of confidence thresholds. The file benchmark.json contains the 20 timing observations and the results of 50 input permutations for Maribly 1.1.0, commit 94ab7157cc982a88108681bd70aa4335f6e175f4. The README gives the commands for each comparison. The reference architecture and baseline are adapted from the PASTA replication package (10.5281/zenodo.23159723). The archive documents provenance, modifications and terms of reuse for each source. Third-party material retains its original terms.",
+      "tags": [
+        "Maritime cybersecurity",
+        "Cyber threat intelligence",
+        "Threat modeling",
+        "Autonomous ships",
+        "Reproducibility"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "Maribly: Reproducibility dataset for mapping maritime cyber threat intelligence to ship components",
+      "url": "https://zenodo.org/records/25367749"
+    },
+    {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "3676bda966e139b0cb0baa52",
+      "context_id": "a45d550a4b9bd1c1507068e0",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::CONTROL",
+      "direction_title": "Cognition / memory / reverse models / representation [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "baseline",
+        "benchmark",
+        "representation",
+        "world model"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 14.75,
+      "source": "arxiv",
+      "source_context_sha256": "5330dbc81639efee3bdbb4570d1d73a0611fc36f1e45cfc6b012ce46401c6fa3",
+      "source_published": "2026-12-17T23:44:36Z",
+      "source_updated": "2026-12-17T23:44:36Z",
+      "summary": "World models enable sample-efficient policy learning by allowing agents to optimize action decisions through rollouts based on physical environment representation. In the offline-to-online reinforcement learning setting, the data distribution often shifts as the policy improves, requiring the world model to continuously adapt to on-policy data. In this work, we propose DiPA-WM (Diffusion Policy Adaptation with Continual World Modeling), which addresses this tension through a factorized two-stage design, outlined as follows. In Stage 1, the world model is pretrained on offline data and a 1-step Gaussian policy is learned over imagination; and the context encoder is frozen after Stage 1 training. In Stage 2, a diffusion policy is initialized via behavior cloning and then trained further over imagination while the adapter is updated on freshly collected on-policy data. The frozen context encoder provides stationary conditioning features, mitigating representation drift; the world model adapter enables continual adaptation of the world model dynamics to the evolving policy distribution. To address possible non-stationarity, we further develop a nested two-loop adaptation for the world model and diffusion policy, facilitated by periodic updates of context encoder on a larger timescale. DiPA-WM is modular and general: it consistently improves multiple diffusion policy optimization methods across continuous locomotion, robotic manipulation, and autonomous driving benchmarks, outperforming frozen-world-model and model-free baselines without modifying any core training objectives.",
+      "tags": [
+        "cs.LG"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "DiPA-WM: Diffusion Policy Adaptation with Continual World Modeling",
+      "url": "https://arxiv.org/abs/2612.29789v1"
+    },
+    {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "f6dd3200da64fbfafe764e39",
+      "context_id": "06a53862fac22ad397a47ae9",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::CONTROL",
+      "direction_title": "Cognition / memory / reverse models / representation [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "benchmark",
+        "control",
+        "representation",
+        "world model"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 14.7083,
+      "source": "arxiv",
+      "source_context_sha256": "6cef073b2f7e18abbe77e9fa4aa25f85e4b76a3a3e4a8a35f1844f9227586357",
+      "source_published": "2026-12-17T20:12:36Z",
+      "source_updated": "2026-12-17T20:12:36Z",
+      "summary": "World models are trained to predict and then used to plan. Where the task demands precision, the two objectives come apart: a model that fits its observations can still leave the planner without a route to the target. We study tasks in which objects have to be placed precisely to maximize a signal, although their positions are never observed directly and a context both displaces them and distorts every movement. For them, we introduce action-coordinates, latent representations in which actions act linearly and the target sits at the origin, and build a world model architecture on top of them that moves structure from the planner into the representation. Our theory gives conditions under which action-coordinates exist, the structure they impose, and when they can be learned from high-dimensional observations, together with a closed-form policy and conditions under which it is optimal. On challenging benchmarks of high-fidelity, visually observed tasks, action-coordinate world models outperform planner-based and gradient-based world models and confirm the assumptions of our theory.",
+      "tags": [
+        "cs.LG",
+        "cs.RO",
+        "stat.ML"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "Action-coordinate world models for precise control from offline data",
+      "url": "https://arxiv.org/abs/2612.29612v1"
+    },
+    {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "131178edb323b4cf67972bf9",
+      "context_id": "210233e4b6ed38f0981190dc",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::CONTROL",
+      "direction_title": "Cognition / memory / reverse models / representation [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "ablation",
+        "baseline",
+        "benchmark",
+        "control"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 14.3333,
+      "source": "arxiv",
+      "source_context_sha256": "8a907b3dcd0570af6d5abdf11a94afa90872a4f638b106ac1bd8e4a888410e39",
+      "source_published": "2026-12-18T04:21:03Z",
+      "source_updated": "2026-12-18T04:21:03Z",
+      "summary": "The capability of a large language model (LLM) agent depends jointly on its policy and its harness, the executable runtime that mediates interaction with the environment. Existing work either optimizes one side or updates both, but learning still remains essentially one-sided. Co-optimization is difficult because the policy and harness control separate strategies, yet each update changes the problem faced by the other. In this paper, we cast their interaction as a common-payoff game in which each side is improved against the other's current configuration. The idealized fixed point of this coupling is a mutual best response, a Nash equilibrium of this game. We therefore introduce DuetHarness, which implements this coupling by alternating learned updates analogous to approximate best-response steps. With the policy frozen, the editor learns to revise the harness from rollout feedback; with the harness fixed, the policy adapts to it by training against both the current and historical harnesses. Across three agent benchmarks with Qwen3.5-9B, DuetHarness consistently outperforms the corresponding vanilla agent and strong baselines. Ablations show that these gains rely on the alternating co-optimization rather than simply optimizing both sides. Our code is available at https://github.com/wxxv/DuetHarness.",
+      "tags": [
+        "cs.AI"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "DuetHarness: Bidirectional Policy-Harness Co-Optimization for LLM Agents",
+      "url": "https://arxiv.org/abs/2612.30014v1"
+    },
+    {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "7e86e80c5ebf6479d1a5da92",
+      "context_id": "9bff320db3ac1e51cae288f7",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::CONTROL",
+      "direction_title": "Cognition / memory / reverse models / representation [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "baseline",
+        "benchmark",
+        "world model"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 13.1667,
+      "source": "arxiv",
+      "source_context_sha256": "65c939d4aa6cf6a1a0415ef227a1af8c02acbf6585d1bf8e123ac33f19f22e02",
+      "source_published": "2026-12-17T22:27:41Z",
+      "source_updated": "2026-12-17T22:27:41Z",
+      "summary": "JEPA world models combined with test-time trajectory optimization have recently achieved strong results on tasks conditioned on a single goal image. However, most of these results assume fully observable environments, and their adaptation to first-person navigation raises specific challenges. In this study, we introduce PADoom, a benchmark built on ViZDoom where the same environments and trajectories can be observed either from a fully observable top-down view or from a first-person view. We show that perceptual aliasing, where different locations produce nearly identical observations, requires combining visual and spatial information, and that the spatial signal must avoid absolute position encoding to generalize across maps. Based on these findings, we propose JEPath, a new JEPA world model that jointly predicts future visual features and ego-motion from observations and actions. Unlike models that predict absolute position, JEPath predicts motion and integrates it along candidate paths. The planner scores paths by distance to the goal rather than visual similarity, while still relying on vision to handle navigation-relevant scene structure such as obstacles. On PADoom, JEPath outperforms recent world models and goal-conditioned policies for first-person navigation. It also generalizes substantially better to unseen maps, where competing methods experience a pronounced performance drop. With the same recipe, JEPath also outperforms the world-model baselines in DMLab mazes and on long-horizon navigation in photorealistic ProcTHOR environments. Code, data, and checkpoints are available at https://github.com/LounesMD/JEPath",
+      "tags": [
+        "cs.CV",
+        "cs.AI",
+        "cs.LG"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "JEPath: a world model for first-person navigation",
+      "url": "https://arxiv.org/abs/2612.29746v1"
+    },
+    {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "0dee0c531cdd6b2f3b39ed3f",
+      "context_id": "6db5a03833affa0aa5fef2df",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::CONTROL",
+      "direction_title": "Cognition / memory / reverse models / representation [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "baseline",
+        "benchmark",
+        "replication"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 13.1667,
+      "source": "zenodo",
+      "source_context_sha256": "6450f2d0d5b2fdc513afadd54e613fd59b44619d07cc79c7cedc782ba9d90e8f",
+      "source_published": "2026-12-20",
+      "source_updated": "",
+      "summary": "This dataset accompanies Maribly: Mapping maritime cyber threat intelligence to component-based threat models of autonomous ships. It contains twelve reports selected to illustrate the comparison rules, stored extractions, a reference vessel architecture, two versions of the threat model, versioned catalogs and reference results. The examples cover an lwIP networking advisory, an EseeCloud camera advisory and a study of maritime GPS spoofing. The archive includes an offline comparison program and a verification script. Users can repeat the change to the navigation receiver, compare four cross-catalog matching modes and examine the effect of confidence thresholds. The file benchmark.json contains the 20 timing observations and the results of 50 input permutations for Maribly 1.1.0, commit 94ab7157cc982a88108681bd70aa4335f6e175f4. The README gives the commands for each comparison. The reference architecture and baseline are adapted from the PASTA replication package (10.5281/zenodo.23159723). The archive documents provenance, modifications and terms of reuse for each source. Third-party material retains its original terms.",
+      "tags": [
+        "Maritime cybersecurity",
+        "Cyber threat intelligence",
+        "Threat modeling",
+        "Autonomous ships",
+        "Reproducibility"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "Maribly: Reproducibility dataset for mapping maritime cyber threat intelligence to ship components",
+      "url": "https://zenodo.org/records/25367749"
+    },
+    {
+      "base_direction_id": "mirror_bidirectional_provenance",
+      "candidate_id": "3a22a218437aa07530418e7a",
+      "context_id": "9ed7cccdaf42735452cd58d4",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "mirror_bidirectional_provenance::CONTROL",
+      "direction_title": "Mirrors / bidirectionality / provenance / identifiability [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "benchmark",
+        "control",
+        "provenance"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 13.0833,
+      "source": "zenodo",
+      "source_context_sha256": "0dff7b3102880d804c41bb44533016910341d645615355bed345580d8ed4f29b",
+      "source_published": "2026-12-21",
+      "source_updated": "",
+      "summary": "Reproducibility review artifact accompanying the RESS manuscript 'Service Resilience Trade-Offs in Deadline-Constrained Regional Road--Rail Transport under Conditional Disruptions' (Kim, Kim, Lee, and Kim). This is a public-data-based conditional simulation study for decision support (final_study_ready=false); it is not a field movement plan and no deployment rule is claimed. Disruption cases are named stress conditions; occurrence probabilities are not estimated. The archive contains the simulator source code, road-network extraction scripts, seed-lock manifests with SHA-256 digests, per-seed replay ledgers and checkpoints, benchmark suites, and tests needed to inspect every headline number in the manuscript and supplement. The raw national shapefile archive and derived multi-hundred-MB graph files are omitted; the included extraction scripts and SHA-256 provenance manifests document how to rebuild them from the official public release. Dependencies are pinned exactly (Python 3.12.10 environment; see requirements.txt inside the archive). Authors: Hyunjun Kim (Korea Military Academy and KAIST), Sion Kim (Imperial College London), Jae Woo Lee (Korea Military Academy and CHA University), Hyunho Kim (Korea Military Academy, corresponding author). Licensing: software under the MIT License; data and outputs under CC BY 4.0 (see license notices inside the archive); upstream public inputs and third-party dependencies retain their own licenses. Sion Kim's present address is PricewaterhouseCoopers LLP, 1 Embankment Place, London WC2N 6RH, U.K. The final archive contains 374 files, 12,494,580 bytes, SHA-256 d69422fc7941dfdac31a609c1a06e7174155f8b9b21b67ff7d988926eaf57061 and 123,620 replay-backed episodes (105,600 core + 18,020 companion). v2.0.4 adds donor-MILP deadline-aware rescue [123,620 total episodes: 105,600 core + 18,020 companion], per-episode reliability ledger [105,600 rows] + restoration fixture, integer-exact clustered inference verifier [115/115], S14 operands, and guarded standalone unit tests [26 ran, OK]; final_study_ready=false; MIT code / CC BY 4.0 data outputs.",
+      "tags": [
+        "Multimodal transport resilience",
+        "Rail-bus disruption recovery",
+        "Conditional stress testing",
+        "Deadline mission reliability",
+        "Model predictive control",
+        "Corridor fleet equity"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "Reproducibility review artifact for Service Resilience Trade-Offs in Deadline-Constrained Regional Road--Rail Transport under Conditional Disruptions",
+      "url": "https://zenodo.org/records/25464447"
+    },
+    {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "d1c39e61fbc5539fe0f63793",
+      "context_id": "3179fff3b3a2b8478510fe4f",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::CONTROL",
+      "direction_title": "Cognition / memory / reverse models / representation [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "benchmark",
+        "control",
+        "representation"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 10.25,
+      "source": "arxiv",
+      "source_context_sha256": "36c1566a16004e31021e08e8c5f033dbe24015a196633b67d8e9016c210dafee",
+      "source_published": "2026-12-18T03:14:46Z",
+      "source_updated": "2026-12-18T03:14:46Z",
+      "summary": "Machine unlearning aims to remove the influence of specific training data from a deployed model. Existing benchmarks introduce the forget set through a brief fine-tuning stage after pretraining, so they primarily evaluate the removal of recently acquired knowledge. In practice, however, deletion requests may concern data encountered during pretraining itself. Whether these two settings are equally difficult remains poorly understood. We study how the stage at which knowledge is acquired affects its subsequent removal. We hypothesize that data introduced earlier and maintained during training can become more strongly integrated with representations that are subsequently reused, whereas data introduced later may induce more localized changes. We theoretically analyze this training-history effect, first characterizing how forget-set influence accumulates along the optimization trajectory and then showing, in a two-layer linear model, that earlier introduction of the forget data leads to greater parameter displacement from the retain-only solution through shared feature directions. We further establish a monotonic ordering in function-space discrepancy and a stage-dependent lower bound on geometric unlearning cost. To test this hypothesis, we train language models from scratch while controlling when the forget set is introduced. Across different models, unlearning methods, and evaluation metrics, we find that knowledge maintained from earlier stages of pretraining is consistently more difficult to remove than the same knowledge introduced later. These results show that two models can fit the same forget data similarly yet differ substantially in how that knowledge is represented in their parameters and how readily it can subsequently be removed, depending on when the data entered training.",
+      "tags": [
+        "cs.LG"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "Early Memories Don't Fade Easily: On the Difficulty of Unlearning Pretraining Knowledge",
+      "url": "https://arxiv.org/abs/2612.29954v1"
+    },
+    {
+      "base_direction_id": "mirror_bidirectional_provenance",
+      "candidate_id": "92d82feb529aeee51e40e0be",
+      "context_id": "de90df811128a3a4c6439236",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "mirror_bidirectional_provenance::CONTROL",
+      "direction_title": "Mirrors / bidirectionality / provenance / identifiability [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "baseline",
+        "benchmark",
+        "calibration"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 10.1667,
+      "source": "zenodo",
+      "source_context_sha256": "17bd9378daf9fd63b417ef0298a1e2f8b8c2dd971de4548d5f8454d29eee0e8c",
+      "source_published": "2026",
+      "source_updated": "",
+      "summary": "VIS&ndash;SWIR Hyperspectral Imaging Dataset for Food Inspection Overview This dataset provides 55 hyperspectral cubes of 10 food types covering the visible to short-wave infrared range (400&ndash;1700 nm). It is intended as a benchmark resource for food quality inspection and supports four inspection scenarios within a single, consistently acquired and calibrated collection: 1. Foreign-object contamination detection &ndash; food samples with 8 reference foreign objects: hair, black polyethylene, transparent polyethylene, glass, ant, stink bug, stone and ceramsite. 2. Moisture analysis &ndash; 16 individually characterized rice sub-samples with reference moisture content. 3. Component classification &ndash; spare ribs (fat / lean meat) and walnut. 4. Freshness monitoring &ndash; avocado time series acquired on Days 0, 2, 4, 6 and 8 after purchase (20 cubes). Acquisition All cubes were acquired with an AVALDATA ABA-013VIR wavelength-scanning area camera equipped with a Sony IMX990 InGaAs image sensor (1280 &times; 1024 pixels, 5 &micro;m pixel pitch). Each cube contains [N] spectral bands at [X] nm sampling. [One sentence on illumination and on the white/dark reference calibration used to convert to reflectance.] Contents - [cubes/] &ndash; hyperspectral cubes in HDF5 format ([reflectance / raw + references]). - samples_master.csv, objects_master.csv [and others] &ndash; sample-level and object-level metadata, including inspection scenario, food type, acquisition day and reference values. - [ROI / annotation files] &ndash; region-of-interest labels for the ROI-eligible samples. - [scripts/] &ndash; Python example scripts for loading the data and running baseline analyses (PLSR, PLS-DA, Random Forest, PCA/t-SNE). - README.md &ndash; full description of the file structure, variable definitions and unit conventions. Usage notes - The recommended analysis range is 450&ndash;1650 nm; bands near both ends of the 400&ndash;1700 nm range have lower signal-to-noise ratio. - The variable moisture_wb_percent is stored as a decimal fraction (wet basis); multiply by 100 to obtain percent. - Objects flagged ignore=TRUE in the metadata should be excluded from analysis. - The example scripts are illustrative per-sample analyses and are not intended to reproduce every figure reported in the accompanying paper.",
+      "tags": [],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "FoodVSWIR-HSI: A Visible-to-Short-Wave Infrared Hyperspectral Imaging Dataset for Multi-Task Food Inspection",
+      "url": "https://zenodo.org/records/23094263"
+    },
+    {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "92d82feb529aeee51e40e0be",
+      "context_id": "5cfdf8bd09838fd795034e14",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::CONTROL",
+      "direction_title": "Cognition / memory / reverse models / representation [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "baseline",
+        "benchmark",
+        "calibration"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 10.1667,
+      "source": "zenodo",
+      "source_context_sha256": "60e8d282fbd5bb38bc6cd7ddeb0606785e2235095a8a19446f71cdf66f76b3ce",
+      "source_published": "2026",
+      "source_updated": "",
+      "summary": "VIS&ndash;SWIR Hyperspectral Imaging Dataset for Food Inspection Overview This dataset provides 55 hyperspectral cubes of 10 food types covering the visible to short-wave infrared range (400&ndash;1700 nm). It is intended as a benchmark resource for food quality inspection and supports four inspection scenarios within a single, consistently acquired and calibrated collection: 1. Foreign-object contamination detection &ndash; food samples with 8 reference foreign objects: hair, black polyethylene, transparent polyethylene, glass, ant, stink bug, stone and ceramsite. 2. Moisture analysis &ndash; 16 individually characterized rice sub-samples with reference moisture content. 3. Component classification &ndash; spare ribs (fat / lean meat) and walnut. 4. Freshness monitoring &ndash; avocado time series acquired on Days 0, 2, 4, 6 and 8 after purchase (20 cubes). Acquisition All cubes were acquired with an AVALDATA ABA-013VIR wavelength-scanning area camera equipped with a Sony IMX990 InGaAs image sensor (1280 &times; 1024 pixels, 5 &micro;m pixel pitch). Each cube contains [N] spectral bands at [X] nm sampling. [One sentence on illumination and on the white/dark reference calibration used to convert to reflectance.] Contents - [cubes/] &ndash; hyperspectral cubes in HDF5 format ([reflectance / raw + references]). - samples_master.csv, objects_master.csv [and others] &ndash; sample-level and object-level metadata, including inspection scenario, food type, acquisition day and reference values. - [ROI / annotation files] &ndash; region-of-interest labels for the ROI-eligible samples. - [scripts/] &ndash; Python example scripts for loading the data and running baseline analyses (PLSR, PLS-DA, Random Forest, PCA/t-SNE). - README.md &ndash; full description of the file structure, variable definitions and unit conventions. Usage notes - The recommended analysis range is 450&ndash;1650 nm; bands near both ends of the 400&ndash;1700 nm range have lower signal-to-noise ratio. - The variable moisture_wb_percent is stored as a decimal fraction (wet basis); multiply by 100 to obtain percent. - Objects flagged ignore=TRUE in the metadata should be excluded from analysis. - The example scripts are illustrative per-sample analyses and are not intended to reproduce every figure reported in the accompanying paper.",
+      "tags": [],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "FoodVSWIR-HSI: A Visible-to-Short-Wave Infrared Hyperspectral Imaging Dataset for Multi-Task Food Inspection",
+      "url": "https://zenodo.org/records/23094263"
+    },
+    {
+      "base_direction_id": "mirror_bidirectional_provenance",
+      "candidate_id": "4a953b853e4f6efa33b8eef3",
+      "context_id": "fad135b4b456f6290f727652",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "mirror_bidirectional_provenance::CONTROL",
+      "direction_title": "Mirrors / bidirectionality / provenance / identifiability [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "ablation",
+        "baseline",
+        "control"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 9.9583,
+      "source": "arxiv",
+      "source_context_sha256": "3824ffb90baef651000d40b00a6181d12d68f4419c7d8a6326edb5de3c0f57d9",
+      "source_published": "2026-12-18T03:11:39Z",
+      "source_updated": "2026-12-18T03:11:39Z",
+      "summary": "Forecasting single-cell populations beyond the observed time horizon is challenging because cellular states and regulatory programs can transition into unseen regimes, particularly during iPSC differentiation, while observations are limited to heterogeneous, unpaired population snapshots. We identify a fundamental conditioning bottleneck: although modern generative models can represent complex transcriptional distributions, they require reliable future biological conditions for accurate long-horizon forecasting. To address this challenge, we introduce MeCoGen (Mechanistically Conditioned Generation), a mechanistic-data-driven hybrid framework for single-cell forecasting. MeCoGen uses a stochastic mechanistic model informed by core regulatory genes and interactions to predict a biologically structured future state capturing regulatory dynamics and developmental progression. This state conditions a generative model that synthesizes future high-dimensional transcriptomic profiles. To capture the sparse and stochastic nature of single-cell expression, the generator separately learns gene occurrence and expression magnitude using discrete diffusion and conditional flow matching, respectively. We evaluate MeCoGen on three temporal single-cell systems spanning differentiation and cellular reprogramming. MeCoGen consistently outperforms recent temporal forecasting baselines, while controlled conditioning experiments demonstrate that mechanistically predicted future states substantially improve long-horizon predictions over purely data-driven extrapolation. Ablation studies further demonstrate the importance of biologically grounded regulatory interactions and state-dependent developmental dynamics, as well as the complementary roles of occurrence and positive-expression magnitude modeling in preserving distributional and gene-wise fidelity.",
+      "tags": [
+        "q-bio.GN"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "MeCoGen: Mechanistically Conditioned Generative Forecasting of Single-Cell Dynamics",
+      "url": "https://arxiv.org/abs/2612.29944v1"
+    },
+    {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "4a953b853e4f6efa33b8eef3",
+      "context_id": "d1f3d672c0d4c1096e768933",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::CONTROL",
+      "direction_title": "Cognition / memory / reverse models / representation [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "ablation",
+        "baseline",
+        "control"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 9.9583,
+      "source": "arxiv",
+      "source_context_sha256": "1d5633564389bf5e27c8f8c500ef3e1c284bb2e370f50355b565546a0eed85e1",
+      "source_published": "2026-12-18T03:11:39Z",
+      "source_updated": "2026-12-18T03:11:39Z",
+      "summary": "Forecasting single-cell populations beyond the observed time horizon is challenging because cellular states and regulatory programs can transition into unseen regimes, particularly during iPSC differentiation, while observations are limited to heterogeneous, unpaired population snapshots. We identify a fundamental conditioning bottleneck: although modern generative models can represent complex transcriptional distributions, they require reliable future biological conditions for accurate long-horizon forecasting. To address this challenge, we introduce MeCoGen (Mechanistically Conditioned Generation), a mechanistic-data-driven hybrid framework for single-cell forecasting. MeCoGen uses a stochastic mechanistic model informed by core regulatory genes and interactions to predict a biologically structured future state capturing regulatory dynamics and developmental progression. This state conditions a generative model that synthesizes future high-dimensional transcriptomic profiles. To capture the sparse and stochastic nature of single-cell expression, the generator separately learns gene occurrence and expression magnitude using discrete diffusion and conditional flow matching, respectively. We evaluate MeCoGen on three temporal single-cell systems spanning differentiation and cellular reprogramming. MeCoGen consistently outperforms recent temporal forecasting baselines, while controlled conditioning experiments demonstrate that mechanistically predicted future states substantially improve long-horizon predictions over purely data-driven extrapolation. Ablation studies further demonstrate the importance of biologically grounded regulatory interactions and state-dependent developmental dynamics, as well as the complementary roles of occurrence and positive-expression magnitude modeling in preserving distributional and gene-wise fidelity.",
+      "tags": [
+        "q-bio.GN"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "MeCoGen: Mechanistically Conditioned Generative Forecasting of Single-Cell Dynamics",
+      "url": "https://arxiv.org/abs/2612.29944v1"
+    },
+    {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "58c9b0edc7f3bd572084d554",
+      "context_id": "868d89dd3cb7ac3096b7ef67",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::CONTROL",
+      "direction_title": "Cognition / memory / reverse models / representation [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "baseline",
+        "control",
+        "memory"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 9.875,
+      "source": "zenodo",
+      "source_context_sha256": "5a6c5ddcfe4347af0fee86a610ca8e9fd89902c487de48563deed311b22e342e",
+      "source_published": "2026-11-08",
+      "source_updated": "",
+      "summary": "Generating symphonic music requires simultaneously managing high-level structural form and dense, multi-track orchestration, yet existing symbolic models often struggle with a \"complexity-control imbalance\" between scalability and steerability. We present SymphonyGen, a 3D hierarchical framework for contemporary orchestral generation, whose cascading decoders decompose the bar, track, and event axes, keeping decoding memory far below flat token streams and enabling conditioning at every structural level. A beat-quantized multi-pitch harmony skeleton, which may be user-written, analyzed, or model-generated, provides \"short-score\" conditioning, enabling outline control while producing orchestral textures. The model is refined with reinforcement learning against a cross-modal acoustic reward from CLaMP 3 audio embeddings, and a dissonance-averse sampling algorithm suppresses unintended tonal clashes during inference. Objective evaluations show that both post-training mechanisms reduce dissonance while maintaining independent melodic metrics, and in subjective tests SymphonyGen is rated above baseline systems in quality and preference, significantly so among general listeners.",
+      "tags": [],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "SymphonyGen: 3D Hierarchical Orchestral Generation with Controllable Harmony Skeleton",
+      "url": "https://zenodo.org/records/25466459"
+    },
+    {
+      "base_direction_id": "mirror_bidirectional_provenance",
+      "candidate_id": "ab1328dbeafe75f9de4d15b7",
+      "context_id": "0afb9ee69895ef4a9815a576",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "mirror_bidirectional_provenance::CONTROL",
+      "direction_title": "Mirrors / bidirectionality / provenance / identifiability [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "identifiability",
+        "provenance"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 9.0417,
+      "source": "zenodo",
+      "source_context_sha256": "a5593e4c5fd186787fb5341e8a65b7f08019d870e2288832d9a965da5b4b99cf",
+      "source_published": "2026-12-21",
+      "source_updated": "",
+      "summary": "Version 1.0.0 of the public reproducibility archive for the theoretical and synthetic study Finite-pulse diffusion inference from area-averaged adsorption on periodic surfaces, by Javad Alizargar. The archive is the exact ZIP snapshot of the public GitHub v1.0.0 tag. It contains forward and inverse Python implementations, independent verification, saved synthetic numerical data and fit-level diagnostics, scientific figures, a budget-aware experiment-design extension, and normalized literature-search metadata with provenance. Scientific calculations require no API credentials. All new results are theoretical or synthetic. No new experimental adsorption measurements or material-specific diffusion coefficient estimates are reported. The associated manuscript remains a working draft; this software release does not imply journal acceptance or peer review. Manuscript drafts and private working records are excluded. Code: MIT License. Original synthetic data, figures, and documentation: Creative Commons Attribution 4.0. Third-party bibliographic metadata retain their source attribution and applicable source terms. This is a separate output from the earlier spatial-resolution study archived at 10.5281/zenodo.25222773.",
+      "tags": [
+        "surface diffusion",
+        "adsorption",
+        "moire",
+        "pump-probe",
+        "identifiability",
+        "experimental design",
+        "synthetic data"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "Finite-pulse diffusion inference from area-averaged adsorption on periodic surfaces: data and reproduction code",
+      "url": "https://zenodo.org/records/25468951"
+    },
+    {
+      "base_direction_id": "mirror_bidirectional_provenance",
+      "candidate_id": "282c895114bacdd73bd23201",
+      "context_id": "6e0eb389046c8e751e126d59",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "mirror_bidirectional_provenance::CONTROL",
+      "direction_title": "Mirrors / bidirectionality / provenance / identifiability [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "benchmark",
+        "inverse problem"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 9.0,
+      "source": "arxiv",
+      "source_context_sha256": "ccff1cab718c13f17aae3c2c5f5d3c960408a2a36e0aa10fdb206e2c08c13000",
+      "source_published": "2026-12-18T01:05:27Z",
+      "source_updated": "2026-12-18T01:05:27Z",
+      "summary": "Physics-constrained generative modeling aims to generate realistic physical fields that are both distributionally accurate and physically consistent, with applications to inverse problems, conditional generation, and scientific simulation. Yet these two requirements can impose competing objectives: existing methods typically balance generative and physical losses during training or correct samples at inference, leading to trade-offs among fidelity, consistency, and computational cost. We introduce Physics-Aligned Finite Maps (PAFM), which instead factorizes target construction into distributional progression in free coordinates and physics-based completion. At every step, the sample is advanced toward the data distribution in free physical coordinates, while known physics completes this state into a feasible full field. The two objectives are therefore compatible at each teacher next-state, which serves as both the endpoint of the current transition and the starting point of the next. Physics-constrained generation is thus recast as a sequence of finite next-state predictions with sample-wise compatible teacher targets. We instantiate the prior-to-data sequence with a coarse-to-fine heat bridge, and further distill offline physical completion into a lightweight transition recovery network to suppress rollout drift without physical solves between learned transitions. Across three benchmarks, PAFM achieves low physical residuals, competitive distributional fidelity, and millisecond-scale inference, providing an effective framework for physics-constrained scientific generation.",
+      "tags": [
+        "cs.AI"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "Physics-aligned finite maps: Recasting physics-constrained generation as next-state prediction",
+      "url": "https://arxiv.org/abs/2612.29840v1"
+    },
+    {
+      "base_direction_id": "mirror_bidirectional_provenance",
+      "candidate_id": "3394d01abd55a2e1327a2c55",
+      "context_id": "a4734372a14f26d02dd40a56",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "mirror_bidirectional_provenance::CONTROL",
+      "direction_title": "Mirrors / bidirectionality / provenance / identifiability [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "baseline",
+        "bidirectional"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 8.875,
+      "source": "arxiv",
+      "source_context_sha256": "89366b182be7e44025879cf6620f4dc1e2c586b73bd41f1c2c94410983189773",
+      "source_published": "2026-12-18T03:33:24Z",
+      "source_updated": "2026-12-18T03:33:24Z",
+      "summary": "Actions are not merely conditions of a world model; they are part of the world being modeled. Today's latent world models learn a single mapping: given the current frame and an action, predict the next frame. Inferring the action behind a transition then needs a separate inverse dynamics model, and planning needs a policy head or thousands of sampled rollouts. We introduce the Video-Action Joint Predictor (VAJP), which writes a trajectory as one interleaved sequence of frames and actions and trains a single bidirectional Transformer to fill in whatever is masked. Masking the future gives forward prediction, masking the actions gives action inference, and keeping only the start and the goal gives planning: one model, different masks. Planning thus becomes masked inference rather than search. Naive joint training, however, collapses into action blindness: the model predicts frames accurately while its predictions become insensitive to the actions. We identify two causes of this collapse and eliminate both with block-span masking and visual-only regularization. The resulting 1.15M model plans in a single 1.8 ms forward pass without CEM, and this search-free plan already beats the CEM planners of matched and larger baselines on 3D Cube (76-78% vs. at most 66%) and on a Navier-Stokes fluid task (98% vs. 74%); when more accuracy is needed, the same plan warm-starts CEM. Overall, VAJP beats a matched forward-only predictor on three of four core domains and outperforms the 17x larger DINO-WM by 11% on average. It reaches 94% under a moving camera and 100% under brightness and noise shifts, and, trained from raw pixels with the same ViT-Tiny encoder as LeWM at less than half its size, beats LeWM on both tested domains.",
+      "tags": [
+        "cs.CV",
+        "cs.AI"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "Masked Video-Action Prediction",
+      "url": "https://arxiv.org/abs/2612.29977v1"
+    },
+    {
+      "base_direction_id": "mirror_bidirectional_provenance",
+      "candidate_id": "be1ac51a6cbbf2519c489f52",
+      "context_id": "6ba7de6858f47bcdcd2fdb19",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "mirror_bidirectional_provenance::CONTROL",
+      "direction_title": "Mirrors / bidirectionality / provenance / identifiability [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "provenance",
+        "replication"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 8.875,
+      "source": "zenodo",
+      "source_context_sha256": "53e18b35ebdd56549dbd44587de9f5cbbfbaf38ad29e79ba1b9c3f2d3e591b70",
+      "source_published": "2026-12-20",
+      "source_updated": "",
+      "summary": "Replication package for The Persistence of Taxonomic Entailments in Evolving Biomedical Ontologies. Version 2 rebuilds the study on every official release of nine OBO ontologies (698 releases of SO, PATO, HP, DOID, CL, ENVO, OBA, UBERON and MONDO; 872,217 incident entailments) and analyses 250 Gene Ontology releases separately. It contains the release lists with their provenance, the entailment survival corpora, the extraction and analysis code, all result tables and figures, the HPO annotation file and both code sets of the qualitative sample. The commit-sampled corpus of version 0.1 (311 snapshots of eight ontologies) is retained for the sensitivity analyses. code/verify_revision.py recomputes the corpus-level results and checks the manuscript against the released outputs (71 checks).",
+      "tags": [],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "Replication package for The Persistence of Taxonomic Entailments in Evolving Biomedical Ontologies",
+      "url": "https://zenodo.org/records/25461309"
+    },
+    {
+      "base_direction_id": "mirror_bidirectional_provenance",
+      "candidate_id": "e17157c5540d68a94441a491",
+      "context_id": "fcf85af0f883011f3f6453f6",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "mirror_bidirectional_provenance::CONTROL",
+      "direction_title": "Mirrors / bidirectionality / provenance / identifiability [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "benchmark",
+        "replication"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 8.8333,
+      "source": "zenodo",
+      "source_context_sha256": "9f2ccb174ac61d54de2ff96d2eb62db96d8334d4faad5d491b8c94ff32b385cf",
+      "source_published": "2026-11-28",
+      "source_updated": "",
+      "summary": "Data, scripts and results of the correctness study (RQ1) and the performance study (RQ2) of flamapy, a Python tool and framework for the automated analysis of feature models, run on the 1,538 analysable UVL models of UVLHub (bulk download of 13 March 2026) with the flamapy 2.9.0 release. It also contains the download and repository data of the adoption analysis. RQ1, correctness: the FaMa test suite (86 cases), an exhaustive oracle over 1,047 models, differential testing of six tools (flamapy SAT, BDD and Z3, FaMa with Sat4j and Choco, FeatureIDE 3.12.0), round trips of every supported format, the verification of the CNF encodings, and the 13 bugs found, with their GitHub issues or fixing commits. RQ2, performance: five operations on the six tools with a uniform 300 s budget and five repetitions, the reruns of the SAT and BDD backends with the 2.9.0 code, and the comparison of the six SAT solvers of PySAT; the reports, tables and figures of the paper. Adoption: PyPI downloads (BigQuery and PyPI Stats) and the public GitHub repositories that import flamapy. README.md maps each folder to the part of the paper it supports and gives the commands that regenerate the tables and figures. flamapy-wheels-v2.9.0.zip holds the wheels of flamapy 2.9.0 that the campaigns ran; the same versions install from PyPI with pip install flamapy==2.9.0 . The UVL models are included in models/: the 1,611 files of the UVLHub snapshot of 13 March 2026 (the 1,538 analysable models and the 73 duplicate or excluded files), identified by path and SHA-256 in manifest.csv and kept under the CC BY 4.0 licence of their UVLHub datasets, which models/README.md lists with their authors and DOIs. The scripts are also maintained at https://github.com/diverso-lab/2026-flamapy-benchmark (branch sosym-revision ). Data: CC BY 4.0. Scripts: LGPL-3.0, as the flamapy repositories.",
+      "tags": [
+        "automated analysis of feature models",
+        "UVL",
+        "benchmark",
+        "SAT",
+        "BDD",
+        "SMT",
+        "replication package"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "flamapy 2.9.0: replication package of the correctness and performance studies",
+      "url": "https://zenodo.org/records/24636539"
+    },
+    {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "e17157c5540d68a94441a491",
+      "context_id": "d746ab3686b0184dbef42cd8",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::CONTROL",
+      "direction_title": "Cognition / memory / reverse models / representation [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "benchmark",
+        "replication"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 8.8333,
+      "source": "zenodo",
+      "source_context_sha256": "1ca79733180be9eec57c4493cc653a7cd0b16eac209c6fce7c5207ef4e1fc93d",
+      "source_published": "2026-11-28",
+      "source_updated": "",
+      "summary": "Data, scripts and results of the correctness study (RQ1) and the performance study (RQ2) of flamapy, a Python tool and framework for the automated analysis of feature models, run on the 1,538 analysable UVL models of UVLHub (bulk download of 13 March 2026) with the flamapy 2.9.0 release. It also contains the download and repository data of the adoption analysis. RQ1, correctness: the FaMa test suite (86 cases), an exhaustive oracle over 1,047 models, differential testing of six tools (flamapy SAT, BDD and Z3, FaMa with Sat4j and Choco, FeatureIDE 3.12.0), round trips of every supported format, the verification of the CNF encodings, and the 13 bugs found, with their GitHub issues or fixing commits. RQ2, performance: five operations on the six tools with a uniform 300 s budget and five repetitions, the reruns of the SAT and BDD backends with the 2.9.0 code, and the comparison of the six SAT solvers of PySAT; the reports, tables and figures of the paper. Adoption: PyPI downloads (BigQuery and PyPI Stats) and the public GitHub repositories that import flamapy. README.md maps each folder to the part of the paper it supports and gives the commands that regenerate the tables and figures. flamapy-wheels-v2.9.0.zip holds the wheels of flamapy 2.9.0 that the campaigns ran; the same versions install from PyPI with pip install flamapy==2.9.0 . The UVL models are included in models/: the 1,611 files of the UVLHub snapshot of 13 March 2026 (the 1,538 analysable models and the 73 duplicate or excluded files), identified by path and SHA-256 in manifest.csv and kept under the CC BY 4.0 licence of their UVLHub datasets, which models/README.md lists with their authors and DOIs. The scripts are also maintained at https://github.com/diverso-lab/2026-flamapy-benchmark (branch sosym-revision ). Data: CC BY 4.0. Scripts: LGPL-3.0, as the flamapy repositories.",
+      "tags": [
+        "automated analysis of feature models",
+        "UVL",
+        "benchmark",
+        "SAT",
+        "BDD",
+        "SMT",
+        "replication package"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "flamapy 2.9.0: replication package of the correctness and performance studies",
+      "url": "https://zenodo.org/records/24636539"
+    },
+    {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "3394d01abd55a2e1327a2c55",
+      "context_id": "a44d21b0dda6e1e818feff0a",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::CONTROL",
+      "direction_title": "Cognition / memory / reverse models / representation [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "baseline",
+        "world model"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 8.7917,
+      "source": "arxiv",
+      "source_context_sha256": "bb4bbf8b0e4a5a73eb3d8f2f16f2f42235ebd8f2a1772a0f5f143f0de20bc2bc",
+      "source_published": "2026-12-18T03:33:24Z",
+      "source_updated": "2026-12-18T03:33:24Z",
+      "summary": "Actions are not merely conditions of a world model; they are part of the world being modeled. Today's latent world models learn a single mapping: given the current frame and an action, predict the next frame. Inferring the action behind a transition then needs a separate inverse dynamics model, and planning needs a policy head or thousands of sampled rollouts. We introduce the Video-Action Joint Predictor (VAJP), which writes a trajectory as one interleaved sequence of frames and actions and trains a single bidirectional Transformer to fill in whatever is masked. Masking the future gives forward prediction, masking the actions gives action inference, and keeping only the start and the goal gives planning: one model, different masks. Planning thus becomes masked inference rather than search. Naive joint training, however, collapses into action blindness: the model predicts frames accurately while its predictions become insensitive to the actions. We identify two causes of this collapse and eliminate both with block-span masking and visual-only regularization. The resulting 1.15M model plans in a single 1.8 ms forward pass without CEM, and this search-free plan already beats the CEM planners of matched and larger baselines on 3D Cube (76-78% vs. at most 66%) and on a Navier-Stokes fluid task (98% vs. 74%); when more accuracy is needed, the same plan warm-starts CEM. Overall, VAJP beats a matched forward-only predictor on three of four core domains and outperforms the 17x larger DINO-WM by 11% on average. It reaches 94% under a moving camera and 100% under brightness and noise shifts, and, trained from raw pixels with the same ViT-Tiny encoder as LeWM at less than half its size, beats LeWM on both tested domains.",
+      "tags": [
+        "cs.CV",
+        "cs.AI"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "Masked Video-Action Prediction",
+      "url": "https://arxiv.org/abs/2612.29977v1"
+    },
+    {
+      "base_direction_id": "mirror_bidirectional_provenance",
+      "candidate_id": "f9c3426d368167215e73f9ee",
+      "context_id": "63352633b933baff62243d26",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "mirror_bidirectional_provenance::CONTROL",
+      "direction_title": "Mirrors / bidirectionality / provenance / identifiability [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "benchmark",
+        "provenance"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 8.7917,
+      "source": "zenodo",
+      "source_context_sha256": "e63172573f5cb31fd08be9b9741cce012db24b6bfe72cb19a56b63d213bd22c3",
+      "source_published": "2026-12-20",
+      "source_updated": "",
+      "summary": "Software and computational benchmark accompanying the article \"ARGOS: Selective recovery of gaze marker coordinates from screen recordings for eye-tracking research\". ARGOS recovers the position of an on-screen gaze marker from screen recordings when the eye tracker's native coordinates were not preserved, so that previously recorded sessions can be turned into trajectories, heatmaps and exportable data without programming. The deposit contains the ARGOS application (version 2.0.0), the selective extraction module with its configuration fixed before the final test, and the complete computational benchmark (5,760 frames with known reference centres): frozen configuration and hashes, 64 H.264 videos, reference anchors, predictions, metrics, sensitivity analyses and the scripts that regenerate every reported number. No data from human participants are included.",
+      "tags": [
+        "eye tracking, gaze marker recovery, screen recordings, selective prediction, data provenance, missin"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "ARGOS: selective recovery of gaze-marker coordinates from screen recordings (software and computational benchmark)",
+      "url": "https://zenodo.org/records/25464619"
+    },
+    {
+      "base_direction_id": "mirror_bidirectional_provenance",
+      "candidate_id": "624ce6b0ebfdc60304315262",
+      "context_id": "4a1fbed067d9bd3a4d4753d0",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "mirror_bidirectional_provenance::CONTROL",
+      "direction_title": "Mirrors / bidirectionality / provenance / identifiability [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "benchmark",
+        "provenance"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 8.7917,
+      "source": "zenodo",
+      "source_context_sha256": "40582109a4db1bb0e99914228a8e5f9049bf5ee85dbee4efe8627aada8054ab8",
+      "source_published": "2026-12-20",
+      "source_updated": "",
+      "summary": "Snakemake reproducibility package and archived numerical records for Riemannian descriptor-space nudged elastic band, geometry relaxation, and Gaussian-process descriptor kernel benchmarks. Includes the 386-trajectory readcon-db corpus, 29 CSV benchmark tables, publication PDF figures with SHA-256 provenance sidecars, and companion software metadata: rgdesc v0.3.0, rgmin v1.6.0, rgsaddle v2.0.0, rgconf v0.4.0, rgsafemath v0.6.0, TheochemUI/gpridge v1.2.0, chemparseplot v1.17.2, and rgpycrumbs v1.17.2. Workflow and code are licensed under MIT; benchmark data records are licensed under CC-BY-4.0.",
+      "tags": [
+        "nudged elastic band",
+        "riemannian optimization",
+        "structural descriptors",
+        "SOAP",
+        "ACE",
+        "gaussian process",
+        "transition state",
+        "readcon",
+        "reproducibility",
+        "snakemake"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "Descriptor-space nudged elastic band benchmarks: reproducibility package",
+      "url": "https://zenodo.org/records/25469186"
+    },
+    {
+      "base_direction_id": "mirror_bidirectional_provenance",
+      "candidate_id": "004db6b8c2b0aaedb9eef4ca",
+      "context_id": "eb9f4b08101aec4edd450c90",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "mirror_bidirectional_provenance::CONTROL",
+      "direction_title": "Mirrors / bidirectionality / provenance / identifiability [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "baseline",
+        "provenance"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 8.75,
+      "source": "zenodo",
+      "source_context_sha256": "95254cf84fe0577ccdd014dd89cf32a95835ef12c65b96126827255ed3e411eb",
+      "source_published": "2026-12-04",
+      "source_updated": "",
+      "summary": "Reliable retrospective assessment of forest aboveground biomass (AGB) is essential for understanding wildfire impacts, ecosystem recovery and carbon dynamics. However, the spatial and temporal transferability of biomass models calibrated using contemporary spaceborne lidar observations remains insufficiently understood. This study develops and applies a comprehensive diagnostic framework to evaluate GEDI-calibrated Landsat biomass mapping across the landscape affected by the 2009 Churchill wildfire in southeastern Australia. Random forest models integrating Landsat spectral, topographic, climatic and pre-fire predictors were calibrated using 4,746 GEDI-derived AGB observations (2020&ndash;2023) and applied to annual imagery spanning 2001&ndash;2024. The framework integrates reference provenance auditing, spatial and temporal cross-validation, prediction compression diagnostics, multiscale aggregation, area-of-applicability analysis and cross-sensor sensitivity assessment. Under spatial block cross-validation, the model outperformed the training-mean baseline (RMSE: 96.31 versus 101.44 Mg ha⁻&sup1;), although pixel-level predictive skill remained modest (R&sup2; = 0.096). Agreement improved substantially with spatial aggregation (R&sup2; = 0.380 at 2 km), while temporal transferability remained limited. Predictor-space applicability varied markedly with fire severity, with 30.6% of the mapping domain and 57.2% of the highest-severity class falling outside the area of applicability in 2010. Within the fire perimeter, mean predicted AGB declined by 32.4 Mg ha⁻&sup1; between 2009 and 2010 (28.8 Mg ha⁻&sup1; at locations inside the area of applicability in both years, against 18.4 Mg ha⁻&sup1; for the 2006&ndash;2007 pre-fire fluctuation on the same basis), with larger reductions in higher-severity classes, although independent historical validation remains necessary to establish the magnitude of biomass loss and recovery. By integrating scale-dependent performance, predictor-space applicability and cross-sensor uncertainty, this study provides a systematic diagnostic framework for assessing the reliability and transferability of retrospective biomass mapping, supporting more defensible interpretation of satellite-derived forest disturbance and recovery trajectories.",
+      "tags": [],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "Evaluating the Reliability and Transferability of GEDI-Calibrated Landsat Biomass Mapping for Retrospective Post-Fire Assessment in Southeastern Australia",
+      "url": "https://zenodo.org/records/24805228"
+    }
+  ],
+  "schema": "janus.beetle.repo_memory_batch.v1",
+  "selection": "BALANCED_LENS_ROLLING_TOP",
+  "snapshot_cap": 48,
+  "snapshot_items_total": 48,
+  "target_repository": "Hawkar-usls/iNaiHR"
+}
