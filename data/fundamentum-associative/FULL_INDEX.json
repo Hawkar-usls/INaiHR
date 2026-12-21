@@ -4193,7 +4193,7 @@
       "size": 3365
     },
     {
-      "blob_sha": "bcd5ed42fc7f168b5d4f5582bcaf15479c1126bd",
+      "blob_sha": "520a8f4424879a290572c7f62e73f587aa74b79b",
       "content_embedded": false,
       "path": "registry/PHYSARIUS_INTERNAL_REPO_HRAIN_LIVE_v1.json",
       "raw_url": "https://raw.githubusercontent.com/Hawkar-usls/Janus-Fundamentum/main/registry/PHYSARIUS_INTERNAL_REPO_HRAIN_LIVE_v1.json",
@@ -9970,7 +9970,7 @@
   ],
   "entry_count": 1423,
   "schema": "janus.hrain.fundamentum_full_index.v1",
-  "source_commit": "787c243c81bd51b70c95ce7b0186612b8b23531b",
+  "source_commit": "4b7f483d982bb7054bdb237172f244b1c1092239",
   "source_history_authoritative": true,
   "source_ref": "main",
   "source_repository": "Hawkar-usls/Janus-Fundamentum"
