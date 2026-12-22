@@ -1,17 +1,17 @@
 {
-  "batch_id": "153850aea7784dd4254f",
+  "batch_id": "71a07be2181463119114",
   "claim_ceiling": "DISCOVERY_MEMORY_ONLY__TARGET_REPO_MUST_VERIFY_INDEPENDENTLY",
   "fragment_count": 1,
   "fragment_index": 1,
   "items": [
     {
-      "base_direction_id": "cognition_memory_reverse",
-      "candidate_id": "9ea4b2d11e996e19f4f23398",
-      "context_id": "a384e66278b829e963ab91b7",
+      "base_direction_id": "mirror_bidirectional_provenance",
+      "candidate_id": "e593e3a45e97b147e0d4b2f6",
+      "context_id": "3250e0cfab170448ecc511d1",
       "delivery_preview_only": true,
       "delivery_preview_truncated": false,
-      "direction_id": "cognition_memory_reverse::REVERSE",
-      "direction_title": "Cognition / memory / reverse models / representation [REVERSE]",
+      "direction_id": "mirror_bidirectional_provenance::REVERSE",
+      "direction_title": "Mirrors / bidirectionality / provenance / identifiability [REVERSE]",
       "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
       "firewall": [
         "ROUTED_NE_VERIFIED",
@@ -21,15 +21,50 @@
         "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
       ],
       "keyword_hits": [
-        "reconstruction",
-        "representation",
-        "retrieval"
+        "bidirectional",
+        "reconstruction"
       ],
       "mirror_lens": "REVERSE",
       "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 7.5417,
+      "score": 9.125,
+      "source": "arxiv",
+      "source_context_sha256": "12814a089dfe7a1dab937864005dc90aca377debd059ede21b99b7df1ef47a5b",
+      "source_published": "2026-12-21T18:50:11Z",
+      "source_updated": "2026-12-21T18:50:11Z",
+      "summary": "We introduce SyncStream, an implicit few-step model that streams synchronised two-view video: two views of one dynamic scene, generated jointly in four denoising steps per chunk, with the first frames ready in about a second. One network streams both text-to-two-view generation and video re-angling, which existing streaming methods treat separately. It reconstructs no scene geometry at inference: a 3D network is used only in training, to reward the relative pose of the generated views. Training combines DMD distillation from a bidirectional two-view teacher with GRPO on the relative pose reward. With fixed cameras, the student has lower pose error than its teacher and produces an 81-frame two-view video 24x faster, and the reward, although defined on the first frame only, improves pose accuracy over the whole video. On text-to-multi-view generation, SyncStream is more pose-accurate than the reconstruction-based MV-Forcing at two and a half times its steady-state frame rate, also on videos twice its training length. For video re-angling, SyncStream is fully auto-regressive, is not conditioned on future source-view frames, and has the lowest camera error and processing time of the compared implicit methods.",
+      "tags": [
+        "cs.CV",
+        "cs.LG"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "SyncStream: Implicit Two-View Video Streaming",
+      "url": "https://arxiv.org/abs/2612.35477v1"
+    },
+    {
+      "base_direction_id": "mirror_bidirectional_provenance",
+      "candidate_id": "9ea4b2d11e996e19f4f23398",
+      "context_id": "956bdf2a1d8a557a6c815c4b",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "mirror_bidirectional_provenance::REVERSE",
+      "direction_title": "Mirrors / bidirectionality / provenance / identifiability [REVERSE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "provenance",
+        "reconstruction"
+      ],
+      "mirror_lens": "REVERSE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 9.0,
       "source": "zenodo",
-      "source_context_sha256": "92aa27d9aa477afb97b8a7ac8c686a7005d656a1684cb66e6f2b6a8a4be808b3",
+      "source_context_sha256": "7fe18348c4ddc3033abcabfc772be0e7510edbbb22c5a213bd4b036f3897fac9",
       "source_published": "2026-12-22",
       "source_updated": "",
       "summary": "A versioned, machine-readable interoperability dataset connecting Digital Identity Optimization (DIO) and Ontology of Digital Identity (ODI) research outputs represented in the Open Research Knowledge Graph (ORKG) with external vocabulary and registry records. Version 2.0.0 is published as signed nanopublications in the production Knowledge Pixels registry. Its dataset root lists 186 hasPart items: 185 component nanopublications and one resource-parent nanopublication. Five additional publication templates are separately published infrastructure dependencies and are not counted in hasPart. The archival release includes TriG nanopublication sources, publication and preflight manifests, validation and publication evidence, and a public availability/inventory audit. Public production registry root: https://registry.knowledgepixels.com/np/RAogKyqtOaCk8q-gKTZ2gGWC3He4Q_RgVuAWz0vJbutvs The public availability and inventory audit dated 2026-12-22 compared the 185 local component identifiers and the resource-parent identifier against the root's dcterms:hasPart list. The sets matched exactly (186 expected and 186 listed items). Each of the 186 entries was then retrieved individually from the production registry: 186/186 successful retrievals and zero failed retrievals. This audit checks inventory, HTTP availability and basic TriG content; it is not a fresh independent cryptographic verification of all 186 retrieved representations. The publication workflow separately performed local signature and Trusty URI checks before publication. Known non-fatal Nanopub CLI notices include creation timestamps older than one hour, missing nanopublication types on some records, and missing assertion/provenance template declarations on six supporting shards. These notices were not signature failures; the registry accepted all 192 planned production records. The CC BY 4.0 license applies to the original and curated contributions in this deposit. Third-party material, where included or referenced, remains subject to its own applicable rights and license terms.",
@@ -60,13 +95,13 @@
       "url": "https://zenodo.org/records/25531079"
     },
     {
-      "base_direction_id": "cognition_memory_reverse",
-      "candidate_id": "32cb9ddee04558b479638958",
-      "context_id": "9059050044ddfa8256cdf1e6",
+      "base_direction_id": "mirror_bidirectional_provenance",
+      "candidate_id": "653bb40b292fc20ef37d244f",
+      "context_id": "67dc9c4f3fba05359f186e01",
       "delivery_preview_only": true,
       "delivery_preview_truncated": false,
-      "direction_id": "cognition_memory_reverse::REVERSE",
-      "direction_title": "Cognition / memory / reverse models / representation [REVERSE]",
+      "direction_id": "mirror_bidirectional_provenance::REVERSE",
+      "direction_title": "Mirrors / bidirectionality / provenance / identifiability [REVERSE]",
       "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
       "firewall": [
         "ROUTED_NE_VERIFIED",
@@ -76,211 +111,39 @@
         "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
       ],
       "keyword_hits": [
-        "memory",
-        "retrieval",
-        "world model"
-      ],
-      "mirror_lens": "REVERSE",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 7.0833,
-      "source": "arxiv",
-      "source_context_sha256": "e67509a13e7dc33febf1cf01724ded6838e62af3fc3de14cdfe39fd82479f8c8",
-      "source_published": "2026-12-21T18:59:59Z",
-      "source_updated": "2026-12-21T18:59:59Z",
-      "summary": "Recent developments in video world modeling allow for interactive exploration of generated environments. However, those models struggle to maintain a consistent memory of the world: when returning to a previously explored area, they generate a different world from the one observed before. Retrieving past frames only partially solves this issue as its cost grows with generation length rather than world size, and stored frames become stale as the world changes. We propose Atlas to learn an implicit, map-grounded world memory. Atlas jointly generates the first-person view and an abstract top-down map of the world, conditioned on an expandable memory that spans the explored world. Because the model generates its own map, memory cells can be tied to map locations, so the memory is read and updated recurrently by location rather than by time. On Minecraft villages, Atlas outperforms baselines based on frame retrieval, 3D world states and latent registers, restoring the identity of the mob seen before in 77% of returns within the map, against at most 21% for the baselines. We further show that Atlas extends to dynamic scenes, updating its memory as the world changes. Anchored to the map, the same memory can also be shared between multiple characters.",
-      "tags": [
-        "cs.CV",
-        "cs.AI",
-        "cs.LG"
-      ],
-      "target_repository": "Hawkar-usls/iNaiHR",
-      "title": "Atlas: Persistent Spatial Memory for Map-Grounded World Generation",
-      "url": "https://arxiv.org/abs/2612.35528v1"
-    },
-    {
-      "base_direction_id": "cognition_memory_reverse",
-      "candidate_id": "980bcf516b1e74ccaff0fad8",
-      "context_id": "7445a723f40d723d37706f4d",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "cognition_memory_reverse::REVERSE",
-      "direction_title": "Cognition / memory / reverse models / representation [REVERSE]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "memory",
-        "retrieval",
-        "world model"
-      ],
-      "mirror_lens": "REVERSE",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 7.0833,
-      "source": "arxiv",
-      "source_context_sha256": "d0e3e6008d4322a9548cb215f59c919f1a6da457b7f731fa90631fbbf4a91e3f",
-      "source_published": "2026-12-21T17:21:02Z",
-      "source_updated": "2026-12-21T17:21:02Z",
-      "summary": "Interactive video world models generate long 3D scenes chunk by chunk from camera or keyboard inputs. However, when the camera turns away and returns, frozen models often forget the scene or snap abruptly between incompatible views. Frame-level diagnosis traces this failure to two coupled causes. Across 5B-14B models, symmetric return turns overshoot by 1.39x to 4.9x, while stale recent keys and high-frequency temporal phase decay crowd out older frames inside attention. Existing pose-indexed memory systems assume accurate camera execution, so forcing recall over camera drift leaks weight into self-attention and triggers single-frame pop-ins at causal-VAE chunk boundaries. We present LoopSync, a training-free, zero-extra-model method that calibrates return motion online from clean VAE latents, rotates high-frequency temporal phase, transfers stale weight without disturbing self-attention, blends newly uncovered edges, and executes via 3-block FlashAttention (Turbo-LSE, saving 9.42 GiB VRAM at 14B). On our primary testbeds, LoopSync raises 5B LOCI WBench-Long revisit success from 49.4% to 58.5% with zero pair-pass losses (47/50 wins on MIND-50). On 14B WorldKV (n=12), it cuts closure drift 5.4x while improving chunk-entry smoothness below unmodified inference (10/12 passing strict continuity checks). Cross-model migrations to Matrix-Game, Orbia, and SANA-WM confirm this two-loop boundary (open-loop injection hurts drifted 5B Matrix-Game-3.0) and isolate mid-return stalls, unmasked seam jumps, and 3D-parallax hard-cuts under active repair.",
-      "tags": [
-        "cs.AI"
-      ],
-      "target_repository": "Hawkar-usls/iNaiHR",
-      "title": "LoopSync: Kinematics-Aligned Retrieval and Zero-Leakage KV Attention for Persistent Video World Models",
-      "url": "https://arxiv.org/abs/2612.35269v1"
-    },
-    {
-      "base_direction_id": "cognition_memory_reverse",
-      "candidate_id": "7f0ad19fa633a14d68bae909",
-      "context_id": "f8aaa8f06d494ff547376989",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "cognition_memory_reverse::REVERSE",
-      "direction_title": "Cognition / memory / reverse models / representation [REVERSE]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "reconstruction",
-        "representation"
-      ],
-      "mirror_lens": "REVERSE",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 6.1667,
-      "source": "arxiv",
-      "source_context_sha256": "23e96ed2113a29bec6d5ecbe063054851603050f139bea3fada8b429eb247c86",
-      "source_published": "2026-12-21T17:17:44Z",
-      "source_updated": "2026-12-21T17:17:44Z",
-      "summary": "Mechanistic interpretability aims to uncover how deep neural networks (DNNs) represent and process information, for example, by mapping neural representations to semantically meaningful concepts. In this context, sparse autoencoders (SAEs) have emerged as popular tools for learning more monosemantic features by reconstructing neural activations as sparse combinations of features. While the resulting features can be more interpretable, the reconstruction objective does not consider how the downstream model uses the activations to produce its output. The SAE can therefore learn interpretable features that have little relevance for the model's output, limiting their utility for several mechanistic interpretability applications such as identifying concepts that drive decisions or steering model behavior. In this work, we address this mismatch at two levels: (i) the representational level and (ii) the semantic level of the SAE dictionary. Specifically, we first propose CLEAR, a representation cleaning approach that removes components with little influence on downstream computation from the reconstruction target. This allows the SAE to devote its limited capacity to components with greater downstream influence, improving the sparsity-output-reconstruction trade-off. Second, we propose CUT, a semantic reweighting approach that uses each sample's retained magnitude after CLEAR cleaning as a relevance signal, indicating the task relevance of that sample. By emphasizing the reconstruction of samples with greater retained magnitude, we encourage the SAE to learn more task-relevant concepts. Our experiments demonstrate that the combined CLEARCUT improves existing SAEs in both downstream fidelity and the task relevance of the learned concepts.",
-      "tags": [
-        "cs.LG",
-        "cs.CV"
-      ],
-      "target_repository": "Hawkar-usls/iNaiHR",
-      "title": "Reconstruct What Matters: Representation Cleaning for Sparse Autoencoders",
-      "url": "https://arxiv.org/abs/2612.35258v1"
-    },
-    {
-      "base_direction_id": "cognition_memory_reverse",
-      "candidate_id": "024717eebb035a64a5ab1058",
-      "context_id": "aed40483eea3ea53c300cf01",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "cognition_memory_reverse::REVERSE",
-      "direction_title": "Cognition / memory / reverse models / representation [REVERSE]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "reconstruction",
-        "representation"
-      ],
-      "mirror_lens": "REVERSE",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 6.1667,
-      "source": "arxiv",
-      "source_context_sha256": "f3c02ad072ba2699500e3a3a618f28a0c12cacb5b8c13a34d940e7bb0dfd3cc8",
-      "source_published": "2026-12-21T13:14:45Z",
-      "source_updated": "2026-12-21T13:14:45Z",
-      "summary": "Repeated image captioning and text-to-image generation form a multimodal telephone game in which objects, attributes and relations pass between representations. Source-referenced scores quantify divergence, but do not identify how a currently supported fact reached that outcome. It may have remained explicit, been reconstructed after a caption evidence gap, or replaced a conflicting input value. We introduce a fact-level protocol that follows fixed semantic targets through long chains, comparing each output separately with the original source and the readable evidence in its immediate input. Across three scene cohorts, 479 trajectories and 20 round trips, the protocol identifies source-aligned outputs following both evidence gaps and explicit contradictions. Context-conditioned detail analysis shows why these paths matter: a caption can retain the scene context without establishing a detail, and the next image can either recover the source value or contradict it. Matched embedding analysis provides a complementary view: when both readers detect a loss of support for the same fact, family-equal conditional shares with nondecreasing raw source cosine range from 64.7% to 100% across affected source families. A TIFA-style endpoint QA control declines from 0.948 to 0.823 for Z-Image and from 0.938 to 0.802 for Qwen-Image between rounds 1 and 20, while remaining unable to distinguish continuous support from later reconstruction. Controlled checks further change a repair assessment: grounding the intended object part reveals a benefit hidden by generic evaluation, while input checks show that broader description comparisons need not manipulate the omission they purport to repair. These results distinguish reconstruction success from evidence continuity and motivate reporting source agreement, immediate-input following and the actual target-fact change when assessing preservation and repair.",
-      "tags": [
-        "cs.CV"
-      ],
-      "target_repository": "Hawkar-usls/iNaiHR",
-      "title": "Beyond Source Agreement: Tracing Facts in Multimodal Telephone Games",
-      "url": "https://arxiv.org/abs/2612.34741v1"
-    },
-    {
-      "base_direction_id": "cognition_memory_reverse",
-      "candidate_id": "cace8246528dfd9d70af5c08",
-      "context_id": "f58143f4ac15393a63be409f",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "cognition_memory_reverse::REVERSE",
-      "direction_title": "Cognition / memory / reverse models / representation [REVERSE]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "representation",
-        "world model"
-      ],
-      "mirror_lens": "REVERSE",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 6.0417,
-      "source": "arxiv",
-      "source_context_sha256": "940ebe1144129d8d1f93ce4cac7b6f39804a1ae6e0ab851156f249db656f871e",
-      "source_published": "2026-12-21T12:57:26Z",
-      "source_updated": "2026-12-21T12:57:26Z",
-      "summary": "Anticipating hazards gives autonomous vehicles time to respond and requires both semantic scene understanding and prediction of how interactions may evolve. Vision-language models (VLMs) offer semantic reasoning, while world models (WMs) learn to predict future observations or representations. We investigate whether combining these capabilities improves driving safety assessment and which predictive representations are most useful. Our study covers a broad range of WMs, including generative, like Cosmos Predict and Vista, and representation-predictive models, such as VJEPA-2. In our experiments, where we predict whether a safety critical scenario will occur or not using only pre-event observations on the Nexar dashcam dataset, we show that predictive features contributed by WMs improve safety assessment across all evaluated WM-VLM pairings. This benefit also transfers beyond the training dataset to unseen datasets. Our exploration of the design space to combine VLMs and WMs revealed that a simple latent-token concatenation achieves performance comparable to image-space conditioning and supports natural-language safety explanations. WM features improve F1 by 5.2-24.3 percentage points over matched VLM-only baselines across all nine WM-VLM pairings. Cosmos Predict + Qwen3-2B improves F1 over Qwen3-2B alone by up to 15.1 percentage points across three unseen datasets without target-dataset fine-tuning. These findings highlight the value of combining semantic reasoning and learned prediction for anticipatory driving safety.",
-      "tags": [
-        "cs.CV",
-        "cs.AI"
-      ],
-      "target_repository": "Hawkar-usls/iNaiHR",
-      "title": "Do World Models Help Vision Language Models Anticipate Driving Risks",
-      "url": "https://arxiv.org/abs/2612.34715v1"
-    },
-    {
-      "base_direction_id": "cognition_memory_reverse",
-      "candidate_id": "94612bb86d7d7512ab980082",
-      "context_id": "f1aa2a91baa2c38b3c231cbf",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "cognition_memory_reverse::REVERSE",
-      "direction_title": "Cognition / memory / reverse models / representation [REVERSE]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
+        "duality",
         "inverse",
-        "representation"
+        "recovery"
       ],
       "mirror_lens": "REVERSE",
       "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 5.875,
+      "score": 6.9167,
       "source": "zenodo",
-      "source_context_sha256": "2575a688a5ad27b338ab3fe7a8d8e70a19e2399ab02acd02de859dc91bb36c99",
+      "source_context_sha256": "6b325fa68aadfe8b5386b42aa31eeb40341ccc52b85c3f7f1224d95c4fb7c32e",
       "source_published": "2026-12-22",
       "source_updated": "",
-      "summary": "This Zenodo record provides supplementary spectral plots associated with the manuscript &ldquo;Integrating AIS-derived curved trajectories with acoustic measurements for airborne sound power estimation of ships in transit&rdquo;. The dataset includes airborne sound power levels per unit length and corresponding one-third-octave-band spectra for ships in transit in the Port of Split, Croatia. The emission data were obtained by combining continuous acoustic measurements performed at a fixed monitoring station with vessel trajectories derived from Automatic Identification System (AIS) records. Representative curved navigation routes were reconstructed from AIS observations and incorporated into an inverse acoustic modeling procedure to estimate the sound power levels associated with vessel transits, accounting for the actual geometry of the navigation routes within the port. The underlying experimental dataset comprises 173 selected vessel passages recorded during a monitoring campaign conducted between May 14 and May 19, 2024. The supplementary material includes 20 spectral plots covering the following vessel categories: Seven high-speed passenger craft and catamarans. Nine ferries. One pilot vessel. One pooled group of seven small cruise ships and superyachts. Two class-average spectra for high-speed passenger craft and catamarans and for ferries, respectively. Each plot reports the broadband A-weighted sound power level per unit length, expressed in dB(A)/m, and the unweighted sound power levels per unit length in 27 one-third-octave bands, expressed in dB/m, covering the frequency range from 20 Hz to 8 kHz. The broadband A-weighted levels were calculated by energetically summing the A-weighted contributions of the individual frequency bands. Class-average emission levels were calculated through energetic averaging of the vessel-specific sound power levels, assigning equal weight to each vessel regardless of the number of passages retained for its acoustic characterization. The same procedure was applied independently to each frequency band and to the broadband A-weighted levels. The dataset complements the tabulated emission levels reported in the associated manuscript and provides acoustic input data for the representation of moving vessels as equivalent line sources in environmental noise models. The availability of both vessel-specific and class-average spectra facilitates their use in noise mapping applications under different levels of detail in maritime traffic inventories. The supplementary material is intended to support comparisons among vessel categories, investigations of the spectral characteristics of airborne ship noise, and the assessment of the contribution of vessel transits to environmental noise in port areas and surrounding urban environments. Application of these emission data to other ports should take into account differences in vessel characteristics, navigation routes, and operating conditions.",
-      "tags": [],
+      "summary": "About ten protein &quot;superfolds&quot; account for a disproportionate share of known proteins. The Protein Designability Hypothesis holds that they prevail because they are compatible with the largest numbers of foldable sequences. We test this hypothesis with three separately reported measures: wet-lab single-mutant stability tolerance (359,226 mutants in 360 domains), the sequence entropy of inverse-folding generators (149,520 ProteinMPNN decodes, plus ESM-IF1), and single-sequence structure-prediction recovery with AlphaFold 3, Boltz-2 and ESMFold (more than 10,000 predictions). We pair them with a structural census of 22,585 domains, including 14,751 CATH domains in 1,378 topologies. We find an asymmetric spectral duality. The normalized algebraic connectivity of the residue contact graph rises with superfamily diversity across topologies (partial t = +6.13, p = 1.2 × 10⁻⁹) and, in a primary 65-domain benchmark, with single-sequence foldability in all three predictors. Sites with high loading on the burial-weighted Perron eigenvector, by contrast, tolerate fewer mutations (cluster-collapsed mean ρ = −0.716 across 255 wet-lab domains). In stability-matched wet-lab data, designed &quot;dark-matter&quot; folds with no natural ancestry show a larger core-minus-surface tolerance gap than natural domains (+0.330 bits per residue across 6 design clusters; cluster-permutation p = 0.031). For sequences sampled at high temperature (T = 1.0), single-sequence AlphaFold 3 refolds 12 of 14 designed backbones to a TM-score of at least 0.5, against 5 of 17 superfolds (Fisher p = 0.003). Boltz-2 shows no significant overall contrast, and only an indicative positive contrast for designs released after 2023. These associations do not establish an ordering of global basin volumes. They are consistent with historical accessibility and functional constraints, rather than designability alone, shaping which folds nature uses. We also prove a lower bound on the number of sequences that a fixed predictor folds into a given backbone, distribution-free finite-sample lower confidence bounds for that number, an exact identity for the gap in the bound, and an exact decomposition of single-mutant energy variance in a pairwise contact-energy model with a dominant hydrophobic mode. Lean 4 source: https://github.com/david44hello/paper_fold-space-designability/tree/v2/lean (checked with lake comparator using nanoda 0.4.32). All 21 checked statements (Theorems 1–3, Corollary 1, Proposition 1, the contact-matrix log-determinant sign results of Section 4, and self-contained proofs of Clopper–Pearson coverage and the Maurer–Pontil empirical Bernstein inequality) are proved unconditionally using only Lean's three standard axioms. Empirical proteome, AlphaFold 3, Boltz-2, wet-lab, and numerical analyses are not formalized in Lean. This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents (with machine-checked Lean 4 proofs linked where applicable).",
+      "tags": [
+        "protein designability",
+        "protein folds",
+        "superfolds",
+        "spectral graph theory",
+        "AlphaFold 3",
+        "ProteinMPNN",
+        "Lean 4"
+      ],
       "target_repository": "Hawkar-usls/iNaiHR",
-      "title": "One-third-octave-band sound power spectra for passenger ships in transit in the Port of Split",
-      "url": "https://zenodo.org/records/25518473"
+      "title": "Nature's Favorite Protein Folds Are Not Just the Easiest to Design",
+      "url": "https://zenodo.org/records/25531583"
     },
     {
-      "base_direction_id": "cognition_memory_reverse",
-      "candidate_id": "9b53361e4d6de8c1d36b110a",
-      "context_id": "e321665b534300a657510464",
+      "base_direction_id": "mirror_bidirectional_provenance",
+      "candidate_id": "795fc77c00714d26909accb7",
+      "context_id": "b17dacb99707e3593cee39d5",
       "delivery_preview_only": true,
       "delivery_preview_truncated": false,
-      "direction_id": "cognition_memory_reverse::REVERSE",
-      "direction_title": "Cognition / memory / reverse models / representation [REVERSE]",
+      "direction_id": "mirror_bidirectional_provenance::REVERSE",
+      "direction_title": "Mirrors / bidirectionality / provenance / identifiability [REVERSE]",
       "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
       "firewall": [
         "ROUTED_NE_VERIFIED",
@@ -290,32 +153,29 @@
         "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
       ],
       "keyword_hits": [
-        "memory",
         "reconstruction"
       ],
       "mirror_lens": "REVERSE",
       "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 5.8333,
-      "source": "arxiv",
-      "source_context_sha256": "74f3cb70c5f34b7c438da4a7172d51a6502658ed7dfa5882f676550701b49e02",
-      "source_published": "2026-12-21T12:50:48Z",
-      "source_updated": "2026-12-21T12:50:48Z",
-      "summary": "Advanced persistent threats (APTs) pose increasing risks to information infrastructure. APT investigation systems typically follow an attack-detection-to-reconstruction pipeline. However, most of them remain sensitive to detection errors, struggle to connect temporally scattered evidence, and offer limited control over investigation under unknown attack boundaries. In this context, we present CA3, a framework for progressive APT investigation. A Collector constructs complexity-controlled provenance graphs (PGs), and a Detector supplies provisional anomaly labels and contextual evidence. CA3 organizes topology-derived communities into a forensic memory graph, preserving witnessed cross-window relations and references to archived traces. Through delayed labeling and hierarchical reasoning, a Lead agent refines the global attack backbone while an Assistant performs bounded local verification. An evidence-gated Controller validates proposed updates and governs backward expansion and stopping, reusing investigation state as earlier windows are activated. Evaluation on four DARPA E3 and E5 datasets demonstrates the benefits of investigation-time label refinement. CA3 achieves the highest node- and edge-level Jaccard scores compared to baselines and, in a conditional scope-control evaluation initialized from fixed campaign-associated seeds, accurate-stop rates of 70\\%--87\\% under blind historical access. The overhead analysis on E3-CADETS further shows that incremental FMG updates reduce cumulative processing and investigation time by 57.8\\% compared with rebuilding the FMG at each checkpoint. These results support CA3 as a promising framework for progressive APT investigation.",
-      "tags": [
-        "cs.CR"
-      ],
+      "score": 4.5833,
+      "source": "zenodo",
+      "source_context_sha256": "2e4ee6a7759e1f0d380dd8f35c073ea65f92f37e84af64edcb5d98c39e7583a8",
+      "source_published": "2026-12-22",
+      "source_updated": "",
+      "summary": "This paper develops a proposed common informational foundation connecting quantum mechanics, general relativity, the Standard Model, Riemann spectral mathematics, and conscious experience. It presents a mathematical equivalence theorem, reversible horizon-register encoding, and a framework for investigating how quantum interference and geodesic reconstruction could give rise to physical reality and consciousness.",
+      "tags": [],
       "target_repository": "Hawkar-usls/iNaiHR",
-      "title": "CA3: Progressive APT Investigation Using a Forensic Memory Graph",
-      "url": "https://arxiv.org/abs/2612.34696v1"
+      "title": "Quantum Information Holography: From the First Imprint to a Shared Mathematical Universe",
+      "url": "https://zenodo.org/records/25532387"
     },
     {
-      "base_direction_id": "cognition_memory_reverse",
-      "candidate_id": "cc74a361fd19b765c3dfe289",
-      "context_id": "df882785f308c7b80e89d112",
+      "base_direction_id": "mirror_bidirectional_provenance",
+      "candidate_id": "0a245796eb4af45ace138316",
+      "context_id": "6caf8f01c2bbb25b087643ef",
       "delivery_preview_only": true,
       "delivery_preview_truncated": false,
-      "direction_id": "cognition_memory_reverse::REVERSE",
-      "direction_title": "Cognition / memory / reverse models / representation [REVERSE]",
+      "direction_id": "mirror_bidirectional_provenance::REVERSE",
+      "direction_title": "Mirrors / bidirectionality / provenance / identifiability [REVERSE]",
       "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
       "firewall": [
         "ROUTED_NE_VERIFIED",
@@ -325,33 +185,37 @@
         "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
       ],
       "keyword_hits": [
-        "retrieval",
-        "world model"
+        "provenance"
       ],
       "mirror_lens": "REVERSE",
       "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 5.8333,
-      "source": "arxiv",
-      "source_context_sha256": "57ce8313fe69f7d34f306e8a647018ad40289099ddaa7094ce9f6a025656c442",
-      "source_published": "2026-12-21T16:25:10Z",
-      "source_updated": "2026-12-21T16:25:10Z",
-      "summary": "When does a smaller error in latent space not indicate a better video forecast? We study V-JEPA 2, frozen and fine-tuned, and train DINO-Foresight on each of three video datasets. On Something-Something v2, a constant shared by all videos and V-JEPA 2 have nearly the same relative error under the training loss (0.77 and 0.76). Using the same distance to rank five continuations from videos with similar prefixes, they retrieve the correct one in 9.9% and 87.1% of cases, respectively. The constant also nearly matches the predictor's error in the V-JEPA 2 anticipation setting on Kinetics-400. There, V-JEPA 2 usually selects the same candidate for near and far requests, although on jointly encoded targets even a constant fitted per horizon identifies the requested one in 81% of cases. On Diving48, lower error tracks higher accuracy in retrieving the requested frame across checkpoints in each of two DINO-Foresight training runs, with both metrics averaged over six forecast steps. However, across objectives, adding temporal-margin and variance penalties raises error while improving within-video retrieval for both models, so lower error does not imply better horizon identification. Finally, we estimate full-clip tokens from two frames and give the same estimates to two frozen classifiers. On Something-Something v2, the lowest-error estimate ranks first for a linear head but last for an attentive probe, whose accuracy falls from 38% to 5%. We recommend comparing forecasts with a constant baseline, testing whether they distinguish horizons within a video, and evaluating them with their intended reader.",
+      "score": 4.4167,
+      "source": "zenodo",
+      "source_context_sha256": "dcd1a11e9c4014231a0e374c4d4798cb4370e5f699ea18b087348cb805b65d18",
+      "source_published": "2026-12-22",
+      "source_updated": "",
+      "summary": "Code, configurations, registered results and board measurement logs behind the numbers reported in the article Endogenous Memory Supply for DNN Accelerators on Shared-Memory FPGA SoCs: A Fixed-Point Formulation and Port-Set Interference (submitted to the Journal of Systems Architecture) and its supplementary material. The archive holds the parameterised accelerator for high-level synthesis, the Vivado block designs, the PYNQ-Z2 board code (deployment, performance-monitor readout, traffic-generator control), the fixed-point supply-map solver and search, the experiment and analysis scripts, the test suite, every registered run folder, the board measurement logs, the table and figure generators, the Lean 4 proofs and the run registrations. The README explains how to reproduce the tables, figures and registered analyses without the board, and the provenance index maps each run to the article. FPGA bitstreams and build logs are not included, because they embed vendor IP and build-host details; host names, addresses and credentials are replaced by placeholders.",
       "tags": [
-        "cs.CV",
-        "cs.AI"
+        "Design-space exploration",
+        "field-programmable gate arrays",
+        "hardware accelerators",
+        "memory contention",
+        "fixed-point iteration",
+        "branch-and-bound",
+        "systems-on-chip"
       ],
       "target_repository": "Hawkar-usls/iNaiHR",
-      "title": "Closer is not always better: evaluating latent predictions for video world models",
-      "url": "https://arxiv.org/abs/2612.35131v1"
+      "title": "Research data and code: Endogenous Memory Supply for DNN Accelerators on Shared-Memory FPGA SoCs",
+      "url": "https://zenodo.org/records/25532005"
     },
     {
-      "base_direction_id": "cognition_memory_reverse",
-      "candidate_id": "99e756616084ef065ce63536",
-      "context_id": "7b93ae2e9c5cbedeb1f30138",
+      "base_direction_id": "mirror_bidirectional_provenance",
+      "candidate_id": "086ed64f3ed33d253b6bc959",
+      "context_id": "622a9bd3b0510a7bca9a36f5",
       "delivery_preview_only": true,
       "delivery_preview_truncated": false,
-      "direction_id": "cognition_memory_reverse::REVERSE",
-      "direction_title": "Cognition / memory / reverse models / representation [REVERSE]",
+      "direction_id": "mirror_bidirectional_provenance::REVERSE",
+      "direction_title": "Mirrors / bidirectionality / provenance / identifiability [REVERSE]",
       "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
       "firewall": [
         "ROUTED_NE_VERIFIED",
@@ -361,33 +225,102 @@
         "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
       ],
       "keyword_hits": [
-        "bidirectional",
+        "provenance"
+      ],
+      "mirror_lens": "REVERSE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 4.4167,
+      "source": "arxiv",
+      "source_context_sha256": "d902a83374948bf86f4ee5e95d12afbc4717254a5fcdd96ece7b0e53d8d27117",
+      "source_published": "2026-12-21T00:01:46Z",
+      "source_updated": "2026-12-21T00:01:46Z",
+      "summary": "Language model constructed knowledge graphs increasingly power retrieval-augmented generation (RAG), yet fact extraction, entity merging, and summarization frequently sever claims from their supporting evidence, obstructing model and human verification. We present ThreadAtlas, a provenance-preserving graph architecture where individual documents retain ownership of their entities, narratives, and verbatim facts, with every quotation programmatically anchored in the source text. Claim-free parent nodes link coreferent entities across documents without detaching assertions from their origin. Retrieval fuses dense and keyword search across graph records and raw text, expanding via identity and structural links to pack records with their source passages into the reader context. Rendering the store as a wiki further allows users to audit any entity or claim directly against its source. At a 2,000-token budget on LongMemEval, ThreadAtlas outperforms standard RAG by 3.8 points on isolated histories and by 11.6 points (45.2% vs. 33.6%) across 24,071 pooled documents, exceeding standard RAG even at six times the context budget, while hybrid text search gives no gain and multi-hop traversal adds 0.2 points. Under public OmniMemEval and GraphRAG-Bench protocols, ThreadAtlas scores 88.90% (LoCoMo), 87.00% (LongMemEval), 64.34 (Novel), and 74.37 (Medical), demonstrating that RAG graph efficacy stems primarily from auditable evidence representation rather than traversal depth.",
+      "tags": [
+        "cs.AI",
+        "cs.IR"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "ThreadAtlas: A Provenance-Preserving Knowledge Graph Framework for Retrieval-Augmented Generation",
+      "url": "https://arxiv.org/abs/2612.33760v1"
+    },
+    {
+      "base_direction_id": "mirror_bidirectional_provenance",
+      "candidate_id": "b3e8c6f09966b842c3d9cf5c",
+      "context_id": "2f5f7a17068e323643764dc6",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "mirror_bidirectional_provenance::REVERSE",
+      "direction_title": "Mirrors / bidirectionality / provenance / identifiability [REVERSE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "provenance"
+      ],
+      "mirror_lens": "REVERSE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 4.4167,
+      "source": "arxiv",
+      "source_context_sha256": "217480a7820c5cc288654ed876ebdc4027508b353d8cc2cccd723c5343b79ca9",
+      "source_published": "2026-12-20T09:15:14Z",
+      "source_updated": "2026-12-20T09:15:14Z",
+      "summary": "Large language model (LLM) agents increasingly rely on external agent harnesses that manage context, tools, and execution strategies beyond the underlying model. Automated harness evolution offers a practical path toward recursive self-improvement (RSI) for self-evolving agents, continually enhancing agent capabilities without updating model parameters. Although existing approaches leverage execution evidence and structured feedback to iteratively modify agent systems, they typically lack an intermediate behavioral specification that separates what the agent should do from how the harness realizes it. Such a specification should capture desired behaviors, applicable contexts, and boundary constraints while remaining independent of specific harness implementations. We propose rubric-guided harness evolution (RHE), which introduces behavioral rubrics as an implementation-agnostic interface between execution evidence and harness modifications. By decoupling behavioral objectives from concrete harness realizations across prompts, memory, tools, and middleware, a single rubric can guide diverse implementations of the same behavioral requirement. A hierarchical experience memory further preserves the provenance among execution evidence, behavioral rubrics, and historical realizations, enabling continual reuse across evolution iterations. We evaluate RHE on SWE-bench Verified and AppWorld across three backbone models, where it consistently outperforms existing harness-evolution and experience-based self-improvement methods. Cross-environment transfer experiments further show that behavioral rubrics discovered on SWE-bench Verified transfer effectively to AppWorld, demonstrating that behavioral rubrics enable generalizable harness evolution for self-evolving agents beyond trajectory-specific optimization.",
+      "tags": [
+        "cs.AI",
+        "cs.SE"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "From Failures to Evolution: Behavioral Rubrics for Self-Evolving Agent Harnesses",
+      "url": "https://arxiv.org/abs/2612.33053v1"
+    },
+    {
+      "base_direction_id": "mirror_bidirectional_provenance",
+      "candidate_id": "47448f6888d61166198bbf44",
+      "context_id": "f972ada26013175398dd613c",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "mirror_bidirectional_provenance::REVERSE",
+      "direction_title": "Mirrors / bidirectionality / provenance / identifiability [REVERSE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
         "reverse"
       ],
       "mirror_lens": "REVERSE",
       "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 5.8333,
+      "score": 4.2917,
       "source": "arxiv",
-      "source_context_sha256": "da46f58139f3bd44b745c9b8b5dde191eb65e21ba5b90162862ce0a890ad4323",
-      "source_published": "2026-12-21T13:15:14Z",
-      "source_updated": "2026-12-21T13:15:14Z",
-      "summary": "Unauthorized usage or theft of proprietary synthesis tool software is a major security concern for electronic design automation (EDA) companies and export control enforcers. EDA vendors currently depend on a variety of licensing techniques to defend their software, but these techniques do not account for the scenario where the software has already been compromised and employed to illegally fabricate chips. To address this problem, this paper presents RESynth, a machine learning (ML)-based logical reverse engineering (RE) solution that identifies the synthesis tool used to generate a gate-level netlist and provides forensic evidence to support investigations into such misuse. The solution integrates hyperdimensional computing (HDC) and a graph neural network (GNN). The HDC technique utilizes path, ring, and star encodings, along with a novel bidirectional encoding. For training and evaluation, we curate a database of 99 register-transfer level (RTL) designs synthesized using one open-source and two commercial synthesis tools. RESynth achieves up to 96.4\\% and 98.2\\% classification accuracy for the GNN and HDC models, respectively, and successfully distinguishes the open-source tool from the commercial synthesis tools. Among the four HDC encoding schemes, the proposed bidirectional encoding provides the highest classification accuracy. Experimental results verify the effectiveness of RESynth in the RE of chip design software, and establish synthesis-tool provenance analysis as a new research direction. We also open source the design database and source code to facilitate future research.",
+      "source_context_sha256": "70c0e71995d77dadf632572df2fe1b1e2a8b060e2d48029f8341b0cc638f3958",
+      "source_published": "2026-12-21T15:45:20Z",
+      "source_updated": "2026-12-21T15:45:20Z",
+      "summary": "Which details should a robot remember most precisely? Minimizing action error can lead a vision-language-action policy to preserve the wrong information. On RoboMME's RouteStick task, the public LTM-$π$ policy completed 53 of 128 episodes with one compressed memory and 17 with another. The more successful memory had higher mean action error but lower error when the robot chose its next target at each segment start. We derive closed-loop reverse water-filling by comparing the deviation that survives feedback with the physical margin available at the critical moment. The rule weights squared cue error by $(GJ/τ)^2$, combining action sensitivity $J$, closed-loop gain $G$ and effective tolerance $τ$. When $G/τ$ is constant, the rule recovers action-consistent allocation. With two bytes of memory in a simulated cabinet, favoring route over wrist precision raised contact-free placement by 52.1 percentage points with narrow rails but lowered it by 10.4 points with wider rails and a larger pin. Calibration predicted the highest-scoring split on each fixture before evaluation, while action error favored the wrist on both. When we weighted both codebook learning and encoding by consequence, the ranking also reversed for numerical cues and, on 16 new layouts, for cues read from video. The resulting design rule is to give the next bit to the cue whose error consumes the largest share of the available margin after feedback.",
       "tags": [
-        "cs.CR",
-        "cs.AI"
+        "cs.RO",
+        "cs.LG"
       ],
       "target_repository": "Hawkar-usls/iNaiHR",
-      "title": "RESynth: Reverse Engineering Netlists for Logic Synthesis Tool Identification",
-      "url": "https://arxiv.org/abs/2612.34742v1"
+      "title": "Action Error Is Not Consequence: Closed-Loop Memory Allocation for Vision-Language-Action Policies",
+      "url": "https://arxiv.org/abs/2612.35054v1"
     },
     {
-      "base_direction_id": "cognition_memory_reverse",
-      "candidate_id": "4550c06582861ea1bc3fa99a",
-      "context_id": "20974643331812f8f6470373",
+      "base_direction_id": "mirror_bidirectional_provenance",
+      "candidate_id": "4034c75b102bc06feb0b6540",
+      "context_id": "ec0e6e58473249ebce94e32e",
       "delivery_preview_only": true,
       "delivery_preview_truncated": false,
-      "direction_id": "cognition_memory_reverse::REVERSE",
-      "direction_title": "Cognition / memory / reverse models / representation [REVERSE]",
+      "direction_id": "mirror_bidirectional_provenance::REVERSE",
+      "direction_title": "Mirrors / bidirectionality / provenance / identifiability [REVERSE]",
       "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
       "firewall": [
         "ROUTED_NE_VERIFIED",
@@ -397,33 +330,34 @@
         "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
       ],
       "keyword_hits": [
-        "memory",
-        "reconstruction"
+        "inverse"
       ],
       "mirror_lens": "REVERSE",
       "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 5.8333,
-      "source": "arxiv",
-      "source_context_sha256": "431d3a02bd0c413bd9c3633e59325f95433266116b1b6deca319831cbf7bc8ba",
-      "source_published": "2026-12-21T16:21:45Z",
-      "source_updated": "2026-12-21T16:21:45Z",
-      "summary": "LLM agents increasingly explore alternative actions by forking database state, and disaggregated databases make such forks cheap by sharing unchanged pages across branches in storage. Reading a branch, however, remains expensive. Each branch runs on its own compute node with a cold buffer pool, so the storage layer reconstructs every inherited page version separately for each branch that reads it, even when sibling branches read the same versions. We present UBPool, a shared page pool built on UnifiedBus (UB), Huawei's high-speed hardware interconnect that provides memory-semantic access to remote resources through load/store, asynchronous read/write, and atomic operations. The pool holds reconstructed page versions once and serves them to all compute nodes. The PageServer fills the pool, and compute nodes read from it directly over UB. UBPool identifies each page version by the write that created it rather than by the branch that requests it. Branches that inherit the same version therefore find the same entry without coordination, and only the first request pays for reconstruction. We implement UBPool in openGauss with a Neon-style disaggregated storage layer and evaluate it on BranchMem, a branching workload derived from agent-memory evolution. Without the pool, the PageServer reconstructs each page version 26 times on average across a 155-branch tree. UBPool removes 93.8% of PageServer fetches and reduces page transfer from 1.77GB to 112MB. It serves a hit in about 4$μ$s instead of about 237$μ$s for a fetch, and it shortens execution of the full tree by 24% with 20000 memories in the store.",
+      "score": 4.2917,
+      "source": "zenodo",
+      "source_context_sha256": "6224a9489413a499160b75197f177454c3db891c8483496920e0a3b69cf0c2e1",
+      "source_published": "2026-12-22",
+      "source_updated": "",
+      "summary": "The capacity of the noncoherent Rayleigh block-fading multiple-input multiple-output (MIMO) channel, in which neither end knows the channel, has no closed form at finite signal-to-noise ratio (SNR). We determine it when the numbers of transmit and receive antennas, M and N, grow in proportion to the coherence time T, with lim N/T &ne; 1. At every SNR, the capacity per receive antenna converges to the supremum of a free-probability functional of the law of the input's squared singular values, and this functional is concave, so time sharing never helps. A numerical solution of this concave programme, with a certificate of optimality, shows that when T &gt; M + N and M &lt; N unitary space-time modulation is optimal only above a threshold SNR at almost all tested ratios, and that below the threshold switching off some transmit antennas does better. At high SNR, a heuristic expansion reproduces the Zheng&ndash;Tse pre-log and, numerically to 10⁻⁶, the constant term of Yang, Durisi and Riegler, and, for M &le; min(N, T/2) and T &le; M + N, its optimum is Wachter's law, the large-system limit of their Beta-distributed signalling. At low SNR, with the array limit taken first, the minimum received energy per bit is ln 2/s₀*(N/T), between 0.3 and 5.8 dB for 0.1 &le; N/T &le; 10, N &ne; T, instead of the &minus;1.59 dB reached with channel knowledge or with fixed arrays. It is approached by switching on a vanishing fraction of the transmit antennas, each at about 2.2 times the Baik&ndash;Ben Arous&ndash;P&eacute;ch&eacute; (BBP) threshold, and each stream pays the large deviation rate of the outlier eigenvalue it creates. The proofs rest on an exact identity, the mutual information as input power minus a divergence between output and noise eigenvalue laws, and on the concavity of the logarithmic energy along families of laws with affine inverse Stieltjes transform. A companion paper applies the same identity to MIMO integrated sensing and communication. This record contains the paper, its supplementary note (proofs and numerical checks for Section IX) and the code and data behind the numerical results. This work made extensive use of the AI system Claude, developed by Anthropic; the paper's acknowledgment gives the details. The author takes full responsibility for its content.",
       "tags": [
-        "cs.DB",
-        "cs.AI"
+        "noncoherent MIMO",
+        "block fading",
+        "channel capacity",
+        "free probability"
       ],
       "target_repository": "Hawkar-usls/iNaiHR",
-      "title": "BranchMem: A Shared Page Pool for Efficient Reads in Branching Databases",
-      "url": "https://arxiv.org/abs/2612.35121v1"
+      "title": "Noncoherent MIMO Capacity When the Arrays Grow With the Coherence Time",
+      "url": "https://zenodo.org/records/25533857"
     },
     {
-      "base_direction_id": "cognition_memory_reverse",
-      "candidate_id": "17c861380df0a19f9a4fadd5",
-      "context_id": "7bf5629126121e95966635bd",
+      "base_direction_id": "mirror_bidirectional_provenance",
+      "candidate_id": "b1714678aea371edeb8cd428",
+      "context_id": "b88ce9d9c584c531094b81a1",
       "delivery_preview_only": true,
       "delivery_preview_truncated": false,
-      "direction_id": "cognition_memory_reverse::REVERSE",
-      "direction_title": "Cognition / memory / reverse models / representation [REVERSE]",
+      "direction_id": "mirror_bidirectional_provenance::REVERSE",
+      "direction_title": "Mirrors / bidirectionality / provenance / identifiability [REVERSE]",
       "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
       "firewall": [
         "ROUTED_NE_VERIFIED",
@@ -433,33 +367,32 @@
         "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
       ],
       "keyword_hits": [
-        "recovery",
-        "world model"
+        "reverse"
       ],
       "mirror_lens": "REVERSE",
       "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 5.7917,
+      "score": 4.2917,
       "source": "arxiv",
-      "source_context_sha256": "08013ceb9c3d53901de048ecba7be11715c49279703ce3908a303f74331d2c35",
-      "source_published": "2026-12-21T18:44:21Z",
-      "source_updated": "2026-12-21T18:44:21Z",
-      "summary": "Agentic robotics extends the capabilities of vision-language models (VLMs) from the digital realm to the physical world. However, directly relying on VLMs for physical execution often incurs high computational overhead and leads to open-loop control, which is particularly problematic in dexterous manipulation. We advocate for a two-level architecture for agentic dexterous manipulation, with a general-purpose VLM for semantic reasoning and an embodied foundation model for reactive physical control, and instantiate the latter as a Dexterous World-Language-Action (DexWLA) model. We design DexWLA around three core capabilities: (i) multi-granularity instruction following with diverse linguistic and visual prompts, (ii) heterogeneous data integration, from egocentric videos to teleoperated tactile recordings, and (iii) omni-world modeling with privileged information about physical dynamics across modalities. We also develop an agentic harness to connect DexWLA with the VLM through multimodal prompts and a critic, for real-time human-robot interaction and closed-loop recovery. As we scale egocentric video pre-training to 32k hours, DexWLA shows a more favorable scaling law on dexterous hand tasks than on parallel-jaw gripper tasks, with success rate gains 2.4x as large under matched downstream supervision. In simulation, DexWLA achieves state-of-the-art results on MoMaInf Kitchen10 with the 22-DoF Sharpa W01 hand, as well as Bench2Dex, DexJoCo, and RoboCasa-GR1. On the real-world Sharpa North platform, DexWLA runs at 25 Hz, achieves 65% zero-shot success rate on 10 diverse tasks, and outperforms the strongest baselines by up to 35% on 6 contact-rich tasks after fine-tuning. Our agentic system reacts to user interruptions in 146.6 ms on average. In a puzzle game with external disturbances, it completes 92.1% of puzzles, whereas a Code as Policy baseline completes only 55.6%.",
+      "source_context_sha256": "0bc546b205bae2a21e23f25a367ec5f0903be0dce66e0190ee0e70e65f1a889b",
+      "source_published": "2026-12-21T17:25:56Z",
+      "source_updated": "2026-12-21T17:25:56Z",
+      "summary": "Agentic manipulation policies (AMP), in which a frontier model stays in the control loop and commands the robot through code and tools, have recently achieved strong results, and with a persistent memory they can learn from experience without weight updates. We applied such agents to a humanoid task: rotating a face-down tabletop on a bench while keeping it flat and supported. In our run, AMP with generated fixed skills turned the tabletop 21$^\\circ$ of the required 90$^\\circ$, and AMP with adaptive skills learned from nine trials of experience reached 57$^\\circ$ in its tenth trial, with 96.3% of the tabletop on the bench. We ask whether a single human teleoperation demonstration can help an agent master the needed skills effectively and efficiently, and go beyond imitating it. We propose Autonomous Agentic Learning of Manipulation Skills from a Single Teleoperation Demonstration (AALS-1T): after the initial attempt with fixed skills fails, a skill-learning agent finds the missing skills, looks for them in one demonstration, micro-practices each skill separately in simulation from states it chooses, and then refines the composed skill, as tools/skills for the agentic manipulation policy, through curriculum learning on the whole task: e.g., first efficacy & efficiency, then safety, then robustness to the initial state. In the tabletop rotation experiment, AALS-1T consistently outperformed the baselines in rotation accuracy, reaching the target orientation from all seven tested starting orientations with the entire tabletop on the bench at the end of each run. The learned skills also generalize to unpracticed reverse-direction rotation target.",
       "tags": [
         "cs.RO",
         "cs.AI"
       ],
       "target_repository": "Hawkar-usls/iNaiHR",
-      "title": "DexWLA: Scaling Embodied Foundation Models for Agentic Dexterous Manipulation",
-      "url": "https://arxiv.org/abs/2612.35449v1"
+      "title": "Autonomous Agentic Learning of Manipulation Skills from a Single Teleoperation Demonstration",
+      "url": "https://arxiv.org/abs/2612.35284v1"
     },
     {
       "base_direction_id": "mirror_bidirectional_provenance",
-      "candidate_id": "7527683e8546466af1d8b72f",
-      "context_id": "d69357be86af40f157e6e29b",
+      "candidate_id": "13ef865a778b4943b9889515",
+      "context_id": "9f82313925b619af9788ceca",
       "delivery_preview_only": true,
       "delivery_preview_truncated": false,
-      "direction_id": "mirror_bidirectional_provenance::COUNTEREVIDENCE",
-      "direction_title": "Mirrors / bidirectionality / provenance / identifiability [COUNTEREVIDENCE]",
+      "direction_id": "mirror_bidirectional_provenance::REVERSE",
+      "direction_title": "Mirrors / bidirectionality / provenance / identifiability [REVERSE]",
       "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
       "firewall": [
         "ROUTED_NE_VERIFIED",
@@ -469,26 +402,64 @@
         "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
       ],
       "keyword_hits": [
-        "failure",
-        "identifiability",
-        "provenance"
+        "reverse"
       ],
-      "mirror_lens": "COUNTEREVIDENCE",
+      "mirror_lens": "REVERSE",
       "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 13.3333,
-      "source": "arxiv",
-      "source_context_sha256": "c60e66ff286fc7ed9e5920bb9fca6e7751f8fd9a7fd52d76b90348dec31f8e97",
-      "source_published": "2026-12-21T16:29:59Z",
-      "source_updated": "2026-12-21T16:29:59Z",
-      "summary": "Autonomous multi-agent systems built on large language models delegate tasks, spawn subordinate agents, exchange intermediate claims and propagate compromised states. After an incident, the surviving records may be incomplete, mutually dependent, false, or cryptographically intact without preserving the causal origin of the event. We ask a question that precedes any attribution algorithm: when can the surviving evidence distinguish competing causal histories, and how should a forensic scientist report the result when it cannot? We separate the latent causal history from the processes that generate and derive evidence, treat integrity, provenance, semantic validity and causal identifiability as distinct properties, and distinguish the agent that executed an action, the agent that initiated the causal chain and the party responsible for the system. We define observational equivalence and the resulting candidate set of origins, and show that records derived from a common source add no evidential weight, so likelihood ratios must not be multiplied across copies. Closed-form results for a two-origin model with fallible provenance, an imperfect witness and possibly dependent evidence loss yield two practical consequences: when both channels survive, Bayes-optimal accuracy equals that of the more reliable channel while the likelihood ratio still depends on both, and shared failure of channels lowers attainable accuracy below the value implied by independence. We translate these results into a reporting structure based on propositions, likelihood ratios and an explicit identifiability statement, and into requirements for logging, incident response and procurement. All quantitative results are analytical consequences of stated assumptions, not estimates of operational performance.",
+      "score": 4.2917,
+      "source": "zenodo",
+      "source_context_sha256": "b68c55d8c604047e28698f88081cdcc761498f4eb06821195b6b979b61efedee",
+      "source_published": "2026-12-22",
+      "source_updated": "",
+      "summary": "Reading Mayon 02. A normally zoned crystal in Mayon&rsquo;s 1968 lava gives a modeled time of 62.7 days between mixing and eruption. At the short end of the reported range, the same profile gives 31.4 days. How much of the pattern survives a change in temperature? This second Reading Mayon paper reanalyzes 239 orthopyroxene diffusion records from nine Mayon eruptions between 1928 and 2009, published by Ruth and Costa (2021). All 14 central estimates below 60 days come from reversely zoned profiles. Using the shortest tabulated times puts 27 reverse and four normal profiles below that threshold. Three reverse profiles remain shorter than every normal profile even when the reverse profiles take their longest times and the normal profiles take their shortest. Six of eight eruptions with both zoning types preserve a reverse minimum under that comparison. Differences in sample size and the assignment of temperature by rim composition limit causal interpretation. A source audit tests a repeated sample identifier, fit-score rounding and two temperature headers. The archive contains analysis scripts and nine tables, with instructions for obtaining the source supplements. Separate English and Filipino student sheets and a teacher key explore diffusion and measurement blur. The simulated examples use illustrative coefficients. This exploratory preprint uses historical model outputs and provides no eruption forecast. It has not undergone peer review. Mayone Maha Rajan wrote The Volcanic Engine and develops the Mayon Volcano app. OpenAI Codex assisted with analysis, figures and drafting. The book and app supplied no field measurements.",
       "tags": [
-        "cs.CR",
-        "cs.AI",
-        "cs.MA"
+        "Mayon Volcano",
+        "Philippines",
+        "volcanology",
+        "diffusion chronometry",
+        "orthopyroxene",
+        "crystal zoning",
+        "magma mixing",
+        "temperature uncertainty",
+        "science education"
       ],
       "target_repository": "Hawkar-usls/iNaiHR",
-      "title": "When Agent Records Cannot Identify an Origin: Observational Equivalence, Evidence Dependency and Evaluative Reporting in Multi-Agent Incident Forensics",
-      "url": "https://arxiv.org/abs/2612.35142v1"
+      "title": "The clocks inside Mayon — How much can we say about the fastest crystal records? (Reading Mayon 02)",
+      "url": "https://zenodo.org/records/25534189"
+    },
+    {
+      "base_direction_id": "mirror_bidirectional_provenance",
+      "candidate_id": "3f5c525625819712528b33ae",
+      "context_id": "93bd8614ddb144abbe1e2527",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "mirror_bidirectional_provenance::REVERSE",
+      "direction_title": "Mirrors / bidirectionality / provenance / identifiability [REVERSE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "reverse"
+      ],
+      "mirror_lens": "REVERSE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 4.2917,
+      "source": "arxiv",
+      "source_context_sha256": "e620543d65d579a17353a31d989b4db3ba526f2ada6a929ee161cfb01ebc6407",
+      "source_published": "2026-12-21T16:50:18Z",
+      "source_updated": "2026-12-21T16:50:18Z",
+      "summary": "Agentic reinforcement learning (RL) and multi-turn rollout workloads generate batches of trajectories that share long prefixes, naturally forming prefix trees. While recent tree-attention kernels already achieve FlashAttention-level hardware utilization in both forward and backward passes, training directly on a full prefix tree still exceeds GPU memory because activations scale with the total unique tokens in the tree. To address this memory bottleneck with small, controllable overhead, we introduce TreeChunk, which generalizes chunked backpropagation to prefix trees and pairs it with a memory-aware dynamic programming (DP) planner. TreeChunk schedules variable-length DFS-ordered spans in reverse order, building shared ancestor KV caches once and releasing each branch's activations immediately after its gradients finish. Across real agentic RL rollout trees and four Qwen3 model scales (0.6B to 8B) under a unified GPU memory budget, TreeChunk achieves 7.76x-9.19x training speedup over dense sequence packing, 1.06x-1.24x over SplitTree, and 1.12x-1.35x over AReaL-DTA (Adaptive B), while incurring only 0.7%-1.9% extra prefix-forward time overhead.",
+      "tags": [
+        "cs.LG"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "TreeChunk: Memory-Efficient Prefix-Tree Training via Chunked Backpropagation",
+      "url": "https://arxiv.org/abs/2612.35191v1"
     },
     {
       "base_direction_id": "cognition_memory_reverse",
@@ -765,41 +736,6 @@
     },
     {
       "base_direction_id": "mirror_bidirectional_provenance",
-      "candidate_id": "bcdffbf5b16f65431ea2ce42",
-      "context_id": "387ecbf4b59d589b915f3329",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "mirror_bidirectional_provenance::COUNTEREVIDENCE",
-      "direction_title": "Mirrors / bidirectionality / provenance / identifiability [COUNTEREVIDENCE]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "failure",
-        "provenance"
-      ],
-      "mirror_lens": "COUNTEREVIDENCE",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 8.7083,
-      "source": "arxiv",
-      "source_context_sha256": "79b04d69f21ddc8ff420eb6374b9a0c23153ecd5bd30e6e512b04805bb2f521e",
-      "source_published": "2026-12-20T07:22:53Z",
-      "source_updated": "2026-12-20T07:22:53Z",
-      "summary": "Recorded technical meetings contain spoken accounts of practical experience alongside diagrams, photographs, and shared design documents. Making such material searchable requires more than producing plausible answers: a prototype must preserve source identity, respect the time at which evidence becomes available, and distinguish retrieved identifiers from semantically valid support. This paper specifies a prototyping methodology for locally executed, incremental multimodal meeting retrieval-augmented generation (RAG). Its contributions are a provenance-preserving conversion of utterances and representative screen frames; a checkpointed comparison between a transcript-only LightRAG condition and a direct-image RAG-Anything condition; and a reference-freeze and bounded-evidence review protocol that separates provisional AI-only assessment from human confirmation. The case study covers two chronological meeting snapshots of one repair-design project and five fixed organizational-experience questions. Graph growth, identifier-based retrieval coverage, citation existence, source support, perspective fit, and abstention appropriateness are treated as distinct observations. The pilot uses AI references and AI ratings only; expert-reviewed gold sets are future work. The completed prototype exposed low identifier coverage, unresolved factual support, and context truncation despite successful execution. A separately validated experience synthesis over the five questions produced one evidence-linked candidate and four unknown outputs; these are feasibility observations, not evidence of improved retrieval or organizational learning. Local model execution, bounded context use, validated candidate extraction, and explicit failure recovery support reproducibility without exporting meeting material. No retrieval-quality improvement or practical benefit is claimed.",
-      "tags": [
-        "cs.LG"
-      ],
-      "target_repository": "Hawkar-usls/iNaiHR",
-      "title": "Revisiting Project Experience for Organizational Learning: A Temporally Constrained Multimodal Retrieval Framework",
-      "url": "https://arxiv.org/abs/2612.32962v1"
-    },
-    {
-      "base_direction_id": "mirror_bidirectional_provenance",
       "candidate_id": "9ea4b2d11e996e19f4f23398",
       "context_id": "2df64102bf08a3968c0357ce",
       "delivery_preview_only": true,
@@ -851,43 +787,6 @@
       "target_repository": "Hawkar-usls/iNaiHR",
       "title": "DIO/ODI ORKG Interoperability Export",
       "url": "https://zenodo.org/records/25531079"
-    },
-    {
-      "base_direction_id": "cognition_memory_reverse",
-      "candidate_id": "bc462ead90d87d58b51e8bc1",
-      "context_id": "175767dc167f1aad037d873e",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "cognition_memory_reverse::COUNTEREVIDENCE",
-      "direction_title": "Cognition / memory / reverse models / representation [COUNTEREVIDENCE]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "hippocampus",
-        "memory",
-        "negative result",
-        "retrieval"
-      ],
-      "mirror_lens": "COUNTEREVIDENCE",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 8.7083,
-      "source": "arxiv",
-      "source_context_sha256": "00fa32fd24b028da2fcda73028302b3c34f3f8efc551f748d9d099f12082a262",
-      "source_published": "2026-12-21T07:55:41Z",
-      "source_updated": "2026-12-21T07:55:41Z",
-      "summary": "Retrieval-augmented generation (RAG) over biomedical text must find the right passage and show where it came from. Inspired by hippocampal indexing theory, we built a retrieval system over 13.9M chunks (drug labels, trial records, PubMed, PMC) that combines lexical search, a MeSH-anchored concept graph (2.9M nodes, 8.6M edges), personalized PageRank (PPR) spreading, and weighted rank fusion, and that lists the evidence trail of every answer. We ablate it cumulatively on a small, self-built 50-question benchmark (mostly drug, trial and numeric questions, which favor lexical search) whose relevance pool, extended by 548 question-chunk pairs graded by two LLM judges, covers every retrieved top-5 chunk. An in-memory node index ran at about 0.55 of the base time within the same run (probably an overestimate) and changed hit@5 by one question (0.740 vs. 0.760). Adding PPR (with our graph and seeds) lowered hit@5 to 0.600 (0 wins, 8 losses against base). Storing an evidence-chunk pointer on graph edges shrank the extra time PPR added; seeding PPR with one node per query concept recovered half of the loss (0.680), but PPR still did not beat the lexical baseline. A weight sweep shows that graph paths added no recall here and lowered P@5 once their summed fusion weight reached the lexical weight. We report these negative results, which hold for this graph, these seeds and this benchmark, and the limits of our relevance labels.",
-      "tags": [
-        "cs.IR"
-      ],
-      "target_repository": "Hawkar-usls/iNaiHR",
-      "title": "A Hippocampus-Inspired Node Index for Biomedical RAG: What Helped and What Did Not on a Small, Lexically Strong Benchmark",
-      "url": "https://arxiv.org/abs/2612.34231v1"
     },
     {
       "base_direction_id": "cognition_memory_reverse",
@@ -943,6 +842,118 @@
       "target_repository": "Hawkar-usls/iNaiHR",
       "title": "DIO/ODI ORKG Interoperability Export",
       "url": "https://zenodo.org/records/25531079"
+    },
+    {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "32cb9ddee04558b479638958",
+      "context_id": "7299d480951d2f69dbcfa249",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::COUNTEREVIDENCE",
+      "direction_title": "Cognition / memory / reverse models / representation [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "memory",
+        "retrieval",
+        "world model"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 7.0833,
+      "source": "arxiv",
+      "source_context_sha256": "6d8871cdda242fdb191dc540a7baa7e74950a099d3474e03ff2be669dd111d46",
+      "source_published": "2026-12-21T18:59:59Z",
+      "source_updated": "2026-12-21T18:59:59Z",
+      "summary": "Recent developments in video world modeling allow for interactive exploration of generated environments. However, those models struggle to maintain a consistent memory of the world: when returning to a previously explored area, they generate a different world from the one observed before. Retrieving past frames only partially solves this issue as its cost grows with generation length rather than world size, and stored frames become stale as the world changes. We propose Atlas to learn an implicit, map-grounded world memory. Atlas jointly generates the first-person view and an abstract top-down map of the world, conditioned on an expandable memory that spans the explored world. Because the model generates its own map, memory cells can be tied to map locations, so the memory is read and updated recurrently by location rather than by time. On Minecraft villages, Atlas outperforms baselines based on frame retrieval, 3D world states and latent registers, restoring the identity of the mob seen before in 77% of returns within the map, against at most 21% for the baselines. We further show that Atlas extends to dynamic scenes, updating its memory as the world changes. Anchored to the map, the same memory can also be shared between multiple characters.",
+      "tags": [
+        "cs.CV",
+        "cs.AI",
+        "cs.LG"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "Atlas: Persistent Spatial Memory for Map-Grounded World Generation",
+      "url": "https://arxiv.org/abs/2612.35528v1"
+    },
+    {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "f1719d6b55396839046e28d4",
+      "context_id": "a49fdbaca038b7a50a210e08",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::COUNTEREVIDENCE",
+      "direction_title": "Cognition / memory / reverse models / representation [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "failure",
+        "failure mode",
+        "memory"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 7.0417,
+      "source": "arxiv",
+      "source_context_sha256": "542283f8d5cc725047e44e0e84108f3a78c1ffb21d32e820b43d0e16f4fa403c",
+      "source_published": "2026-12-19T01:57:36Z",
+      "source_updated": "2026-12-19T01:57:36Z",
+      "summary": "Large language model (LLM) agents can now write GPU kernels that beat vendor libraries on isolated benchmarks, but a kernel that is faster in its harness is not necessarily faster inside a serving engine. While building this system, we saw kernels that were 1.10 times faster in the harness cut end-to-end throughput by 55%, because one instruction form made the driver reserve 3 GiB of memory that would otherwise have held the KV cache. We present Assay, a system that raises the offline generation throughput of a model served by vLLM on one GPU and is designed to run unsupervised for weeks. Assay follows one rule: agents propose, code disposes. LLM agents choose what to try and produce candidates, kernels through an agentic evolutionary search and engine changes through a sandboxed optimizer agent, while deterministic code makes every measurement and every acceptance decision. Assay translates an end-to-end target into a time-weighted kernel speedup objective and validates candidates in a cheapest-first pipeline whose gates each answer an observed failure mode, from lost compiler fusion and hidden memory reservations to numerical drift and speedups produced by the candidate's own code. A sequential paired A/B test with a bar of 0.25% accepts small gains, and a crash-safe, quota-aware loop ranks work by expected gain per hour. Users can change the objectives and state new requirements while the loop runs, and roll back any accepted item. In a campaign that is still running, on Qwen3.5-4B served by vLLM on one RTX 5090, throughput reached 16,366 tokens/s, 1.92 times the original configuration, with text loss up by 0.002 nats per token and MMLU and GSM8K accuracy within 0.25 points of the original. Most of the gain came from two changes the user entered through the same gates; in its first 7.9 hours, the loop itself added a confirmed 13.3%.",
+      "tags": [
+        "cs.AI",
+        "cs.AR"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "Assay: Agents Propose, Code Disposes Large Gate-Guarded Autonomous Optimization of LLM Inference Throughput",
+      "url": "https://arxiv.org/abs/2612.31832v1"
+    },
+    {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "e5d8c4b305486d361c767e4d",
+      "context_id": "5e92a18f2c9d781604be33d7",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::COUNTEREVIDENCE",
+      "direction_title": "Cognition / memory / reverse models / representation [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "failure",
+        "limitation",
+        "memory"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 6.9583,
+      "source": "arxiv",
+      "source_context_sha256": "345d5ab4514c6e88048429db17c0ae7830a35405b4da5f91fd9891d4a424ab24",
+      "source_published": "2026-12-21T04:33:39Z",
+      "source_updated": "2026-12-21T04:33:39Z",
+      "summary": "Foundation models, including language, vision-language, visuomotor, and world-action models, have substantially expanded the capabilities of robotic systems. However, translating conditional model predictions into reliable physical operation depends on the surrounding runtime system, which we refer to as the embodied agent harness. Unlike purely digital agent harnesses in discrete, largely reversible software environments, embodied harnesses mediate interaction with the physical world under continuous dynamics, partial observability, embodiment heterogeneity, and irreversible risks. Yet the runtime mechanisms that support embodied agents remain fragmented across robotic pipelines and implementation appendices, without a unified architectural perspective. This work establishes the embodied agent harness as a first-class architectural research object and develops a closed-loop analytical framework linking deliberative reasoning with low-level control. Building on this framework, we decompose the design space around three fundamental gaps: the grounding, continuity, and experience gaps. We examine how harnesses bind model intent to action--perception contracts across sim--real backends, sustain stateful multi-timescale execution with failure recovery, and turn episodic memory into runtime adaptation and continual data flywheels. We further synthesize multidimensional evaluation metrics and examine existing benchmark coverage, identifying persistent limitations in disentangling model and harness contributions to closed-loop performance. Even as foundation models advance, moving generalist robots from resettable laboratory trials to dependable long-term deployment remains a system-level challenge that depends on model--harness co-evolution with verifiable safety and evidence-grounded adaptation.",
+      "tags": [
+        "cs.RO",
+        "cs.AI"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "Where Thought Meets the World: Anatomy of Embodied Agent Harnesses",
+      "url": "https://arxiv.org/abs/2612.33998v1"
     },
     {
       "base_direction_id": "cognition_memory_reverse",
@@ -1074,44 +1085,6 @@
       "target_repository": "Hawkar-usls/iNaiHR",
       "title": "DexWLA: Scaling Embodied Foundation Models for Agentic Dexterous Manipulation",
       "url": "https://arxiv.org/abs/2612.35449v1"
-    },
-    {
-      "base_direction_id": "cognition_memory_reverse",
-      "candidate_id": "bc462ead90d87d58b51e8bc1",
-      "context_id": "b81269545ba028c1f14773aa",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "cognition_memory_reverse::CONTROL",
-      "direction_title": "Cognition / memory / reverse models / representation [CONTROL]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "baseline",
-        "benchmark",
-        "hippocampus",
-        "memory",
-        "retrieval"
-      ],
-      "mirror_lens": "CONTROL",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 12.7917,
-      "source": "arxiv",
-      "source_context_sha256": "a9c218c5a8e67e4b51c2ca0a165ab5c657d0714aac3cb95f84efe5208dc2ca11",
-      "source_published": "2026-12-21T07:55:41Z",
-      "source_updated": "2026-12-21T07:55:41Z",
-      "summary": "Retrieval-augmented generation (RAG) over biomedical text must find the right passage and show where it came from. Inspired by hippocampal indexing theory, we built a retrieval system over 13.9M chunks (drug labels, trial records, PubMed, PMC) that combines lexical search, a MeSH-anchored concept graph (2.9M nodes, 8.6M edges), personalized PageRank (PPR) spreading, and weighted rank fusion, and that lists the evidence trail of every answer. We ablate it cumulatively on a small, self-built 50-question benchmark (mostly drug, trial and numeric questions, which favor lexical search) whose relevance pool, extended by 548 question-chunk pairs graded by two LLM judges, covers every retrieved top-5 chunk. An in-memory node index ran at about 0.55 of the base time within the same run (probably an overestimate) and changed hit@5 by one question (0.740 vs. 0.760). Adding PPR (with our graph and seeds) lowered hit@5 to 0.600 (0 wins, 8 losses against base). Storing an evidence-chunk pointer on graph edges shrank the extra time PPR added; seeding PPR with one node per query concept recovered half of the loss (0.680), but PPR still did not beat the lexical baseline. A weight sweep shows that graph paths added no recall here and lowered P@5 once their summed fusion weight reached the lexical weight. We report these negative results, which hold for this graph, these seeds and this benchmark, and the limits of our relevance labels.",
-      "tags": [
-        "cs.IR"
-      ],
-      "target_repository": "Hawkar-usls/iNaiHR",
-      "title": "A Hippocampus-Inspired Node Index for Biomedical RAG: What Helped and What Did Not on a Small, Lexically Strong Benchmark",
-      "url": "https://arxiv.org/abs/2612.34231v1"
     },
     {
       "base_direction_id": "cognition_memory_reverse",
@@ -1265,47 +1238,6 @@
     },
     {
       "base_direction_id": "cognition_memory_reverse",
-      "candidate_id": "a39b05e7c0687bf95d775adc",
-      "context_id": "636da537f050f942ba65542b",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "cognition_memory_reverse::CONTROL",
-      "direction_title": "Cognition / memory / reverse models / representation [CONTROL]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "benchmark",
-        "replication",
-        "retrieval"
-      ],
-      "mirror_lens": "CONTROL",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 10.2083,
-      "source": "zenodo",
-      "source_context_sha256": "2a31ac46b8b55a192de83119b5136d153b88116ae7fe456cb317d0f6a6c57bd2",
-      "source_published": "2026-12-22",
-      "source_updated": "",
-      "summary": "Replication package of the paper \"Rule Selection Helps LLMs Follow Naming Conventions Only Beyond Their Default: Evidence from Project Coding Standards\". It contains the harness, the registered hypotheses and their freeze files, the human-written and LLM-drafted ontologies for three coding standards (Godot C++, .NET runtime C#, Odoo Python), the model pins, the trial records of every run, the benchmark files, and the scripts and outputs of the analyses. The source files of the three repositories are not included; a script rebuilds the corpus from pinned commits and checks every file against its git blob identifier. See README.md for contents and commands, and THIRD_PARTY_NOTICES.md for the licenses of code excerpts and standard documents.",
-      "tags": [
-        "coding standards",
-        "naming conventions",
-        "ontology",
-        "large language models",
-        "retrieval",
-        "replication package"
-      ],
-      "target_repository": "Hawkar-usls/iNaiHR",
-      "title": "Replication package for \"Rule Selection Helps LLMs Follow Naming Conventions Only Beyond Their Default: Evidence from Project Coding Standards\"",
-      "url": "https://zenodo.org/records/25519226"
-    },
-    {
-      "base_direction_id": "cognition_memory_reverse",
       "candidate_id": "cc74a361fd19b765c3dfe289",
       "context_id": "aa2499388fc501b8cc8b027a",
       "delivery_preview_only": true,
@@ -1415,13 +1347,13 @@
       "url": "https://arxiv.org/abs/2612.35210v1"
     },
     {
-      "base_direction_id": "cognition_memory_reverse",
-      "candidate_id": "42467814422b53355d8d8722",
-      "context_id": "c06b3e987c5fd26bd92cb3ed",
+      "base_direction_id": "mirror_bidirectional_provenance",
+      "candidate_id": "825a93f6dcdf8e729de05e29",
+      "context_id": "fda305ce823423904583a922",
       "delivery_preview_only": true,
       "delivery_preview_truncated": false,
-      "direction_id": "cognition_memory_reverse::CONTROL",
-      "direction_title": "Cognition / memory / reverse models / representation [CONTROL]",
+      "direction_id": "mirror_bidirectional_provenance::CONTROL",
+      "direction_title": "Mirrors / bidirectionality / provenance / identifiability [CONTROL]",
       "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
       "firewall": [
         "ROUTED_NE_VERIFIED",
@@ -1431,25 +1363,24 @@
         "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
       ],
       "keyword_hits": [
+        "baseline",
         "benchmark",
-        "control",
-        "retrieval"
+        "symmetry"
       ],
       "mirror_lens": "CONTROL",
       "schema": "janus.beetle.repo_memory_item.v2",
       "score": 10.0417,
-      "source": "arxiv",
-      "source_context_sha256": "29945d39d98012d5bbcbdd7a5236d62c122166126594743eefe12a81fb8bdc2d",
-      "source_published": "2026-12-19T13:35:03Z",
-      "source_updated": "2026-12-19T13:35:03Z",
-      "summary": "Synthetic training data for retrieval-augmented generation (RAG) is usually accepted once the passage it was written from answers the generated question, and nothing checks whether that passage's neighbors in the corpus answer it just as well. When they do, the retriever is pushed to separate passages that are equally relevant, and the generator can learn to answer from plausibility instead of evidence, a failure that surfaces only once it meets the near misses a real retriever returns. We introduce ANCHOR, which instead makes unique support the acceptance criterion, requiring that an answer follows from the positive passage and from none of its neighbors. The pipeline mines hard negatives before anything is generated, shows them to the LLM while it writes the question, and keeps an instance only if a validator confirms that requirement. Each accepted tuple (q, a, d+, D-) trains the retriever and the generator on the same contrast, so the passage the retriever is trained to rank first is the one the generator learns to answer from, and the passages below it are the ones it learns to ignore. On three domain-specific benchmarks (PubMedQA, BioASQ, and TechQA), generators trained on ANCHOR data from unlabeled corpora outperform or achieve comparable accuracy to generators trained on human-written answers end-to-end without human training labels. Controlled context analyses trace the largest gains to confounder robustness. Natural Questions is an open-domain control where base models already start near ceiling. The same tuples fine-tune dense retrievers entirely on synthetic data, improving zero-shot retrieval across most encoder-dataset pairs and matching or outperforming human supervision on several encoders.",
+      "source": "zenodo",
+      "source_context_sha256": "10b666ae8e2385ab9cab7fdf61e9789301b2c63c882318b96911d8e3e90bf283",
+      "source_published": "2026-12-22",
+      "source_updated": "",
+      "summary": "Artificial Intelligence 2026: State of the Art, Trends, and Strategic Perspectives is the annual longitudinal update to the 2025 baseline study ( Artificial Intelligence 2025: State of the Art, Trends, and Strategic Perspectives , Muzzini &amp; Ricci, CNR &ndash; IRET / CNR &ndash; ISMN). Continuing the methodological approach of the first edition&mdash;which leverages AI-assisted deep research to monitor year-over-year technological and socio-economic shifts&mdash;this report maps the global AI landscape through December 2026. Synthesizing evidence from major institutional, academic, and industry sources (including Stanford HAI&rsquo;s AI Index 2026 , McKinsey, Gartner, Menlo Ventures, Pew Research Center, IEA, IFR, the World Economic Forum, OWASP, and 2025&ndash;2026 legislation), the study documents AI&rsquo;s transition from mass experimental adoption to structural consolidation and bottom-line accountability . Across its sections, the report highlights a central cross-cutting theme: the growing asymmetry between rapid technological acceleration and systemic maturity in governance, energy sustainability, financial returns, and public trust. Key Contents Macro-Trends &amp; Technological Landscape (Section I): Tracks the 2025&ndash;2026 evolution of frontier models (closing the U.S.&ndash;China performance gap to 2.7%), the maturity of open-weight ecosystems, benchmark saturation alongside the persistent \"jagged frontier,\" the token-consumption paradox vs. falling unit inference prices, custom silicon (ASICs) vs. GPUs, and the shift of Agentic AI toward open interoperability protocols (MCP, A2A) amid high projected enterprise cancellation rates. Economic, Workforce, Consumer, and Sectoral Impacts (Section II): Analyzes the surge in global corporate AI investment ($581.69 billion in 2025, +129.9% YoY) and consumer spending (estimated at $40 billion in 2026) against the persistent enterprise ROI paradox (only 6% of companies reporting significant EBIT impact). Examines the shift from vibe coding to agentic engineering , early entry-level software employment compression, consumer multi-homing and the Agent Trust Gap, and vertical dynamics in healthcare (ambient scribes, Phase III AI-discovered drugs, clinical evidence gaps), banking (disintermediation risks), and the environment (the Jevons Paradox, data center electricity demand heading toward 950 TWh by 2030, and nuclear/SMR commitments). Limitations, Risks, Governance, and Peer Review (Section III): Evaluates non-\"AI-ready\" data bottlenecks, declining model transparency (FMTI), surging documented incidents (+55.4% YoY), Shadow AI, synthetic fraud/deepfakes, the OWASP Top 10 for Agentic Applications (2026), and a 50-percentage-point divide between AI experts and the general public. Maps global regulatory fragmentation&mdash;including the EU AI Act Digital Omnibus delays, Italy&rsquo;s Law No. 132/2025, U.S. federal&ndash;state tensions, and Asia-Pacific AI statutes&mdash;and documents the scalability crisis in academic ML peer review. Outlook &amp; Strategic Recommendations (Section IV): Reviews the five 18&ndash;24 month predictions from the 2025 report, outlines 2027&ndash;2028 trajectories (vertical consolidation, agentic shakeout, Voice AI, physical/humanoid robotics, and agentic commerce), and provides targeted recommendations for enterprises, policymakers, and the scientific community. The document includes five comparative tables , five visual charts and architectural diagrams , and an extensive linked bibliography, with explicit attribution of methodological differences across surveys, official censuses, and market estimates.",
       "tags": [
-        "cs.CL",
-        "cs.IR"
+        "Artificial Intelligence, State of the Art 2026, Agentic AI, Frontier Models, AI Governance, EU AI Ac"
       ],
       "target_repository": "Hawkar-usls/iNaiHR",
-      "title": "ANCHOR Your Data: Grounded Synthetic Supervision with Unique Support for End-to-End Retrieval-Augmented Generation",
-      "url": "https://arxiv.org/abs/2612.32148v1"
+      "title": "Artificial Intelligence 2026: State of the Art, Trends, and Strategic Perspectives",
+      "url": "https://zenodo.org/records/25527479"
     },
     {
       "base_direction_id": "cognition_memory_reverse",
@@ -1529,47 +1460,6 @@
     },
     {
       "base_direction_id": "mirror_bidirectional_provenance",
-      "candidate_id": "c8daa166a9ab46e07c3ae0e7",
-      "context_id": "bb7a28e82932c63094c87354",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "mirror_bidirectional_provenance::CONTROL",
-      "direction_title": "Mirrors / bidirectionality / provenance / identifiability [CONTROL]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "benchmark",
-        "control",
-        "reverse"
-      ],
-      "mirror_lens": "CONTROL",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 9.9583,
-      "source": "zenodo",
-      "source_context_sha256": "bbdfc1931a1b7d967fdf075c37641f287465800579a40ed43e11a75f0efa49a8",
-      "source_published": "2026-12-22",
-      "source_updated": "",
-      "summary": "EIRAL (Embedding Integrity and Recovery Across Layers) is an evaluation framework for studying silent embedding errors in vector search. It compares exact search results on intended and stored vectors and tracks individual neighbours through detection, repair and delivery to distinguish the effects of embedding errors, index approximation and result delivery. The study shows that high approximate nearest-neighbour (ANN) recall against stored vectors can conceal substantial losses of intended neighbours. It also shows that accurate fault localization does not necessarily make quarantine beneficial. In exploratory comparisons across three text corpora, changing the delivery rule reversed the ranking of two repair methods by mean net gain in intended neighbours. On SCIDOCS, adding ranking certificates to vector integrity checks improved recovery while retaining every unaffected intended neighbour from the pre-repair response. The artifact includes research software, experimental protocols and configurations, frozen experimental inputs, query-level observations, evaluation and figure-generation scripts, reproduction instructions, reference figures and table fragments, and a standalone supplementary document (EIRAL_Supplement.pdf). It covers experiments on FiQA, TREC-COVID, SCIDOCS and SIFT, additional controlled studies, and an application-level replay of a documented embedding decoding error in AnythingLLM. The reproduction workflow supports recomputation of metrics from saved search results, repeated queries against retained indexes, detection and recovery experiments from frozen vectors, evaluation of response protection, and operational cost analysis. The artifact also provides instructions for obtaining external dependencies and separately distributed benchmark inputs where required. Start with README.md for environment requirements, input restoration, verification procedures and experimental commands. The file code/PAPER_RESULT_MAP.json inside EIRAL_Resources.zip maps the figures and tables in the paper and supplementary material to their supporting evidence and reproduction commands. Different licenses apply to different components of this artifact. Original software developed by the authors is distributed under the MIT License. Original reproduction documentation and citation metadata are licensed under CC BY 4.0. The supplementary material, reference figures and table fragments are covered by CC BY-NC-ND 4.0. Third-party materials, datasets, models and derived experimental inputs remain subject to their respective applicable terms. Detailed licensing information and attribution requirements are provided in code/LICENSE.md, code/THIRD_PARTY_NOTICES.md and application/THIRD_PARTY_NOTICES.md within EIRAL_Resources.zip.",
-      "tags": [
-        "vector database",
-        "Approximate Nearest Neighbor Search",
-        "Embedding Integrity",
-        "Fault Detection",
-        "Data Recovery",
-        "Reproducibility"
-      ],
-      "target_repository": "Hawkar-usls/iNaiHR",
-      "title": "EIRAL: Silent Embedding Errors in Vector Search — Impact, Detection, and Recovery (Reproducibility Artifact)",
-      "url": "https://zenodo.org/records/25157406"
-    },
-    {
-      "base_direction_id": "mirror_bidirectional_provenance",
       "candidate_id": "b1714678aea371edeb8cd428",
       "context_id": "cb1c1a8c3db04ebd90eebc55",
       "delivery_preview_only": true,
@@ -1644,42 +1534,6 @@
     },
     {
       "base_direction_id": "cognition_memory_reverse",
-      "candidate_id": "57972448e8a78f97db034326",
-      "context_id": "76583f560da9d99de4143ada",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "cognition_memory_reverse::CONTROL",
-      "direction_title": "Cognition / memory / reverse models / representation [CONTROL]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "benchmark",
-        "control",
-        "memory"
-      ],
-      "mirror_lens": "CONTROL",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 9.9167,
-      "source": "arxiv",
-      "source_context_sha256": "3e65904f8c524f9d6851ecb4977f446e0a1f415f4196e3ed6353adb396b3c132",
-      "source_published": "2026-12-19T05:36:15Z",
-      "source_updated": "2026-12-19T05:36:15Z",
-      "summary": "Human civilization achieves major breakthroughs in science, engineering, and global commerce not through isolated individuals, but through lasting organizations whose clear roles, shared memory, and operating rules outlive any single member. By contrast, modern AI research still concentrates capability inside standalone foundation models or wires prompted agents into temporary chat pipelines with fixed roles. While effective on short tasks, static pipelines break down over long horizons: context disappears across sessions, unchecked edits to shared files or databases trigger cascading errors, and replacing one agent erases unwritten teamwork habits. Bridging organization-centered multi-agent design with foundation models, this paper formulates Organizational AGI, shifting the target of general intelligence from a single model to a persistent, self-evolving agent organization that adapts its roles, communication structure, shared memory, and collaboration rules under strict safety controls. We formalize five organizational work levels, a two-axis maturity framework separating organizational autonomy from operational assurance, a four-module reference architecture covering collective cognition, environment execution, organization coordination, and safety governance, and a cost-benefit self-evolution objective ensuring structural updates earn back communication and human review costs. Quantitative analysis across 210 agent architectures and benchmarks shows that adapting communication structures, updating coordination code from past runs, and storing shared collaboration rules help teams outperform fixed pipelines and retain performance when agents are replaced. Even so, sharp accuracy drops on complex enterprise tasks and multi-year simulations show that building reliable long-lived agent organizations remains a major open challenge.",
-      "tags": [
-        "cs.AI"
-      ],
-      "target_repository": "Hawkar-usls/iNaiHR",
-      "title": "Organizational AGI: From Autonomous Agents to Self-Evolving Organizations",
-      "url": "https://arxiv.org/abs/2612.31967v1"
-    },
-    {
-      "base_direction_id": "cognition_memory_reverse",
       "candidate_id": "b1714678aea371edeb8cd428",
       "context_id": "d52fe667fd98689f4a6bdccf",
       "delivery_preview_only": true,
@@ -1714,83 +1568,6 @@
       "target_repository": "Hawkar-usls/iNaiHR",
       "title": "Autonomous Agentic Learning of Manipulation Skills from a Single Teleoperation Demonstration",
       "url": "https://arxiv.org/abs/2612.35284v1"
-    },
-    {
-      "base_direction_id": "mirror_bidirectional_provenance",
-      "candidate_id": "7527683e8546466af1d8b72f",
-      "context_id": "cb03719f07cfb26e366e395e",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "mirror_bidirectional_provenance::CONTROL",
-      "direction_title": "Mirrors / bidirectionality / provenance / identifiability [CONTROL]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "identifiability",
-        "provenance"
-      ],
-      "mirror_lens": "CONTROL",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 9.0417,
-      "source": "arxiv",
-      "source_context_sha256": "2a985f12ba242f73ed241fc7e75fd4a66b023d9a323d3567c3589d61e54816cd",
-      "source_published": "2026-12-21T16:29:59Z",
-      "source_updated": "2026-12-21T16:29:59Z",
-      "summary": "Autonomous multi-agent systems built on large language models delegate tasks, spawn subordinate agents, exchange intermediate claims and propagate compromised states. After an incident, the surviving records may be incomplete, mutually dependent, false, or cryptographically intact without preserving the causal origin of the event. We ask a question that precedes any attribution algorithm: when can the surviving evidence distinguish competing causal histories, and how should a forensic scientist report the result when it cannot? We separate the latent causal history from the processes that generate and derive evidence, treat integrity, provenance, semantic validity and causal identifiability as distinct properties, and distinguish the agent that executed an action, the agent that initiated the causal chain and the party responsible for the system. We define observational equivalence and the resulting candidate set of origins, and show that records derived from a common source add no evidential weight, so likelihood ratios must not be multiplied across copies. Closed-form results for a two-origin model with fallible provenance, an imperfect witness and possibly dependent evidence loss yield two practical consequences: when both channels survive, Bayes-optimal accuracy equals that of the more reliable channel while the likelihood ratio still depends on both, and shared failure of channels lowers attainable accuracy below the value implied by independence. We translate these results into a reporting structure based on propositions, likelihood ratios and an explicit identifiability statement, and into requirements for logging, incident response and procurement. All quantitative results are analytical consequences of stated assumptions, not estimates of operational performance.",
-      "tags": [
-        "cs.CR",
-        "cs.AI",
-        "cs.MA"
-      ],
-      "target_repository": "Hawkar-usls/iNaiHR",
-      "title": "When Agent Records Cannot Identify an Origin: Observational Equivalence, Evidence Dependency and Evaluative Reporting in Multi-Agent Incident Forensics",
-      "url": "https://arxiv.org/abs/2612.35142v1"
-    },
-    {
-      "base_direction_id": "mirror_bidirectional_provenance",
-      "candidate_id": "a39b05e7c0687bf95d775adc",
-      "context_id": "621603d4628f1bba510a24ff",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "mirror_bidirectional_provenance::CONTROL",
-      "direction_title": "Mirrors / bidirectionality / provenance / identifiability [CONTROL]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "benchmark",
-        "replication"
-      ],
-      "mirror_lens": "CONTROL",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 8.8333,
-      "source": "zenodo",
-      "source_context_sha256": "e0cc3a0cef792a6c8e846f8f3f0fc2fcf7a607f22aa31a67ec8b7bb2761890f0",
-      "source_published": "2026-12-22",
-      "source_updated": "",
-      "summary": "Replication package of the paper \"Rule Selection Helps LLMs Follow Naming Conventions Only Beyond Their Default: Evidence from Project Coding Standards\". It contains the harness, the registered hypotheses and their freeze files, the human-written and LLM-drafted ontologies for three coding standards (Godot C++, .NET runtime C#, Odoo Python), the model pins, the trial records of every run, the benchmark files, and the scripts and outputs of the analyses. The source files of the three repositories are not included; a script rebuilds the corpus from pinned commits and checks every file against its git blob identifier. See README.md for contents and commands, and THIRD_PARTY_NOTICES.md for the licenses of code excerpts and standard documents.",
-      "tags": [
-        "coding standards",
-        "naming conventions",
-        "ontology",
-        "large language models",
-        "retrieval",
-        "replication package"
-      ],
-      "target_repository": "Hawkar-usls/iNaiHR",
-      "title": "Replication package for \"Rule Selection Helps LLMs Follow Naming Conventions Only Beyond Their Default: Evidence from Project Coding Standards\"",
-      "url": "https://zenodo.org/records/25519226"
     },
     {
       "base_direction_id": "mirror_bidirectional_provenance",
@@ -1867,6 +1644,227 @@
       "target_repository": "Hawkar-usls/iNaiHR",
       "title": "Replication package: mutation testing a deposited verification script, with a census of replication packages",
       "url": "https://zenodo.org/records/25432957"
+    },
+    {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "38b84cd732638d28b49ee114",
+      "context_id": "238a9f8ef4b005a32278c23a",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::CONTROL",
+      "direction_title": "Cognition / memory / reverse models / representation [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "control",
+        "replication"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 8.75,
+      "source": "zenodo",
+      "source_context_sha256": "328ada3c8a79ed95cc9f0039795987d371076e24ee36cca8d353a3c34d763863",
+      "source_published": "2026-12-22",
+      "source_updated": "",
+      "summary": "Analysis code for the manuscript \"Drug-target effects on the female reproductive axis are largely orthogonal to adult disease effects\". &nbsp; The archive contains 38 Python (3.13, standard library) scripts used to: define 88 reproductive endpoints and three evidence tiers; run 3,965,760 Wald-ratio Mendelian randomization tests; compute case-count-matched bootstrap, permutation and specificity controls; evaluate seven positive controls and external replication; perform UKB-PPP Olink and deCODE 2021 pQTL colocalization (coloc.abf); derive the Reproductive Safety Index (RSI) and quadrant classification; reprioritize 220 clinical-stage proteins; and generate Figures 1-5 and Supplementary Figures 1-2. R 4.4.3 (coloc, susieR) was used only for the carried-forward CD109-leiomyoma coloc.susie result. &nbsp; Inputs are publicly available summary statistics (deCODE 2021, FinnGen R13, UKB-PPP, GWAS Catalog, EGG, ReproGen, Open Targets); derived tables are provided as Supplementary Tables S1-S12 and Source Data in the article. Random seeds: 20261220 (bootstrap and permutation) and 20261221 (specificity controls). See README.md for environment, inputs and order of analyses. &nbsp;",
+      "tags": [
+        "Mendelian randomization",
+        "drug targets",
+        "female reproductive",
+        "axis",
+        "pleiotropy",
+        "colocalization",
+        "FinnGen",
+        "deCODE",
+        "Reproductive Safety Index"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "Analysis code for: Drug-target effects on the female reproductive axis are largely orthogonal to adult disease effects",
+      "url": "https://zenodo.org/records/25517962"
+    },
+    {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "eb88c888799530aaac4ee0ff",
+      "context_id": "16845750c2c8c3011eecb1c3",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::CONTROL",
+      "direction_title": "Cognition / memory / reverse models / representation [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "control",
+        "replication"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 8.75,
+      "source": "zenodo",
+      "source_context_sha256": "733f16a2e70f86d6407eb186771fbfb6b5ace366e6df64e986eca45b14a671d0",
+      "source_published": "2026-12-19",
+      "source_updated": "",
+      "summary": "This deposit supports a methodological article that audits the authors' own withdrawn replication deposit. It contains the verification apparatus and its fault injections, the pre-registration and its twenty-one amendments, the error ledger recording every error the project made and what found it, the census instrument and its results, and the study population as Global Terrorism Database eventid values together with a script that regenerates the analysis matrix from a reader's own licensed copy of the release. No GTD field values are reproduced. The deposit carries identifiers and the authors' own code only. This form was confirmed in writing by START (National Consortium for the Study of Terrorism and Responses to Terrorism) on 30 November 2026, in reply to a letter setting out three options. A build check (code/check_no_gtd_values.py) fails if a release column name or a release field value appears anywhere in the deposit, and a second (code/freeze_deposit.py) records every file's digest at publication so that the version this DOI resolves to stays identifiable. To reproduce the study population you need your own licensed copy of globalterrorismdb_0522dist, obtainable from START at https://www.start.umd.edu/gtd START (National Consortium for the Study of Terrorism and Responses to Terrorism). (2022). Global Terrorism Database, 1970-2020 [data file]. https://www.start.umd.edu/gtd Copyright University of Maryland 2022. The license applied to this record covers the authors' own materials. The Global Terrorism Database itself is obtained from START under its own terms and is not redistributed here. v5 (December 2026). This version supersedes v4. The error ledger has grown to 170 rows as the manuscript was retargeted from one journal to another and the verification apparatus was audited against itself; 165 of those rows are the authors' own errors and five are the audited deposit's. The additions since v4 include an exhaustive equivalence judgement over the mutation study's injections, with a positive control built to be equivalent on all three recorded observables; a recount of that judgement on every subset of the observables, which shows the verdict rests on the strictest of them; and the deposited record of what the coding-scheme battery returned when run on this project's own scheme. The frozen digest of this version's tree is recorded in DEPOSIT_FROZEN.json.",
+      "tags": [],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "Replication package: mutation testing a deposited verification script, with a census of replication packages",
+      "url": "https://zenodo.org/records/25432957"
+    },
+    {
+      "base_direction_id": "mirror_bidirectional_provenance",
+      "candidate_id": "564a8ce757ca26d9c75bbd01",
+      "context_id": "ce8a1533df3776ac7fbfca6c",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "mirror_bidirectional_provenance::CONTROL",
+      "direction_title": "Mirrors / bidirectionality / provenance / identifiability [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "baseline",
+        "benchmark"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 8.7083,
+      "source": "arxiv",
+      "source_context_sha256": "6049753dad217fa2aad325559bc3c1326524056ff47bf4e079f2f64b7c0233cb",
+      "source_published": "2026-12-21T04:38:38Z",
+      "source_updated": "2026-12-21T04:38:38Z",
+      "summary": "Graph-based retrieval-augmented generation (GraphRAG) has advanced multi-hop retrieval by exploiting structured knowledge to discover interconnected evidence. Hypergraph-based RAG further extends this paradigm by modeling higher-order semantic dependencies beyond pairwise graphs. However, existing hypergraph-based RAG methods primarily treat hypergraphs as static structural carriers rather than learnable retrieval spaces, making it difficult to distinguish which entities and hyperedges should participate in retrieval and how they should propagate information. Consequently, irrelevant information is propagated together with useful evidence, resulting in accumulated retrieval noise and weakened multi-hop evidence discovery. To address these challenges, we propose HyperGNN-RAG, a HyperGNN-based retrieval-augmented generation framework that learns hypergraph retrieval via multi-perspective higher-order message passing. HyperGNN-RAG jointly models entities and documents within a unified hypergraph space and employs a HyperGNN as the core retriever. By integrating query semantics, entity semantics, hyperedge semantics, and hypergraph topology into a learnable message passing process, it automatically identifies informative entities and hyperedges while learning higher-order propagation, thereby improving the separability between relevant evidence and retrieval noise. Extensive experiments on multiple multi-hop question answering benchmarks demonstrate that HyperGNN-RAG consistently outperforms state-of-the-art baselines in both retrieval and question answering.",
+      "tags": [
+        "cs.IR",
+        "cs.AI"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "HyperGNN-RAG: Learning Hypergraph Retrieval via Higher-Order Message Passing",
+      "url": "https://arxiv.org/abs/2612.34002v1"
+    },
+    {
+      "base_direction_id": "mirror_bidirectional_provenance",
+      "candidate_id": "bb1f8878112d6186260b4db9",
+      "context_id": "aeb8fa723cd06edefa157aec",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "mirror_bidirectional_provenance::CONTROL",
+      "direction_title": "Mirrors / bidirectionality / provenance / identifiability [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "baseline",
+        "benchmark"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 8.7083,
+      "source": "arxiv",
+      "source_context_sha256": "db46e8d8428c95a8a0e354dd9cdc5c1692044a6d56dab8f66fd667f6a284d33b",
+      "source_published": "2026-12-21T16:57:39Z",
+      "source_updated": "2026-12-21T16:57:39Z",
+      "summary": "Optimizing long-term user engagement poses a fundamental credit assignment problem in generative recommendation. Generative recommenders make decisions one token at a time, yet the effects of these decisions unfold over an entire session. Assigning the same credit to every token can therefore reinforce poor decisions on a successful page and penalize useful decisions on a page that performs poorly overall. To this end, we propose Session-to-Token Policy Optimization (S2T-PO), a post-training framework that connects session-level feedback to individual token decisions. Specifically, S2T-PO traces how each token in an item's semantic identifier (SID) contributes to the estimated long-term value of a page. This pathwise credit assignment allows the model to reinforce useful decisions even on less preferred pages while preserving the overall advantage of each page. Compared with the strongest baseline in each setting, S2T-PO improves Total Reward by 2.38%-3.94% on three KuaiSim benchmarks and Exit Page by 1.69%-3.46% on two Agent4Rec benchmarks. In a seven-day A/B test at Kuaishou, Advertiser Value rose by 2.56% for ads in mini-games and 9.36% for ads in the novel reader. Since September 2026, S2T-PO has been fully deployed across multiple advertising scenarios at Kuaishou, serving over 300 million ad retrieval requests per day on advertising inventory with daily ad spend exceeding RMB 10 million.",
+      "tags": [
+        "cs.IR"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "From Sessions to Tokens: Pathwise Credit Assignment for Long-Term User Engagement in Generative Recommendation",
+      "url": "https://arxiv.org/abs/2612.35210v1"
+    },
+    {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "4dda817996f69dc2a49d86ed",
+      "context_id": "8f74d7e9dc9ffcc8a5a2b85a",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::CONTROL",
+      "direction_title": "Cognition / memory / reverse models / representation [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "baseline",
+        "benchmark"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 8.7083,
+      "source": "arxiv",
+      "source_context_sha256": "ec1740112adc218f669b1869d70243647b3bba5876a14da47ad887a4b0dd59db",
+      "source_published": "2026-12-21T17:24:31Z",
+      "source_updated": "2026-12-21T17:24:31Z",
+      "summary": "Isotropic circular polarization of the gravitational-wave background offers a clean and valuable probe of fundamental physics imprinted by parity violation in the early Universe, as astrophysical populations produce no net Stokes $V$ on average. We consider networks of terrestrial cold-atom interferometers, spanning operating, planned, and proposed facilities, to identify the detector geometries and network configurations sensitive to isotropic Stokes $V$. We compute the sensitivity of terrestrial detector pairs to the isotropic intensity (Stokes $I$) and circular polarization (Stokes $V$) of the background, comparing configurations drawn from AION-100, MAGIS-100, AICE, AION-km, MAGIS-km, ZAIGA, and ELGAR. The Stokes $V$ overlap is proportional to the scalar triple product $(\\hat{u}_a\\times\\hat{u}_b)\\cdotΔ\\hat{\\mathbf{x}}$. Vertical-vertical pairs are blind to isotropic $V$ because their radial baselines and separation vector lie in a common plane. A suitably oriented baseline with a horizontal component breaks this coplanarity and gives the pair the handedness needed to probe isotropic $V$. We account for atom shot noise and seismic gravity-gradient noise (GGN) from Rayleigh waves in our sensitivity forecasts. For the nominal 100 m-scale configurations, AICE-ZAIGA gives the best shot-noise sensitivities to both intensity ($h^2Ω_I\\simeq6\\times10^{-9}$) and circular polarization ($h^2|Ω_V|\\simeq4\\times10^{-7}$). It is the only 100 m-scale pair whose polarization sensitivity falls below the one-e-fold BBN benchmark for a fully chiral background with $ΔN_{\\rm eff}=0.1$. At km scales, AION-km-MAGIS-km reaches the lowest intensity threshold, $h^2Ω_I\\simeq1.6\\times10^{-11}$. ZAIGA paired with either MAGIS-km or AION-km gives the best polarization sensitivity, $h^2|Ω_V|\\simeq7\\times10^{-9}$, nearly two orders of magnitude below the same benchmark.",
+      "tags": [
+        "gr-qc",
+        "astro-ph.CO",
+        "astro-ph.IM",
+        "hep-ph",
+        "physics.atom-ph"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "Atom Interferometry: Gravitational-Wave Background and Cosmological Chirality",
+      "url": "https://arxiv.org/abs/2612.35281v1"
+    },
+    {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "825a93f6dcdf8e729de05e29",
+      "context_id": "4f5b92c8ce2f870f330aabe8",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::CONTROL",
+      "direction_title": "Cognition / memory / reverse models / representation [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "baseline",
+        "benchmark"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 8.7083,
+      "source": "zenodo",
+      "source_context_sha256": "c7e163451ae63b52cfe9412cf0184bbfd20ca794e037f7c038ae28f527c695cf",
+      "source_published": "2026-12-22",
+      "source_updated": "",
+      "summary": "Artificial Intelligence 2026: State of the Art, Trends, and Strategic Perspectives is the annual longitudinal update to the 2025 baseline study ( Artificial Intelligence 2025: State of the Art, Trends, and Strategic Perspectives , Muzzini &amp; Ricci, CNR &ndash; IRET / CNR &ndash; ISMN). Continuing the methodological approach of the first edition&mdash;which leverages AI-assisted deep research to monitor year-over-year technological and socio-economic shifts&mdash;this report maps the global AI landscape through December 2026. Synthesizing evidence from major institutional, academic, and industry sources (including Stanford HAI&rsquo;s AI Index 2026 , McKinsey, Gartner, Menlo Ventures, Pew Research Center, IEA, IFR, the World Economic Forum, OWASP, and 2025&ndash;2026 legislation), the study documents AI&rsquo;s transition from mass experimental adoption to structural consolidation and bottom-line accountability . Across its sections, the report highlights a central cross-cutting theme: the growing asymmetry between rapid technological acceleration and systemic maturity in governance, energy sustainability, financial returns, and public trust. Key Contents Macro-Trends &amp; Technological Landscape (Section I): Tracks the 2025&ndash;2026 evolution of frontier models (closing the U.S.&ndash;China performance gap to 2.7%), the maturity of open-weight ecosystems, benchmark saturation alongside the persistent \"jagged frontier,\" the token-consumption paradox vs. falling unit inference prices, custom silicon (ASICs) vs. GPUs, and the shift of Agentic AI toward open interoperability protocols (MCP, A2A) amid high projected enterprise cancellation rates. Economic, Workforce, Consumer, and Sectoral Impacts (Section II): Analyzes the surge in global corporate AI investment ($581.69 billion in 2025, +129.9% YoY) and consumer spending (estimated at $40 billion in 2026) against the persistent enterprise ROI paradox (only 6% of companies reporting significant EBIT impact). Examines the shift from vibe coding to agentic engineering , early entry-level software employment compression, consumer multi-homing and the Agent Trust Gap, and vertical dynamics in healthcare (ambient scribes, Phase III AI-discovered drugs, clinical evidence gaps), banking (disintermediation risks), and the environment (the Jevons Paradox, data center electricity demand heading toward 950 TWh by 2030, and nuclear/SMR commitments). Limitations, Risks, Governance, and Peer Review (Section III): Evaluates non-\"AI-ready\" data bottlenecks, declining model transparency (FMTI), surging documented incidents (+55.4% YoY), Shadow AI, synthetic fraud/deepfakes, the OWASP Top 10 for Agentic Applications (2026), and a 50-percentage-point divide between AI experts and the general public. Maps global regulatory fragmentation&mdash;including the EU AI Act Digital Omnibus delays, Italy&rsquo;s Law No. 132/2025, U.S. federal&ndash;state tensions, and Asia-Pacific AI statutes&mdash;and documents the scalability crisis in academic ML peer review. Outlook &amp; Strategic Recommendations (Section IV): Reviews the five 18&ndash;24 month predictions from the 2025 report, outlines 2027&ndash;2028 trajectories (vertical consolidation, agentic shakeout, Voice AI, physical/humanoid robotics, and agentic commerce), and provides targeted recommendations for enterprises, policymakers, and the scientific community. The document includes five comparative tables , five visual charts and architectural diagrams , and an extensive linked bibliography, with explicit attribution of methodological differences across surveys, official censuses, and market estimates.",
+      "tags": [
+        "Artificial Intelligence, State of the Art 2026, Agentic AI, Frontier Models, AI Governance, EU AI Ac"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "Artificial Intelligence 2026: State of the Art, Trends, and Strategic Perspectives",
+      "url": "https://zenodo.org/records/25527479"
     }
   ],
   "schema": "janus.beetle.repo_memory_batch.v1",
