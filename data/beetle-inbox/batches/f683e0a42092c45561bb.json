@@ -1,0 +1,1864 @@
+{
+  "batch_id": "f683e0a42092c45561bb",
+  "claim_ceiling": "DISCOVERY_MEMORY_ONLY__TARGET_REPO_MUST_VERIFY_INDEPENDENTLY",
+  "fragment_count": 1,
+  "fragment_index": 1,
+  "items": [
+    {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "27398901f1691111c09ab672",
+      "context_id": "32ce94ab16712d4058da207c",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::COUNTEREVIDENCE",
+      "direction_title": "Cognition / memory / reverse models / representation [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "confound",
+        "counterexample",
+        "memory"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 7.1667,
+      "source": "zenodo",
+      "source_context_sha256": "9214126f22551fd6671b6505d476a964d28dc83d52061f20a723c26af2e62396",
+      "source_published": "2026-12-23",
+      "source_updated": "",
+      "summary": "Release v5.0.0 (2026-12-23) &mdash; Concept DOI 10.5281/zenodo.24637972 , superseding v3.1.0 ( 10.5281/zenodo.24637973 ). Complete retrospective statistical audit, empirical erratum, primary-receipt memory/ablation reanalysis, and standalone zero-Mathlib Lean&nbsp;4.35.0 multi-checker verification package. Explicit hybrid evidence boundary: Bundles 9 verbatim published primary receipts in data/primary_receipts/ ( evidence_in_deposit = true , copied byte-for-byte from companion deposit lean-slice-oss v2.1.0, 10.5281/zenodo.24637931 ), runs live Lean&nbsp;4.35.0 6-checker replay and an executable P4 Defect&nbsp;#30 duplicate-branch counterexample offline, while retaining explicit evidence_in_deposit = false flags on all 31 transcribed defect groups, all 5 post-v3 findings, and the historical genus ledger whose upstream transcripts remain external. Empirical errata on checkers &amp; memory: Retracts an erroneous intermediate claim that PostRHAbelianClosure.export (445.01&nbsp;MiB) failed con-leche / con-ron at a 200&nbsp;MiB exit-3 fuel limit (original logs exited&nbsp;0 across all five checks; Lean&nbsp;4.35.0 reserves exit&nbsp;3 for usage/malformed/internal errors, verified live via --jobs=0 ; our untrimmed 346.1&nbsp;MiB export passes both con-* checkers exit&nbsp;0; live negative controls show empty and 60%-truncated exports also exit&nbsp;0, proving bare exit-0 is unsound without declaration-count parity and target checks). Reconstructs true Linux A/B peak-RSS reduction directly from primary receipts ( VmHWM 532.16 &rarr; 444.08&nbsp;MiB, 1.1983&times; , &minus;16.55% at +19.39% wall time; Windows working set 734.12 &rarr; 436.25&nbsp;MiB, 1.683&times;), cleanly separating Experiment&nbsp;X1 ( tmpfs 380.44&nbsp;MiB RssShmem vs. reclaimable ext4 381.16&nbsp;MiB RssFile ) and retracting &ldquo;unreported stock VmHWM &rdquo; and &ldquo;pure accounting conservation.&rdquo; Zero-hardcoding exploratory statistics &amp; wave confounding: Record-level rule transformations show Cross-AI spans 67.74%&ndash;80.65% (12.90&nbsp;pp) across documented rules, 87.10% under hypothetical attribution of undisclosed reviewers (#9, #11), and 53.66% (22/41) when splitting bundled Linux rows (#5, #31). Exact active 5&times;4 Fisher&ndash;Freeman&ndash;Halton enumeration (17,696 tables, p = 0.0127) and Literature &times; Blind/Ext ( p = 0.0084; Holm-20 p = 0.1684) are strongly confounded by audit-wave cadence (2/9 Early vs. 20/22 post-Early, p = 4.22&times;10 &minus;4 ; 9-wave stratified math p = 1.000) and non-robust to recoding. Standalone zero-Mathlib Lean&nbsp;4.35.0 &amp; hardened verification: 10 standalone theorems (7 strictly zero-axiom, 3 standard-only, 0 sorry ) pass lean -DwarningAsError=true , lake build , leanchecker , leanchecker-paranoid , con-leche --verified (1,469/1,469), con-ron --verified (1,469/1,469), and nanoda_bin 0.4.19 . python -B reproduce_paper.py (and -B -O ) enforces child-process sitecustomize.py socket blocking, propagates -O , validates complete pure-LF SHA256SUMS.txt and PNG headers, executes live Lean 6-checker replay, and rejects 8/8 hostile negative-control mutations.",
+      "tags": [
+        "Lean 4",
+        "formal verification",
+        "multi-checker verification",
+        "adversarial auditing",
+        "reproducibility",
+        "statistical audit",
+        "memory accounting",
+        "erratum"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "Retrospective Statistical, Memory-Accounting, and Multi-Checker Verification Audit of a Multi-AI Lean 4 Formalization Campaign (v5.0.0)",
+      "url": "https://zenodo.org/records/25577277"
+    },
+    {
+      "base_direction_id": "mirror_bidirectional_provenance",
+      "candidate_id": "8148e961b75de83688b01ebc",
+      "context_id": "bf41a97bac5a081e4b535f85",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "mirror_bidirectional_provenance::COUNTEREVIDENCE",
+      "direction_title": "Mirrors / bidirectionality / provenance / identifiability [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "identifiability",
+        "non-identifiability"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 6.4167,
+      "source": "arxiv",
+      "source_context_sha256": "3c7e6a47983e2da56a7bb4720e0eaa476a7bf9b8280ee651ff692c72275806b7",
+      "source_published": "2026-12-22T14:51:21Z",
+      "source_updated": "2026-12-22T14:51:21Z",
+      "summary": "In Transformer attention, distinct weight vectors can yield the same aggregated representation. When the value matrix has rank at most n-2, routes with different dominant source tokens collide on a positive-measure set, a condition met by over 97% of BERT-Base attention heads. The feed-forward layer then receives identical inputs and must produce identical outputs, which limits computation that depends on the attention source, including multi-hop reasoning, attribution, and retrieval. Depth, width, and data cannot compensate, because the routing weights are discarded before that layer. We call this structural loss routing non-identifiability. In BERT-Base it suppresses at least 107 routing dimensions, over 84% of the degrees of freedom, before any feed-forward computation. On the Routing Reconstruction Task, standard Transformers reach 31.4% source-identification accuracy and oracle routing statistics reach 94.6%. Route-Aware FFN appends four compact routing statistics to each feed-forward block at under 1.1% extra parameters and recovers over 75% of that oracle gain. At 110M scale it improves language modelling and translation, with multi-hop gains 6 times the single-hop gains. At 7B scale on Llama-2-7B and Mistral-7B, gains on MuSiQue, HotpotQA, and GSM8K exceed a parameter-matched rank-32 QLoRA baseline, while broader reasoning metrics move less, in line with routing sensitivity.",
+      "tags": [
+        "cs.LG"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "What Transformer FFNs Never See: Theory, Diagnosis, and Lightweight Remediation",
+      "url": "https://arxiv.org/abs/2612.37213v1"
+    },
+    {
+      "base_direction_id": "mirror_bidirectional_provenance",
+      "candidate_id": "27398901f1691111c09ab672",
+      "context_id": "417ed441105a2094e903356d",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "mirror_bidirectional_provenance::COUNTEREVIDENCE",
+      "direction_title": "Mirrors / bidirectionality / provenance / identifiability [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "confound",
+        "counterexample"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 5.9167,
+      "source": "zenodo",
+      "source_context_sha256": "1b209162597563e5a351b50a7f4109f1d8b58cf5ac77e2d0da04a9f55d1e68c5",
+      "source_published": "2026-12-23",
+      "source_updated": "",
+      "summary": "Release v5.0.0 (2026-12-23) &mdash; Concept DOI 10.5281/zenodo.24637972 , superseding v3.1.0 ( 10.5281/zenodo.24637973 ). Complete retrospective statistical audit, empirical erratum, primary-receipt memory/ablation reanalysis, and standalone zero-Mathlib Lean&nbsp;4.35.0 multi-checker verification package. Explicit hybrid evidence boundary: Bundles 9 verbatim published primary receipts in data/primary_receipts/ ( evidence_in_deposit = true , copied byte-for-byte from companion deposit lean-slice-oss v2.1.0, 10.5281/zenodo.24637931 ), runs live Lean&nbsp;4.35.0 6-checker replay and an executable P4 Defect&nbsp;#30 duplicate-branch counterexample offline, while retaining explicit evidence_in_deposit = false flags on all 31 transcribed defect groups, all 5 post-v3 findings, and the historical genus ledger whose upstream transcripts remain external. Empirical errata on checkers &amp; memory: Retracts an erroneous intermediate claim that PostRHAbelianClosure.export (445.01&nbsp;MiB) failed con-leche / con-ron at a 200&nbsp;MiB exit-3 fuel limit (original logs exited&nbsp;0 across all five checks; Lean&nbsp;4.35.0 reserves exit&nbsp;3 for usage/malformed/internal errors, verified live via --jobs=0 ; our untrimmed 346.1&nbsp;MiB export passes both con-* checkers exit&nbsp;0; live negative controls show empty and 60%-truncated exports also exit&nbsp;0, proving bare exit-0 is unsound without declaration-count parity and target checks). Reconstructs true Linux A/B peak-RSS reduction directly from primary receipts ( VmHWM 532.16 &rarr; 444.08&nbsp;MiB, 1.1983&times; , &minus;16.55% at +19.39% wall time; Windows working set 734.12 &rarr; 436.25&nbsp;MiB, 1.683&times;), cleanly separating Experiment&nbsp;X1 ( tmpfs 380.44&nbsp;MiB RssShmem vs. reclaimable ext4 381.16&nbsp;MiB RssFile ) and retracting &ldquo;unreported stock VmHWM &rdquo; and &ldquo;pure accounting conservation.&rdquo; Zero-hardcoding exploratory statistics &amp; wave confounding: Record-level rule transformations show Cross-AI spans 67.74%&ndash;80.65% (12.90&nbsp;pp) across documented rules, 87.10% under hypothetical attribution of undisclosed reviewers (#9, #11), and 53.66% (22/41) when splitting bundled Linux rows (#5, #31). Exact active 5&times;4 Fisher&ndash;Freeman&ndash;Halton enumeration (17,696 tables, p = 0.0127) and Literature &times; Blind/Ext ( p = 0.0084; Holm-20 p = 0.1684) are strongly confounded by audit-wave cadence (2/9 Early vs. 20/22 post-Early, p = 4.22&times;10 &minus;4 ; 9-wave stratified math p = 1.000) and non-robust to recoding. Standalone zero-Mathlib Lean&nbsp;4.35.0 &amp; hardened verification: 10 standalone theorems (7 strictly zero-axiom, 3 standard-only, 0 sorry ) pass lean -DwarningAsError=true , lake build , leanchecker , leanchecker-paranoid , con-leche --verified (1,469/1,469), con-ron --verified (1,469/1,469), and nanoda_bin 0.4.19 . python -B reproduce_paper.py (and -B -O ) enforces child-process sitecustomize.py socket blocking, propagates -O , validates complete pure-LF SHA256SUMS.txt and PNG headers, executes live Lean 6-checker replay, and rejects 8/8 hostile negative-control mutations.",
+      "tags": [
+        "Lean 4",
+        "formal verification",
+        "multi-checker verification",
+        "adversarial auditing",
+        "reproducibility",
+        "statistical audit",
+        "memory accounting",
+        "erratum"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "Retrospective Statistical, Memory-Accounting, and Multi-Checker Verification Audit of a Multi-AI Lean 4 Formalization Campaign (v5.0.0)",
+      "url": "https://zenodo.org/records/25577277"
+    },
+    {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "10c2aa4195dba3b007c31c55",
+      "context_id": "ba5329c87e4b2a98ba7f9ad4",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::COUNTEREVIDENCE",
+      "direction_title": "Cognition / memory / reverse models / representation [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "failure",
+        "representation"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 5.875,
+      "source": "zenodo",
+      "source_context_sha256": "2f642995f28c0641e108997068cf96bea9484bfef15230395964a32b47f4552c",
+      "source_published": "2026-12-23",
+      "source_updated": "",
+      "summary": "The Python script investigates how effectively autoencoders preserve the underlying structure of electricity consumption patterns in smart grids. Two computational experiments are conducted using synthetic data. The first simulates the consumption of eight customers over 30 days, with measurements recorded every 15 minutes, while the second considers 150 customers over a 14-day period at hourly intervals. The simulated profiles incorporate daily fluctuations, variations in demand, and anomalies associated with electricity fraud, meter failures, and unusual consumption peaks. Each time series is subsequently transformed into a three-dimensional point cloud through time-delay embedding, allowing temporal relationships to be examined from a geometric perspective. Two autoencoders, with one-dimensional and two-dimensional latent spaces, are then trained to reconstruct these representations and assess how much information is retained under different degrees of dimensionality reduction. A particularly relevant aspect of the analysis is the distinction between numerical reconstruction accuracy and the preservation of topological structure. Although the mean squared error (MSE) provides a measure of how closely the reconstructed points reproduce their original coordinates, it may overlook changes in the overall shape of the data. To examine these changes, the script applies persistent homology to random subsamples of 500 points, exploring the evolution of connected components, loops, and cavities across different spatial scales. Persistence diagrams, Betti curves, and Wasserstein distances provide complementary perspectives on the structural differences between the original and reconstructed point clouds. The resulting figures, statistical summaries, training histories, and topological measurements are systematically organized into graphical files and Excel workbooks, facilitating a comparative assessment of both architectures and their ability to retain meaningful features of electricity consumption dynamics.",
+      "tags": [
+        "TOPOLOGY",
+        "AUTOENCODERS",
+        "SMART GRIDS"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "PIPELINE UNIFICADO DE AUTOENCODERS Y ANÁLISIS TOPOLÓGICO PARA REDES ELÉCTRICAS INTELIGENTES",
+      "url": "https://zenodo.org/records/25577045"
+    },
+    {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "f0f5b09f7716bf923d6dea51",
+      "context_id": "ef1a878456605f6e0d6f39c4",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::COUNTEREVIDENCE",
+      "direction_title": "Cognition / memory / reverse models / representation [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "memory",
+        "world model"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 5.7083,
+      "source": "zenodo",
+      "source_context_sha256": "4cbc32e1eeb0ea706cc579a6cf7b526a8e22304c7fc3d3fb42603f006462cf90",
+      "source_published": "2026-12-23",
+      "source_updated": "",
+      "summary": "Operational language models and robotic planners often receive temporary exception rules written in natural language. These rules must activate only when both a semantic intent and an operational context hold, preserve unrelated behavior, and vanish without trace when repealed. Existing options force a three-way trade-off: prompt stuffing incurs heavy prefill cost and interference, sequential fine-tuning mutates shared weights and forgets prior behavior, and unconditional activation steering fires on hard negatives. We present KV-Cartridge-2bit, a zero-hook, prefill-only module that mounts directly inside frozen open-weight LLMs with no external embedder, no schema parser, and no extra prompt tokens. Each rule packs an internal intent key (80 bytes), a mean-pooled context guard (20 bytes), and a full-width quantized steering vector (S(d) = 0.3125d + 100 bytes per rule at 2-bit, or 420 bytes at 1-bit STE on 1.7B models). On CLINC150 tool-calling inside frozen Qwen3-1.7B (K=32 stacked rules), 740-byte cartridges match 4,196-byte FP16 steering at 76.6% balanced accuracy, beat mandatory same-router Top-1 prompt injection by 11.7 points override accuracy at 2.15x lower triggered prefill latency, and revert with zero logit drift. Companion 172-byte energy cartridges reduce step violations on two continuous-control ODE benchmarks while keeping hard-negative travel time at 1.000x.",
+      "tags": [
+        "LLM steering",
+        "activation steering",
+        "rule memory",
+        "quantization",
+        "reversible editing",
+        "world models",
+        "JEPA",
+        "MPPI",
+        "continuous control"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "KV-Cartridge-2bit: Context-Gated, Byte-Level Reversible Rule Memory Inside Frozen LLMs and World Models",
+      "url": "https://zenodo.org/records/25562376"
+    },
+    {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "823ae45f1d6da2404e9bb384",
+      "context_id": "c95c94a10a2ebfc767628bef",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::COUNTEREVIDENCE",
+      "direction_title": "Cognition / memory / reverse models / representation [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "memory",
+        "world model"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 5.7083,
+      "source": "arxiv",
+      "source_context_sha256": "fd7dc2a5dabf34ff2f86ae186d0d91380de597054f740b139802e95d45b2e527",
+      "source_published": "2026-12-22T18:44:22Z",
+      "source_updated": "2026-12-22T18:44:22Z",
+      "summary": "Interactive world models struggle to combine unbounded spatial persistence, faithful editing, autonomous dynamics, and drift-free observation because existing video and coupled 3D-state pipelines entangle memory, physics, and appearance inside bounded rollouts. We introduce VoxWM (Self-Evolving Voxel World Model), a decoupled paradigm centered on an unbounded, explicit Global Voxel Map as the sole cross-module and cross-frame state interface. Deterministic external storage handles spatial addressing and user interaction exactly, while independent neural operators--communicating strictly via discrete voxel reads and writes--perform neighbor-conditioned spatial expansion (VoxGen), autonomous off-screen physical evolution with static-preservation gating (VoxEvolve), and stateless single-frame rendering (Vox2Pix). On closed-loop end-to-end benchmarks, VoxWM cuts long-horizon revisit LPIPS by 76%-81%, retains 100% of live structural edits after extended excursions, and improves off-screen dynamic evolution IoU by 3.4x-4.4x, with component benchmarks confirming strong evolution stability, coherent 3D completion, and drift-free rendering. These results highlight explicit external 3D state paired with modular neural operators as an effective, promising design for persistent, self-evolving world models.",
+      "tags": [
+        "cs.CV",
+        "cs.AI",
+        "cs.LG"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "VoxWM: A Self-Evolving Voxel World Model",
+      "url": "https://arxiv.org/abs/2612.37697v1"
+    },
+    {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "b67857d65d1fc913274b2772",
+      "context_id": "65744ac3d4c4507d4258c742",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::COUNTEREVIDENCE",
+      "direction_title": "Cognition / memory / reverse models / representation [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "failure",
+        "retrieval"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 5.6667,
+      "source": "zenodo",
+      "source_context_sha256": "7798a2c4f1d22c6553351baefbb594825412eec7a15a1d7d5d52242011629ab7",
+      "source_published": "2026-12-23",
+      "source_updated": "",
+      "summary": "Retrieval-augmented generation (RAG) systems can still produce statements that the retrieved source does not support, yet for Uzbek this problem has hardly been studied. This pilot study evaluates Siyrat RAG, an Uzbek-language question-answering system built on three Uzbek books about the life of Prophet Muhammad. We ran 18 questions through two language models (Qwen3.8-27B and GPT-OSS-20B) with an identical retrieved context and scored the answers with an LLM judge. We also report four defects in our first benchmark: failed API requests counted as zero scores, truncated reasoning text sent to the judge, a judge that never saw the retrieved passage, and a judge drawn from the evaluated models. Together they produced a misleading result. After correcting them, we checked all 36 answers by hand against the context that the model had received (the top 10 chunks, first 600 characters of each). Only 2 of 36 answers contained unsupported claims. In 16 of 36 cases the answer was absent from this context; in 14 of these the model correctly refused and in 2 it invented an answer. The LLM judge flagged 8 answers; the annotator confirmed 2 of these flags, a precision of 25% for the flags, which is not the overall accuracy of the judge. The results are preliminary: the 36 answers come from only 18 questions and are not independent trials, and there was a single annotator. They suggest that gaps in the context passed to the model account for most failures and that automatic judges need human validation for Uzbek.",
+      "tags": [
+        "retrieval-augmented generation",
+        "hallucination detection",
+        "faithfulness",
+        "Uzbek language",
+        "LLM-as-a-judge",
+        "low-resource languages",
+        "evaluation"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "FAITHFULNESS EVALUATION OF AN UZBEK-LANGUAGE RAG SYSTEM: A PILOT STUDY AND LESSONS ON LLM-JUDGE PITFALLS",
+      "url": "https://zenodo.org/records/25572646"
+    },
+    {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "8148e961b75de83688b01ebc",
+      "context_id": "3fe47ad4c95737022eaff452",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::COUNTEREVIDENCE",
+      "direction_title": "Cognition / memory / reverse models / representation [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "non-identifiability",
+        "representation",
+        "retrieval"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 4.75,
+      "source": "arxiv",
+      "source_context_sha256": "f83855502b23ba54b1ca35bc5161759318ba8179e7f210f289f53bd9d2581564",
+      "source_published": "2026-12-22T14:51:21Z",
+      "source_updated": "2026-12-22T14:51:21Z",
+      "summary": "In Transformer attention, distinct weight vectors can yield the same aggregated representation. When the value matrix has rank at most n-2, routes with different dominant source tokens collide on a positive-measure set, a condition met by over 97% of BERT-Base attention heads. The feed-forward layer then receives identical inputs and must produce identical outputs, which limits computation that depends on the attention source, including multi-hop reasoning, attribution, and retrieval. Depth, width, and data cannot compensate, because the routing weights are discarded before that layer. We call this structural loss routing non-identifiability. In BERT-Base it suppresses at least 107 routing dimensions, over 84% of the degrees of freedom, before any feed-forward computation. On the Routing Reconstruction Task, standard Transformers reach 31.4% source-identification accuracy and oracle routing statistics reach 94.6%. Route-Aware FFN appends four compact routing statistics to each feed-forward block at under 1.1% extra parameters and recovers over 75% of that oracle gain. At 110M scale it improves language modelling and translation, with multi-hop gains 6 times the single-hop gains. At 7B scale on Llama-2-7B and Mistral-7B, gains on MuSiQue, HotpotQA, and GSM8K exceed a parameter-matched rank-32 QLoRA baseline, while broader reasoning metrics move less, in line with routing sensitivity.",
+      "tags": [
+        "cs.LG"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "What Transformer FFNs Never See: Theory, Diagnosis, and Lightweight Remediation",
+      "url": "https://arxiv.org/abs/2612.37213v1"
+    },
+    {
+      "base_direction_id": "mirror_bidirectional_provenance",
+      "candidate_id": "5d0e1812e741cf922088b41f",
+      "context_id": "dc91bcf0b97d13f1602f9aa5",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "mirror_bidirectional_provenance::COUNTEREVIDENCE",
+      "direction_title": "Mirrors / bidirectionality / provenance / identifiability [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "identifiability"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 4.625,
+      "source": "zenodo",
+      "source_context_sha256": "801ba29f52cf2d78cd371809080d7464aa4a284c756476bec8cf337b932c1cf5",
+      "source_published": "2026-12-23",
+      "source_updated": "",
+      "summary": "Protocol 4 of the mitotic-clock specificity series: a plasmode simulation testing whether the over-calling of age-matched null CpG benchmarks and regression-adjusted competitive tests under age-like drift is explained by error in the estimated age slope used for matching or adjustment (regression dilution), and whether an instrumented regression-adjusted test (template age slope from one set of cohorts, instrumented by the template from an independent set) keeps the false-call rate and power. The protocol states an identifiability proposition and a dilution proposition, the methods (M1 instrumented test; M1r; RA-OLS comparator; RA-own diagnostic; M2 null sets matched on a group-conditional predicted true age slope), scenarios, seeds, replicates, a reliability family testing the dilution proposition, and the criteria and wording of the conclusion, all fixed before any run. SHA-256 of P4_PROTOCOL.md: 0e1a9fdec6485c7e2dadae661b68a61a2bab2c58b16df40084dea2c82a8c106c. The SHA-256 of the analysis script and its inputs are listed in P4_PROTOCOL_INPUTS_SHA256.txt. No method of this protocol was evaluated before publication of this record; a timing test of two replicates per cohort used seeds offset by 9000 and its calls were not inspected. Earlier protocols of the series: doi:10.5281/zenodo.24740123 and doi:10.5281/zenodo.24755137. Source data are public GEO and TCGA methylation data and are not redistributed here. The record is public; the files are restricted and available on request. This research work was funded by Institutional Fund Projects under grant no. (26UQU4340520GSSR05). Therefore, the authors gratefully acknowledge technical and financial support from the Ministry of Education and Umm Al-Qura University, Makkah, Saudi Arabia. Version 1.1, prepared and published on 23 December 2026: adds Note 1 (P4_NOTE1_propositions.md, SHA-256 70f96184c5da65d35c802632334fa75e38dfd32182cf0d509230a7e3b5c144ad), written after version 1 was published and while the runs were in progress, before any of their results was opened. It restates the first proposition, whose wording in the protocol does not hold for a competitive test, and gives the derivations; no method, scenario, seed, replicate count or criterion changes. The files of version 1 are carried over unchanged.",
+      "tags": [
+        "DNA methylation",
+        "epigenetic clock",
+        "mitotic clock",
+        "plasmode simulation",
+        "regression dilution",
+        "instrumental variables",
+        "competitive test"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "Protocol 4: age-like drift, regression dilution and an instrumented test of mitotic-clock specificity",
+      "url": "https://zenodo.org/records/25572961"
+    },
+    {
+      "base_direction_id": "mirror_bidirectional_provenance",
+      "candidate_id": "3f26ec4492d8aebf958e85c4",
+      "context_id": "d2243ecf7b0d91e93b83a339",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "mirror_bidirectional_provenance::COUNTEREVIDENCE",
+      "direction_title": "Mirrors / bidirectionality / provenance / identifiability [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "identifiability"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 4.625,
+      "source": "zenodo",
+      "source_context_sha256": "d4d0af95fb1e0c0b28f9fbb3c0f7b6894584a0560b010a3e7915150b24d25495",
+      "source_published": "2026-12-23",
+      "source_updated": "",
+      "summary": "Protocol 4 of the mitotic-clock specificity series: a plasmode simulation testing whether the over-calling of age-matched null CpG benchmarks and regression-adjusted competitive tests under age-like drift is explained by error in the estimated age slope used for matching or adjustment (regression dilution), and whether an instrumented regression-adjusted test (template age slope from one set of cohorts, instrumented by the template from an independent set) keeps the false-call rate and power. The protocol states an identifiability proposition and a dilution proposition, the methods (M1 instrumented test; M1r; RA-OLS comparator; RA-own diagnostic; M2 null sets matched on a group-conditional predicted true age slope), scenarios, seeds, replicates, a reliability family testing the dilution proposition, and the criteria and wording of the conclusion, all fixed before any run. SHA-256 of P4_PROTOCOL.md: 0e1a9fdec6485c7e2dadae661b68a61a2bab2c58b16df40084dea2c82a8c106c. The SHA-256 of the analysis script and its inputs are listed in P4_PROTOCOL_INPUTS_SHA256.txt. No method of this protocol was evaluated before publication of this record; a timing test of two replicates per cohort used seeds offset by 9000 and its calls were not inspected. Earlier protocols of the series: doi:10.5281/zenodo.24740123 and doi:10.5281/zenodo.24755137. Source data are public GEO and TCGA methylation data and are not redistributed here. The record is public; the files are restricted and available on request. This research work was funded by Institutional Fund Projects under grant no. (26UQU4340520GSSR05). Therefore, the authors gratefully acknowledge technical and financial support from the Ministry of Education and Umm Al-Qura University, Makkah, Saudi Arabia.",
+      "tags": [
+        "DNA methylation",
+        "epigenetic clock",
+        "mitotic clock",
+        "plasmode simulation",
+        "regression dilution",
+        "instrumental variables",
+        "competitive test"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "Protocol 4: age-like drift, regression dilution and an instrumented test of mitotic-clock specificity",
+      "url": "https://zenodo.org/records/25572843"
+    },
+    {
+      "base_direction_id": "mirror_bidirectional_provenance",
+      "candidate_id": "605897273ece2f9e8503cee3",
+      "context_id": "c677c0fe5ba235a7ac1fc876",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "mirror_bidirectional_provenance::COUNTEREVIDENCE",
+      "direction_title": "Mirrors / bidirectionality / provenance / identifiability [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "identifiability"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 4.625,
+      "source": "arxiv",
+      "source_context_sha256": "972ef33c8131ced4191b188552e2816dc2c01a6c6e45fa827b4b659d2d30e91a",
+      "source_published": "2026-12-22T16:51:00Z",
+      "source_updated": "2026-12-22T16:51:00Z",
+      "summary": "Partial observability can make a system's current state harder to estimate. Yet the pattern of partial observations can help identify the causal factors that make up that state. We show that changing which factors are measured together can make them individually identifiable even when each factor is measured just as often as before. We study a class of nonlinear systems in which each channel measures a known subset of factors. The channels sometimes cover the full state, and the noise terms are independent Gaussians given their scales. We characterize exactly which changes of coordinates preserve the distribution of two consecutive records. After normalization, factors can rotate freely within a group precisely when the same channels measure them and their noise variances agree at each step. Our method groups coordinates using paired observations, then uses one-step prediction errors to choose axes within each group. In Crossing-R, we use an instance mask to erase the cyclist from an image and train the decoder to reconstruct the result with the cyclist's coordinates masked. This concentrates speed information in the cyclist's group. We test speed edits separately in numerical simulations with linear dynamics. With either speed shocks or a speed-only sensor, axis selection reduces the median unintended change in other factors at the instant of the edit by about 85\\%. Across five Voronoi systems, changing which factors two images share at a fixed measurement budget raises median single-coordinate $R^2$ from 0.868 to 0.984, with little change in full-code $R^2$.",
+      "tags": [
+        "cs.LG",
+        "cs.AI"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "Visibility Patterns as a Source of Identifiability in Causal Representation Learning",
+      "url": "https://arxiv.org/abs/2612.37461v1"
+    },
+    {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "605897273ece2f9e8503cee3",
+      "context_id": "78e0d39e041b04ec4c83c8e8",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::COUNTEREVIDENCE",
+      "direction_title": "Cognition / memory / reverse models / representation [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "representation",
+        "representation learning"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 4.5833,
+      "source": "arxiv",
+      "source_context_sha256": "c7b8290642a62b324e496f119117e7b3b91053c9fac96b1860e52444b41e2829",
+      "source_published": "2026-12-22T16:51:00Z",
+      "source_updated": "2026-12-22T16:51:00Z",
+      "summary": "Partial observability can make a system's current state harder to estimate. Yet the pattern of partial observations can help identify the causal factors that make up that state. We show that changing which factors are measured together can make them individually identifiable even when each factor is measured just as often as before. We study a class of nonlinear systems in which each channel measures a known subset of factors. The channels sometimes cover the full state, and the noise terms are independent Gaussians given their scales. We characterize exactly which changes of coordinates preserve the distribution of two consecutive records. After normalization, factors can rotate freely within a group precisely when the same channels measure them and their noise variances agree at each step. Our method groups coordinates using paired observations, then uses one-step prediction errors to choose axes within each group. In Crossing-R, we use an instance mask to erase the cyclist from an image and train the decoder to reconstruct the result with the cyclist's coordinates masked. This concentrates speed information in the cyclist's group. We test speed edits separately in numerical simulations with linear dynamics. With either speed shocks or a speed-only sensor, axis selection reduces the median unintended change in other factors at the instant of the edit by about 85\\%. Across five Voronoi systems, changing which factors two images share at a fixed measurement budget raises median single-coordinate $R^2$ from 0.868 to 0.984, with little change in full-code $R^2$.",
+      "tags": [
+        "cs.LG",
+        "cs.AI"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "Visibility Patterns as a Source of Identifiability in Causal Representation Learning",
+      "url": "https://arxiv.org/abs/2612.37461v1"
+    },
+    {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "f0f5b09f7716bf923d6dea51",
+      "context_id": "71d9866bea5312d693a3b4f3",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::CONTROL",
+      "direction_title": "Cognition / memory / reverse models / representation [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "benchmark",
+        "control",
+        "memory",
+        "world model"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 14.375,
+      "source": "zenodo",
+      "source_context_sha256": "ce41f5c33d947d5b0dcac1ca898334a9da8f3263941f05589a375d5678a3e2b3",
+      "source_published": "2026-12-23",
+      "source_updated": "",
+      "summary": "Operational language models and robotic planners often receive temporary exception rules written in natural language. These rules must activate only when both a semantic intent and an operational context hold, preserve unrelated behavior, and vanish without trace when repealed. Existing options force a three-way trade-off: prompt stuffing incurs heavy prefill cost and interference, sequential fine-tuning mutates shared weights and forgets prior behavior, and unconditional activation steering fires on hard negatives. We present KV-Cartridge-2bit, a zero-hook, prefill-only module that mounts directly inside frozen open-weight LLMs with no external embedder, no schema parser, and no extra prompt tokens. Each rule packs an internal intent key (80 bytes), a mean-pooled context guard (20 bytes), and a full-width quantized steering vector (S(d) = 0.3125d + 100 bytes per rule at 2-bit, or 420 bytes at 1-bit STE on 1.7B models). On CLINC150 tool-calling inside frozen Qwen3-1.7B (K=32 stacked rules), 740-byte cartridges match 4,196-byte FP16 steering at 76.6% balanced accuracy, beat mandatory same-router Top-1 prompt injection by 11.7 points override accuracy at 2.15x lower triggered prefill latency, and revert with zero logit drift. Companion 172-byte energy cartridges reduce step violations on two continuous-control ODE benchmarks while keeping hard-negative travel time at 1.000x.",
+      "tags": [
+        "LLM steering",
+        "activation steering",
+        "rule memory",
+        "quantization",
+        "reversible editing",
+        "world models",
+        "JEPA",
+        "MPPI",
+        "continuous control"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "KV-Cartridge-2bit: Context-Gated, Byte-Level Reversible Rule Memory Inside Frozen LLMs and World Models",
+      "url": "https://zenodo.org/records/25562376"
+    },
+    {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "b31712a4e25dae1601b7870e",
+      "context_id": "3f09e223637611b5a4f3998e",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::CONTROL",
+      "direction_title": "Cognition / memory / reverse models / representation [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "benchmark",
+        "control",
+        "world model"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 13.125,
+      "source": "arxiv",
+      "source_context_sha256": "9250a173387c29071a773d7d7aac5b8c4e4914f8507b734374dad263ba233f95",
+      "source_published": "2026-12-22T17:32:13Z",
+      "source_updated": "2026-12-22T17:32:13Z",
+      "summary": "World models can plan towards goals a few steps away, but a goal far away requires knowing where to go over the whole distance and how to act along the way. Existing methods answer both by training additional models. We show that two components suffice. A diffusion planner, trained on observations without actions, proposes several paths to the goal, and a frozen world model turns them into actions through standard model predictive control. Combining the two is not trivial: the planner does not know the dynamics, and the actions can move the learned state in only a few directions at a time. We address this with two signals computed while acting. How much the planner's paths disagree tells the controller which parts of a path to follow closely. The world model tells which part of the gap to the path the actions can close within their limits, which sets how far ahead to aim and which path the system is on. On four simulated tasks with goals a full demonstration away and a DROID 3D robotic manipulation benchmark in Isaac Lab, the method reaches the highest average success, recovers from mid-episode perturbations, gains further from a better world model, and runs faster than searching over actions.",
+      "tags": [
+        "cs.RO",
+        "cs.AI"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "Decouple to Plan, Recouple to Control: Long Horizon Goal Reaching using a World Model",
+      "url": "https://arxiv.org/abs/2612.37544v1"
+    },
+    {
+      "base_direction_id": "mirror_bidirectional_provenance",
+      "candidate_id": "26256bad8bcd1fab3e08fbb5",
+      "context_id": "16beed3188a0be09834e7b47",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "mirror_bidirectional_provenance::CONTROL",
+      "direction_title": "Mirrors / bidirectionality / provenance / identifiability [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "benchmark",
+        "control",
+        "provenance"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 13.0833,
+      "source": "zenodo",
+      "source_context_sha256": "8690d5398aaaa8d12a6b06bf6c0a331d154761e5238773a250707ee7493a588f",
+      "source_published": "2026-10-14",
+      "source_updated": "",
+      "summary": "Overview This record accompanies the manuscript Deep learning reveals distinct and complementary cis-regulatory grammar from STARR-seq and lentiMPRA . The 2026.10.18 release contains code, processed inputs, trained model artifacts, reported results and figure sources for the HepG2 analyses and the matched-region K562 comparison in the revised manuscript. Contents HepG2 assay comparisons on 79,732 matched probe intervals, including sequence features, cCRE classes, TF ChIP-seq and epigenomic correlations, motif enrichment and regression-based motif activity analysis. The K562 matched-region comparison on 111,956 intervals, including sequences and activity data, filtering and preparation workflows, complete MEIRLOP results for 863 motif models per assay, and ranking and plotting code. These materials support Supplementary Figure S3 and Supplementary Table S4. DeepSTARR and MPRALegNet training and evaluation workflows, model artifacts, attribution outputs and TF-MoDISco reports, together with the matched-partition benchmark and individual-run results. Cross-assay predictions at 8,874 STARR-seq summit windows outside the lentiMPRA library, RNA-binding motif analyses, and model-predicted non-additivity of AP-1/TEAD and AP-1/ETS core pairs with matched shuffled controls. Current main and supplementary figures, legends and alt text, editable CorelDRAW sources, and Supplementary Tables S1-S13, indexed to the revised manuscript. Files and integrity checks NAR-code-data-20261018.tar.gz : the updated code, data, model artifacts and figure-source archive. It extracts into publication/ , which contains workflow documentation, MANIFEST.tsv and file-level SHA256SUMS . NAR-runtime-20261013.sif : the unchanged Linux x86_64 Apptainer runtime. Its original date is retained because the runtime has not been rebuilt. Keep it beside the extracted publication/ directory and consult publication/docs/RUNNING.md for execution instructions, host requirements and GPU compatibility. SHA256SUMS.txt : transfer checksums for the upload files. Use these together with the internal file inventory to verify the downloaded materials. Scope and reproducibility The original model analyses and the matched-partition benchmark use different held-out populations and model-specific training recipes. Their partitions, seeds and provenance are documented in the archive and should be retained when reproducing the reported statistics. The selected STARR-seq partition in the matched benchmark is exploratory. The three STARR-seq MPRALegNet checkpoints in the matched-partition benchmark were reconstructed and are explicitly labeled. The original archived prediction vectors are retained as the reference for reproducing the reported metrics; the deleted original checkpoint tensors are unavailable. Workflow-specific numerical reproducibility notes are provided in the archive documentation. Matched regions are defined separately within HepG2 and K562. These analyses do not isolate causal effects of genomic integration or cell type. Earlier superseded outputs are retained as historical material and are distinguished from the current default figures. Large third-party resources, including the reference genome and selected signal tracks, are documented through source accessions and download metadata. Consult the workflow documentation for required external inputs. Figure and table sources are indexed in publication/docs/FIGURE_INDEX.tsv and publication/docs/SUPPLEMENTARY_TABLE_INDEX.tsv . Access during peer review The files are restricted during peer review. Read-only access can be provided to the editor and reviewers through a confidential sharing link supplied separately with the reviewer response. The private access link is not included in this description. Licensing Code is distributed under the MIT License. Project-derived data and documentation use CC BY 4.0. Bundled third-party software and data retain their provider licenses; see publication/THIRD_PARTY_NOTICES.md and the accom",
+      "tags": [
+        "Computational biology",
+        "Machine learning",
+        "Gene regulation"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "Data and code for: Deep learning reveals distinct and complementary cis-regulatory grammar from STARR-seq and lentiMPRA",
+      "url": "https://zenodo.org/records/23375852"
+    },
+    {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "a82fdf62cc6702f17439b7e2",
+      "context_id": "75c159080a83c0c18010e47d",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::CONTROL",
+      "direction_title": "Cognition / memory / reverse models / representation [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "benchmark",
+        "calibration",
+        "control"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 10.125,
+      "source": "zenodo",
+      "source_context_sha256": "71c842f22eb40e88d5285f83d0540ae19e4f5b70a06bd7428ee99423b8dfc929",
+      "source_published": "2026-12-23",
+      "source_updated": "",
+      "summary": "Version 2.1.0 release (2026-12-23): Complete adversarial audit closure for 101 multi-eclipse verified detached eclipsing binaries and 22 conditional two-eclipse candidates (123 Gaia DR4 SB1 systems total; 1,392/1,392 accepted eclipses with independent red-noise-inflated MC timing uncertainties, non-circular median Chi2_red_meas = 1.45, dropping to 0.95 on non-Acc/Orb3 binaries). Eliminates 4 mathematically infeasible fixed-e secondary inversions (NaN'd with Sec_Inversion_Feasible=False) and moves secondary-phase sign tests and Fig. 1(c) directly to model-independent |phi_sec - 0.5|. Removes the invalid data-clamped truncated-normal MLE, exposes all 5 naive cap-violating stars, reports exact sigma_rms 95% CIs across capped, uncapped (under-dispersed at p=0.025), and cap-inactive (N=63) strata, upgrades 10-cut minP to symmetric tie-safe B=50,000 permutations, and incorporates the Gaia DR4 P&gt;10 d AstroSpectroSB1 selection boundary and Gosset+2025/Damerdji+2026 covariance rescaling. Upgrades TIC 348761152 to a 6-sector-mean SPOC F(1,3)=35.9 (p=0.0093) plus joint quadratic+QLP WLS model (b_QLP = -0.08 +/- 1.76 min) and TIC 202043675 to weighted quadratic-core depth fits; corrects all citations (Chopard-Vilhem 2026a RNAAS, M. Wang+2025, Boyle+2026 TARS, Gosset+2025, Bashi+2022, Wallner 2026a); and ships 28-page manuscript PDF, 8-page 50-Q&amp;A Technical Audit Supplement PDF, -O-immune derived-catalog verifier, and pure-LF SHA256SUMS.txt. &nbsp; Delivers verified multi-sector TESS ephemerides and 1,472 eclipse midpoint timings for 123 detached eclipsing binaries (116 newly vetted + 7 retained literature comparison benchmarks led by the SB2 control TIC 446092483; 101 with &gt;= 3 eclipse timings and 22 explicitly flagged conditional two-eclipse systems) screened from 3,232 bright, high-K1 Gaia DR4 SB1 orbits (with inclination IS NULL on the SB1 row and absent from gaiadr4.vari_eclipsing_binary ) at 0/5,000 post-veto shuffled-orbit decoy false positives (95% upper bound &lt;= 1.9 expected chance matches across 3,232 screened stars), and demonstrates that period-closure dispersion follows orbital period ( P &lt; 10 d: chi^2/N = 2.08 vs. P &gt;= 10 d: 0.83, permutation p = 0.0028, replicating across Waves 1-2 and Waves 3-5) with no independent acceleration excess once period class is fixed ( p = 0.47). Starting from 3,232 bright, high-K1 Gaia DR4 SB1 orbits (inclination IS NULL on the SB1 row, absent from gaiadr4.vari_eclipsing_binary ), we apply exact Keplerian conjunction locking, dual detrended/SAP_FLUX confirmation, BOCPD SAP_BKG glare vetoing, a 5,000-trial shuffled-orbit decoy calibration (0/5,000 post-veto false positives; 95% upper bound &lt;= 1.9 expected chance matches across 3,232 screened stars), an exhaustive December 2026 prior-art wall, and 11x11-pixel TESScut FFI difference-image localization to deliver verified multi-sector ephemerides for 123 detached eclipsing binaries (101 with &gt;= 3 eclipse timings and 22 explicitly flagged conditional two-eclipse systems; 116 newly vetted + 7 retained literature comparison benchmarks led by the SB2 control TIC 446092483). Period-closure dispersion follows orbital period (P &lt; 10 d: chi^2/N = 2.08 vs. P &gt;= 10 d: 0.83, permutation p = 0.0028, replicating across Waves 1-2 and Waves 3-5), whereas holding period class fixed removes any independent acceleration excess (p = 0.47). Accompanies the follow-up submission to the Open European Journal on Variable Stars (OEJV; sequel to OEJV No. 284): \"Multi-Sector TESS Eclipse Measurements and Ephemerides for 123 Gaia DR4 Sources with SB1 Solutions\". Included files: - oejv_sequel_pure_sb1_ebs.pdf: 23-page compiled OEJV manuscript (PDF). - OEJV_SEQUEL_2026_Kadlec_PureSB1_EBs_PACKAGE.zip: Full archival bundle (LaTeX source, oejv.sty, vector figures, CSV/Parquet tables, pre-publication VSX template, reproduction scripts, and independent audit trails). - OEJV_SEQUEL_PURE_SB1_CATALOG.csv: 123-star machine-readable eclipsing binary catalog.",
+      "tags": [],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "Multi-Sector TESS Eclipse Measurements and Ephemerides for 123 Gaia DR4 Sources with SB1 Solutions (OEJV Sequel Manuscript, Data Tables, and Reproduction Archive)",
+      "url": "https://zenodo.org/records/25561804"
+    },
+    {
+      "base_direction_id": "mirror_bidirectional_provenance",
+      "candidate_id": "a82fdf62cc6702f17439b7e2",
+      "context_id": "144a6935ff983b31a8d9e324",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "mirror_bidirectional_provenance::CONTROL",
+      "direction_title": "Mirrors / bidirectionality / provenance / identifiability [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "benchmark",
+        "calibration",
+        "control"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 10.125,
+      "source": "zenodo",
+      "source_context_sha256": "4e8eb485b4556d6c985018a4da10502334c0f34fffd6ace9c5abcbff4330f2ec",
+      "source_published": "2026-12-23",
+      "source_updated": "",
+      "summary": "Version 2.1.0 release (2026-12-23): Complete adversarial audit closure for 101 multi-eclipse verified detached eclipsing binaries and 22 conditional two-eclipse candidates (123 Gaia DR4 SB1 systems total; 1,392/1,392 accepted eclipses with independent red-noise-inflated MC timing uncertainties, non-circular median Chi2_red_meas = 1.45, dropping to 0.95 on non-Acc/Orb3 binaries). Eliminates 4 mathematically infeasible fixed-e secondary inversions (NaN'd with Sec_Inversion_Feasible=False) and moves secondary-phase sign tests and Fig. 1(c) directly to model-independent |phi_sec - 0.5|. Removes the invalid data-clamped truncated-normal MLE, exposes all 5 naive cap-violating stars, reports exact sigma_rms 95% CIs across capped, uncapped (under-dispersed at p=0.025), and cap-inactive (N=63) strata, upgrades 10-cut minP to symmetric tie-safe B=50,000 permutations, and incorporates the Gaia DR4 P&gt;10 d AstroSpectroSB1 selection boundary and Gosset+2025/Damerdji+2026 covariance rescaling. Upgrades TIC 348761152 to a 6-sector-mean SPOC F(1,3)=35.9 (p=0.0093) plus joint quadratic+QLP WLS model (b_QLP = -0.08 +/- 1.76 min) and TIC 202043675 to weighted quadratic-core depth fits; corrects all citations (Chopard-Vilhem 2026a RNAAS, M. Wang+2025, Boyle+2026 TARS, Gosset+2025, Bashi+2022, Wallner 2026a); and ships 28-page manuscript PDF, 8-page 50-Q&amp;A Technical Audit Supplement PDF, -O-immune derived-catalog verifier, and pure-LF SHA256SUMS.txt. &nbsp; Delivers verified multi-sector TESS ephemerides and 1,472 eclipse midpoint timings for 123 detached eclipsing binaries (116 newly vetted + 7 retained literature comparison benchmarks led by the SB2 control TIC 446092483; 101 with &gt;= 3 eclipse timings and 22 explicitly flagged conditional two-eclipse systems) screened from 3,232 bright, high-K1 Gaia DR4 SB1 orbits (with inclination IS NULL on the SB1 row and absent from gaiadr4.vari_eclipsing_binary ) at 0/5,000 post-veto shuffled-orbit decoy false positives (95% upper bound &lt;= 1.9 expected chance matches across 3,232 screened stars), and demonstrates that period-closure dispersion follows orbital period ( P &lt; 10 d: chi^2/N = 2.08 vs. P &gt;= 10 d: 0.83, permutation p = 0.0028, replicating across Waves 1-2 and Waves 3-5) with no independent acceleration excess once period class is fixed ( p = 0.47). Starting from 3,232 bright, high-K1 Gaia DR4 SB1 orbits (inclination IS NULL on the SB1 row, absent from gaiadr4.vari_eclipsing_binary ), we apply exact Keplerian conjunction locking, dual detrended/SAP_FLUX confirmation, BOCPD SAP_BKG glare vetoing, a 5,000-trial shuffled-orbit decoy calibration (0/5,000 post-veto false positives; 95% upper bound &lt;= 1.9 expected chance matches across 3,232 screened stars), an exhaustive December 2026 prior-art wall, and 11x11-pixel TESScut FFI difference-image localization to deliver verified multi-sector ephemerides for 123 detached eclipsing binaries (101 with &gt;= 3 eclipse timings and 22 explicitly flagged conditional two-eclipse systems; 116 newly vetted + 7 retained literature comparison benchmarks led by the SB2 control TIC 446092483). Period-closure dispersion follows orbital period (P &lt; 10 d: chi^2/N = 2.08 vs. P &gt;= 10 d: 0.83, permutation p = 0.0028, replicating across Waves 1-2 and Waves 3-5), whereas holding period class fixed removes any independent acceleration excess (p = 0.47). Accompanies the follow-up submission to the Open European Journal on Variable Stars (OEJV; sequel to OEJV No. 284): \"Multi-Sector TESS Eclipse Measurements and Ephemerides for 123 Gaia DR4 Sources with SB1 Solutions\". Included files: - oejv_sequel_pure_sb1_ebs.pdf: 23-page compiled OEJV manuscript (PDF). - OEJV_SEQUEL_2026_Kadlec_PureSB1_EBs_PACKAGE.zip: Full archival bundle (LaTeX source, oejv.sty, vector figures, CSV/Parquet tables, pre-publication VSX template, reproduction scripts, and independent audit trails). - OEJV_SEQUEL_PURE_SB1_CATALOG.csv: 123-star machine-readable eclipsing binary catalog.",
+      "tags": [],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "Multi-Sector TESS Eclipse Measurements and Ephemerides for 123 Gaia DR4 Sources with SB1 Solutions (OEJV Sequel Manuscript, Data Tables, and Reproduction Archive)",
+      "url": "https://zenodo.org/records/25561804"
+    },
+    {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "823ae45f1d6da2404e9bb384",
+      "context_id": "fbbaed9e2c7ee6ebb2588b6b",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::CONTROL",
+      "direction_title": "Cognition / memory / reverse models / representation [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "benchmark",
+        "memory",
+        "world model"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 10.0833,
+      "source": "arxiv",
+      "source_context_sha256": "1fe1a51fbc6776b864ddfbaf0e59f709417d8cf456692b9bde39ac1a56886f06",
+      "source_published": "2026-12-22T18:44:22Z",
+      "source_updated": "2026-12-22T18:44:22Z",
+      "summary": "Interactive world models struggle to combine unbounded spatial persistence, faithful editing, autonomous dynamics, and drift-free observation because existing video and coupled 3D-state pipelines entangle memory, physics, and appearance inside bounded rollouts. We introduce VoxWM (Self-Evolving Voxel World Model), a decoupled paradigm centered on an unbounded, explicit Global Voxel Map as the sole cross-module and cross-frame state interface. Deterministic external storage handles spatial addressing and user interaction exactly, while independent neural operators--communicating strictly via discrete voxel reads and writes--perform neighbor-conditioned spatial expansion (VoxGen), autonomous off-screen physical evolution with static-preservation gating (VoxEvolve), and stateless single-frame rendering (Vox2Pix). On closed-loop end-to-end benchmarks, VoxWM cuts long-horizon revisit LPIPS by 76%-81%, retains 100% of live structural edits after extended excursions, and improves off-screen dynamic evolution IoU by 3.4x-4.4x, with component benchmarks confirming strong evolution stability, coherent 3D completion, and drift-free rendering. These results highlight explicit external 3D state paired with modular neural operators as an effective, promising design for persistent, self-evolving world models.",
+      "tags": [
+        "cs.CV",
+        "cs.AI",
+        "cs.LG"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "VoxWM: A Self-Evolving Voxel World Model",
+      "url": "https://arxiv.org/abs/2612.37697v1"
+    },
+    {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "ca1769cd14e4651254d57924",
+      "context_id": "92640aee5f1f9a341d1ecb40",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::CONTROL",
+      "direction_title": "Cognition / memory / reverse models / representation [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "baseline",
+        "benchmark",
+        "retrieval"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 10.0833,
+      "source": "arxiv",
+      "source_context_sha256": "43b16bc56a21d13532551adaae913055c7a5bdaff88892d98d4461968a9a3061",
+      "source_published": "2026-12-22T10:32:04Z",
+      "source_updated": "2026-12-22T10:32:04Z",
+      "summary": "Despite advances in retrieval-augmented reasoning through reinforcement learning (RL), it remains unclear when and why language models struggle with multi-step reasoning. We study this issue using a graph-based mathematical framework, in which a language model (LM) identifies valid reasoning steps by using statements as nodes and correct links as edges. We present a key theoretical result suggesting that such LMs are capable of internally identifying long reasoning chains. However, without multi-step reasoning, their confidence (margin) in distinguishing true from false links decreases as chains grow longer, making long-range dependencies increasingly error-prone. Motivated by this analysis, we develop theoretical principles for multi-step reasoning that break long chains into shorter segments with larger training margins. We instantiate these principles in PHyRR (Plan-Conditioned Hypergraph Retrieval-Reasoning), a RL framework for question answering (QA). PHyRR first decomposes queries into smaller sub-goals during planning, then performs hypergraph retrieval and reasoning adaptively based on the resulting plan. Its RL rewards further encourage reasoning steps that are theoretically predicted to be more effective. Experiments confirm the predicted margin behavior and show that PHyRR outperforms baselines across four QA benchmarks, with the largest improvements on multi-hop reasoning tasks.",
+      "tags": [
+        "cs.IR",
+        "cs.LG"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "Break the Chain, Gain a Margin: A Theory of Multi-Step Reasoning in LLMs",
+      "url": "https://arxiv.org/abs/2612.36729v1"
+    },
+    {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "38c59bf42f7046db46713447",
+      "context_id": "8054ed6d5d2809e3b780e6a6",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::CONTROL",
+      "direction_title": "Cognition / memory / reverse models / representation [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "baseline",
+        "benchmark",
+        "memory"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 9.9583,
+      "source": "arxiv",
+      "source_context_sha256": "7f088efb79ae7ef0fe49162ddb7f75489c26a2f2c99c882ac1cfe22f66b69ca3",
+      "source_published": "2026-12-22T18:59:11Z",
+      "source_updated": "2026-12-22T18:59:11Z",
+      "summary": "Mixture-of-experts (MoE) models activate few experts per token yet keep all routed experts in memory, so one fixed checkpoint cannot serve diverse memory budgets. Training separate checkpoints per tier multiplies storage, whereas width-sliced supernets distort pretrained projections, one-shot pruners break reasoning closure, and conventional joint distillation can disrupt correct predictions at smaller budgets. We present Nested-MoE, a lightweight two-stage framework that adapts one pretrained MoE into a strictly nested family of intact-expert sub-models across memory budgets. First, recalibrated backward expert ordering removes intact experts across memory boundaries using signed cross-expert interactions, refreshed layer inputs, and ending-position retention to preserve reasoning closure. Second, verifier-protected joint distillation trains pairs of sub-models on the same offline teacher responses. When the smaller sub-model passes verification, we block the larger sub-model's direct weight gradients on their overlapping routed experts for that prompt. Across seven multimodal MoE backbones (Qwen, GLM, and DeepSeek) and nine benchmarks, Nested-MoE achieves higher average accuracy than static expert pruning baselines before recovery, exceeds width-sliced supernets by 10 to 36 points after recovery, and surpasses Sandwich KD on six models. For example, at half capacity, Qwen3.5-35B-A3B retains 97.1% of teacher accuracy with 45.9% less BF16 weight memory, and DeepSeek-V4.1-Flash retains 98.4% with 134.5 GiB (28.8%) less memory. Our code is publicly available at https://github.com/Transl9/Nested-MoE and our models at https://huggingface.co/collections/Transl/nested-moe.",
+      "tags": [
+        "cs.LG",
+        "cs.CV"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "Nested-MoE: Learning a Model Family Across Memory Budgets from One Pretrained MoE",
+      "url": "https://arxiv.org/abs/2612.37744v1"
+    },
+    {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "30431a09c39f12ad3d9299b0",
+      "context_id": "fce76b051c51d12c700218bd",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::CONTROL",
+      "direction_title": "Cognition / memory / reverse models / representation [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "benchmark",
+        "control",
+        "memory"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 9.9167,
+      "source": "arxiv",
+      "source_context_sha256": "5c066155b23a2de569506c4e209b5415af4bb4b7a1634cf0999c1b2b7ef3b858",
+      "source_published": "2026-12-22T17:26:59Z",
+      "source_updated": "2026-12-22T17:26:59Z",
+      "summary": "Long-term memory systems depend on memory writers to extract and organize important information from interaction history, yet a general-purpose LLM guided by prompts alone struggles to simultaneously control information completeness, structural consistency, and output cost. We present MemoraX-Text-Writer-1.0 (MemoraX W1), a family of dedicated memory-writing models built on Qwen3.5-9B, together with the EvalFramework end-to-end evaluation framework and the MemoraX-MemBench private benchmark. Our models use a unified five-field protocol to produce structured, traceable memories. A content-driven multi-route data pipeline provides supervision for two-stage training. Supervised fine-tuning first produces an SFT model, followed by two sequential reinforcement learning phases that use the same reward formulation combining downstream answer quality with an output-length penalty. The first phase places greater emphasis on answer quality to obtain Quality Writer; the second continues from Quality Writer and places greater emphasis on output-length control to obtain Efficient Writer. On the three internal monitoring sets, the Efficient Writer reduces the total number of serialized memory tokens across valid outputs by 52.1% relative to Quality Writer, while mean offline QA decreases by 3.13 points. During evaluation, we hold the answer model and judge fixed, and assess performance on the private benchmark and eight public benchmarks. Across private and public evaluations, the highest score in each setting is achieved by a MemorySystem instance using either Quality Writer or Efficient Writer. Finally, offline experiments on quality-efficiency unification show that directional preference optimization followed by dual-teacher offline distillation enables a single dense model to switch between Quality and Efficient modes through a system prompt, providing a direction for future deployment.",
+      "tags": [
+        "cs.AI"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "Learning What to Remember: Dedicated Memory Writers for Long-Term AI Agents",
+      "url": "https://arxiv.org/abs/2612.37536v1"
+    },
+    {
+      "base_direction_id": "mirror_bidirectional_provenance",
+      "candidate_id": "3f26ec4492d8aebf958e85c4",
+      "context_id": "ce98a7d35af1c9045cf13011",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "mirror_bidirectional_provenance::CONTROL",
+      "direction_title": "Mirrors / bidirectionality / provenance / identifiability [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "benchmark",
+        "identifiability"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 9.0,
+      "source": "zenodo",
+      "source_context_sha256": "d1ad5dd80a00a3abd3ba8c718282470d54b1fcb398b82976019430c9d7e042e8",
+      "source_published": "2026-12-23",
+      "source_updated": "",
+      "summary": "Protocol 4 of the mitotic-clock specificity series: a plasmode simulation testing whether the over-calling of age-matched null CpG benchmarks and regression-adjusted competitive tests under age-like drift is explained by error in the estimated age slope used for matching or adjustment (regression dilution), and whether an instrumented regression-adjusted test (template age slope from one set of cohorts, instrumented by the template from an independent set) keeps the false-call rate and power. The protocol states an identifiability proposition and a dilution proposition, the methods (M1 instrumented test; M1r; RA-OLS comparator; RA-own diagnostic; M2 null sets matched on a group-conditional predicted true age slope), scenarios, seeds, replicates, a reliability family testing the dilution proposition, and the criteria and wording of the conclusion, all fixed before any run. SHA-256 of P4_PROTOCOL.md: 0e1a9fdec6485c7e2dadae661b68a61a2bab2c58b16df40084dea2c82a8c106c. The SHA-256 of the analysis script and its inputs are listed in P4_PROTOCOL_INPUTS_SHA256.txt. No method of this protocol was evaluated before publication of this record; a timing test of two replicates per cohort used seeds offset by 9000 and its calls were not inspected. Earlier protocols of the series: doi:10.5281/zenodo.24740123 and doi:10.5281/zenodo.24755137. Source data are public GEO and TCGA methylation data and are not redistributed here. The record is public; the files are restricted and available on request. This research work was funded by Institutional Fund Projects under grant no. (26UQU4340520GSSR05). Therefore, the authors gratefully acknowledge technical and financial support from the Ministry of Education and Umm Al-Qura University, Makkah, Saudi Arabia.",
+      "tags": [
+        "DNA methylation",
+        "epigenetic clock",
+        "mitotic clock",
+        "plasmode simulation",
+        "regression dilution",
+        "instrumental variables",
+        "competitive test"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "Protocol 4: age-like drift, regression dilution and an instrumented test of mitotic-clock specificity",
+      "url": "https://zenodo.org/records/25572843"
+    },
+    {
+      "base_direction_id": "mirror_bidirectional_provenance",
+      "candidate_id": "5d0e1812e741cf922088b41f",
+      "context_id": "573eba68de72773e0d2bb12c",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "mirror_bidirectional_provenance::CONTROL",
+      "direction_title": "Mirrors / bidirectionality / provenance / identifiability [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "benchmark",
+        "identifiability"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 9.0,
+      "source": "zenodo",
+      "source_context_sha256": "41c8a02c1bbb07ba7f82c3968ffb6ee3aa7bfc71521de3f872af699c170f04d8",
+      "source_published": "2026-12-23",
+      "source_updated": "",
+      "summary": "Protocol 4 of the mitotic-clock specificity series: a plasmode simulation testing whether the over-calling of age-matched null CpG benchmarks and regression-adjusted competitive tests under age-like drift is explained by error in the estimated age slope used for matching or adjustment (regression dilution), and whether an instrumented regression-adjusted test (template age slope from one set of cohorts, instrumented by the template from an independent set) keeps the false-call rate and power. The protocol states an identifiability proposition and a dilution proposition, the methods (M1 instrumented test; M1r; RA-OLS comparator; RA-own diagnostic; M2 null sets matched on a group-conditional predicted true age slope), scenarios, seeds, replicates, a reliability family testing the dilution proposition, and the criteria and wording of the conclusion, all fixed before any run. SHA-256 of P4_PROTOCOL.md: 0e1a9fdec6485c7e2dadae661b68a61a2bab2c58b16df40084dea2c82a8c106c. The SHA-256 of the analysis script and its inputs are listed in P4_PROTOCOL_INPUTS_SHA256.txt. No method of this protocol was evaluated before publication of this record; a timing test of two replicates per cohort used seeds offset by 9000 and its calls were not inspected. Earlier protocols of the series: doi:10.5281/zenodo.24740123 and doi:10.5281/zenodo.24755137. Source data are public GEO and TCGA methylation data and are not redistributed here. The record is public; the files are restricted and available on request. This research work was funded by Institutional Fund Projects under grant no. (26UQU4340520GSSR05). Therefore, the authors gratefully acknowledge technical and financial support from the Ministry of Education and Umm Al-Qura University, Makkah, Saudi Arabia. Version 1.1, prepared and published on 23 December 2026: adds Note 1 (P4_NOTE1_propositions.md, SHA-256 70f96184c5da65d35c802632334fa75e38dfd32182cf0d509230a7e3b5c144ad), written after version 1 was published and while the runs were in progress, before any of their results was opened. It restates the first proposition, whose wording in the protocol does not hold for a competitive test, and gives the derivations; no method, scenario, seed, replicate count or criterion changes. The files of version 1 are carried over unchanged.",
+      "tags": [
+        "DNA methylation",
+        "epigenetic clock",
+        "mitotic clock",
+        "plasmode simulation",
+        "regression dilution",
+        "instrumental variables",
+        "competitive test"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "Protocol 4: age-like drift, regression dilution and an instrumented test of mitotic-clock specificity",
+      "url": "https://zenodo.org/records/25572961"
+    },
+    {
+      "base_direction_id": "mirror_bidirectional_provenance",
+      "candidate_id": "8148e961b75de83688b01ebc",
+      "context_id": "a8c3829bc241554f5cb94ba5",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "mirror_bidirectional_provenance::CONTROL",
+      "direction_title": "Mirrors / bidirectionality / provenance / identifiability [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "baseline",
+        "identifiability"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 8.9583,
+      "source": "arxiv",
+      "source_context_sha256": "3a1e840deb5607d2b03d0a6658627aa9638417e4a8fc4b0b61f745cd83bdc19d",
+      "source_published": "2026-12-22T14:51:21Z",
+      "source_updated": "2026-12-22T14:51:21Z",
+      "summary": "In Transformer attention, distinct weight vectors can yield the same aggregated representation. When the value matrix has rank at most n-2, routes with different dominant source tokens collide on a positive-measure set, a condition met by over 97% of BERT-Base attention heads. The feed-forward layer then receives identical inputs and must produce identical outputs, which limits computation that depends on the attention source, including multi-hop reasoning, attribution, and retrieval. Depth, width, and data cannot compensate, because the routing weights are discarded before that layer. We call this structural loss routing non-identifiability. In BERT-Base it suppresses at least 107 routing dimensions, over 84% of the degrees of freedom, before any feed-forward computation. On the Routing Reconstruction Task, standard Transformers reach 31.4% source-identification accuracy and oracle routing statistics reach 94.6%. Route-Aware FFN appends four compact routing statistics to each feed-forward block at under 1.1% extra parameters and recovers over 75% of that oracle gain. At 110M scale it improves language modelling and translation, with multi-hop gains 6 times the single-hop gains. At 7B scale on Llama-2-7B and Mistral-7B, gains on MuSiQue, HotpotQA, and GSM8K exceed a parameter-matched rank-32 QLoRA baseline, while broader reasoning metrics move less, in line with routing sensitivity.",
+      "tags": [
+        "cs.LG"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "What Transformer FFNs Never See: Theory, Diagnosis, and Lightweight Remediation",
+      "url": "https://arxiv.org/abs/2612.37213v1"
+    },
+    {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "5869817c0df91181febafd83",
+      "context_id": "e9ef72f0efd1df7b47e0744e",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::CONTROL",
+      "direction_title": "Cognition / memory / reverse models / representation [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "benchmark",
+        "replication"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 8.8333,
+      "source": "zenodo",
+      "source_context_sha256": "8dc9bb8393c701e6021913d29807a27acd714db42b4962cf933581b684957b80",
+      "source_published": "2026-12-23",
+      "source_updated": "",
+      "summary": "Complete replication package (136 analysis scripts, 19 source modules, 213-case test suite, processed pairing matrices, and archived result tables) reproducing all tables, figures, and exact permutation tests for the accompanying manuscript.",
+      "tags": [],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "Replication package for \"Polarity, not power: horizontal visibility graphs benchmarked against rank correlation in seasonally forced systems\"",
+      "url": "https://zenodo.org/records/25561698"
+    },
+    {
+      "base_direction_id": "mirror_bidirectional_provenance",
+      "candidate_id": "5869817c0df91181febafd83",
+      "context_id": "9da605011d9b0aae0c45e4a7",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "mirror_bidirectional_provenance::CONTROL",
+      "direction_title": "Mirrors / bidirectionality / provenance / identifiability [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "benchmark",
+        "replication"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 8.8333,
+      "source": "zenodo",
+      "source_context_sha256": "3a9979046941220b52e0611ec8c954e93921ffcffffae354216c4c4cf3295c2a",
+      "source_published": "2026-12-23",
+      "source_updated": "",
+      "summary": "Complete replication package (136 analysis scripts, 19 source modules, 213-case test suite, processed pairing matrices, and archived result tables) reproducing all tables, figures, and exact permutation tests for the accompanying manuscript.",
+      "tags": [],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "Replication package for \"Polarity, not power: horizontal visibility graphs benchmarked against rank correlation in seasonally forced systems\"",
+      "url": "https://zenodo.org/records/25561698"
+    },
+    {
+      "base_direction_id": "mirror_bidirectional_provenance",
+      "candidate_id": "056a240b9cab6e4ae5a2e205",
+      "context_id": "11f41c22c16e46c95bcf57ba",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "mirror_bidirectional_provenance::CONTROL",
+      "direction_title": "Mirrors / bidirectionality / provenance / identifiability [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "benchmark",
+        "provenance"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 8.7917,
+      "source": "zenodo",
+      "source_context_sha256": "b8340d44ef821d81b73932475506155c4e6530daf6d659b3de7f5d0ef2f24211",
+      "source_published": "2026-12-23",
+      "source_updated": "",
+      "summary": "This record contains the forty classification datasets used in the experimental study of BoostA2DE, a boosted ensemble of two-superparent Bayesian network classifiers, exactly as they were fed to the experiment. Changes in version 2.0.0. Version 1.0.0 contained two datasets that are not independent of others in the set: dna is a recoding (the binarised Statlog version) of splice, and mfeat-karhunen is a second feature view of the same 2,000 images as mfeat-factors. The selection criteria of the study allow a single view per data source, and they had been applied incompletely. In version 2.0.0, dna and mfeat-karhunen are removed (splice and mfeat-factors stay) and fabert (band B) and codon-usage (band A) are added. Each is the dataset closest to the one it replaces in number of features, instances and classes among those that meet the selection criteria; no classifier was run on them to choose them. The other 38 datasets are unchanged, byte for byte. Version 1.0.0 remains available under its own DOI; it is the set used in the first two executions of the experiment. The datasets were selected in two bands of twenty by number of features: band A (30 to 99 features) and band B (100 to 1000 features). Thirty-nine were taken from OpenML and one (codon-usage) from the UCI Machine Learning Repository. Each OpenML dataset was downloaded by its data id and written to CSV with the features in the order of OpenML and the class as the last column, named \"target\". codon-usage was built from the file of the UCI repository: the class is Kingdom, the features are the 64 codon frequencies, four descriptive columns are dropped and two malformed rows are removed (details in README.md). No dataset has missing values, and nothing was imputed, selected or discretised: discretisation is part of the experiment and is fitted on the training folds. Twenty-nine datasets are included in the archive: twenty-seven come from the UCI Machine Learning Repository under CC BY 4.0 and two are declared CC0 on OpenML. The other eleven (bioresponse, otto, fabert, jannis, jasmine, madeline, philippine, volkert, scene, texture and meta_stream_intervals) are not redistributed because no licence allowing redistribution was found for them. The script fetch_not_included.py downloads these eleven from OpenML and checks them against the SHA-256 manifest, so they can be rebuilt byte for byte. Contents of the archive: datasets/: the 29 included CSV files and the metadata (JSON) of the 40 datasets. provenance.csv: OpenML id, name and version, original source, licence and its basis, SHA-256 and the citation of each dataset. SHA256SUMS: SHA-256 of the 40 CSV files and the 40 metadata files used in the experiment. fetch_not_included.py: rebuilds the eleven datasets that are not included. download_boosta2de.py: the script of the experiment that produced the files from OpenML and UCI. README.md: full description of the format and of how the files were produced. Each dataset keeps the licence of its original source, listed in provenance.csv. If you use these files, please cite the original source of each dataset, OpenML and the article this record belongs to.",
+      "tags": [
+        "classification",
+        "benchmark datasets",
+        "OpenML",
+        "UCI Machine Learning Repository",
+        "Bayesian network classifiers",
+        "AnDE",
+        "A2DE",
+        "AODE",
+        "boosting",
+        "ensemble learning",
+        "reproducibility"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "Datasets of the BoostA2DE experimental study (40 classification datasets from OpenML and UCI)",
+      "url": "https://zenodo.org/records/25434498"
+    },
+    {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "88bf87fb9206b3ff947199b5",
+      "context_id": "4a2eabb3966c42e470f6fb8a",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::CONTROL",
+      "direction_title": "Cognition / memory / reverse models / representation [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "control",
+        "world model"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 8.75,
+      "source": "arxiv",
+      "source_context_sha256": "83005f10f3a86557f0f547b88ab00dcaf3f069529e3febb5208f99e38c08111d",
+      "source_published": "2026-12-22T18:09:15Z",
+      "source_updated": "2026-12-22T18:09:15Z",
+      "summary": "World-model planners choose a robot's actions by refining candidate action sequences over a fixed number of search rounds, and each round evaluates every candidate with the world model. However, additional rounds can keep lowering the predicted goal cost while the executed plan gets worse. Choosing the number of rounds for a new task is difficult, because tuning it requires success labels or scene resets, and stopping rules that monitor the predicted cost keep searching as long as that cost falls. Through theoretical analysis and controlled error injections, we show that prediction errors that persist across rounds repeatedly favor plans whose cost is underestimated, turning small predicted improvements into execution losses. Building on this analysis, we introduce Resolution-Aware Planning (RAP), which stops search once a round's predicted gain falls below an estimated cost resolution, the predicted-gain level at which the expected improvement in actual goal cost becomes zero. RAP estimates this resolution by scaling the typical cost prediction error of executed plans with a coefficient calibrated on other image-encoder families, and therefore requires no target-task success labels or scene resets. A complementary progress check limits the search when execution realizes little of the predicted progress. Experiments span four world models and two planners on manipulation tasks and recorded real-world navigation queries. Across 12 closed-loop budget tests, RAP uses 29% fewer world-model evaluations per decision on average, with success rates comparable to the default. On Meta-World Reach, RAP improves success by 15.5 percentage points while using 43% of the default model evaluations.",
+      "tags": [
+        "cs.RO",
+        "cs.AI",
+        "cs.CV",
+        "cs.LG"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "RAP: Resolution-Aware World-Model Planning via Error-Guided Early Stopping",
+      "url": "https://arxiv.org/abs/2612.37619v1"
+    },
+    {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "6073c149e02176cd514f1da5",
+      "context_id": "aa70801fc04c70f2bdd76005",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::CONTROL",
+      "direction_title": "Cognition / memory / reverse models / representation [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "baseline",
+        "benchmark"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 8.7083,
+      "source": "zenodo",
+      "source_context_sha256": "5ba384cb824a3e100709968d2d33b31c951a217c459e32101a2b85ef2c5b995d",
+      "source_published": "2026-12-04",
+      "source_updated": "",
+      "summary": "Stereo cameras give robots metric geometry from passive, cheap sensors, and stereo input has been shown to improve manipulation policies over monocular RGB. Yet unlike monocular vision, stereo lacks a widely adopted feature backbone for robot learning: leading stereo models rely on cost volumes, feature warping, and iterative refinement, so their geometry emerges over many refinement steps, leaving intermediate features less suited for direct reuse. Inspired by recent evidence that these inductive biases are not strictly necessary for accuracy, we present StereoViT, a streamlined stereo vision transformer that provides both accurate disparity and transferable stereo features for robotic manipulation. StereoViT first uses a depth-pretrained ViT to encode each view, and then a transformer decoder to relate the stereo pair with attention, predicting disparity in a single feed-forward pass. With one checkpoint, StereoViT ranks first on KITTI 2012 and 2015 (all metrics), ETH3D (BP-0.5), Middlebury (BP-4), and Spring (all metrics) and is 1.5-4.8% faster than most competing methods. Its depth yields the highest grasp success among stereo methods, while its frozen stereo features match the strongest diffusion policy baselines in clean scenes and achieve much higher success rates under domain randomization on the RoboTwin 2.0 benchmark. Real-world experiments further confirm these gains in unseen scenes. Project Page: this https URL",
+      "tags": [],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "StereoViT: Stereo Vision Transformer for Robust Robot Manipulation",
+      "url": "https://zenodo.org/records/25572369"
+    },
+    {
+      "base_direction_id": "mirror_bidirectional_provenance",
+      "candidate_id": "6073c149e02176cd514f1da5",
+      "context_id": "a716019f84a947c4b52e4df8",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "mirror_bidirectional_provenance::CONTROL",
+      "direction_title": "Mirrors / bidirectionality / provenance / identifiability [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "baseline",
+        "benchmark"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 8.7083,
+      "source": "zenodo",
+      "source_context_sha256": "41cc2d0a803d680f8ea74de55e3c55163a1d3157a6079ace17bbc4fab9601b84",
+      "source_published": "2026-12-04",
+      "source_updated": "",
+      "summary": "Stereo cameras give robots metric geometry from passive, cheap sensors, and stereo input has been shown to improve manipulation policies over monocular RGB. Yet unlike monocular vision, stereo lacks a widely adopted feature backbone for robot learning: leading stereo models rely on cost volumes, feature warping, and iterative refinement, so their geometry emerges over many refinement steps, leaving intermediate features less suited for direct reuse. Inspired by recent evidence that these inductive biases are not strictly necessary for accuracy, we present StereoViT, a streamlined stereo vision transformer that provides both accurate disparity and transferable stereo features for robotic manipulation. StereoViT first uses a depth-pretrained ViT to encode each view, and then a transformer decoder to relate the stereo pair with attention, predicting disparity in a single feed-forward pass. With one checkpoint, StereoViT ranks first on KITTI 2012 and 2015 (all metrics), ETH3D (BP-0.5), Middlebury (BP-4), and Spring (all metrics) and is 1.5-4.8% faster than most competing methods. Its depth yields the highest grasp success among stereo methods, while its frozen stereo features match the strongest diffusion policy baselines in clean scenes and achieve much higher success rates under domain randomization on the RoboTwin 2.0 benchmark. Real-world experiments further confirm these gains in unseen scenes. Project Page: this https URL",
+      "tags": [],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "StereoViT: Stereo Vision Transformer for Robust Robot Manipulation",
+      "url": "https://zenodo.org/records/25572369"
+    },
+    {
+      "base_direction_id": "mirror_bidirectional_provenance",
+      "candidate_id": "38c59bf42f7046db46713447",
+      "context_id": "6a64d67bd2178e2cbc29d4d3",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "mirror_bidirectional_provenance::CONTROL",
+      "direction_title": "Mirrors / bidirectionality / provenance / identifiability [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "baseline",
+        "benchmark"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 8.7083,
+      "source": "arxiv",
+      "source_context_sha256": "549de8f3eb2716b1e2b5bafb982454dbb47cd6d6eecfbb80da3253de0a6210ad",
+      "source_published": "2026-12-22T18:59:11Z",
+      "source_updated": "2026-12-22T18:59:11Z",
+      "summary": "Mixture-of-experts (MoE) models activate few experts per token yet keep all routed experts in memory, so one fixed checkpoint cannot serve diverse memory budgets. Training separate checkpoints per tier multiplies storage, whereas width-sliced supernets distort pretrained projections, one-shot pruners break reasoning closure, and conventional joint distillation can disrupt correct predictions at smaller budgets. We present Nested-MoE, a lightweight two-stage framework that adapts one pretrained MoE into a strictly nested family of intact-expert sub-models across memory budgets. First, recalibrated backward expert ordering removes intact experts across memory boundaries using signed cross-expert interactions, refreshed layer inputs, and ending-position retention to preserve reasoning closure. Second, verifier-protected joint distillation trains pairs of sub-models on the same offline teacher responses. When the smaller sub-model passes verification, we block the larger sub-model's direct weight gradients on their overlapping routed experts for that prompt. Across seven multimodal MoE backbones (Qwen, GLM, and DeepSeek) and nine benchmarks, Nested-MoE achieves higher average accuracy than static expert pruning baselines before recovery, exceeds width-sliced supernets by 10 to 36 points after recovery, and surpasses Sandwich KD on six models. For example, at half capacity, Qwen3.5-35B-A3B retains 97.1% of teacher accuracy with 45.9% less BF16 weight memory, and DeepSeek-V4.1-Flash retains 98.4% with 134.5 GiB (28.8%) less memory. Our code is publicly available at https://github.com/Transl9/Nested-MoE and our models at https://huggingface.co/collections/Transl/nested-moe.",
+      "tags": [
+        "cs.LG",
+        "cs.CV"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "Nested-MoE: Learning a Model Family Across Memory Budgets from One Pretrained MoE",
+      "url": "https://arxiv.org/abs/2612.37744v1"
+    },
+    {
+      "base_direction_id": "mirror_bidirectional_provenance",
+      "candidate_id": "53288ed0d8374355fad13136",
+      "context_id": "667c9297b2b02dfce2db24f4",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "mirror_bidirectional_provenance::CONTROL",
+      "direction_title": "Mirrors / bidirectionality / provenance / identifiability [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "control",
+        "provenance"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 8.7083,
+      "source": "zenodo",
+      "source_context_sha256": "8ad7f5dd93572c68745b9201f82505c7d9c584fe738bd14b7daa17c001e8bfb6",
+      "source_published": "2026-12-23",
+      "source_updated": "",
+      "summary": "A minimal realization of the Zero Tier Execution Substrate (ZTES) published in Systems 14 (2026) 547, from which it takes its name, and the executable supplement to \"A Calculus of Execution for Interacting Binary Relations\" and to \"Observable, Governable, Cooperative: A Taxonomy of Heuristic Knowledge in the OEE Calculus\". Its fixed admission procedure Z0, which with the architecture S1 forms the zero-tier execution substrate, applies Axiom 0 to systems of abstractions given as JSON specifications. Ten worked examples (the square root of two, a computable Dedekind cut, a payment with protective refusal, prime witnesses, certified factorization, exact TSP by Held-Karp and by branch and bound, an ant colony with and without a recorded draw, and an agent under ethical, ecological and energy criteria), seven experiments on control as interacting relations, models in physics (Feynman's sum over paths; an absorbing quantum walk with a certificate of unreachability and a compensation) and in computability (the modalities of halting; structural memoization under governed change; governed pattern reuse in integer factorization; Goldbach representations counted by a number-theoretic transform), two registered studies, of a synchronized passage and of what a successor must inherit to replay, eight defective mechanisms for the essential conditions of S1, and replay under R2 in full and judgments-only modes. Specifications are loaded from files or carried by a candidate during execution; execution in one process or by one worker per abstraction is an option of the configuration.",
+      "tags": [
+        "Zero Tier Execution Substrate (ZTES)",
+        "OEE calculus",
+        "evolutive systems",
+        "adaptive agents",
+        "deterministic replay",
+        "verification replay",
+        "execution calculus",
+        "binary relations",
+        "formal methods",
+        "append-only record",
+        "event sourcing",
+        "computational provenance",
+        "runtime verification",
+        "runtime rule revision",
+        "agentic AI",
+        "concurrency",
+        "distributed execution",
+        "multi-agent systems",
+        "computability",
+        "reproducible research"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "ZTES: a minimal Zero Tier Execution Substrate for the OEE calculus",
+      "url": "https://zenodo.org/records/25577484"
+    },
+    {
+      "base_direction_id": "mirror_bidirectional_provenance",
+      "candidate_id": "ca1769cd14e4651254d57924",
+      "context_id": "31c5e8169a43867559d373c7",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "mirror_bidirectional_provenance::CONTROL",
+      "direction_title": "Mirrors / bidirectionality / provenance / identifiability [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "baseline",
+        "benchmark"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 8.7083,
+      "source": "arxiv",
+      "source_context_sha256": "b76ad7d0a1d56391fed97c372ee7285bb79c9de9562c1694b22700a1e0f70523",
+      "source_published": "2026-12-22T10:32:04Z",
+      "source_updated": "2026-12-22T10:32:04Z",
+      "summary": "Despite advances in retrieval-augmented reasoning through reinforcement learning (RL), it remains unclear when and why language models struggle with multi-step reasoning. We study this issue using a graph-based mathematical framework, in which a language model (LM) identifies valid reasoning steps by using statements as nodes and correct links as edges. We present a key theoretical result suggesting that such LMs are capable of internally identifying long reasoning chains. However, without multi-step reasoning, their confidence (margin) in distinguishing true from false links decreases as chains grow longer, making long-range dependencies increasingly error-prone. Motivated by this analysis, we develop theoretical principles for multi-step reasoning that break long chains into shorter segments with larger training margins. We instantiate these principles in PHyRR (Plan-Conditioned Hypergraph Retrieval-Reasoning), a RL framework for question answering (QA). PHyRR first decomposes queries into smaller sub-goals during planning, then performs hypergraph retrieval and reasoning adaptively based on the resulting plan. Its RL rewards further encourage reasoning steps that are theoretically predicted to be more effective. Experiments confirm the predicted margin behavior and show that PHyRR outperforms baselines across four QA benchmarks, with the largest improvements on multi-hop reasoning tasks.",
+      "tags": [
+        "cs.IR",
+        "cs.LG"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "Break the Chain, Gain a Margin: A Theory of Multi-Step Reasoning in LLMs",
+      "url": "https://arxiv.org/abs/2612.36729v1"
+    },
+    {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "26256bad8bcd1fab3e08fbb5",
+      "context_id": "e832dc40bd8b1a90cfe84b27",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::CONTROL",
+      "direction_title": "Cognition / memory / reverse models / representation [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "benchmark",
+        "control"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 8.6667,
+      "source": "zenodo",
+      "source_context_sha256": "90627d50863fd4859f3b788cdfedf10ac0cf2111f2ef8434ed1b5a1b58396d4b",
+      "source_published": "2026-10-14",
+      "source_updated": "",
+      "summary": "Overview This record accompanies the manuscript Deep learning reveals distinct and complementary cis-regulatory grammar from STARR-seq and lentiMPRA . The 2026.10.18 release contains code, processed inputs, trained model artifacts, reported results and figure sources for the HepG2 analyses and the matched-region K562 comparison in the revised manuscript. Contents HepG2 assay comparisons on 79,732 matched probe intervals, including sequence features, cCRE classes, TF ChIP-seq and epigenomic correlations, motif enrichment and regression-based motif activity analysis. The K562 matched-region comparison on 111,956 intervals, including sequences and activity data, filtering and preparation workflows, complete MEIRLOP results for 863 motif models per assay, and ranking and plotting code. These materials support Supplementary Figure S3 and Supplementary Table S4. DeepSTARR and MPRALegNet training and evaluation workflows, model artifacts, attribution outputs and TF-MoDISco reports, together with the matched-partition benchmark and individual-run results. Cross-assay predictions at 8,874 STARR-seq summit windows outside the lentiMPRA library, RNA-binding motif analyses, and model-predicted non-additivity of AP-1/TEAD and AP-1/ETS core pairs with matched shuffled controls. Current main and supplementary figures, legends and alt text, editable CorelDRAW sources, and Supplementary Tables S1-S13, indexed to the revised manuscript. Files and integrity checks NAR-code-data-20261018.tar.gz : the updated code, data, model artifacts and figure-source archive. It extracts into publication/ , which contains workflow documentation, MANIFEST.tsv and file-level SHA256SUMS . NAR-runtime-20261013.sif : the unchanged Linux x86_64 Apptainer runtime. Its original date is retained because the runtime has not been rebuilt. Keep it beside the extracted publication/ directory and consult publication/docs/RUNNING.md for execution instructions, host requirements and GPU compatibility. SHA256SUMS.txt : transfer checksums for the upload files. Use these together with the internal file inventory to verify the downloaded materials. Scope and reproducibility The original model analyses and the matched-partition benchmark use different held-out populations and model-specific training recipes. Their partitions, seeds and provenance are documented in the archive and should be retained when reproducing the reported statistics. The selected STARR-seq partition in the matched benchmark is exploratory. The three STARR-seq MPRALegNet checkpoints in the matched-partition benchmark were reconstructed and are explicitly labeled. The original archived prediction vectors are retained as the reference for reproducing the reported metrics; the deleted original checkpoint tensors are unavailable. Workflow-specific numerical reproducibility notes are provided in the archive documentation. Matched regions are defined separately within HepG2 and K562. These analyses do not isolate causal effects of genomic integration or cell type. Earlier superseded outputs are retained as historical material and are distinguished from the current default figures. Large third-party resources, including the reference genome and selected signal tracks, are documented through source accessions and download metadata. Consult the workflow documentation for required external inputs. Figure and table sources are indexed in publication/docs/FIGURE_INDEX.tsv and publication/docs/SUPPLEMENTARY_TABLE_INDEX.tsv . Access during peer review The files are restricted during peer review. Read-only access can be provided to the editor and reviewers through a confidential sharing link supplied separately with the reviewer response. The private access link is not included in this description. Licensing Code is distributed under the MIT License. Project-derived data and documentation use CC BY 4.0. Bundled third-party software and data retain their provider licenses; see publication/THIRD_PARTY_NOTICES.md and the accom",
+      "tags": [
+        "Computational biology",
+        "Machine learning",
+        "Gene regulation"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "Data and code for: Deep learning reveals distinct and complementary cis-regulatory grammar from STARR-seq and lentiMPRA",
+      "url": "https://zenodo.org/records/23375852"
+    },
+    {
+      "base_direction_id": "mirror_bidirectional_provenance",
+      "candidate_id": "30431a09c39f12ad3d9299b0",
+      "context_id": "de761b2a0364f75addbb7d7a",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "mirror_bidirectional_provenance::CONTROL",
+      "direction_title": "Mirrors / bidirectionality / provenance / identifiability [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "benchmark",
+        "control"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 8.6667,
+      "source": "arxiv",
+      "source_context_sha256": "4f1df8ec4c7650bc88f5d6d1e28eafdeb0dbed5aa0ddcfc1591312591f3caa7a",
+      "source_published": "2026-12-22T17:26:59Z",
+      "source_updated": "2026-12-22T17:26:59Z",
+      "summary": "Long-term memory systems depend on memory writers to extract and organize important information from interaction history, yet a general-purpose LLM guided by prompts alone struggles to simultaneously control information completeness, structural consistency, and output cost. We present MemoraX-Text-Writer-1.0 (MemoraX W1), a family of dedicated memory-writing models built on Qwen3.5-9B, together with the EvalFramework end-to-end evaluation framework and the MemoraX-MemBench private benchmark. Our models use a unified five-field protocol to produce structured, traceable memories. A content-driven multi-route data pipeline provides supervision for two-stage training. Supervised fine-tuning first produces an SFT model, followed by two sequential reinforcement learning phases that use the same reward formulation combining downstream answer quality with an output-length penalty. The first phase places greater emphasis on answer quality to obtain Quality Writer; the second continues from Quality Writer and places greater emphasis on output-length control to obtain Efficient Writer. On the three internal monitoring sets, the Efficient Writer reduces the total number of serialized memory tokens across valid outputs by 52.1% relative to Quality Writer, while mean offline QA decreases by 3.13 points. During evaluation, we hold the answer model and judge fixed, and assess performance on the private benchmark and eight public benchmarks. Across private and public evaluations, the highest score in each setting is achieved by a MemorySystem instance using either Quality Writer or Efficient Writer. Finally, offline experiments on quality-efficiency unification show that directional preference optimization followed by dual-teacher offline distillation enables a single dense model to switch between Quality and Efficient modes through a system prompt, providing a direction for future deployment.",
+      "tags": [
+        "cs.AI"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "Learning What to Remember: Dedicated Memory Writers for Long-Term AI Agents",
+      "url": "https://arxiv.org/abs/2612.37536v1"
+    },
+    {
+      "base_direction_id": "mirror_bidirectional_provenance",
+      "candidate_id": "f0f5b09f7716bf923d6dea51",
+      "context_id": "73142c43d7cad1e4de904635",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "mirror_bidirectional_provenance::CONTROL",
+      "direction_title": "Mirrors / bidirectionality / provenance / identifiability [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "benchmark",
+        "control"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 8.6667,
+      "source": "zenodo",
+      "source_context_sha256": "ae1e3511cfb92fc944a2a7cb06d3864902c58a739a8893abd511c0e72bf919e7",
+      "source_published": "2026-12-23",
+      "source_updated": "",
+      "summary": "Operational language models and robotic planners often receive temporary exception rules written in natural language. These rules must activate only when both a semantic intent and an operational context hold, preserve unrelated behavior, and vanish without trace when repealed. Existing options force a three-way trade-off: prompt stuffing incurs heavy prefill cost and interference, sequential fine-tuning mutates shared weights and forgets prior behavior, and unconditional activation steering fires on hard negatives. We present KV-Cartridge-2bit, a zero-hook, prefill-only module that mounts directly inside frozen open-weight LLMs with no external embedder, no schema parser, and no extra prompt tokens. Each rule packs an internal intent key (80 bytes), a mean-pooled context guard (20 bytes), and a full-width quantized steering vector (S(d) = 0.3125d + 100 bytes per rule at 2-bit, or 420 bytes at 1-bit STE on 1.7B models). On CLINC150 tool-calling inside frozen Qwen3-1.7B (K=32 stacked rules), 740-byte cartridges match 4,196-byte FP16 steering at 76.6% balanced accuracy, beat mandatory same-router Top-1 prompt injection by 11.7 points override accuracy at 2.15x lower triggered prefill latency, and revert with zero logit drift. Companion 172-byte energy cartridges reduce step violations on two continuous-control ODE benchmarks while keeping hard-negative travel time at 1.000x.",
+      "tags": [
+        "LLM steering",
+        "activation steering",
+        "rule memory",
+        "quantization",
+        "reversible editing",
+        "world models",
+        "JEPA",
+        "MPPI",
+        "continuous control"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "KV-Cartridge-2bit: Context-Gated, Byte-Level Reversible Rule Memory Inside Frozen LLMs and World Models",
+      "url": "https://zenodo.org/records/25562376"
+    },
+    {
+      "base_direction_id": "mirror_bidirectional_provenance",
+      "candidate_id": "b31712a4e25dae1601b7870e",
+      "context_id": "4625ed2e23d88912f2321169",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "mirror_bidirectional_provenance::CONTROL",
+      "direction_title": "Mirrors / bidirectionality / provenance / identifiability [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "benchmark",
+        "control"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 8.6667,
+      "source": "arxiv",
+      "source_context_sha256": "211df8fff162813f791a9d118a3bc71968b3f3b9191cb890eed9594d97673ba4",
+      "source_published": "2026-12-22T17:32:13Z",
+      "source_updated": "2026-12-22T17:32:13Z",
+      "summary": "World models can plan towards goals a few steps away, but a goal far away requires knowing where to go over the whole distance and how to act along the way. Existing methods answer both by training additional models. We show that two components suffice. A diffusion planner, trained on observations without actions, proposes several paths to the goal, and a frozen world model turns them into actions through standard model predictive control. Combining the two is not trivial: the planner does not know the dynamics, and the actions can move the learned state in only a few directions at a time. We address this with two signals computed while acting. How much the planner's paths disagree tells the controller which parts of a path to follow closely. The world model tells which part of the gap to the path the actions can close within their limits, which sets how far ahead to aim and which path the system is on. On four simulated tasks with goals a full demonstration away and a DROID 3D robotic manipulation benchmark in Isaac Lab, the method reaches the highest average success, recovers from mid-episode perturbations, gains further from a better world model, and runs faster than searching over actions.",
+      "tags": [
+        "cs.RO",
+        "cs.AI"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "Decouple to Plan, Recouple to Control: Long Horizon Goal Reaching using a World Model",
+      "url": "https://arxiv.org/abs/2612.37544v1"
+    },
+    {
+      "base_direction_id": "mirror_bidirectional_provenance",
+      "candidate_id": "cd8840aad307fdba20346f33",
+      "context_id": "b9df4ba2b1cea98fe1684d1f",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "mirror_bidirectional_provenance::CONTROL",
+      "direction_title": "Mirrors / bidirectionality / provenance / identifiability [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "baseline",
+        "control"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 8.625,
+      "source": "zenodo",
+      "source_context_sha256": "6fde72b3644b70cae21a69d4a94d8024d2d984e08cce689253904e4917af79be",
+      "source_published": "2026-12-24",
+      "source_updated": "",
+      "summary": "Integrating cryogenic CMOS (cryo-CMOS) analog front-ends (AFEs) at the 4 K stage of a dilution refrigerator relieves the coaxial wiring bottleneck of large-scale quantum processors, yet circuit-level noise, linearity, and self-heating trade-offs are rarely coupled analytically to qubit readout fidelity and cryostat cooling capacity. We establish five closed-form analytical theorems governing 4 K cryo-CMOS qubit-readout and control AFEs under self-heating-coupled thermal and shot noise, dispersive back-action dephasing, frequency-division multiplexing (FDMA), and finite cooling power. Evaluating a nonlinear phonon-conduction self-heating model T_j^m = T_0^m + m R_{th,0} T_0^{m-1} P with transconductance law g_m = kappa P^beta proves that strong-inversion shot noise (beta = 1/2) forms a power-invariant floor, while thermal noise exhibits a unique optimum P* = [beta/(1 - m beta)] T_0 / R_{th,0} (reducing to P* = T_0 / R_{th,0} and T_j* = 2 T_0 at m = 1) and crosses a threshold m_crit = 1/beta beyond which conductance stiffening eliminates any finite thermal minimum. Incorporating dispersive measurement-induced dephasing Gamma_phi and qubit relaxation Gamma_1 yields an exact Lambert-W closed-form optimal integration time tau_m* = [2(a - b)]^{-1} W_0(2a(a - b)/(pi b^2)), which maps any target single-shot infidelity directly to a maximum tolerable 4 K LNA noise temperature T_{n,max} and minimum back-action phase cost. Turning to M-channel uniform FDMA readout across bandwidth B, we derive exact mod-4 combinatorial counts for two-tone and three-tone third-order intermodulation (IM3) products landing on the center channel together with a Basel-series upper bound on Lorentzian resonator crosstalk, establishing an exact M^{-2/3} maximum SINR scaling law at optimal tone power. Synthesizing these noise and linearity ceilings under a 4 K cooling budget P_cool reveals that total multiplexed qubit capacity N_q is maximized at a closed-form per-chain LNA bias P_{LNA}^{opt} strictly exceeding the single-stage noise optimum P* whenever fixed coaxial and local-oscillator overhead P_fix is nonzero, boosting 1 W capacity from 202 to 324 qubits (+60.4%) in a baseline linearity-limited chain. Extending the thermal model to monolithic multi-channel cryo-CMOS dies with mutual-to-self thermal coupling ratio rho proves that cross-heating inflates the minimum achievable thermal noise temperature by sqrt(1 + (K_die - 1) rho) and enforces an exact maximum channel count per die K_{die,max} under any fidelity ceiling. Numerical verification across 55 independent optimization, root-finding, and exhaustive combinatorial checks (M = 2 to 64) confirms all five analytical theorems to relative errors below 1.2e-7, with zero foundry PDK or dilution-refrigerator hardware measurements claimed. Grounded in idealized CPU-only analytical and numerical models, these closed-form bounds provide transparent design equations for co-optimizing 4 K cryo-CMOS AFE bias, multiplexing density, and die partitioning in scalable quantum control and readout architectures. This preprint is an idealized CPU-only analytical and numerical study; no foundry cryogenic PDK, TCAD device simulation, or dilution-refrigerator hardware measurement is claimed. Open-access arXiv preprints were inspected in full text, while paywalled IEEE publications are cited from verified bibliographic metadata without claiming IEEE Xplore full-text access; classical multicarrier intermodulation counting (Babcock 1953) and the finite optimal readout time under qubit relaxation (Gambetta et al. 2007) are credited as prior work, and cryo-CMOS self-heating measurements ('t Hart et al. 2021) are cited for context. Before submission, the manuscript was independently cross-checked by a Gemini colleague and by a separate IEEE-oriented prior-art and numerical review, and their findings were corrected. AI assistance was used in drafting and editing; all mathematical proofs and numerical checks were independently verified ",
+      "tags": [
+        "Cryogenic CMOS",
+        "4 K low-noise amplifier",
+        "Qubit readout analog front-end",
+        "MOSFET self-heating",
+        "Measurement-induced dephasing",
+        "Frequency-division multiplexing",
+        "Dilution refrigerator cooling budget",
+        "Quantum control electronics",
+        "Third-order intermodulation",
+        "Noise temperature bounds"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "Exact Analytical Bounds for 4 K Cryo-CMOS Qubit-Readout and Control Analog Front-Ends: Self-Heating-Coupled Noise Floors, Readout SNR--Dephasing Trade-Offs, Intermodulation Channel Packing, and Cooling-Power-Limited Qubit Scalability",
+      "url": "https://zenodo.org/records/25576753"
+    },
+    {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "cd8840aad307fdba20346f33",
+      "context_id": "6309e9b2b939b186689f24b0",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::CONTROL",
+      "direction_title": "Cognition / memory / reverse models / representation [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "baseline",
+        "control"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 8.625,
+      "source": "zenodo",
+      "source_context_sha256": "e0f47ed26bc058acd3241df30245d373224824904852f969489c246321dfb793",
+      "source_published": "2026-12-24",
+      "source_updated": "",
+      "summary": "Integrating cryogenic CMOS (cryo-CMOS) analog front-ends (AFEs) at the 4 K stage of a dilution refrigerator relieves the coaxial wiring bottleneck of large-scale quantum processors, yet circuit-level noise, linearity, and self-heating trade-offs are rarely coupled analytically to qubit readout fidelity and cryostat cooling capacity. We establish five closed-form analytical theorems governing 4 K cryo-CMOS qubit-readout and control AFEs under self-heating-coupled thermal and shot noise, dispersive back-action dephasing, frequency-division multiplexing (FDMA), and finite cooling power. Evaluating a nonlinear phonon-conduction self-heating model T_j^m = T_0^m + m R_{th,0} T_0^{m-1} P with transconductance law g_m = kappa P^beta proves that strong-inversion shot noise (beta = 1/2) forms a power-invariant floor, while thermal noise exhibits a unique optimum P* = [beta/(1 - m beta)] T_0 / R_{th,0} (reducing to P* = T_0 / R_{th,0} and T_j* = 2 T_0 at m = 1) and crosses a threshold m_crit = 1/beta beyond which conductance stiffening eliminates any finite thermal minimum. Incorporating dispersive measurement-induced dephasing Gamma_phi and qubit relaxation Gamma_1 yields an exact Lambert-W closed-form optimal integration time tau_m* = [2(a - b)]^{-1} W_0(2a(a - b)/(pi b^2)), which maps any target single-shot infidelity directly to a maximum tolerable 4 K LNA noise temperature T_{n,max} and minimum back-action phase cost. Turning to M-channel uniform FDMA readout across bandwidth B, we derive exact mod-4 combinatorial counts for two-tone and three-tone third-order intermodulation (IM3) products landing on the center channel together with a Basel-series upper bound on Lorentzian resonator crosstalk, establishing an exact M^{-2/3} maximum SINR scaling law at optimal tone power. Synthesizing these noise and linearity ceilings under a 4 K cooling budget P_cool reveals that total multiplexed qubit capacity N_q is maximized at a closed-form per-chain LNA bias P_{LNA}^{opt} strictly exceeding the single-stage noise optimum P* whenever fixed coaxial and local-oscillator overhead P_fix is nonzero, boosting 1 W capacity from 202 to 324 qubits (+60.4%) in a baseline linearity-limited chain. Extending the thermal model to monolithic multi-channel cryo-CMOS dies with mutual-to-self thermal coupling ratio rho proves that cross-heating inflates the minimum achievable thermal noise temperature by sqrt(1 + (K_die - 1) rho) and enforces an exact maximum channel count per die K_{die,max} under any fidelity ceiling. Numerical verification across 55 independent optimization, root-finding, and exhaustive combinatorial checks (M = 2 to 64) confirms all five analytical theorems to relative errors below 1.2e-7, with zero foundry PDK or dilution-refrigerator hardware measurements claimed. Grounded in idealized CPU-only analytical and numerical models, these closed-form bounds provide transparent design equations for co-optimizing 4 K cryo-CMOS AFE bias, multiplexing density, and die partitioning in scalable quantum control and readout architectures. This preprint is an idealized CPU-only analytical and numerical study; no foundry cryogenic PDK, TCAD device simulation, or dilution-refrigerator hardware measurement is claimed. Open-access arXiv preprints were inspected in full text, while paywalled IEEE publications are cited from verified bibliographic metadata without claiming IEEE Xplore full-text access; classical multicarrier intermodulation counting (Babcock 1953) and the finite optimal readout time under qubit relaxation (Gambetta et al. 2007) are credited as prior work, and cryo-CMOS self-heating measurements ('t Hart et al. 2021) are cited for context. Before submission, the manuscript was independently cross-checked by a Gemini colleague and by a separate IEEE-oriented prior-art and numerical review, and their findings were corrected. AI assistance was used in drafting and editing; all mathematical proofs and numerical checks were independently verified ",
+      "tags": [
+        "Cryogenic CMOS",
+        "4 K low-noise amplifier",
+        "Qubit readout analog front-end",
+        "MOSFET self-heating",
+        "Measurement-induced dephasing",
+        "Frequency-division multiplexing",
+        "Dilution refrigerator cooling budget",
+        "Quantum control electronics",
+        "Third-order intermodulation",
+        "Noise temperature bounds"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "Exact Analytical Bounds for 4 K Cryo-CMOS Qubit-Readout and Control Analog Front-Ends: Self-Heating-Coupled Noise Floors, Readout SNR--Dephasing Trade-Offs, Intermodulation Channel Packing, and Cooling-Power-Limited Qubit Scalability",
+      "url": "https://zenodo.org/records/25576753"
+    },
+    {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "8148e961b75de83688b01ebc",
+      "context_id": "d16f06bd66224f78061d8c00",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::CONTROL",
+      "direction_title": "Cognition / memory / reverse models / representation [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "baseline",
+        "representation",
+        "retrieval"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 7.2917,
+      "source": "arxiv",
+      "source_context_sha256": "432d97ab83e1b1d7e858ef2c048f3a8c6b771f6a5277224a03750b5c28206783",
+      "source_published": "2026-12-22T14:51:21Z",
+      "source_updated": "2026-12-22T14:51:21Z",
+      "summary": "In Transformer attention, distinct weight vectors can yield the same aggregated representation. When the value matrix has rank at most n-2, routes with different dominant source tokens collide on a positive-measure set, a condition met by over 97% of BERT-Base attention heads. The feed-forward layer then receives identical inputs and must produce identical outputs, which limits computation that depends on the attention source, including multi-hop reasoning, attribution, and retrieval. Depth, width, and data cannot compensate, because the routing weights are discarded before that layer. We call this structural loss routing non-identifiability. In BERT-Base it suppresses at least 107 routing dimensions, over 84% of the degrees of freedom, before any feed-forward computation. On the Routing Reconstruction Task, standard Transformers reach 31.4% source-identification accuracy and oracle routing statistics reach 94.6%. Route-Aware FFN appends four compact routing statistics to each feed-forward block at under 1.1% extra parameters and recovers over 75% of that oracle gain. At 110M scale it improves language modelling and translation, with multi-hop gains 6 times the single-hop gains. At 7B scale on Llama-2-7B and Mistral-7B, gains on MuSiQue, HotpotQA, and GSM8K exceed a parameter-matched rank-32 QLoRA baseline, while broader reasoning metrics move less, in line with routing sensitivity.",
+      "tags": [
+        "cs.LG"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "What Transformer FFNs Never See: Theory, Diagnosis, and Lightweight Remediation",
+      "url": "https://arxiv.org/abs/2612.37213v1"
+    },
+    {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "27398901f1691111c09ab672",
+      "context_id": "33a0700b9599e90ff5a22834",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::CONTROL",
+      "direction_title": "Cognition / memory / reverse models / representation [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "ablation",
+        "control",
+        "memory"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 6.875,
+      "source": "zenodo",
+      "source_context_sha256": "88385c6e448d4338823c84ef52d6bb30f229abe36c8b54ecd9914a4ed4efc851",
+      "source_published": "2026-12-23",
+      "source_updated": "",
+      "summary": "Release v5.0.0 (2026-12-23) &mdash; Concept DOI 10.5281/zenodo.24637972 , superseding v3.1.0 ( 10.5281/zenodo.24637973 ). Complete retrospective statistical audit, empirical erratum, primary-receipt memory/ablation reanalysis, and standalone zero-Mathlib Lean&nbsp;4.35.0 multi-checker verification package. Explicit hybrid evidence boundary: Bundles 9 verbatim published primary receipts in data/primary_receipts/ ( evidence_in_deposit = true , copied byte-for-byte from companion deposit lean-slice-oss v2.1.0, 10.5281/zenodo.24637931 ), runs live Lean&nbsp;4.35.0 6-checker replay and an executable P4 Defect&nbsp;#30 duplicate-branch counterexample offline, while retaining explicit evidence_in_deposit = false flags on all 31 transcribed defect groups, all 5 post-v3 findings, and the historical genus ledger whose upstream transcripts remain external. Empirical errata on checkers &amp; memory: Retracts an erroneous intermediate claim that PostRHAbelianClosure.export (445.01&nbsp;MiB) failed con-leche / con-ron at a 200&nbsp;MiB exit-3 fuel limit (original logs exited&nbsp;0 across all five checks; Lean&nbsp;4.35.0 reserves exit&nbsp;3 for usage/malformed/internal errors, verified live via --jobs=0 ; our untrimmed 346.1&nbsp;MiB export passes both con-* checkers exit&nbsp;0; live negative controls show empty and 60%-truncated exports also exit&nbsp;0, proving bare exit-0 is unsound without declaration-count parity and target checks). Reconstructs true Linux A/B peak-RSS reduction directly from primary receipts ( VmHWM 532.16 &rarr; 444.08&nbsp;MiB, 1.1983&times; , &minus;16.55% at +19.39% wall time; Windows working set 734.12 &rarr; 436.25&nbsp;MiB, 1.683&times;), cleanly separating Experiment&nbsp;X1 ( tmpfs 380.44&nbsp;MiB RssShmem vs. reclaimable ext4 381.16&nbsp;MiB RssFile ) and retracting &ldquo;unreported stock VmHWM &rdquo; and &ldquo;pure accounting conservation.&rdquo; Zero-hardcoding exploratory statistics &amp; wave confounding: Record-level rule transformations show Cross-AI spans 67.74%&ndash;80.65% (12.90&nbsp;pp) across documented rules, 87.10% under hypothetical attribution of undisclosed reviewers (#9, #11), and 53.66% (22/41) when splitting bundled Linux rows (#5, #31). Exact active 5&times;4 Fisher&ndash;Freeman&ndash;Halton enumeration (17,696 tables, p = 0.0127) and Literature &times; Blind/Ext ( p = 0.0084; Holm-20 p = 0.1684) are strongly confounded by audit-wave cadence (2/9 Early vs. 20/22 post-Early, p = 4.22&times;10 &minus;4 ; 9-wave stratified math p = 1.000) and non-robust to recoding. Standalone zero-Mathlib Lean&nbsp;4.35.0 &amp; hardened verification: 10 standalone theorems (7 strictly zero-axiom, 3 standard-only, 0 sorry ) pass lean -DwarningAsError=true , lake build , leanchecker , leanchecker-paranoid , con-leche --verified (1,469/1,469), con-ron --verified (1,469/1,469), and nanoda_bin 0.4.19 . python -B reproduce_paper.py (and -B -O ) enforces child-process sitecustomize.py socket blocking, propagates -O , validates complete pure-LF SHA256SUMS.txt and PNG headers, executes live Lean 6-checker replay, and rejects 8/8 hostile negative-control mutations.",
+      "tags": [
+        "Lean 4",
+        "formal verification",
+        "multi-checker verification",
+        "adversarial auditing",
+        "reproducibility",
+        "statistical audit",
+        "memory accounting",
+        "erratum"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "Retrospective Statistical, Memory-Accounting, and Multi-Checker Verification Audit of a Multi-AI Lean 4 Formalization Campaign (v5.0.0)",
+      "url": "https://zenodo.org/records/25577277"
+    },
+    {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "53288ed0d8374355fad13136",
+      "context_id": "a304f720bdf330b5a1a2cf69",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::CONTROL",
+      "direction_title": "Cognition / memory / reverse models / representation [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "control",
+        "representation"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 5.875,
+      "source": "zenodo",
+      "source_context_sha256": "2b7830bf40cb2615f7f4e1002610f82c2a496196277fd7fa09a5fb21b06e6014",
+      "source_published": "2026-12-23",
+      "source_updated": "",
+      "summary": "A minimal realization of the Zero Tier Execution Substrate (ZTES) published in Systems 14 (2026) 547, from which it takes its name, and the executable supplement to \"A Calculus of Execution for Interacting Binary Relations\" and to \"Observable, Governable, Cooperative: A Taxonomy of Heuristic Knowledge in the OEE Calculus\". Its fixed admission procedure Z0, which with the architecture S1 forms the zero-tier execution substrate, applies Axiom 0 to systems of abstractions given as JSON specifications. Ten worked examples (the square root of two, a computable Dedekind cut, a payment with protective refusal, prime witnesses, certified factorization, exact TSP by Held-Karp and by branch and bound, an ant colony with and without a recorded draw, and an agent under ethical, ecological and energy criteria), seven experiments on control as interacting relations, models in physics (Feynman's sum over paths; an absorbing quantum walk with a certificate of unreachability and a compensation) and in computability (the modalities of halting; structural memoization under governed change; governed pattern reuse in integer factorization; Goldbach representations counted by a number-theoretic transform), two registered studies, of a synchronized passage and of what a successor must inherit to replay, eight defective mechanisms for the essential conditions of S1, and replay under R2 in full and judgments-only modes. Specifications are loaded from files or carried by a candidate during execution; execution in one process or by one worker per abstraction is an option of the configuration.",
+      "tags": [
+        "Zero Tier Execution Substrate (ZTES)",
+        "OEE calculus",
+        "evolutive systems",
+        "adaptive agents",
+        "deterministic replay",
+        "verification replay",
+        "execution calculus",
+        "binary relations",
+        "formal methods",
+        "append-only record",
+        "event sourcing",
+        "computational provenance",
+        "runtime verification",
+        "runtime rule revision",
+        "agentic AI",
+        "concurrency",
+        "distributed execution",
+        "multi-agent systems",
+        "computability",
+        "reproducible research"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "ZTES: a minimal Zero Tier Execution Substrate for the OEE calculus",
+      "url": "https://zenodo.org/records/25577484"
+    },
+    {
+      "base_direction_id": "mirror_bidirectional_provenance",
+      "candidate_id": "d7ec74d2943d12ac7bb1367a",
+      "context_id": "a51433a16e917731bedcc7e4",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "mirror_bidirectional_provenance::CONTROL",
+      "direction_title": "Mirrors / bidirectionality / provenance / identifiability [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "benchmark",
+        "calibration"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 5.8333,
+      "source": "zenodo",
+      "source_context_sha256": "f5d6444db60c34ce8b33fbde87792bc19dfbee68613e25bbcd4c69f07a6fbb39",
+      "source_published": "2026-12-23",
+      "source_updated": "",
+      "summary": "This repository contains the evaluation code, benchmark data, and selected model checkpoints accompanying the manuscript \"Remembering to Navigate: Retaining and Using Past Evidence in UAV Decisions under Perceptual Aliasing\". &nbsp; The study investigates how unmanned aerial vehicles retain and use previously observed obstacle evidence under perceptual aliasing. &nbsp; The archive includes the initial 60-pair benchmark, the 120-pair evaluation set, the 24-pair calibration set, the 160-pair adapter training set, motion sequences corresponding to the 120-pair evaluation set, and processed experimental results. &nbsp; Six trained ConvGRU checkpoints are provided for the three-seed comparison between static and dynamic training at the 7,177-parameter scale. The evaluation interface also supports user-defined models. &nbsp; The software is licensed under GPL-3.0-or-later and the benchmark data under CC BY-NC 4.0. The supplied model parameters are governed separately by the Model Research License 1.0 included in this archive.",
+      "tags": [],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "Remembering to Navigate — Evaluation Code, Benchmark Data and Selected ConvGRU Checkpoints",
+      "url": "https://zenodo.org/records/25561427"
+    },
+    {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "d7ec74d2943d12ac7bb1367a",
+      "context_id": "975dd7bb3cd853866a8e21fb",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::CONTROL",
+      "direction_title": "Cognition / memory / reverse models / representation [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "benchmark",
+        "calibration"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 5.8333,
+      "source": "zenodo",
+      "source_context_sha256": "63d41efe081444e64182c50f3edf6802b8730d2bb04ae02e3b3c4eb7c0f7707d",
+      "source_published": "2026-12-23",
+      "source_updated": "",
+      "summary": "This repository contains the evaluation code, benchmark data, and selected model checkpoints accompanying the manuscript \"Remembering to Navigate: Retaining and Using Past Evidence in UAV Decisions under Perceptual Aliasing\". &nbsp; The study investigates how unmanned aerial vehicles retain and use previously observed obstacle evidence under perceptual aliasing. &nbsp; The archive includes the initial 60-pair benchmark, the 120-pair evaluation set, the 24-pair calibration set, the 160-pair adapter training set, motion sequences corresponding to the 120-pair evaluation set, and processed experimental results. &nbsp; Six trained ConvGRU checkpoints are provided for the three-seed comparison between static and dynamic training at the 7,177-parameter scale. The evaluation interface also supports user-defined models. &nbsp; The software is licensed under GPL-3.0-or-later and the benchmark data under CC BY-NC 4.0. The supplied model parameters are governed separately by the Model Research License 1.0 included in this archive.",
+      "tags": [],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "Remembering to Navigate — Evaluation Code, Benchmark Data and Selected ConvGRU Checkpoints",
+      "url": "https://zenodo.org/records/25561427"
+    },
+    {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "b67857d65d1fc913274b2772",
+      "context_id": "f317230a9673c379e1b94146",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::CONTROL",
+      "direction_title": "Cognition / memory / reverse models / representation [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "benchmark",
+        "retrieval"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 5.75,
+      "source": "zenodo",
+      "source_context_sha256": "afcaa7b8dfec74f6b44af3b9679ffc0755b36e14e3e4701e1dd478a08f545dba",
+      "source_published": "2026-12-23",
+      "source_updated": "",
+      "summary": "Retrieval-augmented generation (RAG) systems can still produce statements that the retrieved source does not support, yet for Uzbek this problem has hardly been studied. This pilot study evaluates Siyrat RAG, an Uzbek-language question-answering system built on three Uzbek books about the life of Prophet Muhammad. We ran 18 questions through two language models (Qwen3.8-27B and GPT-OSS-20B) with an identical retrieved context and scored the answers with an LLM judge. We also report four defects in our first benchmark: failed API requests counted as zero scores, truncated reasoning text sent to the judge, a judge that never saw the retrieved passage, and a judge drawn from the evaluated models. Together they produced a misleading result. After correcting them, we checked all 36 answers by hand against the context that the model had received (the top 10 chunks, first 600 characters of each). Only 2 of 36 answers contained unsupported claims. In 16 of 36 cases the answer was absent from this context; in 14 of these the model correctly refused and in 2 it invented an answer. The LLM judge flagged 8 answers; the annotator confirmed 2 of these flags, a precision of 25% for the flags, which is not the overall accuracy of the judge. The results are preliminary: the 36 answers come from only 18 questions and are not independent trials, and there was a single annotator. They suggest that gaps in the context passed to the model account for most failures and that automatic judges need human validation for Uzbek.",
+      "tags": [
+        "retrieval-augmented generation",
+        "hallucination detection",
+        "faithfulness",
+        "Uzbek language",
+        "LLM-as-a-judge",
+        "low-resource languages",
+        "evaluation"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "FAITHFULNESS EVALUATION OF AN UZBEK-LANGUAGE RAG SYSTEM: A PILOT STUDY AND LESSONS ON LLM-JUDGE PITFALLS",
+      "url": "https://zenodo.org/records/25572646"
+    },
+    {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "40ba302799a57211b21657b8",
+      "context_id": "144ec1f6c3de4af8cdb9f124",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::CONTROL",
+      "direction_title": "Cognition / memory / reverse models / representation [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "benchmark",
+        "retrieval"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 5.75,
+      "source": "arxiv",
+      "source_context_sha256": "47d74fd6794b5c807310531241bd5940237cb0b44d036d825061512f269d496d",
+      "source_published": "2026-12-22T09:55:00Z",
+      "source_updated": "2026-12-22T09:55:00Z",
+      "summary": "Domain-specific chatbot applications have gained popularity since Retrieval-Augmented Generation (RAG) has enabled effective question answering over proprietary corpora. However, standard RAG struggles with queries requiring structured knowledge retrieval, such as traversing equipment hierarchies, identifying asset connections, or aggregating specifications across process streams. We present GubRAG, a hierarchical retrieval architecture that integrates a domain-specific knowledge graph as both a structured retrieval source and a search filter. We compare static and dynamic agentic workflows across four open-weight large language models. On GuBench, a benchmark of expert-validated question-answer pairs spanning five query categories, GubRAG achieves 91.7% overall accuracy with hierarchical hybrid retrieval contributing 23.4 percentage points on top of knowledge graph-integrated RAG. We additionally contribute a lightweight document processing pipeline with customized table extraction at significantly lower computational overhead. Our findings highlight that bridging structured knowledge graphs with RAG is highly beneficial for engineer-facing question answering in process industry settings.",
+      "tags": [
+        "cs.AI"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "GubRAG: Graph-Unified Bridge for Retrieval-Augmented Generation in Process Industry Settings",
+      "url": "https://arxiv.org/abs/2612.36676v1"
+    },
+    {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "2d6409019d98467c4d294a57",
+      "context_id": "6b7e9601da2f5353292161d4",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::CONTROL",
+      "direction_title": "Cognition / memory / reverse models / representation [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "baseline",
+        "retrieval"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 5.7083,
+      "source": "zenodo",
+      "source_context_sha256": "86622652d571959316df66edcfd04aa38314364e5fedb8c629ea927e46615ee8",
+      "source_published": "2026-12-23",
+      "source_updated": "",
+      "summary": "# Helminth–Helicobacter–microbiota: data and code for three linked studies Mabrig Korie, Independent Researcher, Nigeria ORCID 0009-0003-5826-0606 Deposited 23 December 2026. Licence: CC BY 4.0 (data and code). This deposit holds the data and code behind three manuscripts. Each directory stands alone and carries its own notes below. ## paper1_literature/ — organ-specific appraisal of dual-exposure evidence - `S1_adjudication_table.csv` — every primary study reporting a direction of effect, with its organ, the verdict (worsens / attenuates), and the sentence the verdict rests on. Adjudicated by hand by the author after an automated pass proved unreliable: it scored a paper titled \"...attenuates gastric premalignant lesions\" as harm. The automated verdicts are not included because they are wrong; this table is the record that matters. - `S2_repository_audit.csv` — counts returned by each sequence repository for exact-phrase and broadened dual-exposure queries. - `S3_missed_dual_datasets.csv` — the three verified BioProjects holding 490 sequencing runs of dual-exposed material that no keyword query retrieves (PRJEB32256, PRJNA864876, PRJEB53235). - `S4_search_strategy.txt` — the two retrieval arms in full. ## paper2_corpus/ — literature-level taxon convergence test **Read this before using these files.** The corpora analysed in the manuscript were lost when the cloud sandbox that held them was wiped, and the exact query strings were lost with them. The CSVs here were re-retrieved from PubMed on 23 December 2026 using queries reconstructed from the manuscript's description of each arm. They do not reproduce the original counts: | Arm | In the paper | Re-retrieved 23 Dec 2026 | Difference | |---|---|---|---| | A | 476 | 439 | -37 | | B | 2076 | 1688 | -388 | | C | 803 | 757 | -46 | | D | 121 | 250 | +129 | | **Total** | **3476** | **3134** | **-342** | Arm D is more than twice its original size and arm B is nearly 400 records short, so the reconstructed queries are not merely approximate — they differ in scope. Any attempt to recompute the paper's statistics from these files will give different numbers. They are therefore a re-retrieval, not the original corpus. The published numbers cannot be verified against them, and I am not presenting them as verification. `arm_queries_and_counts.json` gives the exact query string, the PubMed count and the number retrieved for each arm as run today, so the reproduction is at least fully specified. The 512 extracted taxon-direction statements are not recoverable and are not included. Extraction precision was audited at 75% (15 of 20 sampled statements correct, after a first version that managed 12 of 22), which is the main reason the manuscript concludes the method cannot answer the question. ## paper3_kenya/ — deworming cohort reanalysis Secondary analysis of public data: ENA PRJNA510835, MGnify MGYS00005105 (Easton et al., mBio 2019, PMID 31015324). No new participants, no identifiable information. The original investigators obtained their own ethical approvals and participant consent. - `per_run_taxonomy.tar.gz` — 210 per-run SSU taxonomy tables harvested from the MGnify FTP tree. MGnify's API advertises a study-level abundance table for this study and returns HTTP 404, and the FTP has no project summary, so these were crawled per run. - `kenya_genus_relabund.csv` — 196 samples x 444 genera, relative abundance, after a 1,000-read minimum. - `kenya_metadata_joined.csv`, `kenya_metadata.tsv` — 211 samples x 46 BioSample attributes, including per-sample qPCR parasite status and visit. - `baseline_infected_vs_uninfected.csv` — 111 genera tested at &gt;=15% prevalence. No genus survives FDR correction (minimum raw p = 0.029, all q = 1.0). - `albendazole_3week_signature.csv` — 13 paired participants. - `paired_pre_post_deworming.csv` — all paired comparisons. - `gastric_120.tsv` — 120 samples x 1,384 taxa from MGYS00001188, a gastritis-to- cancer cohort. Retrieved but not analysed: its records nev",
+      "tags": [
+        "helminth",
+        "Helicobacter pylori",
+        "gut microbiota",
+        "deworming",
+        "albendazole",
+        "null model",
+        "co-infection",
+        "cholangiocarcinoma"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "Helminth-Helicobacter-microbiota: data and code for three linked studies",
+      "url": "https://zenodo.org/records/25577063"
+    },
+    {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "a7191d5b715044b8148d586e",
+      "context_id": "3e17eeb993c1c794a4f2817e",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::CONTROL",
+      "direction_title": "Cognition / memory / reverse models / representation [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "baseline",
+        "retrieval"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 5.7083,
+      "source": "arxiv",
+      "source_context_sha256": "3867b33072737de459a6cca4d9f038e4df6c3ddcdc2b6d11ac369f34ca376763",
+      "source_published": "2026-12-22T10:30:40Z",
+      "source_updated": "2026-12-22T10:30:40Z",
+      "summary": "Knowledge-based visual question answering (KB-VQA) requires MLLMs to combine fine-grained visual evidence with external knowledge. As their parametric knowledge grows, the bottleneck increasingly shifts from retrieving more evidence to using the answer-bearing proof already available. Our empirical finding shows that attention in frozen MLLMs localizes textual and visual proof at systematically different decoder depths: textual signals peak in middle-to-late layers, whereas visual signals peak later. Inspired by cortical magnification, we propose NeuroVQA, a training-free inference method that uses attention from validated modality-specific layers to tag important sentences and adaptively zoom query-relevant image regions while preserving the full textual context and visual field. Experiments on Encyclopedic-VQA and InfoSeek with Qwen3-VL and InternVL-3.5 backbones show that NeuroVQA achieves consistent gains over strong retrieval-augmented baselines.",
+      "tags": [
+        "cs.CV",
+        "cs.AI"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "NeuroVQA: Brain-Inspired Multimodal Proof Magnification for Knowledge-Based Visual Question Answering",
+      "url": "https://arxiv.org/abs/2612.36725v1"
+    }
+  ],
+  "schema": "janus.beetle.repo_memory_batch.v1",
+  "selection": "BALANCED_LENS_ROLLING_TOP",
+  "snapshot_cap": 48,
+  "snapshot_items_total": 48,
+  "target_repository": "Hawkar-usls/iNaiHR"
+}
