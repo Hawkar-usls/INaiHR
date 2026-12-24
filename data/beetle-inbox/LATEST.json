@@ -1,9 +1,441 @@
 {
-  "batch_id": "82f5bff2c712804c889e",
+  "batch_id": "7e8bb751cc344c56fd6c",
   "claim_ceiling": "DISCOVERY_MEMORY_ONLY__TARGET_REPO_MUST_VERIFY_INDEPENDENTLY",
   "fragment_count": 1,
   "fragment_index": 1,
   "items": [
+    {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "319ce3fc3740a443b6023a43",
+      "context_id": "8433744307f4f3bce1fd21f3",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::FORWARD",
+      "direction_title": "Cognition / memory / reverse models / representation [FORWARD]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "representation",
+        "representation learning",
+        "world model"
+      ],
+      "mirror_lens": "FORWARD",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 9.0417,
+      "source": "arxiv",
+      "source_context_sha256": "1a8067bc63aca481e259c3e08e5819294bdc4a05d970015509c5b788738f72c5",
+      "source_published": "2026-12-22T21:04:04Z",
+      "source_updated": "2026-12-22T21:04:04Z",
+      "summary": "Learning a sufficient representation is a key ingredient of successful world modelling. Such a representation encodes the information that downstream tasks need and can omit detail that these tasks do not need. Joint-embedding predictive architectures (JEPAs) are a promising approach to learning such representations. They predict the embeddings of future observations instead of reconstructing the observations, so their encoder does not need to keep detail that does not help this prediction. In this work, we investigate to what extent reconstruction-free representation learning focuses on the information relevant for world modelling when the observations change from privileged 2D map renderings to camera images of 3D driving scenes. For this comparison, we introduce DreamJEPA, a DreamerV3 agent that replaces the pixel decoder with a JEPA objective, a Sketched Isotropic Gaussian Regularization (SIGReg) term, and a floor on the spread of the encoder output to learn sufficient representations for world modelling, with one configuration for all benchmarks. On 15 CarDreamer driving tasks, DreamJEPA outperforms DreamerV3 on camera observations, with an interquartile mean success rate of 68.7% against 47.3%, while it falls behind on the simpler bird's-eye-view maps (77.3% against 88.5%). With the same configuration, DreamJEPA is competitive with DreamerV3 and R2-Dreamer on the 26 Atari 100k games (interquartile mean human-normalized score 0.41 against 0.34 and 0.47).",
+      "tags": [
+        "cs.LG",
+        "cs.AI",
+        "cs.CV",
+        "cs.RO"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "DreamJEPA: Scaling Observation Fidelity from Traffic Maps to Cameras",
+      "url": "https://arxiv.org/abs/2612.37926v1"
+    },
+    {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "f02acc91096a17ef5403a6c3",
+      "context_id": "c86df92c60302bbf7b7effe2",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::FORWARD",
+      "direction_title": "Cognition / memory / reverse models / representation [FORWARD]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "memory",
+        "memory consolidation"
+      ],
+      "mirror_lens": "FORWARD",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 6.0833,
+      "source": "arxiv",
+      "source_context_sha256": "f2c55396a8114f06b21862e6b875e9de5544fc48e2ba2a6d72c982c95e8009d4",
+      "source_published": "2026-12-23T09:36:57Z",
+      "source_updated": "2026-12-23T09:36:57Z",
+      "summary": "As agents take on increasingly complex and demanding tasks, reliable long-horizon performance is becoming essential but remains difficult to achieve. This difficulty is evident in long-horizon interactive exploration, where ARC-AGI-3 remains very hard for frontier models in official direct-play evaluations. Parallel exploration at test time can improve performance by generating complementary experience, but shared notes alone do not establish which claims are supported, when they apply, or how conflicting accounts should be reconciled. We introduce CoMATE, an evidence-grounded memory consolidation framework. A fresh-context model examines agents' written memories and observer-view trajectories, producing collective entries with supporting evidence, epistemic status, and applicability conditions. Agents query this knowledge during subsequent exploration. Because results on ARC-AGI-3 depend heavily on the agent harness, we compare memory treatments under a shared parallel search protocol. Level-wise branching, checkpoint handoff, and retries are common to all conditions, so the no-consolidation baseline also retains a full parallel group at each new level. Under this protocol, CoMATE raises RHAE from 55.1 to 80.1 with six GPT-5.5 agents on the 25 public games, completing 22 games and 171 of 183 levels; nine agents reach 80.9 RHAE and 173 levels. With GPT-5.6 Sol, it raises RHAE from 87.6 to 97.0 and completes all 25 games and 183 levels. Action- and token-budget curves account for both gameplay and memory-related inference, while automated and human audits separately assess memory correctness and citation support. These results support cross-trajectory consolidation on ARC-AGI-3 and its potential for broader long-horizon interactive exploration.",
+      "tags": [
+        "cs.AI"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "CoMATE: Consolidating Memory Across Trajectories for Long-Horizon Interactive Exploration",
+      "url": "https://arxiv.org/abs/2612.38711v1"
+    },
+    {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "1f94bcc625da515632be5032",
+      "context_id": "8206d2aaeef74b4d9a30308b",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::FORWARD",
+      "direction_title": "Cognition / memory / reverse models / representation [FORWARD]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "representation",
+        "world model"
+      ],
+      "mirror_lens": "FORWARD",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 6.0417,
+      "source": "arxiv",
+      "source_context_sha256": "508a4c75293aa2d1a27d17f0354ec380821d8eb8d3df09825e573f7d03e4b2f5",
+      "source_published": "2026-12-23T14:52:27Z",
+      "source_updated": "2026-12-23T14:52:27Z",
+      "summary": "Goal-conditioned planning can fail when the current observation and the goal image differ in camera pose or background, even if the world model has encountered both observation conditions during training. We propose the Multi-View Joint-Embedding Predictive Architecture (MV-JEPA), a latent world model for planning across observation conditions. The key idea is cross-view prediction. Given synchronized views of a trajectory, MV-JEPA makes a single action-conditioned prediction per view at each time step and matches it to the latent representations of the next world state across all views. We show that the resulting prediction loss decomposes exactly into a consensus prediction term and a pairwise alignment term, explaining how cross-view prediction encourages invariance to observation conditions. At planning time, MV-JEPA requires only a single current view and one goal image. Across three simulated environments, mean planning success under mismatched observation conditions is 1.2% for the original LeWorldModel and 0.6% for a baseline trained on both views without cross-view prediction. With the same paired training data, MV-JEPA outperforms this baseline under mismatched conditions in all 18 combinations of environment, model capacity and training seed. Its mean success rate reaches 28.6% under mismatched conditions, close to its 27.4% under matched conditions.",
+      "tags": [
+        "cs.LG",
+        "cs.AI",
+        "cs.RO"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "MV-JEPA: A World Model for Planning across Observation Conditions",
+      "url": "https://arxiv.org/abs/2612.39254v1"
+    },
+    {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "3bc9bad9d9da255d6ef63a91",
+      "context_id": "4c66d9fe101fe619ea6b7c27",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::FORWARD",
+      "direction_title": "Cognition / memory / reverse models / representation [FORWARD]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "representation",
+        "world model"
+      ],
+      "mirror_lens": "FORWARD",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 6.0417,
+      "source": "arxiv",
+      "source_context_sha256": "51a8aecb51475a428360df9c98bac7809a236b5c04013f79f3a7583561ea4134",
+      "source_published": "2026-12-23T18:17:13Z",
+      "source_updated": "2026-12-23T18:17:13Z",
+      "summary": "Speaker verification (SV) typically compresses an utterance into a discriminative embedding, providing limited access to the speech factors and temporal structure underlying the representation. We instead formulate SV through a structured speaker world model, where frozen self-supervised speech observations are mapped to speaker-, content-, and environment-oriented latent states whose temporal evolution is explicitly predicted. To promote factor selectivity without directly supervising latent semantics, we introduce a controlled-pair objective that varies speaker, linguistic content, or acoustic condition while holding the other factors fixed. A layer-wise analysis of WavLM-large first reveals substantial variation in speaker discriminability, with layer 2 yielding 4.04% EER compared with 13.50% at the final layer. Post-hoc probes show particularly strong speaker separation: the speaker state achieves 99.9% speaker-probe accuracy with nearly zero probe-accessible phonetic and environment information, while content and environment remain partially entangled. Controlled-pair regularization reduces LibriSpeech EER from 1.18% to 0.55%. Moreover, the learned speaker-state prediction residual transfers to zero-shot speaker change detection (SCD), achieving 0.451 F1 on the AMI test set with a 0.5 s collar, compared with 0.340 for a matched embedding-based signal. These results show that structured predictive modeling with controlled factor variation can expose differentiated latent structure, improve speaker verification, and provide reusable speaker dynamics.",
+      "tags": [
+        "cs.SD",
+        "cs.CL",
+        "cs.LG"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "Interpretable Speaker Verification via a Structured Speaker World Model",
+      "url": "https://arxiv.org/abs/2612.39660v1"
+    },
+    {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "b1209647f91cfe7196d174f0",
+      "context_id": "a011431c19039611e3a68026",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::FORWARD",
+      "direction_title": "Cognition / memory / reverse models / representation [FORWARD]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "memory",
+        "world model"
+      ],
+      "mirror_lens": "FORWARD",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 5.7083,
+      "source": "arxiv",
+      "source_context_sha256": "16047c6840df3adcea5eb3b73adc07ca798287d0a6199fea57561f57bc5b3e9d",
+      "source_published": "2026-12-23T17:32:44Z",
+      "source_updated": "2026-12-23T17:32:44Z",
+      "summary": "Generative world modeling transforms limited observations into a coherent 3D world for traversal across sparse views, continuous trajectories, and multiple routes. View-based models synthesize separated views without guaranteeing trajectory smoothness, whereas trajectory-based video models waste computation on transition frames and weaken consistency across routes and revisits. We introduce WorldVerse, a versatile video-diffusion world model unifying precise camera control, flexible view organization, and consistent cross-view synthesis through three designs. First, frame-wise VAE latents and bidirectional joint attention decouple views from sequential clips to compose discrete, continuous, and hybrid layouts in one pass. Second, Rank-Based Rotary Positional Encoding (RankRoPE) replaces frame indices with pose ranks for trajectory smoothness, permutation invariance, and spatial memory across revisits. Third, unified 3D rendering guidance injects point-cloud or 3D Gaussian Splatting (3DGS) priors alongside Plücker rays and camera-only training to preserve generative priors across unobserved and corrupted regions. We further adapt WorldVerse into a 4-step autoregressive variant for streaming, long-horizon exploration. Experiments show that WorldVerse excels in single-image exploration with precise camera control and spatial memory, sparse-view novel view synthesis, and 3DGS enhancement. Our project page is available at https://world-verse.github.io.",
+      "tags": [
+        "cs.CV"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "WorldVerse: Any Views To Compose, One World To Traverse",
+      "url": "https://arxiv.org/abs/2612.39578v1"
+    },
+    {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "fe9719e1dc8bc6927d683e43",
+      "context_id": "56ee2dba314d9edc16d7a04f",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::FORWARD",
+      "direction_title": "Cognition / memory / reverse models / representation [FORWARD]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "memory",
+        "world model"
+      ],
+      "mirror_lens": "FORWARD",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 5.7083,
+      "source": "arxiv",
+      "source_context_sha256": "cd92ab045e3051b5ec12edff07a9150ee8688fb26944b0b4f8d45e65f072ae31",
+      "source_published": "2026-12-23T18:59:41Z",
+      "source_updated": "2026-12-23T18:59:41Z",
+      "summary": "Interactive video world models are usually improved with more data and more training steps, and each new capability often requires re-running the full pipeline of bidirectional training, teacher-forced training, and DMD. We present SolarWM-Lite, a training framework, and SolarWM-H3-Lite, its 33B camera-controlled world model. For data, we curate 67k clips, under 5% of a 1.43M-clip corpus, balancing event-rich dynamics, aligned audio, and clean camera motion. This reduces FVD by 23% with one-fifth the bidirectional adaptation steps while preserving MiniMax-H3's native audio-video and text-prompted event generation capabilities. For capabilities, we train each LoRA once on the teacher-forced causal model and plug it directly into the distilled 4-step student, adding text-triggered events or scene memory without re-distillation. Experiments show that our bidirectional model ranks first on the short-clip WBench benchmark, and our 4-step student with Memory LoRA ranks first on the long-rollout Orbia benchmark while generating 768p video at 24.4 FPS.",
+      "tags": [
+        "cs.CV"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "SolarWM-Lite: Less Is More for Interactive World Models",
+      "url": "https://arxiv.org/abs/2612.39765v1"
+    },
+    {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "7a748182397d2f986c6ffe14",
+      "context_id": "a757992dae3686544ff4675c",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::FORWARD",
+      "direction_title": "Cognition / memory / reverse models / representation [FORWARD]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "world model"
+      ],
+      "mirror_lens": "FORWARD",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 4.4583,
+      "source": "arxiv",
+      "source_context_sha256": "9900d0f6f1d9d5f35217f9750e75bed9c210bf5576390c9ee74f2a6c23b44d54",
+      "source_published": "2026-12-23T18:59:52Z",
+      "source_updated": "2026-12-23T18:59:52Z",
+      "summary": "We present MimicNow, a humanoid motion-tracking framework that trains in 15 minutes on one consumer GPU and tracks all 129,514 BONES-SEED clips in simulation with zero failures. While recent trackers cover most motions, full coverage remains costly: SuperMimic requires 19.6 GPU-hours for zero failures, whereas existing methods trained for 15 minutes still fail on 18 to 496 clips on average. Closing these remaining failures within minutes is difficult because failed clips vary across random seeds, making repeated full-library physics evaluation too slow, and because learned world models degrade near self-contact, compromising gradient-based policy updates. MimicNow addresses both bottlenecks with the same world model. A world-model-guided curriculum screens the full library more than 10x faster than physics simulation and pairs Thompson sampling with carried-state resets and exact reflection equivariance to target recurring failures. A reliable-region barrier built from robot collision geometry penalizes close approaches before contact, keeping imagined updates where the model is accurate. Across ten 15-minute runs on one RTX 5090, MimicNow achieves 0/129,514 simulated failures (78.4x fewer GPU-hours than SuperMimic) and transfers zero-shot to a physical Unitree G1 across several motions.",
+      "tags": [
+        "cs.RO",
+        "cs.AI",
+        "eess.SY"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "MimicNow: Full-Coverage, Large-Scale Motion Tracking in Minutes via World-Model Curricula",
+      "url": "https://arxiv.org/abs/2612.39768v1"
+    },
+    {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "190de79eca2b6639efe9d0be",
+      "context_id": "80fc7b38fffa7c3ffed857c1",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::FORWARD",
+      "direction_title": "Cognition / memory / reverse models / representation [FORWARD]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "world model"
+      ],
+      "mirror_lens": "FORWARD",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 4.4583,
+      "source": "arxiv",
+      "source_context_sha256": "2b02d6b13b775b3c2428ba835218ce65d9df13fe9840874145e41b7cc32b3ca2",
+      "source_published": "2026-12-23T18:02:25Z",
+      "source_updated": "2026-12-23T18:02:25Z",
+      "summary": "World models (WMs) for visual planning must retain rich state information to distinguish physical configurations while predicting the effects of thousands of candidate actions efficiently. We show that these two requirements need not share the same dimensionality. Counterfactual simulator probes across four visual control benchmarks reveal that immediate action-induced latent responses are locally low-dimensional even when states are high-dimensional, and that the dominant response subspaces rotate across physical configurations. Motivated by this geometry, we introduce the Locally Linear WM (L$^2$WM), which preserves the full latent state through a residual connection while factoring each transition into a history-conditioned low-rank update subspace and an action-dependent coordinate mixer. This separation lets candidate actions be encoded in parallel without discarding recurrent state updates. Across four benchmarks, L$^2$WM reaches 93.3% average planning success across three seeds, improving on LeWM by 10.0 percentage points while cutting mean planning latency by a factor of 9.66. Holding the learned update subspace fixed along a rollout lowers planning success by 5.9 percentage points and degrades multi-step action ranking. The local geometry of action-induced change thus offers a practical principle for designing fast, accurate WMs.",
+      "tags": [
+        "cs.LG",
+        "cs.RO"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "The Geometry of Action-Induced Change in World Models",
+      "url": "https://arxiv.org/abs/2612.39633v1"
+    },
+    {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "e86608edd02f3731999864e7",
+      "context_id": "47908f473a584ffa26000615",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::FORWARD",
+      "direction_title": "Cognition / memory / reverse models / representation [FORWARD]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "world model"
+      ],
+      "mirror_lens": "FORWARD",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 4.4583,
+      "source": "arxiv",
+      "source_context_sha256": "842eea205119b5c82fa269170c6bd0bfa96ac04678d6f726c8f55eaeb23ecd26",
+      "source_published": "2026-12-23T10:51:59Z",
+      "source_updated": "2026-12-23T10:51:59Z",
+      "summary": "World models give gradients for training controllers and learn from a robot's logs what is hard to model by hand, such as wear. Unlike the equations of an analytical model, a world model has no input for an outside force, yet a robot that is led by the hand or carries a load must sense such forces. When such forces act but are not recorded, fine-tuning teaches the model that the pulled motion is the robot's own, a bias that system identification avoids by measuring the force. We measure what this costs a world model by replaying each simulated step without the force. After fine-tuning on walks during which the hand was tugged and the tugs were not recorded, the model of a simulated Unitree G1 humanoid detects 2% of 20 N tugs. Fine-tuned on walks without tugs, it detects 98%. Its prediction error improves in both cases, so the usual check does not show the loss. Tugs in only 2% of the walks do nearly the same, and a wheeled quadruped's model responds half as strongly. The loss matches what the robot's state and recorded motor commands reveal about the force. To keep the sensing without a force sensor, we give the original model's own force estimate to fine-tuning as an extra input that is set to zero in use. The model then detects 100% of the tugs, also on a G1 with simulated joint wear, where hiding the force leaves 14%, and a person who leads it by the hand needs less pull than with a classical momentum observer. Carrying and pushing remain to be tested.",
+      "tags": [
+        "cs.RO",
+        "cs.LG",
+        "math.OC"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "Fine-Tuning World Models Without Losing Their Sense of External Forces",
+      "url": "https://arxiv.org/abs/2612.38820v1"
+    },
+    {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "02ba49e09e61473671fca0be",
+      "context_id": "2263ccfa3ee2645dd298243f",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::FORWARD",
+      "direction_title": "Cognition / memory / reverse models / representation [FORWARD]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "world model"
+      ],
+      "mirror_lens": "FORWARD",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 4.4583,
+      "source": "arxiv",
+      "source_context_sha256": "55e214c5054da241ff16af1e7f38bb99ab508f07396d6e0465f3da13f3ee3a3f",
+      "source_published": "2026-12-23T12:25:30Z",
+      "source_updated": "2026-12-23T12:25:30Z",
+      "summary": "Visual world models still believe in Platonic Forms. A latent state is treated as an Idea, an essence of its own (svabhāva), prior to and apart from the actions it serves. Yet we uncover a Rank--Control Paradox, where states with higher effective rank or linear probe $R^2$ can yield worse control, because control depends on how a state relates to action. The paradox points to Nāgārjuna, for whom nothing has an intrinsic nature (Śūnyatā) and things exist only in mutual dependence (Pratītyasamutpāda). Taking both as design principles, we propose SunyaWM, an end-to-end World Action Model. SIGReg imposes an isotropic prior with no privileged coordinate axes, 4-mode Masked Rectified Flow infers missing states and actions jointly, and Mutual Phase-Coupled Attention lets intervening actions modulate attention between states. The same model plans by completing the trajectory between current and goal images and checks each plan by predicting its outcome. Without knowing the remaining horizon, SunyaWM reaches 90.8% mean success across seven settings in six environments, beating the strongest baseline (85.1%) using a far more compact, lower-rank latent space.",
+      "tags": [
+        "cs.CV",
+        "cs.AI"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "SunyaWM: Dissolving Platonic Forms into Co-Arising State-Action Flow",
+      "url": "https://arxiv.org/abs/2612.38982v1"
+    },
+    {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "c2719f084bee4a45b562480a",
+      "context_id": "0020a5ce707ccf282717d8cc",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::FORWARD",
+      "direction_title": "Cognition / memory / reverse models / representation [FORWARD]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "world model"
+      ],
+      "mirror_lens": "FORWARD",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 4.4583,
+      "source": "arxiv",
+      "source_context_sha256": "5bd464d319e560802b7c3edc47ef2ffaa20a351096c53231f3d8127c41b00264",
+      "source_published": "2026-12-22T20:36:45Z",
+      "source_updated": "2026-12-22T20:36:45Z",
+      "summary": "Latent world models for planning are grid-locked in time: an autoregressive predictor trained at frameskip 5 emits latents only on its 5-frame grid, and predicting all action-prefix latents in one parallel pass lands them on the same block boundaries, so a controller replanning on a finer clock must round or interpolate. We present Spectral WM, which emits a whole chunk of future latents in one forward pass as temporal DCT coefficients in a basis fixed to the window's full raw-frame resolution, a curve rather than a sequence of hops, so a state at any raw-frame offset is a single inverse-transform readout at identical cost. A single Spectral WM checkpoint, deployed without retraining, holds its success as replanning is refined from every 25 frames to every frame, leading the strongest autoregressive off-grid strategy at every-frame replanning by +5.8 pp on average. The same trunk with a plain five-latent head and linear interpolation (Direct) matches Spectral WM (at 91.8) and has lower off-grid latent error, so the robustness comes from one-shot chunk prediction; the DCT curve adds a native off-grid readout at identical cost, but no measurable gain in success. Rerun in one harness at the on-grid cadences, Spectral WM has the best average of five predictors in every planner and cadence block, within seed noise of Direct; its margin over the released Fast-LeWM checkpoint is significant pooled across environments under Standard CEM, not in most environments on their own. It plans ~3.6x faster than LeWM. Fine-cadence replanning also needs a stationary scoring deadline: a receding one costs LeWM and Fast-LeWM 8-64 pp at their worst cadence.",
+      "tags": [
+        "cs.RO",
+        "cs.AI"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "Spectral Latent World Models for Cadence-Flexible Planning",
+      "url": "https://arxiv.org/abs/2612.37900v1"
+    },
+    {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "7cac3b35679b78bf7772ac6c",
+      "context_id": "bff000e4c5737d028e83c4de",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::FORWARD",
+      "direction_title": "Cognition / memory / reverse models / representation [FORWARD]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "memory",
+        "representation",
+        "retrieval"
+      ],
+      "mirror_lens": "FORWARD",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 4.2083,
+      "source": "arxiv",
+      "source_context_sha256": "a33cf8dcc781fd2dd5045860a9dc50ab240715de75c81e4753a8016bc0e681f3",
+      "source_published": "2026-12-23T14:53:04Z",
+      "source_updated": "2026-12-23T14:53:04Z",
+      "summary": "Visual document retrieval aims to efficiently identify fine-grained query-relevant evidence from long and visually rich documents. Multi-vector retrieval models are effective at localizing such evidence through fine-grained late interaction, but storing and matching hundreds of vectors per page incurs substantial memory and computation costs. Existing compression methods reduce this overhead through pruning or merging, yet the resulting page representations are typically fixed during offline indexing and reused for all future queries. This creates a fundamental mismatch between query-agnostic compression and query-dependent retrieval, since different queries may rely on different semantic aspects of the same page. We propose \\textbf{Query-Conditioned Reconstruction (QCR)}, a training-free framework that preserves compact reconstructable variation during indexing and instantiates query-specific page representations at retrieval time. QCR augments static compressed representatives with low-rank residual memory, selectively activates groups with high query-relevant reconstruction potential, and reconstructs query-conditioned vectors without accessing the original full multi-vector representation. A budgeted MaxSim-coverage objective further selects a compact set of complementary vectors for late interaction. Experiments across multiple retrieval encoders and benchmarks show that QCR better preserves Full-Index retrieval quality under aggressive compression, while improving evidence retrieval and downstream long-document question answering. Our code can be obtained from https://github.com/CquptZA/QCR",
+      "tags": [
+        "cs.IR",
+        "cs.CL"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "From Static Compression to Query-Adaptive Representation for Efficient Visual Document Retrieval",
+      "url": "https://arxiv.org/abs/2612.39255v1"
+    },
     {
       "base_direction_id": "mirror_bidirectional_provenance",
       "candidate_id": "e5c7e73fc2d5999c7fa84e09",
@@ -114,6 +546,41 @@
       "target_repository": "Hawkar-usls/iNaiHR",
       "title": "Techniques Outlast Timelines: How Attacker Knowledge Shapes the Resilience of APT Forensic Reconstruction",
       "url": "https://arxiv.org/abs/2612.38725v1"
+    },
+    {
+      "base_direction_id": "mirror_bidirectional_provenance",
+      "candidate_id": "e343e55fd44e5b5117e80d24",
+      "context_id": "fbe7e0dbef431db74911cfae",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "mirror_bidirectional_provenance::REVERSE",
+      "direction_title": "Mirrors / bidirectionality / provenance / identifiability [REVERSE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "inverse",
+        "inverse problem"
+      ],
+      "mirror_lens": "REVERSE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 8.9167,
+      "source": "zenodo",
+      "source_context_sha256": "23b5ce28bac6be2b18c5eb864daf49d7064a8842c62a1bb595d8d6ee50c7acec",
+      "source_published": "2026-12-24",
+      "source_updated": "",
+      "summary": "This preprint investigates the nonuniqueness of the inverse acoustic scattering problem for a single fixed incident plane wave. In any spatial dimension \\(n \\geq 2\\) , we construct uncountably many smooth, compactly supported, nonnegative acoustic contrasts that produce exactly the same nonzero complex far-field pattern for a prescribed incident plane wave. Their supports are strictly nested and strictly convex, with smooth boundaries of everywhere positive principal curvatures. The construction combines a resonantly tuned reference medium, a spherical mean identity, a stream-function-based deformation, and a contraction argument. The resulting contrasts and total fields can be made arbitrarily close to a common reference configuration in every finite-order smooth norm, while their respective supports remain fixed. These results demonstrate that a single incident plane wave can fail to determine both the acoustic contrast and its support, even under strong smoothness, nonnegativity, and geometric convexity assumptions and in the presence of a nonzero scattered far field. A complementary local uniqueness theorem is established for pointwise ordered coefficients. This manuscript is a preprint and has not yet undergone peer review.",
+      "tags": [
+        "inverse problems"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "Uncountably Many Smooth Acoustic Media with Strictly Convex Supports Sharing a Nonzero Far-Field Pattern for a Single Plane Wave",
+      "url": "https://zenodo.org/records/25604998"
     },
     {
       "base_direction_id": "mirror_bidirectional_provenance",
@@ -267,6 +734,40 @@
     },
     {
       "base_direction_id": "mirror_bidirectional_provenance",
+      "candidate_id": "8b5b31829732810b57ce8716",
+      "context_id": "9f3243afbe2db095e37726ac",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "mirror_bidirectional_provenance::REVERSE",
+      "direction_title": "Mirrors / bidirectionality / provenance / identifiability [REVERSE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "provenance",
+        "recovery",
+        "source identification"
+      ],
+      "mirror_lens": "REVERSE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 7.625,
+      "source": "zenodo",
+      "source_context_sha256": "4c1113ef4fb9413125fa866c4ab6cf0882e77f428b793675f3f347fb66069b53",
+      "source_published": "2026-12-24",
+      "source_updated": "",
+      "summary": "This release extends the initial web archive observation, verification and recovery functionality with manifest-driven WARC writing and information package assembly, supporting reproducible and archivable research workflows. WARC writing Write uncompressed WARC 1.1 archives from local digital resources. Support warcinfo , resource and metadata records. Generate technical record identifiers and SHA-256 digests. Preserve existing documentary resource identifiers. Protect existing destination archives from unintended overwriting. Collection preparation and metadata assembly Create and review collection manifests with create_warc_manifest() . Support manual, prefix-based, namespace-based and UUID-based resource identification. Generate resource inventories, collection descriptions and assembly provenance with create_inventory() , create_description() and create_provenance() . Serialise descriptive and provenance metadata as RDF N-Triples. Include assembly metadata in the resulting WARC archive. Media type identification Introduce guess_media_type() and a curated media type lookup dataset. Document the sources, methodological decisions and ambiguous file extension mappings. Observation, verification and recovery Verify supported WARC block and payload digests. Inspect WARC and WACZ archives with inspect_archive() . Enumerate constituent archives with list_archives() . Improve content recovery and handling of filename collisions. Documentation Four vignettes introduce the archival formats and supported workflows: Getting Started with Web Archives Understanding Web Archives Preparing Collections and Identifying Resources Media Type Identification The README now demonstrates both the recovery of an authentic web archive and the assembly of a new archival information package. Testing and experimental materials Extend unit and integration test coverage, particularly for WARC writing and metadata assembly. Introduce archival round-trip tests with byte-level verification of recovered resources. Use authentic archival fixtures developed in the companion warcexamples project. Introduce R-hub checks for cross-platform testing. Development scope This release establishes the initial WARC writing profile. Web harvesting, browser-based capture, WACZ writing, revisit resolution and cryptographic signature verification remain outside the current implementation. Subsequent development will focus on unified content recovery from WARC and WACZ archives. Resources Package documentation Source code Experimental web archives on Zenodo WARC 1.1 specification",
+      "tags": [],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "dataobservatory-eu/warc: warc 0.1.3: Writing WARC 1.1 files",
+      "url": "https://zenodo.org/records/25604945"
+    },
+    {
+      "base_direction_id": "mirror_bidirectional_provenance",
       "candidate_id": "820a98c8436420a804e3dec7",
       "context_id": "fe4c48d29a6a96b9ce1d31ab",
       "delivery_preview_only": true,
@@ -370,80 +871,6 @@
       "target_repository": "Hawkar-usls/iNaiHR",
       "title": "Crystal Handedness Controls Spin Textures and Nonlinear Hall Responses in C40 HfSn$_2$",
       "url": "https://arxiv.org/abs/2612.38666v1"
-    },
-    {
-      "base_direction_id": "mirror_bidirectional_provenance",
-      "candidate_id": "1056607d0a55ce7c6c20f22d",
-      "context_id": "d31f0378fb7ee3eebee05586",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "mirror_bidirectional_provenance::REVERSE",
-      "direction_title": "Mirrors / bidirectionality / provenance / identifiability [REVERSE]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "identifiability"
-      ],
-      "mirror_lens": "REVERSE",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 4.625,
-      "source": "zenodo",
-      "source_context_sha256": "7df6ee7dd5a79c343ef041461c66214393c4711471a0302db6f4e0ef3f05ca3c",
-      "source_published": "2026-12-24",
-      "source_updated": "",
-      "summary": "Scripts and numerical results reproducing every number in the Letter to the Editor \"Spectral distances to criticality measure damping, not proximity to a bifurcation\", a comment on Sooter et al., Proc. Natl. Acad. Sci. U.S.A. 123, e2526984123 (2026). The archive contains the implementation of the published beta-family distance d_beta and of the oscillatory analogue d_H (a two-row constraint placing a complex pole pair exp(+-i theta_0) on the unit circle); the pole-radius and tone-signal-to-noise sweeps behind Fig. 1 of the Letter; the positive control on a noise-driven Hopf normal form; the identifiability experiment on two records with identical poles but different excitation, which share one d_2 and differ only in their gain to a drive; and the per-window analysis of the public KAIST rotor bench (45 conditions, 510 windows) behind the claims about the shaft harmonic and the 0.804-0.815x sub-synchronous line. README.md maps each script to the sentence it supports and gives the run commands. The covariance matrix is the one implied by the fitted autoregression throughout. degeneracy_d2.py reproduces its output file byte for byte in about seven seconds. &nbsp;",
-      "tags": [
-        "Criticality",
-        "Early Warning Signals",
-        "Autoregressive Model",
-        "Hopf Bifurcation",
-        "Identifiability",
-        "Rotating Machinery"
-      ],
-      "target_repository": "Hawkar-usls/iNaiHR",
-      "title": "Replication code and results for \"Spectral distances to criticality measure damping, not proximity to a bifurcation\"",
-      "url": "https://zenodo.org/records/25591925"
-    },
-    {
-      "base_direction_id": "mirror_bidirectional_provenance",
-      "candidate_id": "834989dd5765e9b547c48d3e",
-      "context_id": "84001341ee17606cd1070c12",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "mirror_bidirectional_provenance::REVERSE",
-      "direction_title": "Mirrors / bidirectionality / provenance / identifiability [REVERSE]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "identifiability"
-      ],
-      "mirror_lens": "REVERSE",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 4.625,
-      "source": "arxiv",
-      "source_context_sha256": "3d43170642ddae1e3d69dcdb953fb653450f57ae9809aaa6693910a11fbfa138",
-      "source_published": "2026-12-23T17:41:36Z",
-      "source_updated": "2026-12-23T17:41:36Z",
-      "summary": "Principal component analysis (PCA) is intrinsically connected to linear autoencoders. This connection does not disappear when autoencoders are regularized. In this manuscript, we present a view for understanding regularized autoencoders, including sparse autoencoders, through PCA. This begins with understanding when linear PCA fails to be identifiable. Linear PCA recovers orthonormal principal eigenvectors of the covariance matrix by successively maximizing projected variance, resulting in uncorrelated components. However, when two or more components have equal (or nearly equal) variances, their corresponding eigenvectors are theoretically (and practically) unidentifiable. This identifiability failure stems from linear PCA maximizing statistical independence only up to second order. Dropping this second-order restriction, to seek orthonormal principal eigenvectors that maximize statistical independence, improves identifiability and yields a hybrid of linear PCA and independent component analysis (ICA), which we call independent PCA. Independent PCA explains the underlying mechanism of a class of regularized autoencoders, including sparse autoencoders. Following detailed, illustrated preliminaries on identifiability, PCA, ICA, and autoencoders, we show how and when tied and untied regularized autoencoders perform independent PCA: characterizing their solutions under Gaussian, sub-Gaussian, and super-Gaussian (sparse) source priors, determining identifiability conditions, showing what occurs with misspecified priors, and, from stationary-point analyses, deriving analytical upper bounds on regularization strength, which help determine suitable values to avoid dead features. Experiments confirm the proposed view. Independent PCA reframes regularized autoencoders, including sparse autoencoders, around a fundamental, structure-revealing concept: eigenvectors.",
-      "tags": [
-        "cs.LG",
-        "cs.AI"
-      ],
-      "target_repository": "Hawkar-usls/iNaiHR",
-      "title": "Recovering identifiable principal eigenvectors: sparsity, regularized autoencoders, and independent principal component analysis (part I: linear perspective)",
-      "url": "https://arxiv.org/abs/2612.39595v1"
     },
     {
       "base_direction_id": "mirror_bidirectional_provenance",
@@ -739,6 +1166,40 @@
     },
     {
       "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "ba1ce7b7f94c9de414a2a1e0",
+      "context_id": "fae8faccbf1b144a9ce32187",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::COUNTEREVIDENCE",
+      "direction_title": "Cognition / memory / reverse models / representation [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "failure",
+        "limitation",
+        "representation"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 7.2917,
+      "source": "zenodo",
+      "source_context_sha256": "b616552bc91397799e99a29bee3195a7f8d3f9747fb78151eeb7d8511f8a7090",
+      "source_published": "2026-12-24",
+      "source_updated": "",
+      "summary": "Supplementary Materials When More Is Less: Correctness Preservation in LLM-Based Spatiotemporal Reasoning This repository contains the supplementary materials accompanying an exploratory study on answer agreement and correctness preservation in LLM-based reasoning over qualitative spatiotemporal relations. The study uses the Point-Descriptor-Precedence (PDP) representation to describe three traffic configurations at three levels of relational complexity (2, 5, and 10 points of interest). Model-generated answers are compared with reference answers generated by a symbolic reasoning system to investigate the effects of internal effort, computational support in the form of Python assistance, agent workflows, relational complexity, and input representation. Repository contents 01_Traffic_Animations: Nine animations illustrating the selected traffic configurations. 02_PDP_Representations: Qualitative inequality matrices and equivalent JSON and Sequence representations. 03_Symbolic_Reference: Symbolic reasoning rules, implementation scripts, and reference answers. 04_Experimental_Workflows: Implementation of the decision model and LLM-based experimental workflows. 05_Experimental_Results: Results from 702 experimental runs, comprising 54 decision model runs and 648 LLM runs, including recorded prompts, responses, intermediate agent outputs, and computational measurements. 06_Evaluation: Evaluation scripts, validation results, answer agreement scores, between-workflow correctness comparisons, within-workflow verification analyses, correctness loss and recovery rates, Python execution analyses, question-specific complexity analyses, and documentation of illustrative failure cases. 07_Figures: Eight vector PDF figures accompanying the manuscript, illustrating the traffic configurations, qualitative representations, experimental design, agent workflows, and evaluation results. Reproducibility The supplementary materials support the reproduction of the reported answer agreement, correctness preservation, and computational efficiency results. The evaluation scripts operate on the recorded experimental outputs and can be executed offline without API access or additional model inference. The README files provide instructions for navigating the repository, extracting the archived experimental results, and reproducing the analyses. They also document the PDP settings, run selection procedure, and available software version information. Scope and limitations The dataset represents a controlled exploratory evaluation based on three underlying traffic configurations rather than a comprehensive benchmark of spatiotemporal reasoning. The reported results should be interpreted within the experimental conditions and reasoning tasks described in the accompanying manuscript. The comparisons between independently executed workflows are distinguished from the analysis of preliminary and final answers within the Multi-verify workflow. This version has been prepared for anonymous peer review.",
+      "tags": [],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "When More Is Less: Correctness Preservation in LLM-Based Spatiotemporal Reasoning",
+      "url": "https://zenodo.org/records/25605270"
+    },
+    {
+      "base_direction_id": "cognition_memory_reverse",
       "candidate_id": "ed4b2fcbca7b9a2d9b85bf74",
       "context_id": "f70df91169cc4ba404e6f586",
       "delivery_preview_only": true,
@@ -850,44 +1311,6 @@
       "url": "https://arxiv.org/abs/2612.39531v1"
     },
     {
-      "base_direction_id": "cognition_memory_reverse",
-      "candidate_id": "4c9a4f29fcc2a1d789b30f5e",
-      "context_id": "e5968ed85f03de0292a63ca8",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "cognition_memory_reverse::COUNTEREVIDENCE",
-      "direction_title": "Cognition / memory / reverse models / representation [COUNTEREVIDENCE]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "failure",
-        "memory",
-        "retrieval"
-      ],
-      "mirror_lens": "COUNTEREVIDENCE",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 6.9167,
-      "source": "arxiv",
-      "source_context_sha256": "059336390132762854d59c6215d04775a73f93bb3f92207c749936527de51960",
-      "source_published": "2026-12-23T08:30:55Z",
-      "source_updated": "2026-12-23T08:30:55Z",
-      "summary": "Memory allows LLM agents to carry experience from past interactions into new situations, where earlier successes and failures can inform their decisions. Yet many systems supply retrieved memories as context, leaving their influence on action selection to the model's interpretation. Memory used this way remains advisory, suggesting what to do without explicitly determining action admissibility or candidate values. We introduce Memory as Program (MemAP), a framework that expresses an agent's control policy through executable programs configured by accumulated experience. MemAP exposes memory traces through a programmable symbolic interface, allowing executable programs to compare their decision contexts and use the associated feedback. During execution, these programs retrieve transferable experience, compute return-grounded action values, and enforce admissibility constraints, using novelty to guide exploration when return support is insufficient. Interaction feedback updates MemAP's program state, revising where stored experience applies and how it influences subsequent decisions while leaving program definitions fixed. On WebArena, MemAP achieves 61.9% success with GPT-4o, outperforming the evaluated memory-based baselines in overall success, and reaches 68.7% with GPT-5. Ablations also show that executing the same experience outperforms contextual reuse and that program-state adaptation further improves success. MemAP also better preserves transferable-precedent retrieval as memory grows, achieving twice A-MEM's Hit@5 at the largest tested scale, and reuses fixed source-site memory on held-out real-world websites with higher success and shorter successful trajectories than A-MEM. Code is available at https://github.com/MemoryAsProgram/MemAP-code.",
-      "tags": [
-        "cs.AI",
-        "cs.CL",
-        "cs.LG"
-      ],
-      "target_repository": "Hawkar-usls/iNaiHR",
-      "title": "Memory as Program: Should Agents Run Their Experience Instead of Rereading It?",
-      "url": "https://arxiv.org/abs/2612.38570v1"
-    },
-    {
       "base_direction_id": "mirror_bidirectional_provenance",
       "candidate_id": "820a98c8436420a804e3dec7",
       "context_id": "fd2eed1a4ccbec4246f40c70",
@@ -960,6 +1383,108 @@
       "target_repository": "Hawkar-usls/iNaiHR",
       "title": "SolarWM-Lite: Less Is More for Interactive World Models",
       "url": "https://arxiv.org/abs/2612.39765v1"
+    },
+    {
+      "base_direction_id": "mirror_bidirectional_provenance",
+      "candidate_id": "e99cac600a2e912727dbf83f",
+      "context_id": "da94f19a4a29a8a074a1fc98",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "mirror_bidirectional_provenance::CONTROL",
+      "direction_title": "Mirrors / bidirectionality / provenance / identifiability [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "ablation",
+        "baseline",
+        "benchmark",
+        "control"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 14.3333,
+      "source": "zenodo",
+      "source_context_sha256": "0c9a02078ee21bfbaea76155aaafa9385474a8cd8bc67828055a573293c7b7fa",
+      "source_published": "2026-12-24",
+      "source_updated": "",
+      "summary": "This standalone methodological benchmark paper (included here in English, Spanish, and Italian editions, accompanied by a self-contained clean-room reproducibility archive) evaluates the 18-dimensional continuous-time stochastic quotient dynamical system KARMA-Q-SDE v3.5-NK head-to-head against 15 contemporary longitudinal behavioral and affective dynamical models spanning five modeling traditions: continuous-time structural equation / hierarchical Ornstein&ndash;Uhlenbeck models (CTSEM / DSEM), nonlinear bounded Fokker&ndash;Planck diffusions (Affective Ising Model, AIM-FP), mechanistic opponent-process ODEs (Karin 2021 HPA gland-mass; Grasman 2016 habit-opponent), formal value-free habit/reinforcement models (Miller 2019 VFH), and continuous-time piecewise-linear recurrent neural networks (cPLRNN-4D). Design &amp; Preregistration: Before running any out-of-sample model evaluation, the sample manifest, exact scoring measures, and automated three-tier decision rules (GO_PLENO / GO_MATIZADO / NO_GO) were cryptographically sealed (master seed 2026122301; plan SHA-256 7c51fdaaa10a128f3810781f7af244b61e94a0baf285020dfcbfaec896ea099b; manifest SHA-256 206e76d44b3c7ae6cdfc92135b588435b4188261b234ed941a27d0227ba37d32). All 16 models passed a 5-test numerical verification gate (10⁻&sup1;⁰ to 10⁻&sup1;⁵ precision) and were scored on identical dominating measures&mdash;a shared zero-and-one-inflated Beta (ZOIB) law for bounded behavior y_t &isin; [0, 1] and exact ℝ&sup3; Lebesgue density (including an analytical log-Jacobian for AIM-FP) for 3-channel affect&mdash;across N = 800 real human trajectories (778 unique persons; 192,454 total observations; 23,771 out-of-sample behavioral observations; 55,338 affective z-scores) from 42 open cohorts (660 Joint_3CH trajectories across 33 cohorts; 140 Habits_1CH trajectories across 9 cohorts). A two-track fairness protocol separated strict individual cold-start estimation (Track A) from symmetric leave-one-cohort-out (LOCO) empirical-Bayes regularization (Track B), with 2,000-replicate cohort cluster bootstraps and Holm&ndash;Bonferroni multiplicity control. Key Verified Findings (Automated Verdict: GO_MATIZADO; 0/4 NO_GO triggers; 0/800 domain exits): &bull; Decisive Track A Cold-Start Dominance Over All 8 Published Contemporary Models: On Joint_3CH (N = 660, 33 cohorts), KARMA-Q-SDE v3.5-NK (Cold) defeats every published baseline by +7.02 to +19.11 nats/trajectory across 78.8%&ndash;100.0% of cohorts (p_Holm &le; 3.77 &times; 10⁻⁵): AR(1)+ZOIB (+14.15), KARMA v3 Gauss (+13.03), CTSEM-Gauss (+9.96), AIM-FP (+15.68), Karin 2021 HPA (+9.21), Habit-Opp Grasman (+7.16), Miller 2019 VFH (+7.02), and cPLRNN-4D (+19.11), slashing extreme affective PIT tail failures (|z_PIT| &gt; 4) by 2.6&times;&ndash;4.0&times; (0.175% vs. 0.454%&ndash;0.692%). &bull; Exact 2&times;4 Causal Factorial Attribution: Transplanting the zero-extra-free-parameter self-exciting Merton&ndash;Hawkes jump filter (A8_Hawkes) onto four rival behavioral cores (CTSEM, Karin 2021, Habit-Opp, Miller 2019) transfers +7.21 to +9.96 nats across 84.8%&ndash;97.0% of cohorts (p &le; 1.69 &times; 10⁻⁶). Holding A8_Hawkes constant, Track A cold-start KARMA statistically ties CTSEM-Hawkes (+0.002 nats, 95% CI [&minus;0.52, +0.48], 15/33 cohorts, p_Holm = 0.2177) and slightly trails Miller 2019 VFH in isolated cold-start 3CH behavior (&minus;0.247 nats, p_Holm = 8.12 &times; 10⁻⁴). &bull; Verified Track B Structural Advantage &amp; Regime Scaling: Under symmetric LOCO empirical-Bayes regularization, KARMA-Q-SDE v3.5-NK (Prod) reaches the highest score of all 16 models (54.81 nats raw / 59.97 wMaster) and significantly outperforms symmetric CTSEM-Hawkes-Hier (+0.490 nats raw [95% CI +0.07, +0.96] / +0.877 wMaster [95% CI +0.17, +1.57], 21/33 cohorts [63.6%], p_Holm = 5.55 &times; 10⁻⁵), with 77.9% of the net gain originating in the behavioral quotient kernel (+0.381 nats behavioral vs. +0.108 affective). The advantage widens in dense series T &",
+      "tags": [
+        "ecological momentary assessment",
+        "intensive longitudinal data",
+        "continuous-time state-space modeling",
+        "self-exciting Hawkes jump-diffusion",
+        "zero-and-one-inflated Beta",
+        "Affective Ising Model",
+        "piecewise-linear recurrent neural networks",
+        "habit formation",
+        "computational psychiatry",
+        "causal ablation benchmark",
+        "stochastic differential equations",
+        "sequential Monte Carlo",
+        "CTSEM",
+        "KARMA-Q-SDE",
+        "preregistered reproducibility"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "Self-Exciting Jumps vs. Latent Structural Drift in Longitudinal Human Behavior and Affect: A Preregistered Head-to-Head Benchmark of KARMA-Q-SDE v3.5-NK Against 15 Contemporary Dynamical Models Across 42 Cohorts (N = 800)",
+      "url": "https://zenodo.org/records/25605334"
+    },
+    {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "e99cac600a2e912727dbf83f",
+      "context_id": "827894278f442171ff89f48e",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::CONTROL",
+      "direction_title": "Cognition / memory / reverse models / representation [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "ablation",
+        "baseline",
+        "benchmark",
+        "control"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 14.3333,
+      "source": "zenodo",
+      "source_context_sha256": "ba69a9dce31cf5d6b059af9a490d21586bea350afa783cd763f8e767a78b6fe0",
+      "source_published": "2026-12-24",
+      "source_updated": "",
+      "summary": "This standalone methodological benchmark paper (included here in English, Spanish, and Italian editions, accompanied by a self-contained clean-room reproducibility archive) evaluates the 18-dimensional continuous-time stochastic quotient dynamical system KARMA-Q-SDE v3.5-NK head-to-head against 15 contemporary longitudinal behavioral and affective dynamical models spanning five modeling traditions: continuous-time structural equation / hierarchical Ornstein&ndash;Uhlenbeck models (CTSEM / DSEM), nonlinear bounded Fokker&ndash;Planck diffusions (Affective Ising Model, AIM-FP), mechanistic opponent-process ODEs (Karin 2021 HPA gland-mass; Grasman 2016 habit-opponent), formal value-free habit/reinforcement models (Miller 2019 VFH), and continuous-time piecewise-linear recurrent neural networks (cPLRNN-4D). Design &amp; Preregistration: Before running any out-of-sample model evaluation, the sample manifest, exact scoring measures, and automated three-tier decision rules (GO_PLENO / GO_MATIZADO / NO_GO) were cryptographically sealed (master seed 2026122301; plan SHA-256 7c51fdaaa10a128f3810781f7af244b61e94a0baf285020dfcbfaec896ea099b; manifest SHA-256 206e76d44b3c7ae6cdfc92135b588435b4188261b234ed941a27d0227ba37d32). All 16 models passed a 5-test numerical verification gate (10⁻&sup1;⁰ to 10⁻&sup1;⁵ precision) and were scored on identical dominating measures&mdash;a shared zero-and-one-inflated Beta (ZOIB) law for bounded behavior y_t &isin; [0, 1] and exact ℝ&sup3; Lebesgue density (including an analytical log-Jacobian for AIM-FP) for 3-channel affect&mdash;across N = 800 real human trajectories (778 unique persons; 192,454 total observations; 23,771 out-of-sample behavioral observations; 55,338 affective z-scores) from 42 open cohorts (660 Joint_3CH trajectories across 33 cohorts; 140 Habits_1CH trajectories across 9 cohorts). A two-track fairness protocol separated strict individual cold-start estimation (Track A) from symmetric leave-one-cohort-out (LOCO) empirical-Bayes regularization (Track B), with 2,000-replicate cohort cluster bootstraps and Holm&ndash;Bonferroni multiplicity control. Key Verified Findings (Automated Verdict: GO_MATIZADO; 0/4 NO_GO triggers; 0/800 domain exits): &bull; Decisive Track A Cold-Start Dominance Over All 8 Published Contemporary Models: On Joint_3CH (N = 660, 33 cohorts), KARMA-Q-SDE v3.5-NK (Cold) defeats every published baseline by +7.02 to +19.11 nats/trajectory across 78.8%&ndash;100.0% of cohorts (p_Holm &le; 3.77 &times; 10⁻⁵): AR(1)+ZOIB (+14.15), KARMA v3 Gauss (+13.03), CTSEM-Gauss (+9.96), AIM-FP (+15.68), Karin 2021 HPA (+9.21), Habit-Opp Grasman (+7.16), Miller 2019 VFH (+7.02), and cPLRNN-4D (+19.11), slashing extreme affective PIT tail failures (|z_PIT| &gt; 4) by 2.6&times;&ndash;4.0&times; (0.175% vs. 0.454%&ndash;0.692%). &bull; Exact 2&times;4 Causal Factorial Attribution: Transplanting the zero-extra-free-parameter self-exciting Merton&ndash;Hawkes jump filter (A8_Hawkes) onto four rival behavioral cores (CTSEM, Karin 2021, Habit-Opp, Miller 2019) transfers +7.21 to +9.96 nats across 84.8%&ndash;97.0% of cohorts (p &le; 1.69 &times; 10⁻⁶). Holding A8_Hawkes constant, Track A cold-start KARMA statistically ties CTSEM-Hawkes (+0.002 nats, 95% CI [&minus;0.52, +0.48], 15/33 cohorts, p_Holm = 0.2177) and slightly trails Miller 2019 VFH in isolated cold-start 3CH behavior (&minus;0.247 nats, p_Holm = 8.12 &times; 10⁻⁴). &bull; Verified Track B Structural Advantage &amp; Regime Scaling: Under symmetric LOCO empirical-Bayes regularization, KARMA-Q-SDE v3.5-NK (Prod) reaches the highest score of all 16 models (54.81 nats raw / 59.97 wMaster) and significantly outperforms symmetric CTSEM-Hawkes-Hier (+0.490 nats raw [95% CI +0.07, +0.96] / +0.877 wMaster [95% CI +0.17, +1.57], 21/33 cohorts [63.6%], p_Holm = 5.55 &times; 10⁻⁵), with 77.9% of the net gain originating in the behavioral quotient kernel (+0.381 nats behavioral vs. +0.108 affective). The advantage widens in dense series T &",
+      "tags": [
+        "ecological momentary assessment",
+        "intensive longitudinal data",
+        "continuous-time state-space modeling",
+        "self-exciting Hawkes jump-diffusion",
+        "zero-and-one-inflated Beta",
+        "Affective Ising Model",
+        "piecewise-linear recurrent neural networks",
+        "habit formation",
+        "computational psychiatry",
+        "causal ablation benchmark",
+        "stochastic differential equations",
+        "sequential Monte Carlo",
+        "CTSEM",
+        "KARMA-Q-SDE",
+        "preregistered reproducibility"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "Self-Exciting Jumps vs. Latent Structural Drift in Longitudinal Human Behavior and Affect: A Preregistered Head-to-Head Benchmark of KARMA-Q-SDE v3.5-NK Against 15 Contemporary Dynamical Models Across 42 Cohorts (N = 800)",
+      "url": "https://zenodo.org/records/25605334"
     },
     {
       "base_direction_id": "cognition_memory_reverse",
@@ -1227,43 +1752,6 @@
       "url": "https://arxiv.org/abs/2612.38919v1"
     },
     {
-      "base_direction_id": "mirror_bidirectional_provenance",
-      "candidate_id": "0ea6f9b6bda0ab8a1f82d8cf",
-      "context_id": "5e2da9a65fb326e0b82069a7",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "mirror_bidirectional_provenance::CONTROL",
-      "direction_title": "Mirrors / bidirectionality / provenance / identifiability [CONTROL]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "baseline",
-        "control",
-        "provenance"
-      ],
-      "mirror_lens": "CONTROL",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 13.0417,
-      "source": "arxiv",
-      "source_context_sha256": "8723fc4fbb29fbc0cfdefa96f7bc71cbfc52886683a7fb546f03ef8c25f84064",
-      "source_published": "2026-12-23T09:47:26Z",
-      "source_updated": "2026-12-23T09:47:26Z",
-      "summary": "Investigators reconstruct advanced persistent threat (APT) intrusions from endpoint logs, but an attacker who controls a host can delete the very records that reconstruction depends on. Earlier work has examined how benign log reduction preserves evidence, how tampering can be detected, and how detectors can be evaded; it has rarely measured how much reconstruction degrades when the deleter knows which records to target. We evaluate three reconstruction methods (a rule-based correlator, a provenance-graph tracker with gap repair, and a learned per-record classifier) on 51 attack episodes from the Windows-APT 2025 dataset, under random loss and under an attacker-knowledge ladder: deleting one's own traces, deleting the most valuable traces, and method-specific white-box optimisation. In this dataset, technique and tactic coverage are far more resilient than timelines (a retention gap of 0.32 to 0.44 at 20% loss), and the ordering of recovered events is almost never wrong, so what is lost is events and not their order. Under random loss, quality falls roughly in proportion to the evidence removed, with no collapse. Most of the damage from an informed attacker comes from knowing its own footprint; ranking traces by value adds only 3 to 4 points of area under the resilience curve. Method-specific optimisation costs the rule-based and graph methods about 15 to 19 points but has no measurable effect on the learned classifier, whose near-perfect baseline suggests that the scripted attacks are easy to separate; we do not claim that this resistance generalises. Graph gap repair costs a little precision on intact evidence but pays off beyond roughly 20% loss, and the ordering of the methods is unchanged under alternative quality weightings. Confidence intervals resample source files to respect dependence. The results come from one scripted dataset and should be read accordingly.",
-      "tags": [
-        "cs.CR",
-        "cs.AI"
-      ],
-      "target_repository": "Hawkar-usls/iNaiHR",
-      "title": "Techniques Outlast Timelines: How Attacker Knowledge Shapes the Resilience of APT Forensic Reconstruction",
-      "url": "https://arxiv.org/abs/2612.38725v1"
-    },
-    {
       "base_direction_id": "cognition_memory_reverse",
       "candidate_id": "820a98c8436420a804e3dec7",
       "context_id": "28436721cb762e934f725225",
@@ -1296,513 +1784,6 @@
       "target_repository": "Hawkar-usls/iNaiHR",
       "title": "Field-Like Water-Medium Artificial Intelligence Beyond Agentic Reward Maximization",
       "url": "https://zenodo.org/records/25597839"
-    },
-    {
-      "base_direction_id": "cognition_memory_reverse",
-      "candidate_id": "81bf4ac9b1337d4b8a84a244",
-      "context_id": "4af22ab966faeb2be45520e2",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "cognition_memory_reverse::CONTROL",
-      "direction_title": "Cognition / memory / reverse models / representation [CONTROL]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "ablation",
-        "baseline",
-        "calibration",
-        "control",
-        "memory"
-      ],
-      "mirror_lens": "CONTROL",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 12.6667,
-      "source": "arxiv",
-      "source_context_sha256": "707ae55ab14a399db33c36aad61a2dde643f65974d1df9d4253ec5000a927a76",
-      "source_published": "2026-12-23T11:10:40Z",
-      "source_updated": "2026-12-23T11:10:40Z",
-      "summary": "Activation sparsity speeds up language decoding only when zero inputs are omitted from arithmetic and memory traffic while preserving model quality. SymbolicLight V1 (arXiv:2605.21333) trained at high sparsity but ran slower on dense GPUs, whereas SymbolicLight V2 (arXiv:2609.09772) lowered fixed-checkpoint FPGA/ARM energy while trailing a same-budget dense GPT-2 194M control by ~18% in perplexity. We present SymbolicLight V3 (197.45M parameters), a natively pre-trained three-site activation-sparse dual-path architecture addressing both gaps. UnitRMSNorm ($\\mathbb{E}[γ_{\\mathrm{eff}}^2]\\equiv 1$) paired with continuous $2\\times$ FirmShrink removes STE mismatch and large-signal bias while establishing an analytical Gaussian sparsity fixed point without $L_1$ penalties. Each block runs RoPE, QK-RMSNorm, and causal Softmax local attention ($W=256+4$ anchors) in parallel with causal $\\mathrm{Conv1d}(k=4)$ and an output-gated Griffin RG-LRU in $O(1)$ state, covering 92.19% of backbone linear weights across 17 tied-embedding layers. Across 1.0B ablations, a 4.0B comparison, and 50.0B-token WSD pre-training plus 80M chat SFT on a shared 48K tokenizer, SymbolicLight V3 skips 59.94% of backbone weights at 50.0B (64.26 MB/token active INT8 read) and improves over a matched-recipe 50.0B dense GPT-2 194M baseline in 11-domain PPL (35.53 vs. 37.82), bits per byte (1.3612 vs. 1.3763), 12,450-item commonsense accuracy (39.25% vs. 38.88%), and 768-item procedural reasoning (35.81% vs. 32.55%), while limiting zero-calibration NVFP4 change at $253\\times$ overtraining to +2.38% (vs. +308.63% in GPT-2 194M). Co-designed kernels reach 65.49 tok/s on ROCK 5T ARM (17.99 GB/s dense-equivalent), 419.7 INT8 / 494.7 FP4 tok/s on GTX 1060 ($4.50\\times$ at 4K), and 1,806.6 GB/s (1.5B backbone) plus 1,400.7 tok/s ($9.26\\times$ at 4K) on RTX 5090.",
-      "tags": [
-        "cs.CL",
-        "cs.AR",
-        "cs.LG"
-      ],
-      "target_repository": "Hawkar-usls/iNaiHR",
-      "title": "SymbolicLight V3: Native Activation-Sparse Dual-Path Language Modeling, Gaussian Sparsity Fixed Points, and Cross-Tier Hardware Execution",
-      "url": "https://arxiv.org/abs/2612.38845v1"
-    },
-    {
-      "base_direction_id": "cognition_memory_reverse",
-      "candidate_id": "4c9a4f29fcc2a1d789b30f5e",
-      "context_id": "8e94133622341bdaf93ff269",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "cognition_memory_reverse::CONTROL",
-      "direction_title": "Cognition / memory / reverse models / representation [CONTROL]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "ablation",
-        "baseline",
-        "control",
-        "memory",
-        "retrieval"
-      ],
-      "mirror_lens": "CONTROL",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 12.5833,
-      "source": "arxiv",
-      "source_context_sha256": "f94408045ef26b9c3e09a90048306214310e05e5606c92dac03e32413f451605",
-      "source_published": "2026-12-23T08:30:55Z",
-      "source_updated": "2026-12-23T08:30:55Z",
-      "summary": "Memory allows LLM agents to carry experience from past interactions into new situations, where earlier successes and failures can inform their decisions. Yet many systems supply retrieved memories as context, leaving their influence on action selection to the model's interpretation. Memory used this way remains advisory, suggesting what to do without explicitly determining action admissibility or candidate values. We introduce Memory as Program (MemAP), a framework that expresses an agent's control policy through executable programs configured by accumulated experience. MemAP exposes memory traces through a programmable symbolic interface, allowing executable programs to compare their decision contexts and use the associated feedback. During execution, these programs retrieve transferable experience, compute return-grounded action values, and enforce admissibility constraints, using novelty to guide exploration when return support is insufficient. Interaction feedback updates MemAP's program state, revising where stored experience applies and how it influences subsequent decisions while leaving program definitions fixed. On WebArena, MemAP achieves 61.9% success with GPT-4o, outperforming the evaluated memory-based baselines in overall success, and reaches 68.7% with GPT-5. Ablations also show that executing the same experience outperforms contextual reuse and that program-state adaptation further improves success. MemAP also better preserves transferable-precedent retrieval as memory grows, achieving twice A-MEM's Hit@5 at the largest tested scale, and reuses fixed source-site memory on held-out real-world websites with higher success and shorter successful trajectories than A-MEM. Code is available at https://github.com/MemoryAsProgram/MemAP-code.",
-      "tags": [
-        "cs.AI",
-        "cs.CL",
-        "cs.LG"
-      ],
-      "target_repository": "Hawkar-usls/iNaiHR",
-      "title": "Memory as Program: Should Agents Run Their Experience Instead of Rereading It?",
-      "url": "https://arxiv.org/abs/2612.38570v1"
-    },
-    {
-      "base_direction_id": "cognition_memory_reverse",
-      "candidate_id": "ed4b2fcbca7b9a2d9b85bf74",
-      "context_id": "0ef6cabe60e998fc9a11dddd",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "cognition_memory_reverse::CONTROL",
-      "direction_title": "Cognition / memory / reverse models / representation [CONTROL]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "benchmark",
-        "control",
-        "representation",
-        "retrieval"
-      ],
-      "mirror_lens": "CONTROL",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 11.625,
-      "source": "arxiv",
-      "source_context_sha256": "97fc444f81e436f6fca0ead319a713e7dcb9fff41b75a79282d40155c5be9e15",
-      "source_published": "2026-12-23T12:11:58Z",
-      "source_updated": "2026-12-23T12:11:58Z",
-      "summary": "Purpose: We present DocLayout-MM-RAG Bench, a provenance-linked benchmark for evaluating retrieval-augmented generation (RAG) over visually structured documents across document-structure representation, supporting-evidence retrieval, and answer generation. Methods: The benchmark contains 80 reports and 1,559 evidence-linked question-answer instances. Six layout systems are evaluated against a human-refined reference representation, retrieval is assessed across lexical, dense, structure-aware, multimodal, and page-image approaches, and selected retrieval outputs are evaluated under controlled generation conditions alongside no-evidence and reference-support settings. Results: Page-macro BBox-F1@0.50 reaches 86.0% on Annual Reports and 89.3% on Professional Services Reports, whereas element-type classification and structural-depth recovery show greater variation across conditions. Supporting-evidence retrieval varies with retrieval-unit construction and contextual extent. LLM-as-a-judge accuracy increases from 22.19% without document evidence to 74.86-87.24% with retrieved evidence and 92.82% under the reference-support oracle. Conclusion: Persistent element-level provenance provides a common element-level evidential reference for diagnosing representation, retrieval, and generation failures in document RAG while allowing systems to use different internal representations and retrieval units.",
-      "tags": [
-        "cs.IR",
-        "cs.CL",
-        "cs.CV"
-      ],
-      "target_repository": "Hawkar-usls/iNaiHR",
-      "title": "DocLayout-MM-RAG Bench: A Provenance-Linked Benchmark for Document-Structure Representation, Supporting-Evidence Retrieval, and Answer Generation",
-      "url": "https://arxiv.org/abs/2612.38955v1"
-    },
-    {
-      "base_direction_id": "mirror_bidirectional_provenance",
-      "candidate_id": "81bf4ac9b1337d4b8a84a244",
-      "context_id": "af68a6b7ee99aa27557a3a27",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "mirror_bidirectional_provenance::CONTROL",
-      "direction_title": "Mirrors / bidirectionality / provenance / identifiability [CONTROL]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "ablation",
-        "baseline",
-        "calibration",
-        "control"
-      ],
-      "mirror_lens": "CONTROL",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 11.4167,
-      "source": "arxiv",
-      "source_context_sha256": "d82e9b89d10bab4b8b13d18f7cdc0a953fb9cafe5eb2d21bcf08f12888b0c611",
-      "source_published": "2026-12-23T11:10:40Z",
-      "source_updated": "2026-12-23T11:10:40Z",
-      "summary": "Activation sparsity speeds up language decoding only when zero inputs are omitted from arithmetic and memory traffic while preserving model quality. SymbolicLight V1 (arXiv:2605.21333) trained at high sparsity but ran slower on dense GPUs, whereas SymbolicLight V2 (arXiv:2609.09772) lowered fixed-checkpoint FPGA/ARM energy while trailing a same-budget dense GPT-2 194M control by ~18% in perplexity. We present SymbolicLight V3 (197.45M parameters), a natively pre-trained three-site activation-sparse dual-path architecture addressing both gaps. UnitRMSNorm ($\\mathbb{E}[γ_{\\mathrm{eff}}^2]\\equiv 1$) paired with continuous $2\\times$ FirmShrink removes STE mismatch and large-signal bias while establishing an analytical Gaussian sparsity fixed point without $L_1$ penalties. Each block runs RoPE, QK-RMSNorm, and causal Softmax local attention ($W=256+4$ anchors) in parallel with causal $\\mathrm{Conv1d}(k=4)$ and an output-gated Griffin RG-LRU in $O(1)$ state, covering 92.19% of backbone linear weights across 17 tied-embedding layers. Across 1.0B ablations, a 4.0B comparison, and 50.0B-token WSD pre-training plus 80M chat SFT on a shared 48K tokenizer, SymbolicLight V3 skips 59.94% of backbone weights at 50.0B (64.26 MB/token active INT8 read) and improves over a matched-recipe 50.0B dense GPT-2 194M baseline in 11-domain PPL (35.53 vs. 37.82), bits per byte (1.3612 vs. 1.3763), 12,450-item commonsense accuracy (39.25% vs. 38.88%), and 768-item procedural reasoning (35.81% vs. 32.55%), while limiting zero-calibration NVFP4 change at $253\\times$ overtraining to +2.38% (vs. +308.63% in GPT-2 194M). Co-designed kernels reach 65.49 tok/s on ROCK 5T ARM (17.99 GB/s dense-equivalent), 419.7 INT8 / 494.7 FP4 tok/s on GTX 1060 ($4.50\\times$ at 4K), and 1,806.6 GB/s (1.5B backbone) plus 1,400.7 tok/s ($9.26\\times$ at 4K) on RTX 5090.",
-      "tags": [
-        "cs.CL",
-        "cs.AR",
-        "cs.LG"
-      ],
-      "target_repository": "Hawkar-usls/iNaiHR",
-      "title": "SymbolicLight V3: Native Activation-Sparse Dual-Path Language Modeling, Gaussian Sparsity Fixed Points, and Cross-Tier Hardware Execution",
-      "url": "https://arxiv.org/abs/2612.38845v1"
-    },
-    {
-      "base_direction_id": "mirror_bidirectional_provenance",
-      "candidate_id": "f3eee973a8bbe1f4586da712",
-      "context_id": "602309aef7f52932574437d8",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "mirror_bidirectional_provenance::CONTROL",
-      "direction_title": "Mirrors / bidirectionality / provenance / identifiability [CONTROL]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "baseline",
-        "calibration",
-        "control",
-        "symmetry"
-      ],
-      "mirror_lens": "CONTROL",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 11.4167,
-      "source": "zenodo",
-      "source_context_sha256": "feff43bc874cb8bcdddd3beb61134a1226b8c0daaa89c6e6504ba2ee7a0a2028",
-      "source_published": "2026-12-24",
-      "source_updated": "",
-      "summary": "We map empirical finite-lag Gaussian pair time-reversal asymmetry (ΔA_τ, τ = 20 ms), inter-regional asymmetry (ΔA_inter, Q_XY), and regularized one-step predictive asymmetry (ΔT_{X→Y}) across two mouse Neuropixels atlases totaling 1,406 populations (891 International Brain Laboratory [IBL], 10 CCFv3 divisions, 132 mice, 12 labs; 515 Allen Visual Coding, 4 divisions, 58 mice) and 2,567 simultaneous region pairs (654 IBL strictly different-probe, 1,913 Allen distinct dominant-probe), using exploratory cluster-aware inference without prior registration or familywise error control. First, during active IBL movement, unadjusted comparisons rank isocortex 10th of 10 divisions (paired non-isocortex 2.04×, p = 0.0166; strict subcortex 2.01×, p = 0.0138), whereas log10 firing-rate adjustment collapses strict subcortex (1.04×, p = 0.839) while keeping allocortical hippocampal formation (HPF, 2.44×, p = 7.05 × 10⁻⁶; persistent across strict QC, rank OLS, nested lab+mouse model, and 6/6 (N,K) point estimates with p ≤ 0.017 in 5/6) and olfactory areas (OLF, 3.31×, (N,K)-sensitive) elevated and cerebellum lowered (0.39×). In a 50-population IBL control (20 paired mice), coupled time-reversible VAR(1) calibration (ρ = 0.9992 vs. shuffle excess), train-half-fitted split-half cv-LLR (50/50 populations, 20/20 mice &gt; 0, p = 1.91 × 10⁻⁶), and simultaneous gain/latency residualization (glres), reversible calibration, and per-epoch firing-rate control preserve the compartment-by-state interaction (t(19) = +3.01, p_wild = 0.0106); however, simulation shows these stationary and first-order controls do not exclude shared trial-gain variability across neurons with staggered latencies, so event-locked elevations measure empirical finite-lag covariance asymmetry rather than proving recurrent nonequilibrium dynamics. Second, in Allen spontaneous gray-screen epochs on exact 40-bin contiguous chunks (483 populations, 54 mice; lacking trial locking, though running transitions and arousal-coupled gain fluctuations remain potential nonstationary sources), visual isocortex drops during running on odd/even cv_matched (Δ = −0.00261, p = 4.22 × 10⁻⁴; secondary fitted-VAR(1) rev_ex p = 0.0044 with a stability-cap drift caveat; earlier 2-s shuffle kl_ex p = 0.828), while HPF surges (Δ = +0.0640, p = 3.35 × 10⁻⁸) and thalamus+midbrain (TH+MB) diverges positively after per-epoch firing-rate adjustment (t(53) = +3.97, p_wild = 0.0003); under 4–12 Hz bandstop filtering, HPF &gt; isocortex persists during running (p = 3.75 × 10⁻⁴; FR-adjusted t(53) = +3.27, p_wild = 0.0029), whereas adding collinear pre-filter theta power (ρ = +0.754, p_t = 0.463), standalone running shifts in visual isocortex (p = 0.320), HPF (p = 0.228), and TH+MB (p = 0.143; Wilcoxon, while pooled Non-Iso still rises, p = 0.0112), and locomotion-by-division interactions (p_t = 0.13–0.47) are undetected. Third, across 654 deterministically seeded IBL pairs (83 mice), ΔA_inter surges 2.81× during action (p = 7.33 × 10⁻¹²; 40-mouse, 188-pair exact 0.50 s glres + coupled-reversible VAR(1) + epoch-FR t(39) = +6.53, p_wild = 10⁻⁴, with glres pair median near reversible baseline at quiescent inter-trial interval, Z = +0.07), whereas across 542 cross-division pairs an apparent caudal-to-rostral ΔT gradient (ρ = +0.580) is closely reproduced by a matched time-reversible Gaussian control (Q_τ ≡ 0, ρ = +0.582, pair-by-pair ρ = +0.922); the non-identified difference ΔT_obs − ΔT_rev is weak on all 542 pairs (ρ = +0.211, FR-adjusted OLS p = 0.011) and inconclusive on 462 ontology-non-nested pairs (OLS p = 0.250; 8/10 dyadic seeds crossing zero), and IBL pairs with Harris (2019) hierarchy scores (n = 76) show no reliable alignment (OLS p ≥ 0.348), providing no standalone evidence for a directed nonequilibrium hierarchy. Lean 4 source: https://github.com/david44hello/paper_mouse-spiking-time-asymmetry/tree/main/lean This work was done with the assistance of AI tools under the author's supervision and steer; the au",
-      "tags": [
-        "time-reversal asymmetry",
-        "Neuropixels",
-        "spiking activity",
-        "International Brain Laboratory",
-        "Allen Brain Observatory",
-        "hippocampal formation",
-        "nonequilibrium statistical physics",
-        "Ornstein–Uhlenbeck process",
-        "reversible surrogate"
-      ],
-      "target_repository": "Hawkar-usls/iNaiHR",
-      "title": "Action Ignites Mouse Spiking Time Asymmetry While Reversible Controls Reproduce Its Predictive Hierarchy",
-      "url": "https://zenodo.org/records/25454529"
-    },
-    {
-      "base_direction_id": "cognition_memory_reverse",
-      "candidate_id": "de00232a5de11056cbfb3708",
-      "context_id": "a113fb06ad49a7a99430ec3a",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "cognition_memory_reverse::CONTROL",
-      "direction_title": "Cognition / memory / reverse models / representation [CONTROL]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "baseline",
-        "benchmark",
-        "memory",
-        "retrieval"
-      ],
-      "mirror_lens": "CONTROL",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 11.3333,
-      "source": "arxiv",
-      "source_context_sha256": "8cca5db838df7f086ceb1e05e354e4318da137aeba59f285e481362b774ebd8e",
-      "source_published": "2026-12-23T06:21:48Z",
-      "source_updated": "2026-12-23T06:21:48Z",
-      "summary": "Personal assistants need compact visual memories that preserve fine detail for questions unknown at capture time. We introduce \\textbf{LongViM}, a Visual Token Memory framework that exploits long-horizon temporal redundancy across hours and days to \\emph{compress repetition without erasing changes}. During online memory construction, a learned Rate Selector guides a learned variable-rate Tokenizer to preserve new evidence while compressing recurring content. At query time, a keyframe-conditioned Decoder combines compact tokens with historical references to recover detailed observations. We also introduce \\textbf{LongViMQA}, comprising fine-grained visual questions spanning seven days of personal recordings. Across three benchmarks and two vision-language models, LongViM achieves \\textbf{$5000\\times$ compression} relative to raw RGB video while retaining 85--99\\% of uncompressed-frame VQA accuracy. On LongViMQA, it delivers \\textbf{43\\% higher VQA accuracy} than the strongest evaluated SOTA at $2000\\times$ compression. At $8000\\times$, it still outperforms the best $1000\\times$ baseline using \\textbf{only one-eighth the storage}. These gains extend to retrieval-based QA, with a \\textbf{37.9\\% accuracy improvement} over SOTA methods at $8000\\times$ compression.",
-      "tags": [
-        "cs.CV",
-        "cs.AI"
-      ],
-      "target_repository": "Hawkar-usls/iNaiHR",
-      "title": "Exploiting Long-Horizon Temporal Redundancy in Video Streams to Build Compact Visual Memory for Intelligent Assistants",
-      "url": "https://arxiv.org/abs/2612.38416v1"
-    },
-    {
-      "base_direction_id": "cognition_memory_reverse",
-      "candidate_id": "f02acc91096a17ef5403a6c3",
-      "context_id": "d71fa87feb3944f7ae605edd",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "cognition_memory_reverse::CONTROL",
-      "direction_title": "Cognition / memory / reverse models / representation [CONTROL]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "baseline",
-        "memory",
-        "memory consolidation"
-      ],
-      "mirror_lens": "CONTROL",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 10.4167,
-      "source": "arxiv",
-      "source_context_sha256": "184521ae944bb054b42b10043a581caae63e4d83918b5c077c9d29b784d4732b",
-      "source_published": "2026-12-23T09:36:57Z",
-      "source_updated": "2026-12-23T09:36:57Z",
-      "summary": "As agents take on increasingly complex and demanding tasks, reliable long-horizon performance is becoming essential but remains difficult to achieve. This difficulty is evident in long-horizon interactive exploration, where ARC-AGI-3 remains very hard for frontier models in official direct-play evaluations. Parallel exploration at test time can improve performance by generating complementary experience, but shared notes alone do not establish which claims are supported, when they apply, or how conflicting accounts should be reconciled. We introduce CoMATE, an evidence-grounded memory consolidation framework. A fresh-context model examines agents' written memories and observer-view trajectories, producing collective entries with supporting evidence, epistemic status, and applicability conditions. Agents query this knowledge during subsequent exploration. Because results on ARC-AGI-3 depend heavily on the agent harness, we compare memory treatments under a shared parallel search protocol. Level-wise branching, checkpoint handoff, and retries are common to all conditions, so the no-consolidation baseline also retains a full parallel group at each new level. Under this protocol, CoMATE raises RHAE from 55.1 to 80.1 with six GPT-5.5 agents on the 25 public games, completing 22 games and 171 of 183 levels; nine agents reach 80.9 RHAE and 173 levels. With GPT-5.6 Sol, it raises RHAE from 87.6 to 97.0 and completes all 25 games and 183 levels. Action- and token-budget curves account for both gameplay and memory-related inference, while automated and human audits separately assess memory correctness and citation support. These results support cross-trajectory consolidation on ARC-AGI-3 and its potential for broader long-horizon interactive exploration.",
-      "tags": [
-        "cs.AI"
-      ],
-      "target_repository": "Hawkar-usls/iNaiHR",
-      "title": "CoMATE: Consolidating Memory Across Trajectories for Long-Horizon Interactive Exploration",
-      "url": "https://arxiv.org/abs/2612.38711v1"
-    },
-    {
-      "base_direction_id": "cognition_memory_reverse",
-      "candidate_id": "1f94bcc625da515632be5032",
-      "context_id": "56f14ddb77c1d537fff2faf6",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "cognition_memory_reverse::CONTROL",
-      "direction_title": "Cognition / memory / reverse models / representation [CONTROL]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "baseline",
-        "representation",
-        "world model"
-      ],
-      "mirror_lens": "CONTROL",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 10.375,
-      "source": "arxiv",
-      "source_context_sha256": "a435cdbb0218bd13e9989a647eb44b6e38441e969c6ae6ec7c8baa489725944d",
-      "source_published": "2026-12-23T14:52:27Z",
-      "source_updated": "2026-12-23T14:52:27Z",
-      "summary": "Goal-conditioned planning can fail when the current observation and the goal image differ in camera pose or background, even if the world model has encountered both observation conditions during training. We propose the Multi-View Joint-Embedding Predictive Architecture (MV-JEPA), a latent world model for planning across observation conditions. The key idea is cross-view prediction. Given synchronized views of a trajectory, MV-JEPA makes a single action-conditioned prediction per view at each time step and matches it to the latent representations of the next world state across all views. We show that the resulting prediction loss decomposes exactly into a consensus prediction term and a pairwise alignment term, explaining how cross-view prediction encourages invariance to observation conditions. At planning time, MV-JEPA requires only a single current view and one goal image. Across three simulated environments, mean planning success under mismatched observation conditions is 1.2% for the original LeWorldModel and 0.6% for a baseline trained on both views without cross-view prediction. With the same paired training data, MV-JEPA outperforms this baseline under mismatched conditions in all 18 combinations of environment, model capacity and training seed. Its mean success rate reaches 28.6% under mismatched conditions, close to its 27.4% under matched conditions.",
-      "tags": [
-        "cs.LG",
-        "cs.AI",
-        "cs.RO"
-      ],
-      "target_repository": "Hawkar-usls/iNaiHR",
-      "title": "MV-JEPA: A World Model for Planning across Observation Conditions",
-      "url": "https://arxiv.org/abs/2612.39254v1"
-    },
-    {
-      "base_direction_id": "cognition_memory_reverse",
-      "candidate_id": "3bc9bad9d9da255d6ef63a91",
-      "context_id": "ce7b30b79d1a8164ca041298",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "cognition_memory_reverse::CONTROL",
-      "direction_title": "Cognition / memory / reverse models / representation [CONTROL]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "control",
-        "representation",
-        "world model"
-      ],
-      "mirror_lens": "CONTROL",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 10.3333,
-      "source": "arxiv",
-      "source_context_sha256": "b4c87b99b4cb6c97b778796bdbbf2163495bae4e3a94d4ae625bc5ee0050a0cb",
-      "source_published": "2026-12-23T18:17:13Z",
-      "source_updated": "2026-12-23T18:17:13Z",
-      "summary": "Speaker verification (SV) typically compresses an utterance into a discriminative embedding, providing limited access to the speech factors and temporal structure underlying the representation. We instead formulate SV through a structured speaker world model, where frozen self-supervised speech observations are mapped to speaker-, content-, and environment-oriented latent states whose temporal evolution is explicitly predicted. To promote factor selectivity without directly supervising latent semantics, we introduce a controlled-pair objective that varies speaker, linguistic content, or acoustic condition while holding the other factors fixed. A layer-wise analysis of WavLM-large first reveals substantial variation in speaker discriminability, with layer 2 yielding 4.04% EER compared with 13.50% at the final layer. Post-hoc probes show particularly strong speaker separation: the speaker state achieves 99.9% speaker-probe accuracy with nearly zero probe-accessible phonetic and environment information, while content and environment remain partially entangled. Controlled-pair regularization reduces LibriSpeech EER from 1.18% to 0.55%. Moreover, the learned speaker-state prediction residual transfers to zero-shot speaker change detection (SCD), achieving 0.451 F1 on the AMI test set with a 0.5 s collar, compared with 0.340 for a matched embedding-based signal. These results show that structured predictive modeling with controlled factor variation can expose differentiated latent structure, improve speaker verification, and provide reusable speaker dynamics.",
-      "tags": [
-        "cs.SD",
-        "cs.CL",
-        "cs.LG"
-      ],
-      "target_repository": "Hawkar-usls/iNaiHR",
-      "title": "Interpretable Speaker Verification via a Structured Speaker World Model",
-      "url": "https://arxiv.org/abs/2612.39660v1"
-    },
-    {
-      "base_direction_id": "cognition_memory_reverse",
-      "candidate_id": "a5379903630990b386ea5543",
-      "context_id": "de0907a61962384e6f4ea95c",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "cognition_memory_reverse::CONTROL",
-      "direction_title": "Cognition / memory / reverse models / representation [CONTROL]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "baseline",
-        "control",
-        "representation"
-      ],
-      "mirror_lens": "CONTROL",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 10.2083,
-      "source": "arxiv",
-      "source_context_sha256": "da7c1f27d09433f469b5934d8fe2fc8009de28893dabc6441ecd2bf27b854888",
-      "source_published": "2026-12-23T18:53:21Z",
-      "source_updated": "2026-12-23T18:53:21Z",
-      "summary": "Model merging provides a practical way to combine multiple experts into a single model without retraining or increasing inference cost. However, existing merging methods are largely developed for supervised fine-tuning and do not account for the distinctive structure of reinforcement learning with verifiable rewards (RLVR) updates. We show that RLVR task vectors exhibit two properties that are especially important for merging: \\textit{(i)} apparent sparsity under low-precision representation, and \\textit{(ii)} substantial heterogeneity in update energy across experts. These properties make sparsification-based heuristics unreliable and cause existing spectral methods to impose an uneven, supply-determined allocation of delivered energy, which strongly affects axis-wise recovery after merging. Motivated by this observation, we propose DESA (\\textbf{D}elivered-\\textbf{E}nergy \\textbf{S}pectral \\textbf{A}llocation), a spectral merging method that explicitly reallocates expert-level delivered energy while preserving a shared spectral frame. DESA introduces controlled budget equalization across experts together with retention floors that prevent under-allocation to experts whose capabilities are sensitive to reduced budget. Across both language and vision-language RLVR expert pools, DESA consistently outperforms strong baselines in average accuracy and recovery. Our results identify explicit delivered-energy allocation as a key ingredient for merging RL-trained experts. Code has been released at https://github.com/bjzhb666/DESA.",
-      "tags": [
-        "cs.LG",
-        "cs.AI",
-        "cs.CL"
-      ],
-      "target_repository": "Hawkar-usls/iNaiHR",
-      "title": "DESA: Delivered-Energy Spectral Allocation for Merging Reinforced Experts",
-      "url": "https://arxiv.org/abs/2612.39741v1"
-    },
-    {
-      "base_direction_id": "cognition_memory_reverse",
-      "candidate_id": "f3eee973a8bbe1f4586da712",
-      "context_id": "c27b58a0665eead673bcde3a",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "cognition_memory_reverse::CONTROL",
-      "direction_title": "Cognition / memory / reverse models / representation [CONTROL]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "baseline",
-        "calibration",
-        "control"
-      ],
-      "mirror_lens": "CONTROL",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 10.0833,
-      "source": "zenodo",
-      "source_context_sha256": "141eb7f027cac903ec2753aac0ac46b90e7849e493ed35fca6fb47288f577db6",
-      "source_published": "2026-12-24",
-      "source_updated": "",
-      "summary": "We map empirical finite-lag Gaussian pair time-reversal asymmetry (ΔA_τ, τ = 20 ms), inter-regional asymmetry (ΔA_inter, Q_XY), and regularized one-step predictive asymmetry (ΔT_{X→Y}) across two mouse Neuropixels atlases totaling 1,406 populations (891 International Brain Laboratory [IBL], 10 CCFv3 divisions, 132 mice, 12 labs; 515 Allen Visual Coding, 4 divisions, 58 mice) and 2,567 simultaneous region pairs (654 IBL strictly different-probe, 1,913 Allen distinct dominant-probe), using exploratory cluster-aware inference without prior registration or familywise error control. First, during active IBL movement, unadjusted comparisons rank isocortex 10th of 10 divisions (paired non-isocortex 2.04×, p = 0.0166; strict subcortex 2.01×, p = 0.0138), whereas log10 firing-rate adjustment collapses strict subcortex (1.04×, p = 0.839) while keeping allocortical hippocampal formation (HPF, 2.44×, p = 7.05 × 10⁻⁶; persistent across strict QC, rank OLS, nested lab+mouse model, and 6/6 (N,K) point estimates with p ≤ 0.017 in 5/6) and olfactory areas (OLF, 3.31×, (N,K)-sensitive) elevated and cerebellum lowered (0.39×). In a 50-population IBL control (20 paired mice), coupled time-reversible VAR(1) calibration (ρ = 0.9992 vs. shuffle excess), train-half-fitted split-half cv-LLR (50/50 populations, 20/20 mice &gt; 0, p = 1.91 × 10⁻⁶), and simultaneous gain/latency residualization (glres), reversible calibration, and per-epoch firing-rate control preserve the compartment-by-state interaction (t(19) = +3.01, p_wild = 0.0106); however, simulation shows these stationary and first-order controls do not exclude shared trial-gain variability across neurons with staggered latencies, so event-locked elevations measure empirical finite-lag covariance asymmetry rather than proving recurrent nonequilibrium dynamics. Second, in Allen spontaneous gray-screen epochs on exact 40-bin contiguous chunks (483 populations, 54 mice; lacking trial locking, though running transitions and arousal-coupled gain fluctuations remain potential nonstationary sources), visual isocortex drops during running on odd/even cv_matched (Δ = −0.00261, p = 4.22 × 10⁻⁴; secondary fitted-VAR(1) rev_ex p = 0.0044 with a stability-cap drift caveat; earlier 2-s shuffle kl_ex p = 0.828), while HPF surges (Δ = +0.0640, p = 3.35 × 10⁻⁸) and thalamus+midbrain (TH+MB) diverges positively after per-epoch firing-rate adjustment (t(53) = +3.97, p_wild = 0.0003); under 4–12 Hz bandstop filtering, HPF &gt; isocortex persists during running (p = 3.75 × 10⁻⁴; FR-adjusted t(53) = +3.27, p_wild = 0.0029), whereas adding collinear pre-filter theta power (ρ = +0.754, p_t = 0.463), standalone running shifts in visual isocortex (p = 0.320), HPF (p = 0.228), and TH+MB (p = 0.143; Wilcoxon, while pooled Non-Iso still rises, p = 0.0112), and locomotion-by-division interactions (p_t = 0.13–0.47) are undetected. Third, across 654 deterministically seeded IBL pairs (83 mice), ΔA_inter surges 2.81× during action (p = 7.33 × 10⁻¹²; 40-mouse, 188-pair exact 0.50 s glres + coupled-reversible VAR(1) + epoch-FR t(39) = +6.53, p_wild = 10⁻⁴, with glres pair median near reversible baseline at quiescent inter-trial interval, Z = +0.07), whereas across 542 cross-division pairs an apparent caudal-to-rostral ΔT gradient (ρ = +0.580) is closely reproduced by a matched time-reversible Gaussian control (Q_τ ≡ 0, ρ = +0.582, pair-by-pair ρ = +0.922); the non-identified difference ΔT_obs − ΔT_rev is weak on all 542 pairs (ρ = +0.211, FR-adjusted OLS p = 0.011) and inconclusive on 462 ontology-non-nested pairs (OLS p = 0.250; 8/10 dyadic seeds crossing zero), and IBL pairs with Harris (2019) hierarchy scores (n = 76) show no reliable alignment (OLS p ≥ 0.348), providing no standalone evidence for a directed nonequilibrium hierarchy. Lean 4 source: https://github.com/david44hello/paper_mouse-spiking-time-asymmetry/tree/main/lean This work was done with the assistance of AI tools under the author's supervision and steer; the au",
-      "tags": [
-        "time-reversal asymmetry",
-        "Neuropixels",
-        "spiking activity",
-        "International Brain Laboratory",
-        "Allen Brain Observatory",
-        "hippocampal formation",
-        "nonequilibrium statistical physics",
-        "Ornstein–Uhlenbeck process",
-        "reversible surrogate"
-      ],
-      "target_repository": "Hawkar-usls/iNaiHR",
-      "title": "Action Ignites Mouse Spiking Time Asymmetry While Reversible Controls Reproduce Its Predictive Hierarchy",
-      "url": "https://zenodo.org/records/25454529"
-    },
-    {
-      "base_direction_id": "cognition_memory_reverse",
-      "candidate_id": "6ec74320ecf454a708647ddd",
-      "context_id": "b4c9eb81ebeaf353682e9d11",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "cognition_memory_reverse::CONTROL",
-      "direction_title": "Cognition / memory / reverse models / representation [CONTROL]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "baseline",
-        "memory",
-        "replication"
-      ],
-      "mirror_lens": "CONTROL",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 10.0417,
-      "source": "arxiv",
-      "source_context_sha256": "236829e96f8944872bfa652983fd1a6139ea5939ae181d9190de30edc1ae99dd",
-      "source_published": "2026-12-23T12:01:05Z",
-      "source_updated": "2026-12-23T12:01:05Z",
-      "summary": "Adaptive-depth recursive Transformers allocate token-level compute, but early halting at position t degrades key-value (KV) states read by future tokens. Using an exact four-way decomposition (F/I/M/J), we isolate this effect in a shared-KV baseline (R_3): (J-F)/(M-I) is 77.3% (probe A) and 79.9% (probe G), while stochastic mixed-depth training (R_4) degrades uniform-depth accuracy by +0.39% bpb. We introduce RefractLoop (formerly R8-K2), a write-decoupled hierarchical recursive architecture (K=2 loops) that: (i) writes read-only KV memory once from a causal lower layer, keeping persistent state independent of read depth for fixed sequences; (ii) offsets the write-once tax via top-down coarse-to-fine-to-word attention with parent weight propagation; (iii) replaces punctuation rules with a causal-EMA H-Net boundary router (91.18%-93.77% Loop-1 attention rows removed across three domains); and (iv) pairs an asymmetric FFN with p_1-free halting (0.30% FLOPs). At 4.51M parameters (ctx=512, 3-seed replications, 0.000 isolation error on 18/18 checks), Fixed-2 (~1.01B) beats FLOPs-matched T_{std,eq,match} by +0.43% on Japanese and +0.27% on English Wikipedia (0.8B dynamic routing beats F_{mix} by +1.47% and +1.87%), while trailing on shuffled Python code (-18.53% vs. T_{std,eq,match}, +2.61% vs. F_{mix}). On Japanese sealed_test (954 articles), Fixed-2 improves bpb by 0.96% and 0.8B routing beats F_{mix} by 1.46% and T_{std,eq,match} by 0.46%. In v3, a 3-seed 15.84M (ctx=1024) Japanese study shows Fixed-2 (+1.55%) and 0.8B routing (+1.02%) beat T_{std,eq,match} (0.000 isolation error), though Full trails RandEMA (-0.40%), so we do not claim learned-boundary superiority. On one Tesla P40, 15.84M Dyn08B reaches 4.001x prefill p05 (146,688 tok/s) and 1.291x decode vs. T_{std,eq,match}. Appendix A adds a 96.70M single-seed check (+5.15%).",
-      "tags": [
-        "cs.LG"
-      ],
-      "target_repository": "Hawkar-usls/iNaiHR",
-      "title": "RefractLoop: Decoupling Write Boundaries from Read Depth for Memory-Preserving Hierarchical Recursion",
-      "url": "https://arxiv.org/abs/2612.38938v1"
-    },
-    {
-      "base_direction_id": "cognition_memory_reverse",
-      "candidate_id": "f787380c6054a2d0eae6ce08",
-      "context_id": "53bbf8430f17b8fc5a71db11",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "cognition_memory_reverse::CONTROL",
-      "direction_title": "Cognition / memory / reverse models / representation [CONTROL]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "benchmark",
-        "control",
-        "retrieval"
-      ],
-      "mirror_lens": "CONTROL",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 10.0417,
-      "source": "arxiv",
-      "source_context_sha256": "6f7d935cd7cb3031a923598cd68d2c01744943c677715abb48812cc2a75b2df7",
-      "source_published": "2026-12-23T11:49:58Z",
-      "source_updated": "2026-12-23T11:49:58Z",
-      "summary": "Access to authoritative financial data does not ensure semantically correct answers: a language model may retrieve a valid observation associated with the wrong series, transformation, unit, or temporal interpretation. We introduce FRED-SemBench, a 200-question benchmark candidate over independently selected Federal Reserve Economic Data (FRED) concepts that separates retrieval failures from semantic data-access failures. We also instantiate Iris, an ontology-backed semantic layer whose versioned concept contracts bind user intent to provider series, transformations, units, temporal semantics, provenance, and declared coverage. A controlled comparison of an unaided model, FRED and Web access, and Iris reveals a reliability trade-off: raw retrieval substantially improves numerical answering while suppressing abstention and reducing clarification accuracy on underspecified queries. Within its pre-declared support set, Iris preserves the numerical benefit, restores clarification behavior, and attains the strongest strict accuracy, suggesting that this trade-off is not intrinsic to data access. These pilot findings motivate evaluating macroeconomic data access jointly in terms of semantic correctness, boundary behavior, coverage, and operational cost.",
-      "tags": [
-        "cs.CL"
-      ],
-      "target_repository": "Hawkar-usls/iNaiHR",
-      "title": "FRED-SemBench: Evaluating Semantic Reliability in LLM Access to Macroeconomic Data",
-      "url": "https://arxiv.org/abs/2612.38919v1"
     }
   ],
   "schema": "janus.beetle.repo_memory_batch.v1",
