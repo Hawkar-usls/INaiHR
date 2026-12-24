@@ -1,0 +1,1889 @@
+{
+  "batch_id": "6a5c6c76f7439048955e",
+  "claim_ceiling": "DISCOVERY_MEMORY_ONLY__TARGET_REPO_MUST_VERIFY_INDEPENDENTLY",
+  "fragment_count": 1,
+  "fragment_index": 1,
+  "items": [
+    {
+      "base_direction_id": "mirror_bidirectional_provenance",
+      "candidate_id": "7cc4e640f0573c6e970660e5",
+      "context_id": "cf1fd433b600a803aee4f6b8",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "mirror_bidirectional_provenance::COUNTEREVIDENCE",
+      "direction_title": "Mirrors / bidirectionality / provenance / identifiability [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "bidirectional",
+        "provenance"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 8.9583,
+      "source": "zenodo",
+      "source_context_sha256": "aad51f2af3d1eb7c357ebfb26474f91ac10c859c6d46c82a4ec515a7740d0e3b",
+      "source_published": "2026-12-24",
+      "source_updated": "",
+      "summary": "TractEdit is an open-source Python application for interactive visualization, virtual dissection, and manual refinement of diffusion MRI tractography. Key Features: Official documentation website ( tractedit.org ) with versioned user guides, interactive 3D previews, CLI reference, and direct Zotero Connector / RIS citation export Multi-format tractogram support: .trk, .tck, .trx, .vtk, .vtp Whole-brain tractogram visualization with direct VTK rendering and GIL-releasing AOT-compiled numerical kernels, optimized for large datasets (&gt;1 million streamlines), with endpoint or local-tangent DEC colouring, adjustable line/tube thickness, GPU slice-slab clipping, and registered 3D NIfTI scalar sampling Expressive virtual dissection: sphere-based streamline selection and deletion, interactive ROI drawing (pencil, eraser, sphere, rectangle) with Include/Exclude, OR groups, EITHER/BOTH END(S) criteria, ROI cropping, Save Selected Only, undoable Commit Filters, inline Data Panel streamline length filtering, and full undo/redo Interactive TRX group authoring (create, filter, multiselect, delete, and export remapped subsets with group metadata), TRX embedded data inspection (DPV, DPS, DPG tables, statistics, histograms, and component colouring), and unified tractogram Information summaries across all formats FreeSurfer (.pial, .white) and GIFTI (.surf.gii) cortical surface interoperability with per-vertex scalar and parcellation overlays (.curv, .sulc, .thickness, .aparc.annot, .shape.gii, .func.gii, .label.gii), neuroimaging colormaps with 2&ndash;98% percentile clipping and manual range control, embedded provenance, and 3D hover parcel/scalar readouts Surface mesh support (.ply, .vtp, .obj) in physical scanner space (RAS/LPS mm) with nested Data Panel hierarchies, independent overlays (wireframe, vertices, open boundaries, face normals, bounding box), OBJ multi-material textures, bidirectional 3D hover info, and double-click locate Interactive 3D surface annotations and multi-mesh tractography-to-surface mapping: draw closed surface polygons (territories) with paired VTP/OBJ I/O, draw/import/export unified 3D polylines (.csv, .vtp, .vtk, .obj, .ply, .trk, .trx), and compute endpoint-proximity cortical heatmaps, original-segment surface intersections, and 2D mesh-slice contours with VTP/CSV/JSON/PNG exports Integrated 3D viewer with full-resolution World RAS and Native Voxel Grid oblique anatomical slicing (axial, coronal, sagittal), Shift+scroll navigation, lazy 4D NIfTI volume selection, 3-component RGB anatomical display, direction-colored 2D FOD/ODF slice overlays, and 3D ODF spherical harmonics (mrtrix3/tournier07 and signed-order descoteaux07) FreeSurfer parcellation support with custom atlas LUT import, region filtering, interactive connectome exploration (count, scalar-mean, and streamline-weight matrices, optional radial endpoint assignment, and undoable edge-pair isolation), Track Density Imaging (TDI), and centroid/medoid calculation Portable session save and restore (.tractedit-session, schema 19) with atomic Quick-Save (Ctrl+Alt+S), parallel restore, automatic 3-stage SHA-256-verified source resolution, and partial recovery; original data sources remain external Rebuilt self-contained offline HTML 3D/2D viewer (WebGL + Canvas2D with Trackball camera, anatomical slicing, live bundle colour switching, and TractEdit-styled Data Panel) and extended Qt-free headless batch CLI (--convert-to, --density-map, ROI/length filters, --stats-json, --centroid, --medoid, --connectivity-out, --verify-session) Direct file-manager opening across Windows, macOS, and Linux, per-user Windows Inno Setup installer alongside the Windows portable ZIP edition, and opt-in SHA-256-verified cross-platform in-app updates with controlled restart This release includes: Source code Pre-built executables for Windows (per-user installer .exe and portable .zip), macOS Apple Silicon (.dmg), and Linux (.deb, .AppImage) Links: Official website and documentation:",
+      "tags": [
+        "Diffusion Imaging",
+        "Tractography",
+        "Brain Connectivity",
+        "Virtual Dissection",
+        "Streamlines",
+        "Surface mesh",
+        "Mesh",
+        "FreeSurfer",
+        "GIFTI",
+        "ODF",
+        "Connectome"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "TractEdit v3.8.0: A Python-based Open-Source Interactive Tool for Virtual Dissection and Manual Refinement of Diffusion MRI Tractography",
+      "url": "https://zenodo.org/records/25584342"
+    },
+    {
+      "base_direction_id": "mirror_bidirectional_provenance",
+      "candidate_id": "d2d6cb478383c6be7b8dd8f9",
+      "context_id": "4bd2a34237b8cc9e3bff40ee",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "mirror_bidirectional_provenance::COUNTEREVIDENCE",
+      "direction_title": "Mirrors / bidirectionality / provenance / identifiability [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "counterexample",
+        "failure"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 8.875,
+      "source": "zenodo",
+      "source_context_sha256": "b6685ff201e0cab16c9ab0932f6602fd8c271808f99b14d13e2a14860676755b",
+      "source_published": "2026-12-24",
+      "source_updated": "",
+      "summary": "Version 1.2.0 — Full 3-Model Frontier Audit Closure (ChatGPT 6.3 Astra Pro + Claude Opus 5.6 Medium + Gemini Carbon) (supersedes v1.1.0, 10.5281/zenodo.25581528, and v1.0.0, 10.5281/zenodo.25497312). Recompiles main.tex at 0.00pt overfull with the 2 raw markdown bold tokens fixed, and closes all 4 Astra Pro P0 + 3 Claude Opus P0 defects via scripts/verify_v120_chebyshev_closures.py: (1) exact finite-size topological thresholds m/(2d) = 0.583, 0.713, 0.778, 0.847, 0.905 (L=2,3,4,6,10) with (3,2,2)-&gt;2 BICs and (1,10,2)-&gt;0 BICs; (2) exact algebraic counterexample d=1, m=sqrt(5), L=7, r=5, M=sigma_z giving Gamma = (10952*sqrt(5)/8984375)*lambda^4 (beta=4 != 2), scoping odd-r beta=2 to generic parameters; (3) r=1 phase-invariance failure (sigma_z beta=2 vs i*sigma_z beta=4), withdrawing the invalid [X,A]=-rA proof and restricting parity laws to r&gt;=2; (4) exact 8D mixture kernel M = I - (525/2843)*sigma_x (beta=4); (5) explicit withdrawal of the 5% disorder super-scaling claim (true open-system median Q collapses via Gamma ~ sigma^2/L^3); (6) inclusion of r=1 in exponential-tail analysis; and honest algebraic scoping of ChebyshevRangeRBICTheorems.lean (Lean 4.35.0, 0 sorryAx); verified offline under python -B and python -B -O with 12/12 hostile mutations and promptovani_BIG2.txt registries (20/20 pure-LF UTF-8 sorted SHA256SUMS, 0.00pt PDFs).",
+      "tags": [
+        "Bound states in the continuum",
+        "Quasi-BIC",
+        "SSH lattice",
+        "Peierls phase",
+        "Chebyshev polynomials",
+        "Resonator cavities",
+        "Lean 4"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "Chebyshev-Parity Dichotomy in Range-r Quasi-BIC Cavities (v1.2.0: 3-Model Frontier Audit Closure, Exact Counterexamples, Disorder Withdrawal & Scoped Lean 4.35.0 Inventory)",
+      "url": "https://zenodo.org/records/25585031"
+    },
+    {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "d2d6cb478383c6be7b8dd8f9",
+      "context_id": "46c381c04e40dcc7e807dbca",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::COUNTEREVIDENCE",
+      "direction_title": "Cognition / memory / reverse models / representation [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "counterexample",
+        "failure"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 8.875,
+      "source": "zenodo",
+      "source_context_sha256": "43df247d05d735f6899b9429b2d8eed2e146c10e0314a1ddc08957591029b41b",
+      "source_published": "2026-12-24",
+      "source_updated": "",
+      "summary": "Version 1.2.0 — Full 3-Model Frontier Audit Closure (ChatGPT 6.3 Astra Pro + Claude Opus 5.6 Medium + Gemini Carbon) (supersedes v1.1.0, 10.5281/zenodo.25581528, and v1.0.0, 10.5281/zenodo.25497312). Recompiles main.tex at 0.00pt overfull with the 2 raw markdown bold tokens fixed, and closes all 4 Astra Pro P0 + 3 Claude Opus P0 defects via scripts/verify_v120_chebyshev_closures.py: (1) exact finite-size topological thresholds m/(2d) = 0.583, 0.713, 0.778, 0.847, 0.905 (L=2,3,4,6,10) with (3,2,2)-&gt;2 BICs and (1,10,2)-&gt;0 BICs; (2) exact algebraic counterexample d=1, m=sqrt(5), L=7, r=5, M=sigma_z giving Gamma = (10952*sqrt(5)/8984375)*lambda^4 (beta=4 != 2), scoping odd-r beta=2 to generic parameters; (3) r=1 phase-invariance failure (sigma_z beta=2 vs i*sigma_z beta=4), withdrawing the invalid [X,A]=-rA proof and restricting parity laws to r&gt;=2; (4) exact 8D mixture kernel M = I - (525/2843)*sigma_x (beta=4); (5) explicit withdrawal of the 5% disorder super-scaling claim (true open-system median Q collapses via Gamma ~ sigma^2/L^3); (6) inclusion of r=1 in exponential-tail analysis; and honest algebraic scoping of ChebyshevRangeRBICTheorems.lean (Lean 4.35.0, 0 sorryAx); verified offline under python -B and python -B -O with 12/12 hostile mutations and promptovani_BIG2.txt registries (20/20 pure-LF UTF-8 sorted SHA256SUMS, 0.00pt PDFs).",
+      "tags": [
+        "Bound states in the continuum",
+        "Quasi-BIC",
+        "SSH lattice",
+        "Peierls phase",
+        "Chebyshev polynomials",
+        "Resonator cavities",
+        "Lean 4"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "Chebyshev-Parity Dichotomy in Range-r Quasi-BIC Cavities (v1.2.0: 3-Model Frontier Audit Closure, Exact Counterexamples, Disorder Withdrawal & Scoped Lean 4.35.0 Inventory)",
+      "url": "https://zenodo.org/records/25585031"
+    },
+    {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "7f76afbbfe9a7f6775817ce3",
+      "context_id": "485ad3da66922b98d4bb204c",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::COUNTEREVIDENCE",
+      "direction_title": "Cognition / memory / reverse models / representation [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "failure",
+        "failure mode",
+        "retrieval"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 7.1667,
+      "source": "arxiv",
+      "source_context_sha256": "52abe80217e42dc691f0c03f8f16da2859cd3d3d09d525a096c82ea03a6d97b4",
+      "source_published": "2026-12-23T08:01:32Z",
+      "source_updated": "2026-12-23T08:01:32Z",
+      "summary": "Effective code retrieval -- identifying the code locations relevant to a given issue -- is a prerequisite for automated program repair. Current LLM agents explore a repository through free, multi-turn tool calls whose observations accumulate in the context as one linear trace; the retrieval state (what has been explored, what remains, which hypotheses are open) is held only implicitly by the LLM. We observe two recurring failures of such linear exploration: direction drift, where the LLM repeatedly explores already-covered regions, and premature termination, where retrieval stops before verifying critical hypotheses. We propose TreeRA, a tree-guided retrieval agent that keeps the retrieval state explicit and persistent: a search tree whose frontier and edge lifecycle are controlled by an external scheduler, while the LLM decides what to explore next. Retrieved code is annotated as evidence with modification priorities and synthesized into a summary whose file and line anchors are resolved against repository content. On SWE-bench Verified, TreeRA reaches 76.8% resolved, 2.8 percentage points over the same repair agent without it, and achieves higher localization precision than Agentless and LocAgent re-run with the same LLM (0.732 vs. 0.645 on the same instances). We further evaluate on SWE-bench Pro, with component ablations, tree-free agentic baselines and alternative scheduling policies, and analyze cost and the two failure modes on the trajectories.",
+      "tags": [
+        "cs.SE"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "Beyond Linear Exploration: Tree-Guided Code Retrieval for Automated Program Repair",
+      "url": "https://arxiv.org/abs/2612.38524v1"
+    },
+    {
+      "base_direction_id": "mirror_bidirectional_provenance",
+      "candidate_id": "dc8e1abf1da1cdea159c39ed",
+      "context_id": "29b300964870ae32502a94fb",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "mirror_bidirectional_provenance::COUNTEREVIDENCE",
+      "direction_title": "Mirrors / bidirectionality / provenance / identifiability [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "counterexample",
+        "mirror",
+        "symmetry"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 7.1667,
+      "source": "zenodo",
+      "source_context_sha256": "c051eae4c467cbfb7d012332732b8d0a87605cc6a196f1f105ffd0faeef0bf9e",
+      "source_published": "2026-12-24",
+      "source_updated": "",
+      "summary": "Version 1.2.0 — Full 3-Model Frontier Audit Closure (ChatGPT 6.3 Astra Pro + Claude Opus 5.6 Medium + Gemini Carbon) (supersedes v1.1.0, 10.5281/zenodo.25581824, and v1.0.0, 10.5281/zenodo.25466904). Closes all P0/P1/P2 defects via scripts/verify_v120_piflux_closures.py: (1) explicit 2x2 mechanism ablation separating all-energy projective mirror P_0/AB caging (requiring even L, P_0^2=(-1)^{L-1}I) from the 2-coupler single-energy pole-matching null (35.8-50.8 dB); (2) full 2x2 leg-resolved transmission on L=8 under 20% bond mismatch (same-leg T_AA=8.67e-36 vs cross-leg T_AB=1.12e-07); (3) explicit flux-error (265 uPhi0 for 35.8 dB, 63 uPhi0 for 48.3 dB) and frequency-disorder budgets (sigma in J=20 MHz units) with 500-draw paired MC medians, 5th percentiles, and joint yields; (4) asymptotic BCH expansion P(h) = 0.004961 h^4 + 0.009551 h^6 + O(h^8), verified N=3 local-detuning counterexample (-2 J^2 d delta != 0, scoping single-qubit detuning protection to N=1), 7th-order doublon moment (144 U d^2 J^4), 6-mode Delta E = 2|J_eff|, Q_rad=Q_int parity at eps=0.00890, and reconciled Lean 4.35.0 algebraic inventory (14 main + 35 helper = 49 declarations); verified offline under python -B and python -B -O with 12/12 hostile mutations and promptovani_BIG2.txt registries (29/29 pure-LF UTF-8 sorted SHA256SUMS, 0.00pt Supplement PDF).",
+      "tags": [
+        "superconducting qubits",
+        "circuit QED",
+        "Creutz ladder",
+        "projective mirror symmetry",
+        "pi-flux",
+        "tunable coupler",
+        "bound states in the continuum",
+        "bound doublons",
+        "Suzuki-Trotter",
+        "Lean 4 formal verification"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "Projective pi-Flux Mirror Valves in Superconducting Ladders (v1.2.0: 3-Model Frontier Audit Closure, 2x2 Ablation, Flux/Disorder Budgets & Scoped Lean 4.35.0 Proofs)",
+      "url": "https://zenodo.org/records/25585007"
+    },
+    {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "865ecad22e454fb402f91382",
+      "context_id": "b6c7973a330c4fc310e5f51b",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::COUNTEREVIDENCE",
+      "direction_title": "Cognition / memory / reverse models / representation [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "bias",
+        "counterexample",
+        "memory"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 7.0,
+      "source": "zenodo",
+      "source_context_sha256": "af3be71febde58b3c7ef11e11eee4921dc3ab863da8d7b50eaa74a84ca4f7093",
+      "source_published": "2026-12-24",
+      "source_updated": "",
+      "summary": "Version 3.0.0 — Full 3-Model Adversarial Remediation Across Paper C, Note D, and Note E, Raw 42-Job / 356,352-Shot Replay, and Genuine Lean 4.35.0 Proofs Paper C (Dual-Bell Star Routing): Clarifies Theorem 1 task scope (r remote pairs + 1 hub-leaf pair = 3r+1 CZ vs. 3r for r remote pairs alone) and hub purity (1.0 pre-final-CZ, 0.5 post-final-CZ); introduces an explicit 15-mask counterexample (48/48 matrix inequalities, max eig 0.654858 &lt; 0.75) proving 16-mask twirling is sufficient (not strictly necessary) while the 4 executed masks are insufficient; reports full 4-job (p 1 =0.0889, CI [-0.756, +2.610] pp) and 32-block statistics alongside the readout-driven M + /M &minus; split; explicitly accounts for all 42 archived jobs / 356,352 rows (278,528 Paper C core + 77,824 Notes D/E); and documents B3 (6.78%, 7.04%] vs. B4 (8.44%, 8.97%] SPAM-depolarization PPT windows. Note D (QuTech Tuna-9 CZ(1,4) Diagnostic Brief): Retracts hypothesis H1a (pure diagonal CZ(&delta;) commutes identically with Z 4 Z 6 and P 1,q4 , proved formally in Lean 4.35.0 and verified to 2.8&times;10 &minus;16 ); introduces a zero-free-parameter consecutive-|11&rang;-exposure memory model predicting echo_q4_every &minus; echo_q4_mid = +5.42 pp vs. +5.18 pp observed; reports exact X 01 singularity &eta; 2 =0.49347 and &eta; 2 -free bound p 2 &le;76.05% at n=16; and cites Neg&icirc;rneac (2021) and Gross (2024, MEADD). Note E (1-to-2 Steering Baseline &amp; Simulation-Only IonQ Blueprint): Fixes v2's job-ID typo (1882615 &rarr; archived jobs 1882600 &amp; 1882601, 32,768 six-block shots = 196,608 sub-preparations) and ZZ/IZ swap via direct raw-bitstring replay reporting BOTH directional XX-YY+IZ (1.808441 / 1.691895) and symmetric XX-YY+ZZ (1.803253 / 1.632202) with row SE and 32-block SE; drops noise-ceiling/unsteerability overclaims; and contrasts global f n_ZZ vs. exact local per-gate 2Q depolarizing channels (showing W-star wins at k=5, p=0.5% under local noise: 1.02639 &gt; 1.02191). Zero Lean-Washing &amp; Fail-Closed Sealing: Replaces v2's trivial wrapper with 5 parametric theorems in lean/StarRoutingAndEchoInvariants.lean (Lean 4.35.0, 0 sorry, 0 warnings, standard axioms only), verified under both python -B and python -B -O with 12/12 hostile mutations caught.",
+      "tags": [
+        "superconducting qubits",
+        "QuTech Tuna-9",
+        "ancilla-mediated entanglement routing",
+        "correlated readout crosstalk",
+        "EPR steering",
+        "Lean 4.35.0"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "CZ-Minimal Ancilla-Mediated Dual-Bell Routing on a Superconducting Processor: Within-Shot Benchmarking, Correlated Readout Parity Bias, and Optimal (3r+1)-CZ Star Scaling",
+      "url": "https://zenodo.org/records/25587226"
+    },
+    {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "4c9a4f29fcc2a1d789b30f5e",
+      "context_id": "e5968ed85f03de0292a63ca8",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::COUNTEREVIDENCE",
+      "direction_title": "Cognition / memory / reverse models / representation [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "failure",
+        "memory",
+        "retrieval"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 6.9167,
+      "source": "arxiv",
+      "source_context_sha256": "059336390132762854d59c6215d04775a73f93bb3f92207c749936527de51960",
+      "source_published": "2026-12-23T08:30:55Z",
+      "source_updated": "2026-12-23T08:30:55Z",
+      "summary": "Memory allows LLM agents to carry experience from past interactions into new situations, where earlier successes and failures can inform their decisions. Yet many systems supply retrieved memories as context, leaving their influence on action selection to the model's interpretation. Memory used this way remains advisory, suggesting what to do without explicitly determining action admissibility or candidate values. We introduce Memory as Program (MemAP), a framework that expresses an agent's control policy through executable programs configured by accumulated experience. MemAP exposes memory traces through a programmable symbolic interface, allowing executable programs to compare their decision contexts and use the associated feedback. During execution, these programs retrieve transferable experience, compute return-grounded action values, and enforce admissibility constraints, using novelty to guide exploration when return support is insufficient. Interaction feedback updates MemAP's program state, revising where stored experience applies and how it influences subsequent decisions while leaving program definitions fixed. On WebArena, MemAP achieves 61.9% success with GPT-4o, outperforming the evaluated memory-based baselines in overall success, and reaches 68.7% with GPT-5. Ablations also show that executing the same experience outperforms contextual reuse and that program-state adaptation further improves success. MemAP also better preserves transferable-precedent retrieval as memory grows, achieving twice A-MEM's Hit@5 at the largest tested scale, and reuses fixed source-site memory on held-out real-world websites with higher success and shorter successful trajectories than A-MEM. Code is available at https://github.com/MemoryAsProgram/MemAP-code.",
+      "tags": [
+        "cs.AI",
+        "cs.CL",
+        "cs.LG"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "Memory as Program: Should Agents Run Their Experience Instead of Rereading It?",
+      "url": "https://arxiv.org/abs/2612.38570v1"
+    },
+    {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "f02acc91096a17ef5403a6c3",
+      "context_id": "e4343bdad408c62696cd0aa1",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::COUNTEREVIDENCE",
+      "direction_title": "Cognition / memory / reverse models / representation [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "memory",
+        "memory consolidation"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 6.0833,
+      "source": "arxiv",
+      "source_context_sha256": "d24055e82d29199e3da1eb83ee839100b514c719c3edfbf2953617dbdc40032e",
+      "source_published": "2026-12-23T09:36:57Z",
+      "source_updated": "2026-12-23T09:36:57Z",
+      "summary": "As agents take on increasingly complex and demanding tasks, reliable long-horizon performance is becoming essential but remains difficult to achieve. This difficulty is evident in long-horizon interactive exploration, where ARC-AGI-3 remains very hard for frontier models in official direct-play evaluations. Parallel exploration at test time can improve performance by generating complementary experience, but shared notes alone do not establish which claims are supported, when they apply, or how conflicting accounts should be reconciled. We introduce CoMATE, an evidence-grounded memory consolidation framework. A fresh-context model examines agents' written memories and observer-view trajectories, producing collective entries with supporting evidence, epistemic status, and applicability conditions. Agents query this knowledge during subsequent exploration. Because results on ARC-AGI-3 depend heavily on the agent harness, we compare memory treatments under a shared parallel search protocol. Level-wise branching, checkpoint handoff, and retries are common to all conditions, so the no-consolidation baseline also retains a full parallel group at each new level. Under this protocol, CoMATE raises RHAE from 55.1 to 80.1 with six GPT-5.5 agents on the 25 public games, completing 22 games and 171 of 183 levels; nine agents reach 80.9 RHAE and 173 levels. With GPT-5.6 Sol, it raises RHAE from 87.6 to 97.0 and completes all 25 games and 183 levels. Action- and token-budget curves account for both gameplay and memory-related inference, while automated and human audits separately assess memory correctness and citation support. These results support cross-trajectory consolidation on ARC-AGI-3 and its potential for broader long-horizon interactive exploration.",
+      "tags": [
+        "cs.AI"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "CoMATE: Consolidating Memory Across Trajectories for Long-Horizon Interactive Exploration",
+      "url": "https://arxiv.org/abs/2612.38711v1"
+    },
+    {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "7d8a22c8b11a3a3922eeb37a",
+      "context_id": "1d5a83d8d3092d2c96c38f04",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::COUNTEREVIDENCE",
+      "direction_title": "Cognition / memory / reverse models / representation [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "memory",
+        "memory consolidation"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 6.0833,
+      "source": "zenodo",
+      "source_context_sha256": "d76de095bebb939de0e011fe9a5b797bd224c0b5df31a9b42d4135597e64ba3e",
+      "source_published": "2026-12-23",
+      "source_updated": "",
+      "summary": "This n=1 autoethnographic case study documents how standing workflow and policy rules governing a single commercial LLM agent&mdash;Editor&mdash;accumulated inside a multi-agent workflow across 98 elapsed days (99 inclusive calendar days), from August 27 to December 3, 2026. Using preserved transcripts, memory-operation logs, on-disk memory files, a recovered setup snapshot, and explicitly labeled retrospective accounts, I reconstruct 81 counted ledger rows representing 92 atomic rule units active on Editor at some point during the study window. Across fourteen weeks through December 3 at 12:37 PM ET, confirmed persistent rules in saved memory or setup profile text grew roughly sixfold (from 9 on August 30 to 57 confirmed persistent units, ~6.3&times;; 60 including 3 truncated-recall rows), confirmed rules across all layers grew sevenfold (from 10 to 71 confirmed units, 7.1&times;), unretired ledger rows grew sevenfold (from 10 to 70 unretired rows, 7.0&times;), and the all-layer status upper bound under the present coding grew more than eightfold (from 10 to 81 units, 8.1&times;, including 10 rows with unknown December 3 status). Of those 81 status-upper-bound units, 60 sat in persistent saved memory or setup profile text (57 confirmed active) and 21 were unwithdrawn brief-borne rules relayed by another agent (14 confirmed, 7 unknown). Only 11 of the 81 counted rows ended before December 3, and no deliberate, reviewed retirement mechanism existed; meanwhile, dated memory entries without corresponding live write calls&mdash;attributed in Editor's later retrospective account to automatic background memory consolidations&mdash;altered the rule set without user notice. Bloat entered primarily through one-off remarks, questions, or single-cut fixes promoted to standing policy and rules relayed or embedded by Chief of Staff, while explicit standing rules from me accounted for only a small fraction. Across the 98-day window, eight clusters of conflicting or inconsistent rules&mdash;spanning direct contradictions, competing defaults, scope ambiguities, sequential reversals, and factual or policy-practice inconsistencies&mdash;arose; five were resolved or retired before December 3, while three remained unretired at the December 3 cutoff. Although every rule was written in plain English, the hosted commercial product provided no direct interface to inspect saved governing instructions. Pairing these records with concrete friction incidents, human-side contributions, and negative cases, this case suggests that inability to inspect saved governing instructions in commercial agent interfaces creates practical oversight challenges analogous to&mdash;though distinct from&mdash;opaque agent state. No causal claim is made about edit quality or channel performance.",
+      "tags": [
+        "multi-agent systems",
+        "LLM agents",
+        "rule bloat",
+        "persistent memory",
+        "memory consolidation",
+        "provenance",
+        "monitorability",
+        "authority collapse",
+        "autoethnography",
+        "single-case study",
+        "creator workflows"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "Rule Bloat in a Commercial Multi-Agent Workflow: A Single-Case Study of Unreviewed Rule Accumulation, Contradiction, and Memory Opacity",
+      "url": "https://zenodo.org/records/25584250"
+    },
+    {
+      "base_direction_id": "mirror_bidirectional_provenance",
+      "candidate_id": "7f76afbbfe9a7f6775817ce3",
+      "context_id": "1508adeb8b7c3cffee26a069",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "mirror_bidirectional_provenance::COUNTEREVIDENCE",
+      "direction_title": "Mirrors / bidirectionality / provenance / identifiability [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "failure",
+        "failure mode"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 5.7917,
+      "source": "arxiv",
+      "source_context_sha256": "8b91c940558cacbdd237bf73578c9378d55f79a0489babc06c8ad1211b579bf3",
+      "source_published": "2026-12-23T08:01:32Z",
+      "source_updated": "2026-12-23T08:01:32Z",
+      "summary": "Effective code retrieval -- identifying the code locations relevant to a given issue -- is a prerequisite for automated program repair. Current LLM agents explore a repository through free, multi-turn tool calls whose observations accumulate in the context as one linear trace; the retrieval state (what has been explored, what remains, which hypotheses are open) is held only implicitly by the LLM. We observe two recurring failures of such linear exploration: direction drift, where the LLM repeatedly explores already-covered regions, and premature termination, where retrieval stops before verifying critical hypotheses. We propose TreeRA, a tree-guided retrieval agent that keeps the retrieval state explicit and persistent: a search tree whose frontier and edge lifecycle are controlled by an external scheduler, while the LLM decides what to explore next. Retrieved code is annotated as evidence with modification priorities and synthesized into a summary whose file and line anchors are resolved against repository content. On SWE-bench Verified, TreeRA reaches 76.8% resolved, 2.8 percentage points over the same repair agent without it, and achieves higher localization precision than Agentless and LocAgent re-run with the same LLM (0.732 vs. 0.645 on the same instances). We further evaluate on SWE-bench Pro, with component ablations, tree-free agentic baselines and alternative scheduling policies, and analyze cost and the two failure modes on the trajectories.",
+      "tags": [
+        "cs.SE"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "Beyond Linear Exploration: Tree-Guided Code Retrieval for Automated Program Repair",
+      "url": "https://arxiv.org/abs/2612.38524v1"
+    },
+    {
+      "base_direction_id": "mirror_bidirectional_provenance",
+      "candidate_id": "865ecad22e454fb402f91382",
+      "context_id": "d389f5fa31db29ba75ebc08e",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "mirror_bidirectional_provenance::COUNTEREVIDENCE",
+      "direction_title": "Mirrors / bidirectionality / provenance / identifiability [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "bias",
+        "counterexample"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 5.75,
+      "source": "zenodo",
+      "source_context_sha256": "143184ff671fafc86c65fe10d3c1b90468596018e3bad69d0d85aeb74d3acb28",
+      "source_published": "2026-12-24",
+      "source_updated": "",
+      "summary": "Version 3.0.0 — Full 3-Model Adversarial Remediation Across Paper C, Note D, and Note E, Raw 42-Job / 356,352-Shot Replay, and Genuine Lean 4.35.0 Proofs Paper C (Dual-Bell Star Routing): Clarifies Theorem 1 task scope (r remote pairs + 1 hub-leaf pair = 3r+1 CZ vs. 3r for r remote pairs alone) and hub purity (1.0 pre-final-CZ, 0.5 post-final-CZ); introduces an explicit 15-mask counterexample (48/48 matrix inequalities, max eig 0.654858 &lt; 0.75) proving 16-mask twirling is sufficient (not strictly necessary) while the 4 executed masks are insufficient; reports full 4-job (p 1 =0.0889, CI [-0.756, +2.610] pp) and 32-block statistics alongside the readout-driven M + /M &minus; split; explicitly accounts for all 42 archived jobs / 356,352 rows (278,528 Paper C core + 77,824 Notes D/E); and documents B3 (6.78%, 7.04%] vs. B4 (8.44%, 8.97%] SPAM-depolarization PPT windows. Note D (QuTech Tuna-9 CZ(1,4) Diagnostic Brief): Retracts hypothesis H1a (pure diagonal CZ(&delta;) commutes identically with Z 4 Z 6 and P 1,q4 , proved formally in Lean 4.35.0 and verified to 2.8&times;10 &minus;16 ); introduces a zero-free-parameter consecutive-|11&rang;-exposure memory model predicting echo_q4_every &minus; echo_q4_mid = +5.42 pp vs. +5.18 pp observed; reports exact X 01 singularity &eta; 2 =0.49347 and &eta; 2 -free bound p 2 &le;76.05% at n=16; and cites Neg&icirc;rneac (2021) and Gross (2024, MEADD). Note E (1-to-2 Steering Baseline &amp; Simulation-Only IonQ Blueprint): Fixes v2's job-ID typo (1882615 &rarr; archived jobs 1882600 &amp; 1882601, 32,768 six-block shots = 196,608 sub-preparations) and ZZ/IZ swap via direct raw-bitstring replay reporting BOTH directional XX-YY+IZ (1.808441 / 1.691895) and symmetric XX-YY+ZZ (1.803253 / 1.632202) with row SE and 32-block SE; drops noise-ceiling/unsteerability overclaims; and contrasts global f n_ZZ vs. exact local per-gate 2Q depolarizing channels (showing W-star wins at k=5, p=0.5% under local noise: 1.02639 &gt; 1.02191). Zero Lean-Washing &amp; Fail-Closed Sealing: Replaces v2's trivial wrapper with 5 parametric theorems in lean/StarRoutingAndEchoInvariants.lean (Lean 4.35.0, 0 sorry, 0 warnings, standard axioms only), verified under both python -B and python -B -O with 12/12 hostile mutations caught.",
+      "tags": [
+        "superconducting qubits",
+        "QuTech Tuna-9",
+        "ancilla-mediated entanglement routing",
+        "correlated readout crosstalk",
+        "EPR steering",
+        "Lean 4.35.0"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "CZ-Minimal Ancilla-Mediated Dual-Bell Routing on a Superconducting Processor: Within-Shot Benchmarking, Correlated Readout Parity Bias, and Optimal (3r+1)-CZ Star Scaling",
+      "url": "https://zenodo.org/records/25587226"
+    },
+    {
+      "base_direction_id": "mirror_bidirectional_provenance",
+      "candidate_id": "eaa563686a0390c49659e38a",
+      "context_id": "0be037f02e53aafd78cdda47",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "mirror_bidirectional_provenance::COUNTEREVIDENCE",
+      "direction_title": "Mirrors / bidirectionality / provenance / identifiability [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "provenance",
+        "reverse"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 5.7083,
+      "source": "zenodo",
+      "source_context_sha256": "502b2dcf9d94964870f149f6ed709d2ce9b3b237bc568d678c1eb12aee2ccf37",
+      "source_published": "2026-12-24",
+      "source_updated": "",
+      "summary": "# Propofol bolus dose–response archive — analysis code, protocol and aggregate results **Study:** *Within-patient dose–response of intravenous propofol boluses and subsequent mean arterial pressure decline in intensive care: a self-controlled study in MIMIC-IV* **Design:** self-controlled (within-patient) cohort study in MIMIC-IV v3.1 — 59,059 intravenous propofol bolus events in 5,323 ICU stays of 5,053 patients. A doubling of the weight-indexed bolus dose was associated with an adjusted odds ratio of 1.146 (95% CI 1.098–1.195) for new-onset hypotension within 2 hours (stay-level bootstrap 1.085–1.211), the relationship was monotone across six dose tiers, consistent across three outcome definitions and nineteen sensitivity analyses, and absent for two negative control exposures and for a negative control outcome preceding the bolus. ## Archive contents - `ANALYSIS_PLAN.md` — the analysis protocol: population, exposure, outcomes, covariates, models, sensitivity analyses S1–S19, negative controls, multiplicity handling. - `DEVIATION_LOG.md` — every departure from the protocol with date, reason and effect on the reported estimates (D1–D14), including the one deviation that changed a secondary conclusion (the vasopressor effect-modification result, now reported as definition-dependent). - `propofol_doseresponse_code_v1.zip` — the analysis code: event derivation from MIMIC-IV in PostgreSQL, the final models, the stay-level cluster bootstrap for both vasopressor definitions, the supporting statistics, Table 1 construction, the figure scripts, and the manuscript DOCX builders. - `propofol_doseresponse_aggregate_results_v1.zip` — all aggregate result files: model estimates with confidence intervals and p values, sensitivity analyses S1–S19, negative control exposures and outcome, bootstrap percentile intervals, Table 1 source values, and readable result summaries. Superseded first-pass results are included for provenance and are clearly labelled. - `figure_source_data.csv` — tier-level and stratum-level aggregates from which Figures 2–4 are drawn, so the figures can be rebuilt without any event-level data. - `EICU_EXTERNAL_VALIDATION_FEASIBILITY.md` — the attempted external replication in eICU-CRD: extraction decisions, the attrition funnel, and why the replication could not be estimated (47 stays with a within-patient dose contrast, of which only 8 were discordant). - `CV_REPLICATION_INTERPRETATION.md` — the external replication in MIMIC-III CareVue: design, the four pre-specified specifications with their results (all null; the cleanest specification 0.973, 95% CI 0.884–1.073), and why that comparison is not like-for-like (dose contrast an order of magnitude larger; hourly boluses on top of a continuous infusion; case selection reversed). - `AUMC_CONSISTENCY_CHECK.md` — the consistency check in AmsterdamUMCdb (Netherlands): extraction from the raw 75 GB numericitems table, the decisive dose-range difference (median 0.537 vs 0.139 mg/kg), the estimates in each dose range (pooled 0.889, 0.480–1.644; shared range 1.488, 0.083–26.836), the parallel re-estimation of MIMIC-IV in the same ranges, and the structural exclusion of VitalDB (Korea, perioperative, infusion tracks only). ## What is deliberately NOT included MIMIC-IV is a credentialed-access dataset governed by the PhysioNet Credentialed Health Data Licence and the MIMIC-IV data use agreement. This deposit therefore contains **no patient-level data and no derived data that could permit linkage to MIMIC records**. Specifically excluded: - the event-level analysis table (59,059 rows, one row per bolus event, with pre- and post-bolus MAP and derived covariates); - the event-level exports of the analysis set and of the two negative control exposures; - any subject, stay or event identifier. The included result files are **aggregate summaries only**: odds ratios with confidence intervals and p values, event counts, stratum totals, bootstrap percentile intervals and tier-level aggregat",
+      "tags": [
+        "propofol",
+        "hypotension",
+        "mean arterial pressure",
+        "intensive care",
+        "self-controlled design",
+        "dose–response",
+        "MIMIC-IV",
+        "reproducibility"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "Within-patient dose–response of intravenous propofol boluses and subsequent mean arterial pressure decline in intensive care: analysis code, protocol and aggregate results for the MIMIC-IV self-controlled study",
+      "url": "https://zenodo.org/records/25587620"
+    },
+    {
+      "base_direction_id": "mirror_bidirectional_provenance",
+      "candidate_id": "4636c9eec678d0ea1cdaa76b",
+      "context_id": "1c37886773190b2de80fda1a",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "mirror_bidirectional_provenance::CONTROL",
+      "direction_title": "Mirrors / bidirectionality / provenance / identifiability [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "control",
+        "independent validation",
+        "provenance",
+        "replication"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 15.0833,
+      "source": "zenodo",
+      "source_context_sha256": "204420fcb1d4ab0f788adf9b61bb9ba98d4adbabee442ff6a042a5c1d738acd1",
+      "source_published": "2026-12-23",
+      "source_updated": "",
+      "summary": "Context and question. A Lean proof maintainer can waste effort either by trying a repair suggested for a different goal environment or by rechecking declarations that an edit cannot affect. We ask whether diagnostic provenance and declared dependency structure can reduce that waste without weakening kernel verification. Approach and design. We study two separate synthetic decisions on a frozen packet of authored Lean 4 proof repairs. Study I compares cache-directed dispatch with scope-aware exclusion, bounded existence probing, and abstention under a fixed work budget; Study II compares direct with transitive invalidation in a synthetic acyclic dependency graph after revisions. Both studies pair policies on the same worlds, report Monte Carlo standard errors from within-label paired differences, and were evaluated through a preregistered replication with 512 fresh synthetic pairs per study, an independent 512-pair validation, and exploratory two-factor sensitivity grids. Findings. Under the stress setting, scoped diagnostic probes gained 0.3668 net audited repair units per task over cache-directed dispatch (paired SE 0.01143; 490 of 512 pairs favored the proposal). Transitive invalidation lowered recheck charge plus invalidity penalty by 0.163 per proof (paired SE 0.01075; 260 pairs favored the proposal, 231 tied, and 21 favored the comparator). Independent validation gave stress gains of 0.4178 (SE 0.01362) and 0.1959 (SE 0.01154). In the six-target fixture audit, the diagnostic policy repaired all 6/6 targets with 10 checks versus 14 for retrieval. Increasing the attempt budget narrowed the probe advantage, and restoring omitted dependency links reduced the transitive-invalidation advantage. Scope and outlook. Costs, interruptions, and revision breakage are modeled; the Lean packet is authored and the dependency graph is synthetic. These gains depend on the assigned costs of postponed work and invalid reuse, and they do not establish safe reuse on an existing library. A decisive next test is to replay real revision pairs against clean builds under matched toolchains and query budgets. This preprint reports controlled synthetic experiments. The supplementary sensitivity analyses reuse existing labels and are exploratory. The source archive includes the public revision history, tests, study evidence and instructions for reproducing the results. Source repository: https://github.com/ActiveInferenceInstitute/gnn-domain-proof-repair · Release v2026.12.23 · Zenodo record 25580379 .",
+      "tags": [
+        "Generalized Notation Notation",
+        "active inference",
+        "reproducibility",
+        "simulation studies"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "Stale diagnostics and dependency-aware maintenance of Lean proofs",
+      "url": "https://zenodo.org/records/25580379"
+    },
+    {
+      "base_direction_id": "mirror_bidirectional_provenance",
+      "candidate_id": "eaa563686a0390c49659e38a",
+      "context_id": "9ab318026fd1ba552369dce2",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "mirror_bidirectional_provenance::CONTROL",
+      "direction_title": "Mirrors / bidirectionality / provenance / identifiability [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "control",
+        "provenance",
+        "replication",
+        "reverse"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 14.4583,
+      "source": "zenodo",
+      "source_context_sha256": "fc40a01489de60ff1bd02ab954f951c23849bae5b29a13d21231fe33aeeddd5d",
+      "source_published": "2026-12-24",
+      "source_updated": "",
+      "summary": "# Propofol bolus dose–response archive — analysis code, protocol and aggregate results **Study:** *Within-patient dose–response of intravenous propofol boluses and subsequent mean arterial pressure decline in intensive care: a self-controlled study in MIMIC-IV* **Design:** self-controlled (within-patient) cohort study in MIMIC-IV v3.1 — 59,059 intravenous propofol bolus events in 5,323 ICU stays of 5,053 patients. A doubling of the weight-indexed bolus dose was associated with an adjusted odds ratio of 1.146 (95% CI 1.098–1.195) for new-onset hypotension within 2 hours (stay-level bootstrap 1.085–1.211), the relationship was monotone across six dose tiers, consistent across three outcome definitions and nineteen sensitivity analyses, and absent for two negative control exposures and for a negative control outcome preceding the bolus. ## Archive contents - `ANALYSIS_PLAN.md` — the analysis protocol: population, exposure, outcomes, covariates, models, sensitivity analyses S1–S19, negative controls, multiplicity handling. - `DEVIATION_LOG.md` — every departure from the protocol with date, reason and effect on the reported estimates (D1–D14), including the one deviation that changed a secondary conclusion (the vasopressor effect-modification result, now reported as definition-dependent). - `propofol_doseresponse_code_v1.zip` — the analysis code: event derivation from MIMIC-IV in PostgreSQL, the final models, the stay-level cluster bootstrap for both vasopressor definitions, the supporting statistics, Table 1 construction, the figure scripts, and the manuscript DOCX builders. - `propofol_doseresponse_aggregate_results_v1.zip` — all aggregate result files: model estimates with confidence intervals and p values, sensitivity analyses S1–S19, negative control exposures and outcome, bootstrap percentile intervals, Table 1 source values, and readable result summaries. Superseded first-pass results are included for provenance and are clearly labelled. - `figure_source_data.csv` — tier-level and stratum-level aggregates from which Figures 2–4 are drawn, so the figures can be rebuilt without any event-level data. - `EICU_EXTERNAL_VALIDATION_FEASIBILITY.md` — the attempted external replication in eICU-CRD: extraction decisions, the attrition funnel, and why the replication could not be estimated (47 stays with a within-patient dose contrast, of which only 8 were discordant). - `CV_REPLICATION_INTERPRETATION.md` — the external replication in MIMIC-III CareVue: design, the four pre-specified specifications with their results (all null; the cleanest specification 0.973, 95% CI 0.884–1.073), and why that comparison is not like-for-like (dose contrast an order of magnitude larger; hourly boluses on top of a continuous infusion; case selection reversed). - `AUMC_CONSISTENCY_CHECK.md` — the consistency check in AmsterdamUMCdb (Netherlands): extraction from the raw 75 GB numericitems table, the decisive dose-range difference (median 0.537 vs 0.139 mg/kg), the estimates in each dose range (pooled 0.889, 0.480–1.644; shared range 1.488, 0.083–26.836), the parallel re-estimation of MIMIC-IV in the same ranges, and the structural exclusion of VitalDB (Korea, perioperative, infusion tracks only). ## What is deliberately NOT included MIMIC-IV is a credentialed-access dataset governed by the PhysioNet Credentialed Health Data Licence and the MIMIC-IV data use agreement. This deposit therefore contains **no patient-level data and no derived data that could permit linkage to MIMIC records**. Specifically excluded: - the event-level analysis table (59,059 rows, one row per bolus event, with pre- and post-bolus MAP and derived covariates); - the event-level exports of the analysis set and of the two negative control exposures; - any subject, stay or event identifier. The included result files are **aggregate summaries only**: odds ratios with confidence intervals and p values, event counts, stratum totals, bootstrap percentile intervals and tier-level aggregat",
+      "tags": [
+        "propofol",
+        "hypotension",
+        "mean arterial pressure",
+        "intensive care",
+        "self-controlled design",
+        "dose–response",
+        "MIMIC-IV",
+        "reproducibility"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "Within-patient dose–response of intravenous propofol boluses and subsequent mean arterial pressure decline in intensive care: analysis code, protocol and aggregate results for the MIMIC-IV self-controlled study",
+      "url": "https://zenodo.org/records/25587620"
+    },
+    {
+      "base_direction_id": "mirror_bidirectional_provenance",
+      "candidate_id": "7cc4e640f0573c6e970660e5",
+      "context_id": "683c1666787d8aa6e1de4a73",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "mirror_bidirectional_provenance::CONTROL",
+      "direction_title": "Mirrors / bidirectionality / provenance / identifiability [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "bidirectional",
+        "control",
+        "provenance"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 13.25,
+      "source": "zenodo",
+      "source_context_sha256": "3bff277226a3b8ee13cfdd118ac44e47f5c00fa6095ed851256b52114c9e8b72",
+      "source_published": "2026-12-24",
+      "source_updated": "",
+      "summary": "TractEdit is an open-source Python application for interactive visualization, virtual dissection, and manual refinement of diffusion MRI tractography. Key Features: Official documentation website ( tractedit.org ) with versioned user guides, interactive 3D previews, CLI reference, and direct Zotero Connector / RIS citation export Multi-format tractogram support: .trk, .tck, .trx, .vtk, .vtp Whole-brain tractogram visualization with direct VTK rendering and GIL-releasing AOT-compiled numerical kernels, optimized for large datasets (&gt;1 million streamlines), with endpoint or local-tangent DEC colouring, adjustable line/tube thickness, GPU slice-slab clipping, and registered 3D NIfTI scalar sampling Expressive virtual dissection: sphere-based streamline selection and deletion, interactive ROI drawing (pencil, eraser, sphere, rectangle) with Include/Exclude, OR groups, EITHER/BOTH END(S) criteria, ROI cropping, Save Selected Only, undoable Commit Filters, inline Data Panel streamline length filtering, and full undo/redo Interactive TRX group authoring (create, filter, multiselect, delete, and export remapped subsets with group metadata), TRX embedded data inspection (DPV, DPS, DPG tables, statistics, histograms, and component colouring), and unified tractogram Information summaries across all formats FreeSurfer (.pial, .white) and GIFTI (.surf.gii) cortical surface interoperability with per-vertex scalar and parcellation overlays (.curv, .sulc, .thickness, .aparc.annot, .shape.gii, .func.gii, .label.gii), neuroimaging colormaps with 2&ndash;98% percentile clipping and manual range control, embedded provenance, and 3D hover parcel/scalar readouts Surface mesh support (.ply, .vtp, .obj) in physical scanner space (RAS/LPS mm) with nested Data Panel hierarchies, independent overlays (wireframe, vertices, open boundaries, face normals, bounding box), OBJ multi-material textures, bidirectional 3D hover info, and double-click locate Interactive 3D surface annotations and multi-mesh tractography-to-surface mapping: draw closed surface polygons (territories) with paired VTP/OBJ I/O, draw/import/export unified 3D polylines (.csv, .vtp, .vtk, .obj, .ply, .trk, .trx), and compute endpoint-proximity cortical heatmaps, original-segment surface intersections, and 2D mesh-slice contours with VTP/CSV/JSON/PNG exports Integrated 3D viewer with full-resolution World RAS and Native Voxel Grid oblique anatomical slicing (axial, coronal, sagittal), Shift+scroll navigation, lazy 4D NIfTI volume selection, 3-component RGB anatomical display, direction-colored 2D FOD/ODF slice overlays, and 3D ODF spherical harmonics (mrtrix3/tournier07 and signed-order descoteaux07) FreeSurfer parcellation support with custom atlas LUT import, region filtering, interactive connectome exploration (count, scalar-mean, and streamline-weight matrices, optional radial endpoint assignment, and undoable edge-pair isolation), Track Density Imaging (TDI), and centroid/medoid calculation Portable session save and restore (.tractedit-session, schema 19) with atomic Quick-Save (Ctrl+Alt+S), parallel restore, automatic 3-stage SHA-256-verified source resolution, and partial recovery; original data sources remain external Rebuilt self-contained offline HTML 3D/2D viewer (WebGL + Canvas2D with Trackball camera, anatomical slicing, live bundle colour switching, and TractEdit-styled Data Panel) and extended Qt-free headless batch CLI (--convert-to, --density-map, ROI/length filters, --stats-json, --centroid, --medoid, --connectivity-out, --verify-session) Direct file-manager opening across Windows, macOS, and Linux, per-user Windows Inno Setup installer alongside the Windows portable ZIP edition, and opt-in SHA-256-verified cross-platform in-app updates with controlled restart This release includes: Source code Pre-built executables for Windows (per-user installer .exe and portable .zip), macOS Apple Silicon (.dmg), and Linux (.deb, .AppImage) Links: Official website and documentation:",
+      "tags": [
+        "Diffusion Imaging",
+        "Tractography",
+        "Brain Connectivity",
+        "Virtual Dissection",
+        "Streamlines",
+        "Surface mesh",
+        "Mesh",
+        "FreeSurfer",
+        "GIFTI",
+        "ODF",
+        "Connectome"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "TractEdit v3.8.0: A Python-based Open-Source Interactive Tool for Virtual Dissection and Manual Refinement of Diffusion MRI Tractography",
+      "url": "https://zenodo.org/records/25584342"
+    },
+    {
+      "base_direction_id": "mirror_bidirectional_provenance",
+      "candidate_id": "042b94d5e4ea8f60f70e1f2e",
+      "context_id": "e65b5ef1bad296aca6364428",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "mirror_bidirectional_provenance::CONTROL",
+      "direction_title": "Mirrors / bidirectionality / provenance / identifiability [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "control",
+        "provenance",
+        "replication"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 13.1667,
+      "source": "zenodo",
+      "source_context_sha256": "49df93b7c8008e6fc0455f0b57bf7dc679e8378e3461c71467a36b8df330c184",
+      "source_published": "2026-12-24",
+      "source_updated": "",
+      "summary": "# Propofol bolus dose–response archive — analysis code, protocol and aggregate results **Study:** *Within-patient dose–response of intravenous propofol boluses and subsequent mean arterial pressure decline in intensive care: a self-controlled study in MIMIC-IV* **Design:** self-controlled (within-patient) cohort study in MIMIC-IV v3.1 — 59,059 intravenous propofol bolus events in 5,323 ICU stays of 5,053 patients. A doubling of the weight-indexed bolus dose was associated with an adjusted odds ratio of 1.146 (95% CI 1.098–1.195) for new-onset hypotension within 2 hours (stay-level bootstrap 1.085–1.211), the relationship was monotone across six dose tiers, consistent across three outcome definitions and nineteen sensitivity analyses, and absent for two negative control exposures and for a negative control outcome preceding the bolus. ## Archive contents - `ANALYSIS_PLAN.md` — the analysis protocol: population, exposure, outcomes, covariates, models, sensitivity analyses S1–S19, negative controls, multiplicity handling. - `DEVIATION_LOG.md` — every departure from the protocol with date, reason and effect on the reported estimates (D1–D14), including the one deviation that changed a secondary conclusion (the vasopressor effect-modification result, now reported as definition-dependent). - `propofol_doseresponse_code_v1.zip` — the analysis code: event derivation from MIMIC-IV in PostgreSQL, the final models, the stay-level cluster bootstrap for both vasopressor definitions, the supporting statistics, Table 1 construction, the figure scripts, and the manuscript DOCX builders. - `propofol_doseresponse_aggregate_results_v1.zip` — all aggregate result files: model estimates with confidence intervals and p values, sensitivity analyses S1–S19, negative control exposures and outcome, bootstrap percentile intervals, Table 1 source values, and readable result summaries. Superseded first-pass results are included for provenance and are clearly labelled. - `figure_source_data.csv` — tier-level and stratum-level aggregates from which Figures 2–4 are drawn, so the figures can be rebuilt without any event-level data. - `EICU_EXTERNAL_VALIDATION_FEASIBILITY.md` — the attempted external replication in eICU-CRD: extraction decisions, the attrition funnel, and why the replication could not be estimated (47 stays with a within-patient dose contrast, of which only 8 were discordant). ## What is deliberately NOT included MIMIC-IV is a credentialed-access dataset governed by the PhysioNet Credentialed Health Data Licence and the MIMIC-IV data use agreement. This deposit therefore contains **no patient-level data and no derived data that could permit linkage to MIMIC records**. Specifically excluded: - the event-level analysis table (59,059 rows, one row per bolus event, with pre- and post-bolus MAP and derived covariates); - the event-level exports of the analysis set and of the two negative control exposures; - any subject, stay or event identifier. The included result files are **aggregate summaries only**: odds ratios with confidence intervals and p values, event counts, stratum totals, bootstrap percentile intervals and tier-level aggregates. Nothing in this deposit permits reconstruction of a patient-level record. Qualified researchers can recreate the excluded files from MIMIC-IV using the deposited code, subject to the PhysioNet data use agreement. ## Reproducing the analysis Run `enrich.py` against a local PostgreSQL instance containing MIMIC-IV, then `recompute2.py`, `recompute2_atbolus.py`, `bootstrap.py` and `bootstrap_atbolus.py`, then `table1.py`, `supp3.py`, `make_figs_v14.py` and `make_fig1.py`. Environment: Python 3 with pandas, numpy, statsmodels and matplotlib; PostgreSQL 18. The bootstrap scripts use fixed random seeds, so the reported percentile intervals are reproducible. ## Citation Hao Y, Ye H, Zhang Q, Chen S, Li P, Wan J. *Within-patient dose–response of intravenous propofol boluses and subsequent mean arterial pressure decline",
+      "tags": [
+        "propofol",
+        "hypotension",
+        "mean arterial pressure",
+        "intensive care",
+        "self-controlled design",
+        "dose–response",
+        "MIMIC-IV",
+        "reproducibility"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "Within-patient dose–response of intravenous propofol boluses and subsequent mean arterial pressure decline in intensive care: analysis code, protocol and aggregate results for the MIMIC-IV self-controlled study",
+      "url": "https://zenodo.org/records/25584495"
+    },
+    {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "1dd60d5540afa7f7c80e3d12",
+      "context_id": "e04b473cde22876ca20661c8",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::CONTROL",
+      "direction_title": "Cognition / memory / reverse models / representation [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "baseline",
+        "control",
+        "replication"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 13.0833,
+      "source": "zenodo",
+      "source_context_sha256": "1c3f253844af78b4e7ea5e9ad710ed651000fb0f35be8f7239810e07c9fe8881",
+      "source_published": "2026-12-23",
+      "source_updated": "",
+      "summary": "Context. In ant colonies, work is directed by local signals that are noisy, partial and sometimes stale. Two linked problems frame the question: how should a colony allocate reserve workers when encounter marks differ in reliability, and how should foragers allocate between routes when a persistent trail outlasts the yield it once described? Approach. We study both problems in paired-world synthetic simulations. Within each paired world, proposed and baseline policies receive identical exogenous draws, observation opportunities and pre-removal or obstruction checkpoint. For reserve activation, calibrated_marks weights each contact mark by its channel reliability and is paired against equal_marks , which gives every mark one vote. For trail allocation, inspection_blend combines a persistent trail with fresh private inspections and is paired against trail_following . Protocols and labels were preregistered; a second implementation and evaluator check the computation. The prospective replication contributes 512 fresh paired worlds per study, reusing labels across mechanism, stress and restoration settings. Findings. In the prospective replication, weighting contact marks by channel reliability reduced task and deployment cost under stress by 0.06072 units per tick (paired standard error 0.00752; 381 wins, 5 ties and 126 losses across 512 paired worlds), compared with a gain of 0.2302 (SE 0.01144) under the mechanism setting and 0.07028 (SE 0.006174) when the sparse encounter rate was restored. Blending fresh inspections into trail following reduced resource loss under stress by 0.5837 units per tick (SE 0.00095; 512 wins), with gains of 0.1922 (SE 0.001229) under mechanism and 0.3722 (SE 0.0007154) when retention was restored; restoration minus stress was −0.2116 (SE 0.0006262). Historical 128-world studies and an independent 512-label validation sample showed gains in the same direction and similar magnitude. Scope. All estimates are conditional on the specified synthetic generators. No empirical colony observations were fitted, and the simulations do not identify individual learning, communication or field behavior. Outlook. Separating contact frequency from mark content, and trail persistence from fresh inspection, motivates matched field manipulations that record contact identity, route yield and colony-level allocation together. This preprint reports controlled synthetic experiments. The supplementary sensitivity analyses reuse existing labels and are exploratory. The source archive includes the public revision history, tests, study evidence and instructions for reproducing the results. Source repository: https://github.com/ActiveInferenceInstitute/gnn-domain-ants · Release v2026.12.23 · Zenodo record 25580919 .",
+      "tags": [
+        "Generalized Notation Notation",
+        "active inference",
+        "reproducibility",
+        "simulation studies"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "Contact reliability and adaptive allocation in simulated ant colonies",
+      "url": "https://zenodo.org/records/25580919"
+    },
+    {
+      "base_direction_id": "mirror_bidirectional_provenance",
+      "candidate_id": "1dd60d5540afa7f7c80e3d12",
+      "context_id": "dd177218c965ea0317e9e303",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "mirror_bidirectional_provenance::CONTROL",
+      "direction_title": "Mirrors / bidirectionality / provenance / identifiability [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "baseline",
+        "control",
+        "replication"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 13.0833,
+      "source": "zenodo",
+      "source_context_sha256": "3606085eb3527d0a2747686e1d4fe4fba556b4bf75a4f8cd6e1a3659e3c3be01",
+      "source_published": "2026-12-23",
+      "source_updated": "",
+      "summary": "Context. In ant colonies, work is directed by local signals that are noisy, partial and sometimes stale. Two linked problems frame the question: how should a colony allocate reserve workers when encounter marks differ in reliability, and how should foragers allocate between routes when a persistent trail outlasts the yield it once described? Approach. We study both problems in paired-world synthetic simulations. Within each paired world, proposed and baseline policies receive identical exogenous draws, observation opportunities and pre-removal or obstruction checkpoint. For reserve activation, calibrated_marks weights each contact mark by its channel reliability and is paired against equal_marks , which gives every mark one vote. For trail allocation, inspection_blend combines a persistent trail with fresh private inspections and is paired against trail_following . Protocols and labels were preregistered; a second implementation and evaluator check the computation. The prospective replication contributes 512 fresh paired worlds per study, reusing labels across mechanism, stress and restoration settings. Findings. In the prospective replication, weighting contact marks by channel reliability reduced task and deployment cost under stress by 0.06072 units per tick (paired standard error 0.00752; 381 wins, 5 ties and 126 losses across 512 paired worlds), compared with a gain of 0.2302 (SE 0.01144) under the mechanism setting and 0.07028 (SE 0.006174) when the sparse encounter rate was restored. Blending fresh inspections into trail following reduced resource loss under stress by 0.5837 units per tick (SE 0.00095; 512 wins), with gains of 0.1922 (SE 0.001229) under mechanism and 0.3722 (SE 0.0007154) when retention was restored; restoration minus stress was −0.2116 (SE 0.0006262). Historical 128-world studies and an independent 512-label validation sample showed gains in the same direction and similar magnitude. Scope. All estimates are conditional on the specified synthetic generators. No empirical colony observations were fitted, and the simulations do not identify individual learning, communication or field behavior. Outlook. Separating contact frequency from mark content, and trail persistence from fresh inspection, motivates matched field manipulations that record contact identity, route yield and colony-level allocation together. This preprint reports controlled synthetic experiments. The supplementary sensitivity analyses reuse existing labels and are exploratory. The source archive includes the public revision history, tests, study evidence and instructions for reproducing the results. Source repository: https://github.com/ActiveInferenceInstitute/gnn-domain-ants · Release v2026.12.23 · Zenodo record 25580919 .",
+      "tags": [
+        "Generalized Notation Notation",
+        "active inference",
+        "reproducibility",
+        "simulation studies"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "Contact reliability and adaptive allocation in simulated ant colonies",
+      "url": "https://zenodo.org/records/25580919"
+    },
+    {
+      "base_direction_id": "mirror_bidirectional_provenance",
+      "candidate_id": "0ea6f9b6bda0ab8a1f82d8cf",
+      "context_id": "5e2da9a65fb326e0b82069a7",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "mirror_bidirectional_provenance::CONTROL",
+      "direction_title": "Mirrors / bidirectionality / provenance / identifiability [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "baseline",
+        "control",
+        "provenance"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 13.0417,
+      "source": "arxiv",
+      "source_context_sha256": "8723fc4fbb29fbc0cfdefa96f7bc71cbfc52886683a7fb546f03ef8c25f84064",
+      "source_published": "2026-12-23T09:47:26Z",
+      "source_updated": "2026-12-23T09:47:26Z",
+      "summary": "Investigators reconstruct advanced persistent threat (APT) intrusions from endpoint logs, but an attacker who controls a host can delete the very records that reconstruction depends on. Earlier work has examined how benign log reduction preserves evidence, how tampering can be detected, and how detectors can be evaded; it has rarely measured how much reconstruction degrades when the deleter knows which records to target. We evaluate three reconstruction methods (a rule-based correlator, a provenance-graph tracker with gap repair, and a learned per-record classifier) on 51 attack episodes from the Windows-APT 2025 dataset, under random loss and under an attacker-knowledge ladder: deleting one's own traces, deleting the most valuable traces, and method-specific white-box optimisation. In this dataset, technique and tactic coverage are far more resilient than timelines (a retention gap of 0.32 to 0.44 at 20% loss), and the ordering of recovered events is almost never wrong, so what is lost is events and not their order. Under random loss, quality falls roughly in proportion to the evidence removed, with no collapse. Most of the damage from an informed attacker comes from knowing its own footprint; ranking traces by value adds only 3 to 4 points of area under the resilience curve. Method-specific optimisation costs the rule-based and graph methods about 15 to 19 points but has no measurable effect on the learned classifier, whose near-perfect baseline suggests that the scripted attacks are easy to separate; we do not claim that this resistance generalises. Graph gap repair costs a little precision on intact evidence but pays off beyond roughly 20% loss, and the ordering of the methods is unchanged under alternative quality weightings. Confidence intervals resample source files to respect dependence. The results come from one scripted dataset and should be read accordingly.",
+      "tags": [
+        "cs.CR",
+        "cs.AI"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "Techniques Outlast Timelines: How Attacker Knowledge Shapes the Resilience of APT Forensic Reconstruction",
+      "url": "https://arxiv.org/abs/2612.38725v1"
+    },
+    {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "81bf4ac9b1337d4b8a84a244",
+      "context_id": "4af22ab966faeb2be45520e2",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::CONTROL",
+      "direction_title": "Cognition / memory / reverse models / representation [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "ablation",
+        "baseline",
+        "calibration",
+        "control",
+        "memory"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 12.6667,
+      "source": "arxiv",
+      "source_context_sha256": "707ae55ab14a399db33c36aad61a2dde643f65974d1df9d4253ec5000a927a76",
+      "source_published": "2026-12-23T11:10:40Z",
+      "source_updated": "2026-12-23T11:10:40Z",
+      "summary": "Activation sparsity speeds up language decoding only when zero inputs are omitted from arithmetic and memory traffic while preserving model quality. SymbolicLight V1 (arXiv:2605.21333) trained at high sparsity but ran slower on dense GPUs, whereas SymbolicLight V2 (arXiv:2609.09772) lowered fixed-checkpoint FPGA/ARM energy while trailing a same-budget dense GPT-2 194M control by ~18% in perplexity. We present SymbolicLight V3 (197.45M parameters), a natively pre-trained three-site activation-sparse dual-path architecture addressing both gaps. UnitRMSNorm ($\\mathbb{E}[γ_{\\mathrm{eff}}^2]\\equiv 1$) paired with continuous $2\\times$ FirmShrink removes STE mismatch and large-signal bias while establishing an analytical Gaussian sparsity fixed point without $L_1$ penalties. Each block runs RoPE, QK-RMSNorm, and causal Softmax local attention ($W=256+4$ anchors) in parallel with causal $\\mathrm{Conv1d}(k=4)$ and an output-gated Griffin RG-LRU in $O(1)$ state, covering 92.19% of backbone linear weights across 17 tied-embedding layers. Across 1.0B ablations, a 4.0B comparison, and 50.0B-token WSD pre-training plus 80M chat SFT on a shared 48K tokenizer, SymbolicLight V3 skips 59.94% of backbone weights at 50.0B (64.26 MB/token active INT8 read) and improves over a matched-recipe 50.0B dense GPT-2 194M baseline in 11-domain PPL (35.53 vs. 37.82), bits per byte (1.3612 vs. 1.3763), 12,450-item commonsense accuracy (39.25% vs. 38.88%), and 768-item procedural reasoning (35.81% vs. 32.55%), while limiting zero-calibration NVFP4 change at $253\\times$ overtraining to +2.38% (vs. +308.63% in GPT-2 194M). Co-designed kernels reach 65.49 tok/s on ROCK 5T ARM (17.99 GB/s dense-equivalent), 419.7 INT8 / 494.7 FP4 tok/s on GTX 1060 ($4.50\\times$ at 4K), and 1,806.6 GB/s (1.5B backbone) plus 1,400.7 tok/s ($9.26\\times$ at 4K) on RTX 5090.",
+      "tags": [
+        "cs.CL",
+        "cs.AR",
+        "cs.LG"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "SymbolicLight V3: Native Activation-Sparse Dual-Path Language Modeling, Gaussian Sparsity Fixed Points, and Cross-Tier Hardware Execution",
+      "url": "https://arxiv.org/abs/2612.38845v1"
+    },
+    {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "4c9a4f29fcc2a1d789b30f5e",
+      "context_id": "8e94133622341bdaf93ff269",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::CONTROL",
+      "direction_title": "Cognition / memory / reverse models / representation [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "ablation",
+        "baseline",
+        "control",
+        "memory",
+        "retrieval"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 12.5833,
+      "source": "arxiv",
+      "source_context_sha256": "f94408045ef26b9c3e09a90048306214310e05e5606c92dac03e32413f451605",
+      "source_published": "2026-12-23T08:30:55Z",
+      "source_updated": "2026-12-23T08:30:55Z",
+      "summary": "Memory allows LLM agents to carry experience from past interactions into new situations, where earlier successes and failures can inform their decisions. Yet many systems supply retrieved memories as context, leaving their influence on action selection to the model's interpretation. Memory used this way remains advisory, suggesting what to do without explicitly determining action admissibility or candidate values. We introduce Memory as Program (MemAP), a framework that expresses an agent's control policy through executable programs configured by accumulated experience. MemAP exposes memory traces through a programmable symbolic interface, allowing executable programs to compare their decision contexts and use the associated feedback. During execution, these programs retrieve transferable experience, compute return-grounded action values, and enforce admissibility constraints, using novelty to guide exploration when return support is insufficient. Interaction feedback updates MemAP's program state, revising where stored experience applies and how it influences subsequent decisions while leaving program definitions fixed. On WebArena, MemAP achieves 61.9% success with GPT-4o, outperforming the evaluated memory-based baselines in overall success, and reaches 68.7% with GPT-5. Ablations also show that executing the same experience outperforms contextual reuse and that program-state adaptation further improves success. MemAP also better preserves transferable-precedent retrieval as memory grows, achieving twice A-MEM's Hit@5 at the largest tested scale, and reuses fixed source-site memory on held-out real-world websites with higher success and shorter successful trajectories than A-MEM. Code is available at https://github.com/MemoryAsProgram/MemAP-code.",
+      "tags": [
+        "cs.AI",
+        "cs.CL",
+        "cs.LG"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "Memory as Program: Should Agents Run Their Experience Instead of Rereading It?",
+      "url": "https://arxiv.org/abs/2612.38570v1"
+    },
+    {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "4636c9eec678d0ea1cdaa76b",
+      "context_id": "f0ee9864fc8f5c1d7ee49ba1",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::CONTROL",
+      "direction_title": "Cognition / memory / reverse models / representation [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "control",
+        "independent validation",
+        "replication",
+        "retrieval"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 12.0417,
+      "source": "zenodo",
+      "source_context_sha256": "29c49ccf03422b2acc509bbc71f51504e091e64f855d0370d9f0484b54607872",
+      "source_published": "2026-12-23",
+      "source_updated": "",
+      "summary": "Context and question. A Lean proof maintainer can waste effort either by trying a repair suggested for a different goal environment or by rechecking declarations that an edit cannot affect. We ask whether diagnostic provenance and declared dependency structure can reduce that waste without weakening kernel verification. Approach and design. We study two separate synthetic decisions on a frozen packet of authored Lean 4 proof repairs. Study I compares cache-directed dispatch with scope-aware exclusion, bounded existence probing, and abstention under a fixed work budget; Study II compares direct with transitive invalidation in a synthetic acyclic dependency graph after revisions. Both studies pair policies on the same worlds, report Monte Carlo standard errors from within-label paired differences, and were evaluated through a preregistered replication with 512 fresh synthetic pairs per study, an independent 512-pair validation, and exploratory two-factor sensitivity grids. Findings. Under the stress setting, scoped diagnostic probes gained 0.3668 net audited repair units per task over cache-directed dispatch (paired SE 0.01143; 490 of 512 pairs favored the proposal). Transitive invalidation lowered recheck charge plus invalidity penalty by 0.163 per proof (paired SE 0.01075; 260 pairs favored the proposal, 231 tied, and 21 favored the comparator). Independent validation gave stress gains of 0.4178 (SE 0.01362) and 0.1959 (SE 0.01154). In the six-target fixture audit, the diagnostic policy repaired all 6/6 targets with 10 checks versus 14 for retrieval. Increasing the attempt budget narrowed the probe advantage, and restoring omitted dependency links reduced the transitive-invalidation advantage. Scope and outlook. Costs, interruptions, and revision breakage are modeled; the Lean packet is authored and the dependency graph is synthetic. These gains depend on the assigned costs of postponed work and invalid reuse, and they do not establish safe reuse on an existing library. A decisive next test is to replay real revision pairs against clean builds under matched toolchains and query budgets. This preprint reports controlled synthetic experiments. The supplementary sensitivity analyses reuse existing labels and are exploratory. The source archive includes the public revision history, tests, study evidence and instructions for reproducing the results. Source repository: https://github.com/ActiveInferenceInstitute/gnn-domain-proof-repair · Release v2026.12.23 · Zenodo record 25580379 .",
+      "tags": [
+        "Generalized Notation Notation",
+        "active inference",
+        "reproducibility",
+        "simulation studies"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "Stale diagnostics and dependency-aware maintenance of Lean proofs",
+      "url": "https://zenodo.org/records/25580379"
+    },
+    {
+      "base_direction_id": "mirror_bidirectional_provenance",
+      "candidate_id": "81bf4ac9b1337d4b8a84a244",
+      "context_id": "af68a6b7ee99aa27557a3a27",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "mirror_bidirectional_provenance::CONTROL",
+      "direction_title": "Mirrors / bidirectionality / provenance / identifiability [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "ablation",
+        "baseline",
+        "calibration",
+        "control"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 11.4167,
+      "source": "arxiv",
+      "source_context_sha256": "d82e9b89d10bab4b8b13d18f7cdc0a953fb9cafe5eb2d21bcf08f12888b0c611",
+      "source_published": "2026-12-23T11:10:40Z",
+      "source_updated": "2026-12-23T11:10:40Z",
+      "summary": "Activation sparsity speeds up language decoding only when zero inputs are omitted from arithmetic and memory traffic while preserving model quality. SymbolicLight V1 (arXiv:2605.21333) trained at high sparsity but ran slower on dense GPUs, whereas SymbolicLight V2 (arXiv:2609.09772) lowered fixed-checkpoint FPGA/ARM energy while trailing a same-budget dense GPT-2 194M control by ~18% in perplexity. We present SymbolicLight V3 (197.45M parameters), a natively pre-trained three-site activation-sparse dual-path architecture addressing both gaps. UnitRMSNorm ($\\mathbb{E}[γ_{\\mathrm{eff}}^2]\\equiv 1$) paired with continuous $2\\times$ FirmShrink removes STE mismatch and large-signal bias while establishing an analytical Gaussian sparsity fixed point without $L_1$ penalties. Each block runs RoPE, QK-RMSNorm, and causal Softmax local attention ($W=256+4$ anchors) in parallel with causal $\\mathrm{Conv1d}(k=4)$ and an output-gated Griffin RG-LRU in $O(1)$ state, covering 92.19% of backbone linear weights across 17 tied-embedding layers. Across 1.0B ablations, a 4.0B comparison, and 50.0B-token WSD pre-training plus 80M chat SFT on a shared 48K tokenizer, SymbolicLight V3 skips 59.94% of backbone weights at 50.0B (64.26 MB/token active INT8 read) and improves over a matched-recipe 50.0B dense GPT-2 194M baseline in 11-domain PPL (35.53 vs. 37.82), bits per byte (1.3612 vs. 1.3763), 12,450-item commonsense accuracy (39.25% vs. 38.88%), and 768-item procedural reasoning (35.81% vs. 32.55%), while limiting zero-calibration NVFP4 change at $253\\times$ overtraining to +2.38% (vs. +308.63% in GPT-2 194M). Co-designed kernels reach 65.49 tok/s on ROCK 5T ARM (17.99 GB/s dense-equivalent), 419.7 INT8 / 494.7 FP4 tok/s on GTX 1060 ($4.50\\times$ at 4K), and 1,806.6 GB/s (1.5B backbone) plus 1,400.7 tok/s ($9.26\\times$ at 4K) on RTX 5090.",
+      "tags": [
+        "cs.CL",
+        "cs.AR",
+        "cs.LG"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "SymbolicLight V3: Native Activation-Sparse Dual-Path Language Modeling, Gaussian Sparsity Fixed Points, and Cross-Tier Hardware Execution",
+      "url": "https://arxiv.org/abs/2612.38845v1"
+    },
+    {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "5758918915c53f9b83abe7bd",
+      "context_id": "ae6d503ee47e0624af9e1f3a",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::CONTROL",
+      "direction_title": "Cognition / memory / reverse models / representation [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "ablation",
+        "baseline",
+        "benchmark",
+        "retrieval"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 11.4167,
+      "source": "arxiv",
+      "source_context_sha256": "93b44d9a73b6937d1f16c8d317fe932c372ccc29fb4927bc9d6bdbda1f206639",
+      "source_published": "2026-12-23T07:52:47Z",
+      "source_updated": "2026-12-23T07:52:47Z",
+      "summary": "Retrieval-Augmented Generation (RAG) remains challenging for complex multi-hop question answering, where evidence is scattered across multiple passages, entities, and reasoning steps. Existing graph-based or decomposition-based RAG methods often suffer from weakly grounded subquestion decomposition, local confidence-based expansion, and noisy graph retrieval. We propose BayesianRAG, a community-grounded probabilistic framework that models multi-hop RAG as adaptive answerability estimation over a query tree. BayesianRAG uses graph communities to guide decomposition and retrieval, estimates both local answerability and root-level contribution for each query-tree node, propagates answerability beliefs to estimate the root posterior, and applies Expected Posterior Improvement to select globally useful nodes for further retrieval. Experiments on four multi-hop QA benchmarks show that BayesianRAG improves answer quality and evidence recall over strong RAG and reasoning baselines, with ablations confirming the effectiveness of its key components.",
+      "tags": [
+        "cs.AI"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "BayesianRAG: Community-Grounded Belief Propagation for Adaptive Multi-Hop Retrieval-Augmented Generation",
+      "url": "https://arxiv.org/abs/2612.38516v1"
+    },
+    {
+      "base_direction_id": "mirror_bidirectional_provenance",
+      "candidate_id": "f3eee973a8bbe1f4586da712",
+      "context_id": "602309aef7f52932574437d8",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "mirror_bidirectional_provenance::CONTROL",
+      "direction_title": "Mirrors / bidirectionality / provenance / identifiability [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "baseline",
+        "calibration",
+        "control",
+        "symmetry"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 11.4167,
+      "source": "zenodo",
+      "source_context_sha256": "feff43bc874cb8bcdddd3beb61134a1226b8c0daaa89c6e6504ba2ee7a0a2028",
+      "source_published": "2026-12-24",
+      "source_updated": "",
+      "summary": "We map empirical finite-lag Gaussian pair time-reversal asymmetry (ΔA_τ, τ = 20 ms), inter-regional asymmetry (ΔA_inter, Q_XY), and regularized one-step predictive asymmetry (ΔT_{X→Y}) across two mouse Neuropixels atlases totaling 1,406 populations (891 International Brain Laboratory [IBL], 10 CCFv3 divisions, 132 mice, 12 labs; 515 Allen Visual Coding, 4 divisions, 58 mice) and 2,567 simultaneous region pairs (654 IBL strictly different-probe, 1,913 Allen distinct dominant-probe), using exploratory cluster-aware inference without prior registration or familywise error control. First, during active IBL movement, unadjusted comparisons rank isocortex 10th of 10 divisions (paired non-isocortex 2.04×, p = 0.0166; strict subcortex 2.01×, p = 0.0138), whereas log10 firing-rate adjustment collapses strict subcortex (1.04×, p = 0.839) while keeping allocortical hippocampal formation (HPF, 2.44×, p = 7.05 × 10⁻⁶; persistent across strict QC, rank OLS, nested lab+mouse model, and 6/6 (N,K) point estimates with p ≤ 0.017 in 5/6) and olfactory areas (OLF, 3.31×, (N,K)-sensitive) elevated and cerebellum lowered (0.39×). In a 50-population IBL control (20 paired mice), coupled time-reversible VAR(1) calibration (ρ = 0.9992 vs. shuffle excess), train-half-fitted split-half cv-LLR (50/50 populations, 20/20 mice &gt; 0, p = 1.91 × 10⁻⁶), and simultaneous gain/latency residualization (glres), reversible calibration, and per-epoch firing-rate control preserve the compartment-by-state interaction (t(19) = +3.01, p_wild = 0.0106); however, simulation shows these stationary and first-order controls do not exclude shared trial-gain variability across neurons with staggered latencies, so event-locked elevations measure empirical finite-lag covariance asymmetry rather than proving recurrent nonequilibrium dynamics. Second, in Allen spontaneous gray-screen epochs on exact 40-bin contiguous chunks (483 populations, 54 mice; lacking trial locking, though running transitions and arousal-coupled gain fluctuations remain potential nonstationary sources), visual isocortex drops during running on odd/even cv_matched (Δ = −0.00261, p = 4.22 × 10⁻⁴; secondary fitted-VAR(1) rev_ex p = 0.0044 with a stability-cap drift caveat; earlier 2-s shuffle kl_ex p = 0.828), while HPF surges (Δ = +0.0640, p = 3.35 × 10⁻⁸) and thalamus+midbrain (TH+MB) diverges positively after per-epoch firing-rate adjustment (t(53) = +3.97, p_wild = 0.0003); under 4–12 Hz bandstop filtering, HPF &gt; isocortex persists during running (p = 3.75 × 10⁻⁴; FR-adjusted t(53) = +3.27, p_wild = 0.0029), whereas adding collinear pre-filter theta power (ρ = +0.754, p_t = 0.463), standalone running shifts in visual isocortex (p = 0.320), HPF (p = 0.228), and TH+MB (p = 0.143; Wilcoxon, while pooled Non-Iso still rises, p = 0.0112), and locomotion-by-division interactions (p_t = 0.13–0.47) are undetected. Third, across 654 deterministically seeded IBL pairs (83 mice), ΔA_inter surges 2.81× during action (p = 7.33 × 10⁻¹²; 40-mouse, 188-pair exact 0.50 s glres + coupled-reversible VAR(1) + epoch-FR t(39) = +6.53, p_wild = 10⁻⁴, with glres pair median near reversible baseline at quiescent inter-trial interval, Z = +0.07), whereas across 542 cross-division pairs an apparent caudal-to-rostral ΔT gradient (ρ = +0.580) is closely reproduced by a matched time-reversible Gaussian control (Q_τ ≡ 0, ρ = +0.582, pair-by-pair ρ = +0.922); the non-identified difference ΔT_obs − ΔT_rev is weak on all 542 pairs (ρ = +0.211, FR-adjusted OLS p = 0.011) and inconclusive on 462 ontology-non-nested pairs (OLS p = 0.250; 8/10 dyadic seeds crossing zero), and IBL pairs with Harris (2019) hierarchy scores (n = 76) show no reliable alignment (OLS p ≥ 0.348), providing no standalone evidence for a directed nonequilibrium hierarchy. Lean 4 source: https://github.com/david44hello/paper_mouse-spiking-time-asymmetry/tree/main/lean This work was done with the assistance of AI tools under the author's supervision and steer; the au",
+      "tags": [
+        "time-reversal asymmetry",
+        "Neuropixels",
+        "spiking activity",
+        "International Brain Laboratory",
+        "Allen Brain Observatory",
+        "hippocampal formation",
+        "nonequilibrium statistical physics",
+        "Ornstein–Uhlenbeck process",
+        "reversible surrogate"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "Action Ignites Mouse Spiking Time Asymmetry While Reversible Controls Reproduce Its Predictive Hierarchy",
+      "url": "https://zenodo.org/records/25454529"
+    },
+    {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "7f76afbbfe9a7f6775817ce3",
+      "context_id": "f8759a832915dbf9cf1d7eb1",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::CONTROL",
+      "direction_title": "Cognition / memory / reverse models / representation [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "ablation",
+        "baseline",
+        "control",
+        "retrieval"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 11.3333,
+      "source": "arxiv",
+      "source_context_sha256": "842ce04dda4c777a4d27437ad31d98472c12575020cab8188d863f88adfebbec",
+      "source_published": "2026-12-23T08:01:32Z",
+      "source_updated": "2026-12-23T08:01:32Z",
+      "summary": "Effective code retrieval -- identifying the code locations relevant to a given issue -- is a prerequisite for automated program repair. Current LLM agents explore a repository through free, multi-turn tool calls whose observations accumulate in the context as one linear trace; the retrieval state (what has been explored, what remains, which hypotheses are open) is held only implicitly by the LLM. We observe two recurring failures of such linear exploration: direction drift, where the LLM repeatedly explores already-covered regions, and premature termination, where retrieval stops before verifying critical hypotheses. We propose TreeRA, a tree-guided retrieval agent that keeps the retrieval state explicit and persistent: a search tree whose frontier and edge lifecycle are controlled by an external scheduler, while the LLM decides what to explore next. Retrieved code is annotated as evidence with modification priorities and synthesized into a summary whose file and line anchors are resolved against repository content. On SWE-bench Verified, TreeRA reaches 76.8% resolved, 2.8 percentage points over the same repair agent without it, and achieves higher localization precision than Agentless and LocAgent re-run with the same LLM (0.732 vs. 0.645 on the same instances). We further evaluate on SWE-bench Pro, with component ablations, tree-free agentic baselines and alternative scheduling policies, and analyze cost and the two failure modes on the trajectories.",
+      "tags": [
+        "cs.SE"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "Beyond Linear Exploration: Tree-Guided Code Retrieval for Automated Program Repair",
+      "url": "https://arxiv.org/abs/2612.38524v1"
+    },
+    {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "de00232a5de11056cbfb3708",
+      "context_id": "a113fb06ad49a7a99430ec3a",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::CONTROL",
+      "direction_title": "Cognition / memory / reverse models / representation [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "baseline",
+        "benchmark",
+        "memory",
+        "retrieval"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 11.3333,
+      "source": "arxiv",
+      "source_context_sha256": "8cca5db838df7f086ceb1e05e354e4318da137aeba59f285e481362b774ebd8e",
+      "source_published": "2026-12-23T06:21:48Z",
+      "source_updated": "2026-12-23T06:21:48Z",
+      "summary": "Personal assistants need compact visual memories that preserve fine detail for questions unknown at capture time. We introduce \\textbf{LongViM}, a Visual Token Memory framework that exploits long-horizon temporal redundancy across hours and days to \\emph{compress repetition without erasing changes}. During online memory construction, a learned Rate Selector guides a learned variable-rate Tokenizer to preserve new evidence while compressing recurring content. At query time, a keyframe-conditioned Decoder combines compact tokens with historical references to recover detailed observations. We also introduce \\textbf{LongViMQA}, comprising fine-grained visual questions spanning seven days of personal recordings. Across three benchmarks and two vision-language models, LongViM achieves \\textbf{$5000\\times$ compression} relative to raw RGB video while retaining 85--99\\% of uncompressed-frame VQA accuracy. On LongViMQA, it delivers \\textbf{43\\% higher VQA accuracy} than the strongest evaluated SOTA at $2000\\times$ compression. At $8000\\times$, it still outperforms the best $1000\\times$ baseline using \\textbf{only one-eighth the storage}. These gains extend to retrieval-based QA, with a \\textbf{37.9\\% accuracy improvement} over SOTA methods at $8000\\times$ compression.",
+      "tags": [
+        "cs.CV",
+        "cs.AI"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "Exploiting Long-Horizon Temporal Redundancy in Video Streams to Build Compact Visual Memory for Intelligent Assistants",
+      "url": "https://arxiv.org/abs/2612.38416v1"
+    },
+    {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "f77d9c3c116bca273408b920",
+      "context_id": "3677225335902cd059b846d9",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::CONTROL",
+      "direction_title": "Cognition / memory / reverse models / representation [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "control",
+        "independent validation",
+        "replication"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 10.6667,
+      "source": "zenodo",
+      "source_context_sha256": "db435fc2d4616c94b1a16168519332913b368cb2499469474b143ff88d88afff",
+      "source_published": "2026-12-23",
+      "source_updated": "",
+      "summary": "Selective observation couples what a transient survey chooses to follow with what it can infer afterwards. We ask two paired-simulation questions under a shared evidence discipline: when contingent telescope schedules diverge from rolling schedules under exposure caps and release deadlines, and whether calibrated spectroscopic follow-up propensities recover the rapid-transient population fraction. The preregistered replication uses 512 fresh synthetic labels per study across mechanism, stress and single-factor restored settings, with one paired difference per world and an independent generator, evaluator and exact finite enumeration providing separate checks. In the scheduling study, contingent and rolling policies tie on every prospective stress queue (paired gain 0, SE 0; 512/512 ties) and on the earlier 128 held-out worlds (0, SE 0; 128/128 ties); the prospective mechanism contrast is −0.0117 (SE 0.0123; 76 wins, 335 ties, 101 losses), while the independent validation gives +0.0259 (SE 0.0137) under its mechanism law. In the survey study, inverse-inclusion weighting lowers squared prevalence error under stress by 0.00641 (SE 0.00092; 433 wins, 4 ties, 75 losses; n=512) and under mechanism by 0.00638 (SE 0.00032; 431 wins, 0 ties, 81 losses), rising to 0.01227 (SE 0.00040) when faint-source coverage is restored; independent validation reproduces the direction. Formal results establish the shared-weather retry law, eligibility monotonicity, cell-mass recovery under positive inclusion and squared-error ranking boundaries. Both studies remain simulations: the scheduling tie is structural only within the tested action trees and weather laws, and the weighting gain depends on calibrated selection propensities. A prospective empirical replay with frozen catalog versions and randomized faint-source audit spectroscopy would test both mechanisms. This preprint reports controlled synthetic experiments. The supplementary sensitivity analyses reuse existing labels and are exploratory. The source archive includes the public revision history, tests, study evidence and instructions for reproducing the results. Source repository: https://github.com/ActiveInferenceInstitute/gnn-domain-astronomy · Release v2026.12.23 · Zenodo record 25581070 .",
+      "tags": [
+        "Generalized Notation Notation",
+        "active inference",
+        "reproducibility",
+        "simulation studies"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "Transient follow-up and population inference under selective observation",
+      "url": "https://zenodo.org/records/25581070"
+    },
+    {
+      "base_direction_id": "mirror_bidirectional_provenance",
+      "candidate_id": "f77d9c3c116bca273408b920",
+      "context_id": "070abfc54927fd74ee8ac383",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "mirror_bidirectional_provenance::CONTROL",
+      "direction_title": "Mirrors / bidirectionality / provenance / identifiability [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "control",
+        "independent validation",
+        "replication"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 10.6667,
+      "source": "zenodo",
+      "source_context_sha256": "864d518373422a5ebb86e10f2ff8615c6bf9df735d7033f5585ac4e6634d8158",
+      "source_published": "2026-12-23",
+      "source_updated": "",
+      "summary": "Selective observation couples what a transient survey chooses to follow with what it can infer afterwards. We ask two paired-simulation questions under a shared evidence discipline: when contingent telescope schedules diverge from rolling schedules under exposure caps and release deadlines, and whether calibrated spectroscopic follow-up propensities recover the rapid-transient population fraction. The preregistered replication uses 512 fresh synthetic labels per study across mechanism, stress and single-factor restored settings, with one paired difference per world and an independent generator, evaluator and exact finite enumeration providing separate checks. In the scheduling study, contingent and rolling policies tie on every prospective stress queue (paired gain 0, SE 0; 512/512 ties) and on the earlier 128 held-out worlds (0, SE 0; 128/128 ties); the prospective mechanism contrast is −0.0117 (SE 0.0123; 76 wins, 335 ties, 101 losses), while the independent validation gives +0.0259 (SE 0.0137) under its mechanism law. In the survey study, inverse-inclusion weighting lowers squared prevalence error under stress by 0.00641 (SE 0.00092; 433 wins, 4 ties, 75 losses; n=512) and under mechanism by 0.00638 (SE 0.00032; 431 wins, 0 ties, 81 losses), rising to 0.01227 (SE 0.00040) when faint-source coverage is restored; independent validation reproduces the direction. Formal results establish the shared-weather retry law, eligibility monotonicity, cell-mass recovery under positive inclusion and squared-error ranking boundaries. Both studies remain simulations: the scheduling tie is structural only within the tested action trees and weather laws, and the weighting gain depends on calibrated selection propensities. A prospective empirical replay with frozen catalog versions and randomized faint-source audit spectroscopy would test both mechanisms. This preprint reports controlled synthetic experiments. The supplementary sensitivity analyses reuse existing labels and are exploratory. The source archive includes the public revision history, tests, study evidence and instructions for reproducing the results. Source repository: https://github.com/ActiveInferenceInstitute/gnn-domain-astronomy · Release v2026.12.23 · Zenodo record 25581070 .",
+      "tags": [
+        "Generalized Notation Notation",
+        "active inference",
+        "reproducibility",
+        "simulation studies"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "Transient follow-up and population inference under selective observation",
+      "url": "https://zenodo.org/records/25581070"
+    },
+    {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "f02acc91096a17ef5403a6c3",
+      "context_id": "d71fa87feb3944f7ae605edd",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::CONTROL",
+      "direction_title": "Cognition / memory / reverse models / representation [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "baseline",
+        "memory",
+        "memory consolidation"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 10.4167,
+      "source": "arxiv",
+      "source_context_sha256": "184521ae944bb054b42b10043a581caae63e4d83918b5c077c9d29b784d4732b",
+      "source_published": "2026-12-23T09:36:57Z",
+      "source_updated": "2026-12-23T09:36:57Z",
+      "summary": "As agents take on increasingly complex and demanding tasks, reliable long-horizon performance is becoming essential but remains difficult to achieve. This difficulty is evident in long-horizon interactive exploration, where ARC-AGI-3 remains very hard for frontier models in official direct-play evaluations. Parallel exploration at test time can improve performance by generating complementary experience, but shared notes alone do not establish which claims are supported, when they apply, or how conflicting accounts should be reconciled. We introduce CoMATE, an evidence-grounded memory consolidation framework. A fresh-context model examines agents' written memories and observer-view trajectories, producing collective entries with supporting evidence, epistemic status, and applicability conditions. Agents query this knowledge during subsequent exploration. Because results on ARC-AGI-3 depend heavily on the agent harness, we compare memory treatments under a shared parallel search protocol. Level-wise branching, checkpoint handoff, and retries are common to all conditions, so the no-consolidation baseline also retains a full parallel group at each new level. Under this protocol, CoMATE raises RHAE from 55.1 to 80.1 with six GPT-5.5 agents on the 25 public games, completing 22 games and 171 of 183 levels; nine agents reach 80.9 RHAE and 173 levels. With GPT-5.6 Sol, it raises RHAE from 87.6 to 97.0 and completes all 25 games and 183 levels. Action- and token-budget curves account for both gameplay and memory-related inference, while automated and human audits separately assess memory correctness and citation support. These results support cross-trajectory consolidation on ARC-AGI-3 and its potential for broader long-horizon interactive exploration.",
+      "tags": [
+        "cs.AI"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "CoMATE: Consolidating Memory Across Trajectories for Long-Horizon Interactive Exploration",
+      "url": "https://arxiv.org/abs/2612.38711v1"
+    },
+    {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "d1fb6ea4119c6b85e5f18368",
+      "context_id": "d583fd45326cdc45c1d30041",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::CONTROL",
+      "direction_title": "Cognition / memory / reverse models / representation [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "baseline",
+        "benchmark",
+        "retrieval"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 10.0833,
+      "source": "arxiv",
+      "source_context_sha256": "b811084da9d9b3115d05c6300cae262281f27b7cab0e4c81926150f652803022",
+      "source_published": "2026-12-22T19:41:45Z",
+      "source_updated": "2026-12-22T19:41:45Z",
+      "summary": "Retrieval-augmented generation (RAG) is a natural approach for chatbots that answer questions about public regulations. Normative collections, however, constitute a particularly challenging domain because they usually combine running text with tables and figures, and their answers often depend on relations among acts spread across several documents. This paper investigates RAG for the regulatory documents of a Brazilian federal agency. We propose a pipeline that combines typed chunks with contextual descriptions, hybrid dense and sparse retrieval suited to the identifiers of normative acts, and an optional knowledge graph in which acronyms and full names of entities are unified. To evaluate the proposed pipeline, we developed a methodology to generate questions according to different user profiles and built a benchmark of 200 questions in Brazilian Portuguese, including multi-hop and multi-intent questions and questions that depend on tables and images. The proposed pipeline and RAG-Anything significantly outperformed four additional baselines in all metrics judged by an LLM, with the largest gaps on questions that depend on tables and on hard questions. Evidence from the knowledge graph did not significantly improve either pipeline.",
+      "tags": [
+        "cs.IR",
+        "cs.CL"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "Multimodal Retrieval-Augmented Generation for Brazilian Regulatory Documents: A Case Study with Multi-Hop, Table and Image Questions",
+      "url": "https://arxiv.org/abs/2612.37853v1"
+    },
+    {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "f3eee973a8bbe1f4586da712",
+      "context_id": "c27b58a0665eead673bcde3a",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::CONTROL",
+      "direction_title": "Cognition / memory / reverse models / representation [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "baseline",
+        "calibration",
+        "control"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 10.0833,
+      "source": "zenodo",
+      "source_context_sha256": "141eb7f027cac903ec2753aac0ac46b90e7849e493ed35fca6fb47288f577db6",
+      "source_published": "2026-12-24",
+      "source_updated": "",
+      "summary": "We map empirical finite-lag Gaussian pair time-reversal asymmetry (ΔA_τ, τ = 20 ms), inter-regional asymmetry (ΔA_inter, Q_XY), and regularized one-step predictive asymmetry (ΔT_{X→Y}) across two mouse Neuropixels atlases totaling 1,406 populations (891 International Brain Laboratory [IBL], 10 CCFv3 divisions, 132 mice, 12 labs; 515 Allen Visual Coding, 4 divisions, 58 mice) and 2,567 simultaneous region pairs (654 IBL strictly different-probe, 1,913 Allen distinct dominant-probe), using exploratory cluster-aware inference without prior registration or familywise error control. First, during active IBL movement, unadjusted comparisons rank isocortex 10th of 10 divisions (paired non-isocortex 2.04×, p = 0.0166; strict subcortex 2.01×, p = 0.0138), whereas log10 firing-rate adjustment collapses strict subcortex (1.04×, p = 0.839) while keeping allocortical hippocampal formation (HPF, 2.44×, p = 7.05 × 10⁻⁶; persistent across strict QC, rank OLS, nested lab+mouse model, and 6/6 (N,K) point estimates with p ≤ 0.017 in 5/6) and olfactory areas (OLF, 3.31×, (N,K)-sensitive) elevated and cerebellum lowered (0.39×). In a 50-population IBL control (20 paired mice), coupled time-reversible VAR(1) calibration (ρ = 0.9992 vs. shuffle excess), train-half-fitted split-half cv-LLR (50/50 populations, 20/20 mice &gt; 0, p = 1.91 × 10⁻⁶), and simultaneous gain/latency residualization (glres), reversible calibration, and per-epoch firing-rate control preserve the compartment-by-state interaction (t(19) = +3.01, p_wild = 0.0106); however, simulation shows these stationary and first-order controls do not exclude shared trial-gain variability across neurons with staggered latencies, so event-locked elevations measure empirical finite-lag covariance asymmetry rather than proving recurrent nonequilibrium dynamics. Second, in Allen spontaneous gray-screen epochs on exact 40-bin contiguous chunks (483 populations, 54 mice; lacking trial locking, though running transitions and arousal-coupled gain fluctuations remain potential nonstationary sources), visual isocortex drops during running on odd/even cv_matched (Δ = −0.00261, p = 4.22 × 10⁻⁴; secondary fitted-VAR(1) rev_ex p = 0.0044 with a stability-cap drift caveat; earlier 2-s shuffle kl_ex p = 0.828), while HPF surges (Δ = +0.0640, p = 3.35 × 10⁻⁸) and thalamus+midbrain (TH+MB) diverges positively after per-epoch firing-rate adjustment (t(53) = +3.97, p_wild = 0.0003); under 4–12 Hz bandstop filtering, HPF &gt; isocortex persists during running (p = 3.75 × 10⁻⁴; FR-adjusted t(53) = +3.27, p_wild = 0.0029), whereas adding collinear pre-filter theta power (ρ = +0.754, p_t = 0.463), standalone running shifts in visual isocortex (p = 0.320), HPF (p = 0.228), and TH+MB (p = 0.143; Wilcoxon, while pooled Non-Iso still rises, p = 0.0112), and locomotion-by-division interactions (p_t = 0.13–0.47) are undetected. Third, across 654 deterministically seeded IBL pairs (83 mice), ΔA_inter surges 2.81× during action (p = 7.33 × 10⁻¹²; 40-mouse, 188-pair exact 0.50 s glres + coupled-reversible VAR(1) + epoch-FR t(39) = +6.53, p_wild = 10⁻⁴, with glres pair median near reversible baseline at quiescent inter-trial interval, Z = +0.07), whereas across 542 cross-division pairs an apparent caudal-to-rostral ΔT gradient (ρ = +0.580) is closely reproduced by a matched time-reversible Gaussian control (Q_τ ≡ 0, ρ = +0.582, pair-by-pair ρ = +0.922); the non-identified difference ΔT_obs − ΔT_rev is weak on all 542 pairs (ρ = +0.211, FR-adjusted OLS p = 0.011) and inconclusive on 462 ontology-non-nested pairs (OLS p = 0.250; 8/10 dyadic seeds crossing zero), and IBL pairs with Harris (2019) hierarchy scores (n = 76) show no reliable alignment (OLS p ≥ 0.348), providing no standalone evidence for a directed nonequilibrium hierarchy. Lean 4 source: https://github.com/david44hello/paper_mouse-spiking-time-asymmetry/tree/main/lean This work was done with the assistance of AI tools under the author's supervision and steer; the au",
+      "tags": [
+        "time-reversal asymmetry",
+        "Neuropixels",
+        "spiking activity",
+        "International Brain Laboratory",
+        "Allen Brain Observatory",
+        "hippocampal formation",
+        "nonequilibrium statistical physics",
+        "Ornstein–Uhlenbeck process",
+        "reversible surrogate"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "Action Ignites Mouse Spiking Time Asymmetry While Reversible Controls Reproduce Its Predictive Hierarchy",
+      "url": "https://zenodo.org/records/25454529"
+    },
+    {
+      "base_direction_id": "mirror_bidirectional_provenance",
+      "candidate_id": "42a0b75f3c7df81d560142d4",
+      "context_id": "4fdc3d70480c997b25a3ac03",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "mirror_bidirectional_provenance::CONTROL",
+      "direction_title": "Mirrors / bidirectionality / provenance / identifiability [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "baseline",
+        "calibration",
+        "control"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 10.0833,
+      "source": "zenodo",
+      "source_context_sha256": "04e9bd454e774f19aab8b276051b9368321decf70c9487e11336cfd4447f1764",
+      "source_published": "2026-12-23",
+      "source_updated": "",
+      "summary": "What Arterial Pulse Waveforms and Within-Patient Defibrillator Recordings Reveal Beyond Two-Lead ECG in Life-Threatening Ventricular Arrhythmias (Complete English and Spanish Clinically Peer-Reviewed Flagship Editions, Machine-Checked Lean 4.14.0 Proofs [19 Theorem Declarations, 0 sorry ], and Cryptographically Pre-Registered Confirmatory Suite Across 1,020 Multi-Center ICU and Implantable Cardioverter-Defibrillator Recordings; continuing Zenodo DOI 10.5281/zenodo.25581180 / Concept DOI 10.5281/zenodo.25581179 ). In a recent study of 238 ambulatory two-lead ECG recordings ( 10.5281/zenodo.25581180 ), continuous QRS and ST-T waveform scoring eliminated healthy false alarms without external beat annotations, yet reached an electrophysiological ceiling in chronic heart disease because surface leads alone could not verify mechanical perfusion during artifactual or supraventricular mimics or separate patient-specific chronic substrate from pre-arrhythmic shifts. Here we evaluate a cryptographically pre-registered framework ( Level 4 , sealed in MANIFEST.sha256 before accessing any held-out waveform) across 1,020 cardiac recordings spanning two complementary cohorts: 750 multi-center intensive care unit (ICU) bedside alarms pairing two-lead ECG with intra-arterial blood pressure ( ABP ) and photoplethysmography ( PLETH ; PhysioNet/CinC Challenge 2015, 10.13026/c9fg-a467 ; 198 calibration, 552 held-out), and 270 paired intracardiac right-ventricular pace/sense recordings from 78 patients with implantable cardioverter-defibrillators ( mvtdb v1.0, 10.13026/C25K5D , mean LVEF 29.7%; 20 calibration patients, 58 disjoint held-out patients across 96 within-patient case-crossover pairs). Four of six primary Holm&ndash;Bonferroni hypotheses were confirmed at &alpha; = 0.05 ( B = 100,000 exact paired permutations). Across 552 held-out ICU alarms, quality-arbitrated electro-mechanical coupling raised global AUROC from 0.726 (two-lead ECG alone) to 0.841 ( p Holm = 0.0001), lifted malignant ventricular tachyarrhythmia (VT and VF/flutter, n = 295) AUROC from 0.571 to 0.735 ( p Holm = 0.0006; 0.833 in VF/flutter with 100% sensitivity), and improved the official CinC-2015 clinical utility score (5&times; missed-event penalty) from 45.50 to 64.40 ( p Holm = 6.0 &times; 10 &minus;5 ), tripling false-alarm suppression from 20.8% to 62.9% while preserving hemodynamically pulsatile VT. Across 58 held-out defibrillator patients evaluated ten beats before the excised tachyarrhythmia detection buffer, within-patient prodromal scoring indicated pre-onset instability ( p Holm = 0.0030; 70.7% win rate overall, 86.4% [19/22] before spontaneous VF), driven by a +13.2 bpm sympathetic acceleration. Asystole AUROC did not reach significance (0.750 &rarr; 0.781, p = 0.41) despite nearly quadrupling CinC utility (16.85 &rarr; 65.49, suppressing 87.8% of false asystoles), because uncalibrated optical PLETH strips the Beer&ndash;Lambert optical DC baseline under automatic gain control and self-normalizes rail quantization ripple (0.003/0.003 = 1) during agonal shock ( PH4_1 ); scale-retaining ICD scoring exceeded rank-only scoring nominally (+10.5 pp, p raw = 0.049, p Holm = 0.099, PH4_2 ). No clinical device claims are made. Edici&oacute;n completa en espa&ntilde;ol incluida: Qu&eacute; revelan la onda de pulso arterial y la memoria del propio desfibrilador implantable m&aacute;s all&aacute; del ECG de dos derivaciones en las arritmias ventriculares graves ( Padilla-Villanueva_2026_Pulso_Electromecanico_DAI_L4_ES.pdf ) junto con la edici&oacute;n en ingl&eacute;s ( Padilla-Villanueva_2026_ElectroMechanical_Pulse_ICD_L4_EN.pdf ) y el archivo reproducible completo ( Padilla-Villanueva_2026_ElectroMechanical_Pulse_ICD_L4_Archive.zip ). Open-Access Distribution &amp; Explicit Anthropic PBC License Exclusion (Not MIT License): Distributed free of charge for human readers, clinicians, students, educators, libraries, and non-excluded researchers under the Padilla-Villanuev",
+      "tags": [
+        "ventricular tachycardia",
+        "ventricular fibrillation",
+        "ICU alarm fatigue",
+        "arterial blood pressure",
+        "photoplethysmography",
+        "implantable cardioverter-defibrillator",
+        "case-crossover design",
+        "electromechanical coupling",
+        "ordinal scale invariance",
+        "Systemic Tau",
+        "RECD",
+        "Lean 4"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "What Arterial Pulse Waveforms and Within-Patient Defibrillator Recordings Reveal Beyond Two-Lead ECG in Life-Threatening Ventricular Arrhythmias",
+      "url": "https://zenodo.org/records/25584990"
+    },
+    {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "42a0b75f3c7df81d560142d4",
+      "context_id": "0890784d521ac286a2931932",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::CONTROL",
+      "direction_title": "Cognition / memory / reverse models / representation [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "baseline",
+        "calibration",
+        "control"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 10.0833,
+      "source": "zenodo",
+      "source_context_sha256": "686e7b5ca1907bed739830e69eda25556a08092ae76d5e3ade86f4658c44d159",
+      "source_published": "2026-12-23",
+      "source_updated": "",
+      "summary": "What Arterial Pulse Waveforms and Within-Patient Defibrillator Recordings Reveal Beyond Two-Lead ECG in Life-Threatening Ventricular Arrhythmias (Complete English and Spanish Clinically Peer-Reviewed Flagship Editions, Machine-Checked Lean 4.14.0 Proofs [19 Theorem Declarations, 0 sorry ], and Cryptographically Pre-Registered Confirmatory Suite Across 1,020 Multi-Center ICU and Implantable Cardioverter-Defibrillator Recordings; continuing Zenodo DOI 10.5281/zenodo.25581180 / Concept DOI 10.5281/zenodo.25581179 ). In a recent study of 238 ambulatory two-lead ECG recordings ( 10.5281/zenodo.25581180 ), continuous QRS and ST-T waveform scoring eliminated healthy false alarms without external beat annotations, yet reached an electrophysiological ceiling in chronic heart disease because surface leads alone could not verify mechanical perfusion during artifactual or supraventricular mimics or separate patient-specific chronic substrate from pre-arrhythmic shifts. Here we evaluate a cryptographically pre-registered framework ( Level 4 , sealed in MANIFEST.sha256 before accessing any held-out waveform) across 1,020 cardiac recordings spanning two complementary cohorts: 750 multi-center intensive care unit (ICU) bedside alarms pairing two-lead ECG with intra-arterial blood pressure ( ABP ) and photoplethysmography ( PLETH ; PhysioNet/CinC Challenge 2015, 10.13026/c9fg-a467 ; 198 calibration, 552 held-out), and 270 paired intracardiac right-ventricular pace/sense recordings from 78 patients with implantable cardioverter-defibrillators ( mvtdb v1.0, 10.13026/C25K5D , mean LVEF 29.7%; 20 calibration patients, 58 disjoint held-out patients across 96 within-patient case-crossover pairs). Four of six primary Holm&ndash;Bonferroni hypotheses were confirmed at &alpha; = 0.05 ( B = 100,000 exact paired permutations). Across 552 held-out ICU alarms, quality-arbitrated electro-mechanical coupling raised global AUROC from 0.726 (two-lead ECG alone) to 0.841 ( p Holm = 0.0001), lifted malignant ventricular tachyarrhythmia (VT and VF/flutter, n = 295) AUROC from 0.571 to 0.735 ( p Holm = 0.0006; 0.833 in VF/flutter with 100% sensitivity), and improved the official CinC-2015 clinical utility score (5&times; missed-event penalty) from 45.50 to 64.40 ( p Holm = 6.0 &times; 10 &minus;5 ), tripling false-alarm suppression from 20.8% to 62.9% while preserving hemodynamically pulsatile VT. Across 58 held-out defibrillator patients evaluated ten beats before the excised tachyarrhythmia detection buffer, within-patient prodromal scoring indicated pre-onset instability ( p Holm = 0.0030; 70.7% win rate overall, 86.4% [19/22] before spontaneous VF), driven by a +13.2 bpm sympathetic acceleration. Asystole AUROC did not reach significance (0.750 &rarr; 0.781, p = 0.41) despite nearly quadrupling CinC utility (16.85 &rarr; 65.49, suppressing 87.8% of false asystoles), because uncalibrated optical PLETH strips the Beer&ndash;Lambert optical DC baseline under automatic gain control and self-normalizes rail quantization ripple (0.003/0.003 = 1) during agonal shock ( PH4_1 ); scale-retaining ICD scoring exceeded rank-only scoring nominally (+10.5 pp, p raw = 0.049, p Holm = 0.099, PH4_2 ). No clinical device claims are made. Edici&oacute;n completa en espa&ntilde;ol incluida: Qu&eacute; revelan la onda de pulso arterial y la memoria del propio desfibrilador implantable m&aacute;s all&aacute; del ECG de dos derivaciones en las arritmias ventriculares graves ( Padilla-Villanueva_2026_Pulso_Electromecanico_DAI_L4_ES.pdf ) junto con la edici&oacute;n en ingl&eacute;s ( Padilla-Villanueva_2026_ElectroMechanical_Pulse_ICD_L4_EN.pdf ) y el archivo reproducible completo ( Padilla-Villanueva_2026_ElectroMechanical_Pulse_ICD_L4_Archive.zip ). Open-Access Distribution &amp; Explicit Anthropic PBC License Exclusion (Not MIT License): Distributed free of charge for human readers, clinicians, students, educators, libraries, and non-excluded researchers under the Padilla-Villanuev",
+      "tags": [
+        "ventricular tachycardia",
+        "ventricular fibrillation",
+        "ICU alarm fatigue",
+        "arterial blood pressure",
+        "photoplethysmography",
+        "implantable cardioverter-defibrillator",
+        "case-crossover design",
+        "electromechanical coupling",
+        "ordinal scale invariance",
+        "Systemic Tau",
+        "RECD",
+        "Lean 4"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "What Arterial Pulse Waveforms and Within-Patient Defibrillator Recordings Reveal Beyond Two-Lead ECG in Life-Threatening Ventricular Arrhythmias",
+      "url": "https://zenodo.org/records/25584990"
+    },
+    {
+      "base_direction_id": "mirror_bidirectional_provenance",
+      "candidate_id": "5758918915c53f9b83abe7bd",
+      "context_id": "859e817c20c0f773ae06c643",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "mirror_bidirectional_provenance::CONTROL",
+      "direction_title": "Mirrors / bidirectionality / provenance / identifiability [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "ablation",
+        "baseline",
+        "benchmark"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 10.0417,
+      "source": "arxiv",
+      "source_context_sha256": "34d9e7f1d0125d0e8029e58f8f59f324096c0fea7d243b7269c65ddc585840fa",
+      "source_published": "2026-12-23T07:52:47Z",
+      "source_updated": "2026-12-23T07:52:47Z",
+      "summary": "Retrieval-Augmented Generation (RAG) remains challenging for complex multi-hop question answering, where evidence is scattered across multiple passages, entities, and reasoning steps. Existing graph-based or decomposition-based RAG methods often suffer from weakly grounded subquestion decomposition, local confidence-based expansion, and noisy graph retrieval. We propose BayesianRAG, a community-grounded probabilistic framework that models multi-hop RAG as adaptive answerability estimation over a query tree. BayesianRAG uses graph communities to guide decomposition and retrieval, estimates both local answerability and root-level contribution for each query-tree node, propagates answerability beliefs to estimate the root posterior, and applies Expected Posterior Improvement to select globally useful nodes for further retrieval. Experiments on four multi-hop QA benchmarks show that BayesianRAG improves answer quality and evidence recall over strong RAG and reasoning baselines, with ablations confirming the effectiveness of its key components.",
+      "tags": [
+        "cs.AI"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "BayesianRAG: Community-Grounded Belief Propagation for Adaptive Multi-Hop Retrieval-Augmented Generation",
+      "url": "https://arxiv.org/abs/2612.38516v1"
+    },
+    {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "2c0ebda42efc738de8dd7173",
+      "context_id": "feeff61d91138b53c3aeb576",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::CONTROL",
+      "direction_title": "Cognition / memory / reverse models / representation [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "baseline",
+        "control",
+        "retrieval"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 10.0,
+      "source": "zenodo",
+      "source_context_sha256": "fa95e2d90fcb47e5a7b268ee24f105412ac7656f6d1d410eea62a8675cb6162f",
+      "source_published": "2026-12-24",
+      "source_updated": "",
+      "summary": "This dataset contains the experimental data supporting the paper \"How the conditional structure of look-up-table priors determines the accuracy of simulation-trained leaf area index retrievals on real observations.\" It includes: 27 look-up tables (plus one source table) generated with the PROSAIL (PROSPECT-5B + 4SAIL) radiative-transfer model for Sentinel-2 surface reflectance, spanning the &beta; coupling-index series, control variants, k variants, cwcab/cabclip variants, leaf-optics tables, and fixed-inclination tables; Matched validation data for five datasets &mdash; GROUNDED EO, LAI4EO, ValLAI_Crop, FRM4VEG, and the FAO reference product &mdash; together with matched-pixel files carrying Sentinel-2 reflectance; Result tables (20 tables) and evaluation metrics underlying the numbers reported in the paper; A Sentinel-2 scene manifest listing the scene identifier, cloud cover, and processing baseline of every scene used for the retrievals (imagery itself is not included, but is freely downloadable from ESA Copernicus / AWS Open Data / Microsoft Planetary Computer). The original in situ and reference datasets are publicly available under their respective licences and DOIs.",
+      "tags": [
+        "leaf area index (LAI); look-up table; radiative transfer model; PROSAIL; Sentinel-2; physically cons"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "Supporting data for \"How the conditional structure of look-up-table priors determines the accuracy of simulation-trained leaf area index retrievals on real observations\"",
+      "url": "https://zenodo.org/records/25586907"
+    },
+    {
+      "base_direction_id": "mirror_bidirectional_provenance",
+      "candidate_id": "7f76afbbfe9a7f6775817ce3",
+      "context_id": "7e719d9637c43ffcd3439013",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "mirror_bidirectional_provenance::CONTROL",
+      "direction_title": "Mirrors / bidirectionality / provenance / identifiability [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "ablation",
+        "baseline",
+        "control"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 9.9583,
+      "source": "arxiv",
+      "source_context_sha256": "a01345e956ec1c07a1efddbe390ee5a84f8ee36feb6c8e171c3ae6867affd3a4",
+      "source_published": "2026-12-23T08:01:32Z",
+      "source_updated": "2026-12-23T08:01:32Z",
+      "summary": "Effective code retrieval -- identifying the code locations relevant to a given issue -- is a prerequisite for automated program repair. Current LLM agents explore a repository through free, multi-turn tool calls whose observations accumulate in the context as one linear trace; the retrieval state (what has been explored, what remains, which hypotheses are open) is held only implicitly by the LLM. We observe two recurring failures of such linear exploration: direction drift, where the LLM repeatedly explores already-covered regions, and premature termination, where retrieval stops before verifying critical hypotheses. We propose TreeRA, a tree-guided retrieval agent that keeps the retrieval state explicit and persistent: a search tree whose frontier and edge lifecycle are controlled by an external scheduler, while the LLM decides what to explore next. Retrieved code is annotated as evidence with modification priorities and synthesized into a summary whose file and line anchors are resolved against repository content. On SWE-bench Verified, TreeRA reaches 76.8% resolved, 2.8 percentage points over the same repair agent without it, and achieves higher localization precision than Agentless and LocAgent re-run with the same LLM (0.732 vs. 0.645 on the same instances). We further evaluate on SWE-bench Pro, with component ablations, tree-free agentic baselines and alternative scheduling policies, and analyze cost and the two failure modes on the trajectories.",
+      "tags": [
+        "cs.SE"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "Beyond Linear Exploration: Tree-Guided Code Retrieval for Automated Program Repair",
+      "url": "https://arxiv.org/abs/2612.38524v1"
+    },
+    {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "6e39414cedbfdb22d7ac381b",
+      "context_id": "7377c8b765b4bcfd38a4d70c",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::CONTROL",
+      "direction_title": "Cognition / memory / reverse models / representation [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "baseline",
+        "benchmark",
+        "memory"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 9.9583,
+      "source": "arxiv",
+      "source_context_sha256": "873f225aefc13707eafc06f7f318008b6eba411c9ab7d4ebcbb6cc5f445a0109",
+      "source_published": "2026-12-22T18:05:51Z",
+      "source_updated": "2026-12-23T06:29:51Z",
+      "summary": "When users speak to revise ongoing tasks, robots must plan from the state left by prior actions and switch tasks without resetting the environment. Existing vision-language-action (VLA) task-switching methods typically lack spoken interaction, while audio-conditioned robotic systems remain limited in accounting for interaction history and physical constraints. We introduce Talk2Switch, a benchmark comprising LIBERO-Goal-Switch for non-reset task switching and Audio-Switch for spoken interaction. We define Instruction Success Rate (Instr. SR), measuring whether the revised goal is achieved and all specified execution constraints are satisfied, and Interaction Success Rate (Inter. SR), measuring correct task-management actions or answers to spoken requests. We propose SHINE (Scene-memory Harness for Interaction and Non-reset Execution), an interactive agent harness whose wording, planning, verification, and recovery agents use role-specific prompts and shared time-indexed scene memory to guide a VLA executor. We further develop a recursive self-improvement (RSI) pipeline that refines demonstration collection through failure feedback, providing data to adapt the VLA executor to non-reset task switching. With a fine-tuned $π_{0.5}$ executor, SHINE improves Instr. SR on LIBERO-Goal-Switch by 63.83% (absolute) over the original $π_{0.5}$. On Audio-Switch, SHINE improves Inter. SR by 41.19% (absolute) over the ASR+Agent baseline for spoken interaction.",
+      "tags": [
+        "cs.RO",
+        "cs.AI"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "Speak, Plan, Switch: A Benchmark and Interactive Agent Harness for Acting on Evolving User Intent",
+      "url": "https://arxiv.org/abs/2612.37610v2"
+    },
+    {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "865ecad22e454fb402f91382",
+      "context_id": "67120df30761b98c15f1d9e3",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::CONTROL",
+      "direction_title": "Cognition / memory / reverse models / representation [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "baseline",
+        "benchmark",
+        "memory"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 9.9583,
+      "source": "zenodo",
+      "source_context_sha256": "f74620e272cee4b51a064bb7b9dad92f35a30a4f6922f280447b89d91186ced9",
+      "source_published": "2026-12-24",
+      "source_updated": "",
+      "summary": "Version 3.0.0 — Full 3-Model Adversarial Remediation Across Paper C, Note D, and Note E, Raw 42-Job / 356,352-Shot Replay, and Genuine Lean 4.35.0 Proofs Paper C (Dual-Bell Star Routing): Clarifies Theorem 1 task scope (r remote pairs + 1 hub-leaf pair = 3r+1 CZ vs. 3r for r remote pairs alone) and hub purity (1.0 pre-final-CZ, 0.5 post-final-CZ); introduces an explicit 15-mask counterexample (48/48 matrix inequalities, max eig 0.654858 &lt; 0.75) proving 16-mask twirling is sufficient (not strictly necessary) while the 4 executed masks are insufficient; reports full 4-job (p 1 =0.0889, CI [-0.756, +2.610] pp) and 32-block statistics alongside the readout-driven M + /M &minus; split; explicitly accounts for all 42 archived jobs / 356,352 rows (278,528 Paper C core + 77,824 Notes D/E); and documents B3 (6.78%, 7.04%] vs. B4 (8.44%, 8.97%] SPAM-depolarization PPT windows. Note D (QuTech Tuna-9 CZ(1,4) Diagnostic Brief): Retracts hypothesis H1a (pure diagonal CZ(&delta;) commutes identically with Z 4 Z 6 and P 1,q4 , proved formally in Lean 4.35.0 and verified to 2.8&times;10 &minus;16 ); introduces a zero-free-parameter consecutive-|11&rang;-exposure memory model predicting echo_q4_every &minus; echo_q4_mid = +5.42 pp vs. +5.18 pp observed; reports exact X 01 singularity &eta; 2 =0.49347 and &eta; 2 -free bound p 2 &le;76.05% at n=16; and cites Neg&icirc;rneac (2021) and Gross (2024, MEADD). Note E (1-to-2 Steering Baseline &amp; Simulation-Only IonQ Blueprint): Fixes v2's job-ID typo (1882615 &rarr; archived jobs 1882600 &amp; 1882601, 32,768 six-block shots = 196,608 sub-preparations) and ZZ/IZ swap via direct raw-bitstring replay reporting BOTH directional XX-YY+IZ (1.808441 / 1.691895) and symmetric XX-YY+ZZ (1.803253 / 1.632202) with row SE and 32-block SE; drops noise-ceiling/unsteerability overclaims; and contrasts global f n_ZZ vs. exact local per-gate 2Q depolarizing channels (showing W-star wins at k=5, p=0.5% under local noise: 1.02639 &gt; 1.02191). Zero Lean-Washing &amp; Fail-Closed Sealing: Replaces v2's trivial wrapper with 5 parametric theorems in lean/StarRoutingAndEchoInvariants.lean (Lean 4.35.0, 0 sorry, 0 warnings, standard axioms only), verified under both python -B and python -B -O with 12/12 hostile mutations caught.",
+      "tags": [
+        "superconducting qubits",
+        "QuTech Tuna-9",
+        "ancilla-mediated entanglement routing",
+        "correlated readout crosstalk",
+        "EPR steering",
+        "Lean 4.35.0"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "CZ-Minimal Ancilla-Mediated Dual-Bell Routing on a Superconducting Processor: Within-Shot Benchmarking, Correlated Readout Parity Bias, and Optimal (3r+1)-CZ Star Scaling",
+      "url": "https://zenodo.org/records/25587226"
+    },
+    {
+      "base_direction_id": "mirror_bidirectional_provenance",
+      "candidate_id": "4c9a4f29fcc2a1d789b30f5e",
+      "context_id": "498eef6843cbaeeea4949cc4",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "mirror_bidirectional_provenance::CONTROL",
+      "direction_title": "Mirrors / bidirectionality / provenance / identifiability [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "ablation",
+        "baseline",
+        "control"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 9.9583,
+      "source": "arxiv",
+      "source_context_sha256": "41cedcb9c4ad816b76864e8c21185eb4b6b5b74ca2c344c1e04f96d9989eb05e",
+      "source_published": "2026-12-23T08:30:55Z",
+      "source_updated": "2026-12-23T08:30:55Z",
+      "summary": "Memory allows LLM agents to carry experience from past interactions into new situations, where earlier successes and failures can inform their decisions. Yet many systems supply retrieved memories as context, leaving their influence on action selection to the model's interpretation. Memory used this way remains advisory, suggesting what to do without explicitly determining action admissibility or candidate values. We introduce Memory as Program (MemAP), a framework that expresses an agent's control policy through executable programs configured by accumulated experience. MemAP exposes memory traces through a programmable symbolic interface, allowing executable programs to compare their decision contexts and use the associated feedback. During execution, these programs retrieve transferable experience, compute return-grounded action values, and enforce admissibility constraints, using novelty to guide exploration when return support is insufficient. Interaction feedback updates MemAP's program state, revising where stored experience applies and how it influences subsequent decisions while leaving program definitions fixed. On WebArena, MemAP achieves 61.9% success with GPT-4o, outperforming the evaluated memory-based baselines in overall success, and reaches 68.7% with GPT-5. Ablations also show that executing the same experience outperforms contextual reuse and that program-state adaptation further improves success. MemAP also better preserves transferable-precedent retrieval as memory grows, achieving twice A-MEM's Hit@5 at the largest tested scale, and reuses fixed source-site memory on held-out real-world websites with higher success and shorter successful trajectories than A-MEM. Code is available at https://github.com/MemoryAsProgram/MemAP-code.",
+      "tags": [
+        "cs.AI",
+        "cs.CL",
+        "cs.LG"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "Memory as Program: Should Agents Run Their Experience Instead of Rereading It?",
+      "url": "https://arxiv.org/abs/2612.38570v1"
+    },
+    {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "f4a6fe6170f09d33a33634eb",
+      "context_id": "a610fe9ec1f6e67122859b0d",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::CONTROL",
+      "direction_title": "Cognition / memory / reverse models / representation [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "baseline",
+        "control",
+        "memory"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 9.875,
+      "source": "arxiv",
+      "source_context_sha256": "7163d5a85b550db7ecccd6b44bd6d22abc61bf18ad08524d51b245eacd3b84c3",
+      "source_published": "2026-12-22T21:27:58Z",
+      "source_updated": "2026-12-22T21:27:58Z",
+      "summary": "Energy-harvesting sensor nodes need neural inference that is efficient and survives power failures. Embedded frameworks like TensorFlow Lite Micro (TFLM) run quantized models efficiently but cannot resume an interrupted inference. Existing intermittent frameworks often couple persistence with computation, increasing NVM traffic, energy overhead, and memory wear while limiting hardware portability. We observe that stop and recovery points need not coincide. We present SLICE, a portable inference framework that separates where computation can stop, what must be preserved there, and when the application preserves it. An efficient int8 engine with static model deployment and hardware-accelerated kernels executes a model in resumable work units behind an explicit cursor; a separate library saves only the live state at a unit boundary on demand and restores it after power returns; and a new platform needs only an NVM backend and, optionally, accelerated kernels. On an FRAM-based MSP430FR5994, SLICE runs 5.9-14.3x faster than a CPU-based TFLM port and 1.16-4.58x faster than Lupe's default checkpoint-enabled build, supports CNNs with up to 2.4x as many weights as evaluated intermittent frameworks and 11% more than TFLM, and accommodates ResNet-8, which none of the evaluated baselines can fit at -O2. On an MRAM-based Ambiq Apollo4, it runs 1.58x faster than TFLM with CMSIS-NN kernels. With SRAM activations under injected power failures (one checkpoint per inference), it writes 88-116x fewer NVM words than Lupe and 322-3,409x fewer than TAILS, HAWAII, and SONIC, and with failure warnings, writes stay proportional to failures with almost no repeated work. On the Apollo4, a SLICE-based camera pipeline preserves acquisition progress across two physical power failures and completes inference.",
+      "tags": [
+        "cs.LG",
+        "cs.AR"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "SLICE: Portable Intermittent Neural Inference with Application-Controlled Persistence",
+      "url": "https://arxiv.org/abs/2612.37948v1"
+    },
+    {
+      "base_direction_id": "mirror_bidirectional_provenance",
+      "candidate_id": "28c8dbe5ccd51cd5e9a503d4",
+      "context_id": "82a46f7c6597cf6af79f8da6",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "mirror_bidirectional_provenance::CONTROL",
+      "direction_title": "Mirrors / bidirectionality / provenance / identifiability [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "benchmark",
+        "bidirectional"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 8.9167,
+      "source": "arxiv",
+      "source_context_sha256": "c138770a017d1cf587b7b3db4ba7aca2291d51c7a84a652d5442a3db29de0395",
+      "source_published": "2026-12-23T09:04:35Z",
+      "source_updated": "2026-12-23T09:04:35Z",
+      "summary": "Across generative modalities, a foundational question is re-emerging: must generative models rely on lossy tokenizers and separate decoders, or can they operate directly in raw signal space? While pixel-space vision models (e.g., JiT, PixelDiT) show that large-patch x-prediction with hierarchical refinement eliminates VAEs, zero-shot TTS still relies heavily on discrete codecs, continuous codec latents, or mel-spectrograms with external vocoders. First-generation raw-waveform TTS models such as WavTTS (160 samples at 16 kHz) and BareWave (768 samples at 24 kHz) use from-scratch non-autoregressive DiTs that require upfront duration estimates, lack KV-caching, and are incompatible with causal autoregressive multimodal LLMs. We present VOX, a single-stage framework enabling a pretrained text LLM (Qwen3-4B) to speak directly in raw 24 kHz waveforms at a 1,024-sample patch scale (24 Hz), with no discrete audio vocabulary, duration predictor, or standalone vocoder. VOX unifies inter-chunk causal autoregression (KV-cache across 2-second chunks and dynamic stopping) with intra-chunk bidirectional x-prediction flow matching. To overcome the Three Walls of large-patch raw-waveform LMs (the semantic-phase gap, frequency-resolution bottleneck, and speaker-context entanglement), VOX introduces time-frequency decoupling: (1) a dual-resolution hierarchy (24 Hz Semantic Backbone to 96 Hz Harmonic Refiner) separates semantic planning from fine harmonic synthesis; and (2) Acoustic Grounding with early-time WavLM REPA anchors phonetic formation, while late-time speaker supervision and decoupled speaker conditioning preserve speaker identity without compromising intelligibility or fidelity. Trained on 100K hours of Emilia speech, VOX achieves 2.59% WER, 0.66 SIM-O, and 3.89 UTMOS at 32 NFE on Seed-TTS-Eval (EN) in 24 kHz raw waveform space, establishing the first AR Waveform Space benchmark.",
+      "tags": [
+        "eess.AS",
+        "cs.SD"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "VOX: Language Models Speak in Waveforms",
+      "url": "https://arxiv.org/abs/2612.38633v1"
+    },
+    {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "79535872f52814c23f4c5932",
+      "context_id": "fd4c687a95ad2944ac2ee9ca",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::CONTROL",
+      "direction_title": "Cognition / memory / reverse models / representation [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "benchmark",
+        "replication"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 8.8333,
+      "source": "zenodo",
+      "source_context_sha256": "8e8f491922c902f8f8e44ece1225d555e00e1111eb5edf4aef12f0c7ac5a22ad",
+      "source_published": "2026-12-23",
+      "source_updated": "",
+      "summary": "Replication materials for Prasad, A. (2026), \"Macroeconomic Leading Indicators of Truckload Freight Rate Cycles: A Multi-Horizon Econometric Framework for the Adaptive Freight Market Index,\" Research in Transportation Economics ( https://doi.org/10.1016/j.retrec.2026.101910 ). Includes the leak-free identification and out-of-sample evaluation pipeline, the factor-augmented and order-selected autoregression benchmarks, the Clark-West, Diebold-Mariano, and model-confidence-set tests, the robustness analyses, the public Federal Reserve industrial-production inputs, the standardized Adaptive Freight Market Index values, and the results tables. The proprietary spot and contract truckload linehaul rate series are not included and are available from the author on reasonable request; a data schema documents the expected inputs. See README.md.",
+      "tags": [],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "Replication package: Macroeconomic Leading Indicators of Truckload Freight Rate Cycles: A Multi-Horizon Econometric Framework for the Adaptive Freight Market Index",
+      "url": "https://zenodo.org/records/25582965"
+    },
+    {
+      "base_direction_id": "mirror_bidirectional_provenance",
+      "candidate_id": "79535872f52814c23f4c5932",
+      "context_id": "d9621a4730f7f23c22bd590c",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "mirror_bidirectional_provenance::CONTROL",
+      "direction_title": "Mirrors / bidirectionality / provenance / identifiability [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "benchmark",
+        "replication"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 8.8333,
+      "source": "zenodo",
+      "source_context_sha256": "dad55fd7515d2e1f183157647c4719795da6a8980f69d0a7203efb085fabc490",
+      "source_published": "2026-12-23",
+      "source_updated": "",
+      "summary": "Replication materials for Prasad, A. (2026), \"Macroeconomic Leading Indicators of Truckload Freight Rate Cycles: A Multi-Horizon Econometric Framework for the Adaptive Freight Market Index,\" Research in Transportation Economics ( https://doi.org/10.1016/j.retrec.2026.101910 ). Includes the leak-free identification and out-of-sample evaluation pipeline, the factor-augmented and order-selected autoregression benchmarks, the Clark-West, Diebold-Mariano, and model-confidence-set tests, the robustness analyses, the public Federal Reserve industrial-production inputs, the standardized Adaptive Freight Market Index values, and the results tables. The proprietary spot and contract truckload linehaul rate series are not included and are available from the author on reasonable request; a data schema documents the expected inputs. See README.md.",
+      "tags": [],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "Replication package: Macroeconomic Leading Indicators of Truckload Freight Rate Cycles: A Multi-Horizon Econometric Framework for the Adaptive Freight Market Index",
+      "url": "https://zenodo.org/records/25582965"
+    },
+    {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "eacb42bc371347daf7d36f82",
+      "context_id": "6d8c66c4b98dda849de45bf4",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::CONTROL",
+      "direction_title": "Cognition / memory / reverse models / representation [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "benchmark",
+        "replication"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 8.8333,
+      "source": "zenodo",
+      "source_context_sha256": "d131229b6dd29bf38aa525cbdf7df9e88fbb11b8751d885924778e498f0cec81",
+      "source_published": "2026-12-24",
+      "source_updated": "",
+      "summary": "Fault-tolerant Monte Carlo benchmark of univariate normality tests (M = 10,000 replications across Normal, RightSkew_Gamma, LeftSkew_Beta, HeavyTail_t3, and Bimodal_Mixture) using SciPy 1.18.1, including checkpointed CSV outputs, benchmark_run.log, and Normality_Monte_Carlo_Benchmark_Manuscript_v2.docx.",
+      "tags": [],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "normality-monte-carlo-benchmark v1.0.0: Fault-Tolerant Monte Carlo Benchmark of Univariate Normality Tests",
+      "url": "https://zenodo.org/records/25587004"
+    },
+    {
+      "base_direction_id": "mirror_bidirectional_provenance",
+      "candidate_id": "eacb42bc371347daf7d36f82",
+      "context_id": "63222b319f5ea9650443d42e",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "mirror_bidirectional_provenance::CONTROL",
+      "direction_title": "Mirrors / bidirectionality / provenance / identifiability [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "benchmark",
+        "replication"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 8.8333,
+      "source": "zenodo",
+      "source_context_sha256": "049f1a292798db677ad766153d9231bd23b70bc1e1bf1b1bf3497dc7c0c073f6",
+      "source_published": "2026-12-24",
+      "source_updated": "",
+      "summary": "Fault-tolerant Monte Carlo benchmark of univariate normality tests (M = 10,000 replications across Normal, RightSkew_Gamma, LeftSkew_Beta, HeavyTail_t3, and Bimodal_Mixture) using SciPy 1.18.1, including checkpointed CSV outputs, benchmark_run.log, and Normality_Monte_Carlo_Benchmark_Manuscript_v2.docx.",
+      "tags": [],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "normality-monte-carlo-benchmark v1.0.0: Fault-Tolerant Monte Carlo Benchmark of Univariate Normality Tests",
+      "url": "https://zenodo.org/records/25587004"
+    },
+    {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "e954af513796b458b935b88d",
+      "context_id": "f5da441ac13d37ac4e80d893",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::CONTROL",
+      "direction_title": "Cognition / memory / reverse models / representation [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "baseline",
+        "replication"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 8.7917,
+      "source": "zenodo",
+      "source_context_sha256": "8378916dc98b5c303ccc2302c340bbf6a8e253a1574a2d17777ac3ee3f09efc1",
+      "source_published": "2026-12-24",
+      "source_updated": "",
+      "summary": "This replication package underpins the cross-cultural study of brand design and online customer engagement (OCE) on social media across China and Malaysia. It contains raw survey responses ( N = 549; China n = 331, Malaysia n = 218) and the final cleaned analytical dataset ( N = 472; China n = 273, Malaysia n = 199) collected from active adult social media users aged 18 &ndash; 60 in 2024. All baseline measurement items are preserved as unaltered, raw integer 5-point Likert-scale ratings without imputation or score smoothing, covering Intercultural Disposition (ID), Acculturation to Global Consumer Culture (AGCC), Intercultural Sensitivity (IS), Family Influence (FI), Digital Literacy (DL), Cultural-Normative Brand Experience (CNBE), and OCE. The repository is organised into a master README.pdf file and three compressed archives: Supplementary Material.zip (raw/processed datasets, variable codebook, original bilingual questionnaires, and EFA/model diagrams), SPSS.zip (native .sav and .spv outputs for reliability, EFA, correlations, and Full Collinearity VIFs), and smartPLS.zip (the complete SmartPLS 4 project archive and exported HTML results for lower-order, higher-order, NCA, MICOM, MGA, and WPLS analyses). Please refer to README.pdf for complete data collection protocols, demographic coding (including the consolidated Gen X proxy, ages 41 &ndash; 60), SPSS syntax, and statistical estimation settings.",
+      "tags": [
+        "Cross-Cultural Marketing, Online Customer Engagement, Acculturation to Global Consumer Culture, Inte"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "Replication Data and Analytical Materials for: A multi-group analysis of culture, brand design, and customer engagement on social media: Evidence from China and Malaysia",
+      "url": "https://zenodo.org/records/25585573"
+    },
+    {
+      "base_direction_id": "mirror_bidirectional_provenance",
+      "candidate_id": "e954af513796b458b935b88d",
+      "context_id": "4b5bfb1435cfe96ac3a67906",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "mirror_bidirectional_provenance::CONTROL",
+      "direction_title": "Mirrors / bidirectionality / provenance / identifiability [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "baseline",
+        "replication"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 8.7917,
+      "source": "zenodo",
+      "source_context_sha256": "f2cb714a5d3d12dcd444018180bd1db1d61fa70d2bf86de392fd714bb85a3207",
+      "source_published": "2026-12-24",
+      "source_updated": "",
+      "summary": "This replication package underpins the cross-cultural study of brand design and online customer engagement (OCE) on social media across China and Malaysia. It contains raw survey responses ( N = 549; China n = 331, Malaysia n = 218) and the final cleaned analytical dataset ( N = 472; China n = 273, Malaysia n = 199) collected from active adult social media users aged 18 &ndash; 60 in 2024. All baseline measurement items are preserved as unaltered, raw integer 5-point Likert-scale ratings without imputation or score smoothing, covering Intercultural Disposition (ID), Acculturation to Global Consumer Culture (AGCC), Intercultural Sensitivity (IS), Family Influence (FI), Digital Literacy (DL), Cultural-Normative Brand Experience (CNBE), and OCE. The repository is organised into a master README.pdf file and three compressed archives: Supplementary Material.zip (raw/processed datasets, variable codebook, original bilingual questionnaires, and EFA/model diagrams), SPSS.zip (native .sav and .spv outputs for reliability, EFA, correlations, and Full Collinearity VIFs), and smartPLS.zip (the complete SmartPLS 4 project archive and exported HTML results for lower-order, higher-order, NCA, MICOM, MGA, and WPLS analyses). Please refer to README.pdf for complete data collection protocols, demographic coding (including the consolidated Gen X proxy, ages 41 &ndash; 60), SPSS syntax, and statistical estimation settings.",
+      "tags": [
+        "Cross-Cultural Marketing, Online Customer Engagement, Acculturation to Global Consumer Culture, Inte"
+      ],
+      "target_repository": "Hawkar-usls/iNaiHR",
+      "title": "Replication Data and Analytical Materials for: A multi-group analysis of culture, brand design, and customer engagement on social media: Evidence from China and Malaysia",
+      "url": "https://zenodo.org/records/25585573"
+    }
+  ],
+  "schema": "janus.beetle.repo_memory_batch.v1",
+  "selection": "BALANCED_LENS_ROLLING_TOP",
+  "snapshot_cap": 48,
+  "snapshot_items_total": 48,
+  "target_repository": "Hawkar-usls/iNaiHR"
+}
