@@ -33,7 +33,7 @@
     }
   ],
   "schema": "janus.inaihr.fundamentum_associations.v1",
-  "source_commit": "bf58b944a48f60339a291a0a7ed96032333b4470",
+  "source_commit": "bd9727c6fcf2465a657d7325b5ef1f69b4dcd807",
   "source_index_entry_count": 1423,
   "source_repository": "Hawkar-usls/Janus-Fundamentum",
   "topa_query_seeds": [
@@ -69,8 +69,8 @@
     }
   ],
   "tracks": {
-    "A3_EXTERNAL_REPLICATION": "NOT_ESTABLISHED",
-    "A3_WORLD_NOVELTY_N4": "NOT_ESTABLISHED",
+    "A3_EXTERNAL_REPLICATION": "UNRESOLVED",
+    "A3_WORLD_NOVELTY_N4": "UNRESOLVED",
     "C023_ASYMPTOTIC_LOWER_BOUND": "OPEN",
     "P_VS_NP": "OPEN"
   }
