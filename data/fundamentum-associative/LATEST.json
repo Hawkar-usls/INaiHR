@@ -1,6 +1,6 @@
 {
   "association_route_count": 3,
-  "associations_sha256": "472cbf50dc560672094b420cb60c790a87eba5103fb65339d898bb5ec3bcb098",
+  "associations_sha256": "df9f474cdd99a43aaf863e040c79641ec18d1504e3ee58c1725f5b8c36dca4ad",
   "automatic_claim_promotion": false,
   "full_index_sha256": "30bb1383b5ed52b07d8fb573e3270b989aeedb226b7caad55e31d9c0483023b0",
   "janus_access": "READ_ASSOCIATE_GENERATE_CANDIDATES_ONLY",
